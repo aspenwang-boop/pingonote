@@ -1,0 +1,4925 @@
+{
+  "unit": {
+    "id": "unit_31",
+    "title_fr": "Parler du passé, de ses souvenirs et de ses expériences",
+    "title_zh_TW": "描述過去、童年回憶與個人經歷",
+    "level": "A2–B1",
+    "topics_zh_TW": [
+      "imparfait",
+      "passé_composé",
+      "participes_passés",
+      "childhood",
+      "travel",
+      "liaison"
+    ],
+    "source_unit_id": "past_tenses_and_experiences",
+    "vocabulary": [
+      {
+        "id": "past_tenses_and_experiences_vocabulary_003",
+        "french": "une journée typique",
+        "chinese": "典型的一天",
+        "english": "typical day",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "une journée typique",
+        "zh_TW": "典型的一天",
+        "en": "typical day",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_003",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_003",
+              "french": "une journée typique",
+              "chinese": "典型的一天",
+              "english": "typical day",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_004",
+        "french": "se lever",
+        "chinese": "起床",
+        "english": "get up",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "imparfait": "je me levais"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "se lever",
+        "zh_TW": "起床",
+        "en": "get up",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_004",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_004",
+              "french": "se lever",
+              "chinese": "起床",
+              "english": "get up",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "imparfait": "je me levais"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_005",
+        "french": "habiter",
+        "chinese": "居住",
+        "english": "live",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "habiter",
+        "zh_TW": "居住",
+        "en": "live",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_005",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_005",
+              "french": "habiter",
+              "chinese": "居住",
+              "english": "live",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_006",
+        "french": "commencer",
+        "chinese": "開始",
+        "english": "start",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "commencer",
+        "zh_TW": "開始",
+        "en": "start",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_006",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_006",
+              "french": "commencer",
+              "chinese": "開始",
+              "english": "start",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_007",
+        "french": "passer du temps",
+        "chinese": "花時間",
+        "english": "spend time",
+        "part_of_speech": "搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": "J’aimais passer du temps avec mes amis.",
+        "example_zh": "我以前喜歡與朋友共度時光。",
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "passer du temps",
+        "zh_TW": "花時間",
+        "en": "spend time",
+        "pos": "搭配",
+        "example_zh_TW": "我以前喜歡與朋友共度時光。",
+        "source_id": "past_tenses_and_experiences_vocabulary_007",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_007",
+              "french": "passer du temps",
+              "chinese": "花時間",
+              "english": "spend time",
+              "part_of_speech": "搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": "J’aimais passer du temps avec mes amis.",
+              "example_zh": "我以前喜歡與朋友共度時光。",
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_008",
+        "french": "une matière",
+        "chinese": "科目",
+        "english": "subject",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "une matière",
+        "zh_TW": "科目",
+        "en": "subject",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_008",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_008",
+              "french": "une matière",
+              "chinese": "科目",
+              "english": "subject",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_009",
+        "french": "une école de langues",
+        "chinese": "語言學校",
+        "english": "language school",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "user",
+          "assistant"
+        ],
+        "fr": "une école de langues",
+        "zh_TW": "語言學校",
+        "en": "language school",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_009",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_009",
+              "french": "une école de langues",
+              "chinese": "語言學校",
+              "english": "language school",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_010",
+        "french": "après l’école",
+        "chinese": "放學後",
+        "english": "after school",
+        "part_of_speech": "搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "après l’école",
+        "zh_TW": "放學後",
+        "en": "after school",
+        "pos": "搭配",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_010",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_010",
+              "french": "après l’école",
+              "chinese": "放學後",
+              "english": "after school",
+              "part_of_speech": "搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_011",
+        "french": "un animal de compagnie",
+        "chinese": "寵物",
+        "english": "pet",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un animal de compagnie",
+        "zh_TW": "寵物",
+        "en": "pet",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_011",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_011",
+              "french": "un animal de compagnie",
+              "chinese": "寵物",
+              "english": "pet",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_012",
+        "french": "les vacances d’été",
+        "chinese": "暑假",
+        "english": "summer holidays",
+        "part_of_speech": "名詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "les vacances d’été",
+        "zh_TW": "暑假",
+        "en": "summer holidays",
+        "pos": "名詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_012",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_012",
+              "french": "les vacances d’été",
+              "chinese": "暑假",
+              "english": "summer holidays",
+              "part_of_speech": "名詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_013",
+        "french": "une expérience",
+        "chinese": "經歷",
+        "english": "experience",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "des expériences",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "une expérience",
+        "zh_TW": "經歷",
+        "en": "experience",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_013",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_013",
+              "french": "une expérience",
+              "chinese": "經歷",
+              "english": "experience",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "des expériences",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_015",
+        "french": "un défi",
+        "chinese": "挑戰",
+        "english": "challenge",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "des défis",
+        "conjugation": null,
+        "example_fr": "On aimait relever des défis ensemble.",
+        "example_zh": "我們喜歡一起接受挑戰。",
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un défi",
+        "zh_TW": "挑戰",
+        "en": "challenge",
+        "pos": "nom masculin",
+        "example_zh_TW": "我們喜歡一起接受挑戰。",
+        "source_id": "past_tenses_and_experiences_vocabulary_015",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_015",
+              "french": "un défi",
+              "chinese": "挑戰",
+              "english": "challenge",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "des défis",
+              "conjugation": null,
+              "example_fr": "On aimait relever des défis ensemble.",
+              "example_zh": "我們喜歡一起接受挑戰。",
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_016",
+        "french": "relever des défis",
+        "chinese": "接受挑戰",
+        "english": "take on challenges",
+        "part_of_speech": "搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": "On aimait relever des défis ensemble.",
+        "example_zh": "我們喜歡一起接受挑戰。",
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "relever des défis",
+        "zh_TW": "接受挑戰",
+        "en": "take on challenges",
+        "pos": "搭配",
+        "example_zh_TW": "我們喜歡一起接受挑戰。",
+        "source_id": "past_tenses_and_experiences_vocabulary_016",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_016",
+              "french": "relever des défis",
+              "chinese": "接受挑戰",
+              "english": "take on challenges",
+              "part_of_speech": "搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": "On aimait relever des défis ensemble.",
+              "example_zh": "我們喜歡一起接受挑戰。",
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_017",
+        "french": "découvrir de nouvelles cultures",
+        "chinese": "探索新文化",
+        "english": "discover new cultures",
+        "part_of_speech": "搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "découvrir de nouvelles cultures",
+        "zh_TW": "探索新文化",
+        "en": "discover new cultures",
+        "pos": "搭配",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_017",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_017",
+              "french": "découvrir de nouvelles cultures",
+              "chinese": "探索新文化",
+              "english": "discover new cultures",
+              "part_of_speech": "搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_018",
+        "french": "faire du bénévolat",
+        "chinese": "當志工",
+        "english": "volunteer",
+        "part_of_speech": "搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "user",
+          "assistant"
+        ],
+        "fr": "faire du bénévolat",
+        "zh_TW": "當志工",
+        "en": "volunteer",
+        "pos": "搭配",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_018",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_018",
+              "french": "faire du bénévolat",
+              "chinese": "當志工",
+              "english": "volunteer",
+              "part_of_speech": "搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_019",
+        "french": "faire du surf",
+        "chinese": "衝浪",
+        "english": "surf",
+        "part_of_speech": "搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": "J’ai passé un mois à faire du surf.",
+        "example_zh": "我花了一整個月衝浪。",
+        "usage_notes": null,
+        "source_type": [
+          "user",
+          "assistant"
+        ],
+        "fr": "faire du surf",
+        "zh_TW": "衝浪",
+        "en": "surf",
+        "pos": "搭配",
+        "example_zh_TW": "我花了一整個月衝浪。",
+        "source_id": "past_tenses_and_experiences_vocabulary_019",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_019",
+              "french": "faire du surf",
+              "chinese": "衝浪",
+              "english": "surf",
+              "part_of_speech": "搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": "J’ai passé un mois à faire du surf.",
+              "example_zh": "我花了一整個月衝浪。",
+              "usage_notes": null,
+              "source_type": [
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_020",
+        "french": "jouer à",
+        "chinese": "玩",
+        "english": "play",
+        "part_of_speech": "搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "jouer à",
+        "zh_TW": "玩",
+        "en": "play",
+        "pos": "搭配",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_020",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_020",
+              "french": "jouer à",
+              "chinese": "玩",
+              "english": "play",
+              "part_of_speech": "搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_021",
+        "french": "regarder la télévision",
+        "chinese": "看電視",
+        "english": "watch television",
+        "part_of_speech": "搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "regarder la télévision",
+        "zh_TW": "看電視",
+        "en": "watch television",
+        "pos": "搭配",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_021",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_021",
+              "french": "regarder la télévision",
+              "chinese": "看電視",
+              "english": "watch television",
+              "part_of_speech": "搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_022",
+        "french": "une émission",
+        "chinese": "節目",
+        "english": "programme",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "une émission",
+        "zh_TW": "節目",
+        "en": "programme",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_022",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_022",
+              "french": "une émission",
+              "chinese": "節目",
+              "english": "programme",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_023",
+        "french": "un plat",
+        "chinese": "料理",
+        "english": "dish",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un plat",
+        "zh_TW": "料理",
+        "en": "dish",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_023",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_023",
+              "french": "un plat",
+              "chinese": "料理",
+              "english": "dish",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_024",
+        "french": "un dessert",
+        "chinese": "甜點",
+        "english": "dessert",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un dessert",
+        "zh_TW": "甜點",
+        "en": "dessert",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_024",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_024",
+              "french": "un dessert",
+              "chinese": "甜點",
+              "english": "dessert",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_027",
+        "french": "pendant",
+        "chinese": "在…期間",
+        "english": "during",
+        "part_of_speech": "介系詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "pendant",
+        "zh_TW": "在…期間",
+        "en": "during",
+        "pos": "介系詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_027",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_027",
+              "french": "pendant",
+              "chinese": "在…期間",
+              "english": "during",
+              "part_of_speech": "介系詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_028",
+        "french": "il y a",
+        "chinese": "…以前",
+        "english": "ago",
+        "part_of_speech": "搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "il y a",
+        "zh_TW": "…以前",
+        "en": "ago",
+        "pos": "搭配",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_028",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_028",
+              "french": "il y a",
+              "chinese": "…以前",
+              "english": "ago",
+              "part_of_speech": "搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_030",
+        "french": "en quelques mois",
+        "chinese": "幾個月內",
+        "english": "within a few months",
+        "part_of_speech": "搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "en quelques mois",
+        "zh_TW": "幾個月內",
+        "en": "within a few months",
+        "pos": "搭配",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_030",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_030",
+              "french": "en quelques mois",
+              "chinese": "幾個月內",
+              "english": "within a few months",
+              "part_of_speech": "搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_031",
+        "french": "hier soir",
+        "chinese": "昨晚",
+        "english": "last night",
+        "part_of_speech": "搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "hier soir",
+        "zh_TW": "昨晚",
+        "en": "last night",
+        "pos": "搭配",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_031",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_031",
+              "french": "hier soir",
+              "chinese": "昨晚",
+              "english": "last night",
+              "part_of_speech": "搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_032",
+        "french": "une nounou",
+        "chinese": "保母",
+        "english": "nanny",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "des nounous",
+        "conjugation": null,
+        "example_fr": "On cherche une nounou pour notre bébé.",
+        "example_zh": "我們正在找保母。",
+        "usage_notes": "口語",
+        "source_type": [
+          "user",
+          "assistant"
+        ],
+        "fr": "une nounou",
+        "zh_TW": "保母",
+        "en": "nanny",
+        "pos": "nom féminin",
+        "example_zh_TW": "我們正在找保母。",
+        "source_id": "past_tenses_and_experiences_vocabulary_032",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_032",
+              "french": "une nounou",
+              "chinese": "保母",
+              "english": "nanny",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "des nounous",
+              "conjugation": null,
+              "example_fr": "On cherche une nounou pour notre bébé.",
+              "example_zh": "我們正在找保母。",
+              "usage_notes": "口語",
+              "source_type": [
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_033",
+        "french": "une nourrice",
+        "chinese": "保母、乳母",
+        "english": "nanny / wet nurse",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "des nourrices",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "teacher",
+          "assistant"
+        ],
+        "fr": "une nourrice",
+        "zh_TW": "保母、乳母",
+        "en": "nanny / wet nurse",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_033",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_033",
+              "french": "une nourrice",
+              "chinese": "保母、乳母",
+              "english": "nanny / wet nurse",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "des nourrices",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_034",
+        "french": "une baby-sitter",
+        "chinese": "臨時保母",
+        "english": "babysitter",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "une baby-sitter",
+        "zh_TW": "臨時保母",
+        "en": "babysitter",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_034",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_034",
+              "french": "une baby-sitter",
+              "chinese": "臨時保母",
+              "english": "babysitter",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_035",
+        "french": "partir",
+        "chinese": "出發",
+        "english": "leave",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "partir",
+        "zh_TW": "出發",
+        "en": "leave",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_035",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_035",
+              "french": "partir",
+              "chinese": "出發",
+              "english": "leave",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_038",
+        "french": "arriver",
+        "chinese": "抵達",
+        "english": "arrive",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "arrivé"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "textbook",
+        "fr": "arriver",
+        "zh_TW": "抵達",
+        "en": "arrive",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_038",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_038",
+              "french": "arriver",
+              "chinese": "抵達",
+              "english": "arrive",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "arrivé"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_040",
+        "french": "naître",
+        "chinese": "出生",
+        "english": "be born",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "né"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "textbook",
+        "fr": "naître",
+        "zh_TW": "出生",
+        "en": "be born",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_040",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_040",
+              "french": "naître",
+              "chinese": "出生",
+              "english": "be born",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "né"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_041",
+        "french": "passer",
+        "chinese": "經過",
+        "english": "pass",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "passé"
+        },
+        "example_fr": "J’aimais passer du temps avec mes amis.",
+        "example_zh": "我以前喜歡與朋友共度時光。",
+        "usage_notes": "過去分詞",
+        "source_type": "textbook",
+        "fr": "passer",
+        "zh_TW": "經過",
+        "en": "pass",
+        "pos": "動詞",
+        "example_zh_TW": "我以前喜歡與朋友共度時光。",
+        "source_id": "past_tenses_and_experiences_vocabulary_041",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_041",
+              "french": "passer",
+              "chinese": "經過",
+              "english": "pass",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "passé"
+              },
+              "example_fr": "J’aimais passer du temps avec mes amis.",
+              "example_zh": "我以前喜歡與朋友共度時光。",
+              "usage_notes": "過去分詞",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_043",
+        "french": "tomber",
+        "chinese": "跌倒",
+        "english": "fall",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "tombé"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "textbook",
+        "fr": "tomber",
+        "zh_TW": "跌倒",
+        "en": "fall",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_043",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_043",
+              "french": "tomber",
+              "chinese": "跌倒",
+              "english": "fall",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "tombé"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_044",
+        "french": "choisir",
+        "chinese": "選擇",
+        "english": "choose",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "choisi"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "textbook",
+        "fr": "choisir",
+        "zh_TW": "選擇",
+        "en": "choose",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_044",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_044",
+              "french": "choisir",
+              "chinese": "選擇",
+              "english": "choose",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "choisi"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_045",
+        "french": "courir",
+        "chinese": "跑步",
+        "english": "run",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "couru"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "textbook",
+        "fr": "courir",
+        "zh_TW": "跑步",
+        "en": "run",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_045",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_045",
+              "french": "courir",
+              "chinese": "跑步",
+              "english": "run",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "couru"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_047",
+        "french": "réussir",
+        "chinese": "成功",
+        "english": "succeed",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "réussi"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "textbook",
+        "fr": "réussir",
+        "zh_TW": "成功",
+        "en": "succeed",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_047",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_047",
+              "french": "réussir",
+              "chinese": "成功",
+              "english": "succeed",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "réussi"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_048",
+        "french": "sortir",
+        "chinese": "出去",
+        "english": "go out",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "sorti"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "textbook",
+        "fr": "sortir",
+        "zh_TW": "出去",
+        "en": "go out",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_048",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_048",
+              "french": "sortir",
+              "chinese": "出去",
+              "english": "go out",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "sorti"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_049",
+        "french": "rire",
+        "chinese": "笑",
+        "english": "laugh",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "ri"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "textbook",
+        "fr": "rire",
+        "zh_TW": "笑",
+        "en": "laugh",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_049",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_049",
+              "french": "rire",
+              "chinese": "笑",
+              "english": "laugh",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "ri"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_050",
+        "french": "dire",
+        "chinese": "說",
+        "english": "say",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "dit"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "textbook",
+        "fr": "dire",
+        "zh_TW": "說",
+        "en": "say",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_050",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_050",
+              "french": "dire",
+              "chinese": "說",
+              "english": "say",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "dit"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_051",
+        "french": "écrire",
+        "chinese": "寫",
+        "english": "write",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "écrit"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "textbook",
+        "fr": "écrire",
+        "zh_TW": "寫",
+        "en": "write",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_051",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_051",
+              "french": "écrire",
+              "chinese": "寫",
+              "english": "write",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "écrit"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_052",
+        "french": "faire",
+        "chinese": "做",
+        "english": "do",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "fait"
+        },
+        "example_fr": "J’ai passé un mois à faire du surf.",
+        "example_zh": "我花了一整個月衝浪。",
+        "usage_notes": "過去分詞",
+        "source_type": "textbook",
+        "fr": "faire",
+        "zh_TW": "做",
+        "en": "do",
+        "pos": "動詞",
+        "example_zh_TW": "我花了一整個月衝浪。",
+        "source_id": "past_tenses_and_experiences_vocabulary_052",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_052",
+              "french": "faire",
+              "chinese": "做",
+              "english": "do",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "fait"
+              },
+              "example_fr": "J’ai passé un mois à faire du surf.",
+              "example_zh": "我花了一整個月衝浪。",
+              "usage_notes": "過去分詞",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_055",
+        "french": "mettre",
+        "chinese": "放",
+        "english": "put",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "mis"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "textbook",
+        "fr": "mettre",
+        "zh_TW": "放",
+        "en": "put",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_055",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_055",
+              "french": "mettre",
+              "chinese": "放",
+              "english": "put",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "mis"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_056",
+        "french": "permettre",
+        "chinese": "允許",
+        "english": "allow",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "permis"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "textbook",
+        "fr": "permettre",
+        "zh_TW": "允許",
+        "en": "allow",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_056",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_056",
+              "french": "permettre",
+              "chinese": "允許",
+              "english": "allow",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "permis"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_057",
+        "french": "prendre",
+        "chinese": "拿",
+        "english": "take",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "pris"
+        },
+        "example_fr": "Je suis allé(e) aux États-Unis pour apprendre l’anglais.",
+        "example_zh": "我去美國學英文。",
+        "usage_notes": "過去分詞",
+        "source_type": "textbook",
+        "fr": "prendre",
+        "zh_TW": "拿",
+        "en": "take",
+        "pos": "動詞",
+        "example_zh_TW": "我去美國學英文。",
+        "source_id": "past_tenses_and_experiences_vocabulary_057",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_057",
+              "french": "prendre",
+              "chinese": "拿",
+              "english": "take",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "pris"
+              },
+              "example_fr": "Je suis allé(e) aux États-Unis pour apprendre l’anglais.",
+              "example_zh": "我去美國學英文。",
+              "usage_notes": "過去分詞",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_058",
+        "french": "attendre",
+        "chinese": "等待",
+        "english": "wait",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "attendu"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "textbook",
+        "fr": "attendre",
+        "zh_TW": "等待",
+        "en": "wait",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_058",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_058",
+              "french": "attendre",
+              "chinese": "等待",
+              "english": "wait",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "attendu"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_060",
+        "french": "croire",
+        "chinese": "相信",
+        "english": "believe",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "cru"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "textbook",
+        "fr": "croire",
+        "zh_TW": "相信",
+        "en": "believe",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_060",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_060",
+              "french": "croire",
+              "chinese": "相信",
+              "english": "believe",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "cru"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_062",
+        "french": "entendre",
+        "chinese": "聽見",
+        "english": "hear",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "entendu"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "textbook",
+        "fr": "entendre",
+        "zh_TW": "聽見",
+        "en": "hear",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_062",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_062",
+              "french": "entendre",
+              "chinese": "聽見",
+              "english": "hear",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "entendu"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_063",
+        "french": "falloir",
+        "chinese": "需要",
+        "english": "be necessary",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "fallu"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "textbook",
+        "fr": "falloir",
+        "zh_TW": "需要",
+        "en": "be necessary",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_063",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_063",
+              "french": "falloir",
+              "chinese": "需要",
+              "english": "be necessary",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "fallu"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_065",
+        "french": "perdre",
+        "chinese": "失去",
+        "english": "lose",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "perdu"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "textbook",
+        "fr": "perdre",
+        "zh_TW": "失去",
+        "en": "lose",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_065",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_065",
+              "french": "perdre",
+              "chinese": "失去",
+              "english": "lose",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "perdu"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_069",
+        "french": "répondre",
+        "chinese": "回答",
+        "english": "answer",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "répondu"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "textbook",
+        "fr": "répondre",
+        "zh_TW": "回答",
+        "en": "answer",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_069",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_069",
+              "french": "répondre",
+              "chinese": "回答",
+              "english": "answer",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "répondu"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_070",
+        "french": "savoir",
+        "chinese": "知道",
+        "english": "know",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "su"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "textbook",
+        "fr": "savoir",
+        "zh_TW": "知道",
+        "en": "know",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_070",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_070",
+              "french": "savoir",
+              "chinese": "知道",
+              "english": "know",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "su"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_072",
+        "french": "vivre",
+        "chinese": "生活",
+        "english": "live",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "vécu"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "textbook",
+        "fr": "vivre",
+        "zh_TW": "生活",
+        "en": "live",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_072",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_072",
+              "french": "vivre",
+              "chinese": "生活",
+              "english": "live",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "vécu"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_073",
+        "french": "voir",
+        "chinese": "看見",
+        "english": "see",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "vu"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "textbook",
+        "fr": "voir",
+        "zh_TW": "看見",
+        "en": "see",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_073",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_073",
+              "french": "voir",
+              "chinese": "看見",
+              "english": "see",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "vu"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_075",
+        "french": "offrir",
+        "chinese": "提供",
+        "english": "offer",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "offert"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "textbook",
+        "fr": "offrir",
+        "zh_TW": "提供",
+        "en": "offer",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_075",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_075",
+              "french": "offrir",
+              "chinese": "提供",
+              "english": "offer",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "offert"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_076",
+        "french": "ouvrir",
+        "chinese": "打開",
+        "english": "open",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "ouvert"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "textbook",
+        "fr": "ouvrir",
+        "zh_TW": "打開",
+        "en": "open",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_076",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_076",
+              "french": "ouvrir",
+              "chinese": "打開",
+              "english": "open",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "ouvert"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_077",
+        "french": "éteindre",
+        "chinese": "熄滅",
+        "english": "turn off",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "éteint"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "textbook",
+        "fr": "éteindre",
+        "zh_TW": "熄滅",
+        "en": "turn off",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_077",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_077",
+              "french": "éteindre",
+              "chinese": "熄滅",
+              "english": "turn off",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "éteint"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_078",
+        "french": "peindre",
+        "chinese": "畫",
+        "english": "paint",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "peint"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "textbook",
+        "fr": "peindre",
+        "zh_TW": "畫",
+        "en": "paint",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_078",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_078",
+              "french": "peindre",
+              "chinese": "畫",
+              "english": "paint",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "peint"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_079",
+        "french": "mourir",
+        "chinese": "死亡",
+        "english": "die",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "mort"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "textbook",
+        "fr": "mourir",
+        "zh_TW": "死亡",
+        "en": "die",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_079",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_079",
+              "french": "mourir",
+              "chinese": "死亡",
+              "english": "die",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "mort"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_080",
+        "french": "couvrir",
+        "chinese": "覆蓋",
+        "english": "cover",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "couvert"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "assistant",
+        "fr": "couvrir",
+        "zh_TW": "覆蓋",
+        "en": "cover",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_080",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_080",
+              "french": "couvrir",
+              "chinese": "覆蓋",
+              "english": "cover",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "couvert"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_081",
+        "french": "souffrir",
+        "chinese": "受苦",
+        "english": "suffer",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "souffert"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "assistant",
+        "fr": "souffrir",
+        "zh_TW": "受苦",
+        "en": "suffer",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_081",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_081",
+              "french": "souffrir",
+              "chinese": "受苦",
+              "english": "suffer",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "souffert"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_082",
+        "french": "surprendre",
+        "chinese": "使驚訝",
+        "english": "surprise",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "surpris"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "assistant",
+        "fr": "surprendre",
+        "zh_TW": "使驚訝",
+        "en": "surprise",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_082",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_082",
+              "french": "surprendre",
+              "chinese": "使驚訝",
+              "english": "surprise",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "surpris"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_083",
+        "french": "vendre",
+        "chinese": "賣",
+        "english": "sell",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "vendu"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "assistant",
+        "fr": "vendre",
+        "zh_TW": "賣",
+        "en": "sell",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_083",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_083",
+              "french": "vendre",
+              "chinese": "賣",
+              "english": "sell",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "vendu"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_084",
+        "french": "boire",
+        "chinese": "喝",
+        "english": "drink",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "bu"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "assistant",
+        "fr": "boire",
+        "zh_TW": "喝",
+        "en": "drink",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_084",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_084",
+              "french": "boire",
+              "chinese": "喝",
+              "english": "drink",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "bu"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_vocabulary_085",
+        "french": "connaître",
+        "chinese": "認識",
+        "english": "know",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "participe_passé": "connu"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "過去分詞",
+        "source_type": "assistant",
+        "fr": "connaître",
+        "zh_TW": "認識",
+        "en": "know",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "past_tenses_and_experiences_vocabulary_085",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_vocabulary_085",
+              "french": "connaître",
+              "chinese": "認識",
+              "english": "know",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "participe_passé": "connu"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "過去分詞",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      }
+    ],
+    "vocabulary_refs": [
+      {
+        "unit_id": "unit_02",
+        "entry_id": "U02-V002",
+        "source": {
+          "file": "french_unit_past_tenses_and_experiences.json",
+          "level": "A2–B1",
+          "source_unit_id": "past_tenses_and_experiences",
+          "record": {
+            "id": "past_tenses_and_experiences_vocabulary_001",
+            "french": "l’enfance",
+            "chinese": "童年",
+            "english": "childhood",
+            "part_of_speech": "名詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": null,
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": "assistant"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_02",
+        "entry_id": "U02-V001",
+        "source": {
+          "file": "french_unit_past_tenses_and_experiences.json",
+          "level": "A2–B1",
+          "source_unit_id": "past_tenses_and_experiences",
+          "record": {
+            "id": "past_tenses_and_experiences_vocabulary_002",
+            "french": "un souvenir",
+            "chinese": "回憶",
+            "english": "memory",
+            "part_of_speech": "名詞",
+            "gender": "m",
+            "plural": "des souvenirs",
+            "conjugation": null,
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": "assistant"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_28",
+        "entry_id": "interests_and_opinions_vocabulary_057",
+        "source": {
+          "file": "french_unit_past_tenses_and_experiences.json",
+          "level": "A2–B1",
+          "source_unit_id": "past_tenses_and_experiences",
+          "record": {
+            "id": "past_tenses_and_experiences_vocabulary_014",
+            "french": "une aventure",
+            "chinese": "冒險",
+            "english": "adventure",
+            "part_of_speech": "名詞",
+            "gender": "f",
+            "plural": "des aventures",
+            "conjugation": null,
+            "example_fr": "On vivait des aventures ensemble.",
+            "example_zh": "我們一起經歷冒險。",
+            "usage_notes": null,
+            "source_type": "assistant"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_20",
+        "entry_id": "personality_habits_and_memories_vocabulary_032",
+        "source": {
+          "file": "french_unit_past_tenses_and_experiences.json",
+          "level": "A2–B1",
+          "source_unit_id": "past_tenses_and_experiences",
+          "record": {
+            "id": "past_tenses_and_experiences_vocabulary_025",
+            "french": "une maison",
+            "chinese": "房子",
+            "english": "house",
+            "part_of_speech": "名詞",
+            "gender": "f",
+            "plural": null,
+            "conjugation": null,
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": "assistant"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_03",
+        "entry_id": "U03-V001",
+        "source": {
+          "file": "french_unit_past_tenses_and_experiences.json",
+          "level": "A2–B1",
+          "source_unit_id": "past_tenses_and_experiences",
+          "record": {
+            "id": "past_tenses_and_experiences_vocabulary_026",
+            "french": "un appartement",
+            "chinese": "公寓",
+            "english": "apartment",
+            "part_of_speech": "名詞",
+            "gender": "m",
+            "plural": null,
+            "conjugation": null,
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": "assistant"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_27",
+        "entry_id": "health_and_daily_habits_vocabulary_094",
+        "source": {
+          "file": "french_unit_past_tenses_and_experiences.json",
+          "level": "A2–B1",
+          "source_unit_id": "past_tenses_and_experiences",
+          "record": {
+            "id": "past_tenses_and_experiences_vocabulary_029",
+            "french": "tous les matins",
+            "chinese": "每天早上",
+            "english": "every morning",
+            "part_of_speech": "搭配",
+            "gender": null,
+            "plural": null,
+            "conjugation": null,
+            "example_fr": "Je me levais à 7h00 tous les matins.",
+            "example_zh": "我以前每天七點起床。",
+            "usage_notes": null,
+            "source_type": "assistant"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_22",
+        "entry_id": "future_plans_and_wishes_vocabulary_071",
+        "source": {
+          "file": "french_unit_past_tenses_and_experiences.json",
+          "level": "A2–B1",
+          "source_unit_id": "past_tenses_and_experiences",
+          "record": {
+            "id": "past_tenses_and_experiences_vocabulary_036",
+            "french": "aller",
+            "chinese": "去",
+            "english": "go",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": {
+              "participe_passé": "allé"
+            },
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": "assistant"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_22",
+        "entry_id": "future_plans_and_wishes_vocabulary_070",
+        "source": {
+          "file": "french_unit_past_tenses_and_experiences.json",
+          "level": "A2–B1",
+          "source_unit_id": "past_tenses_and_experiences",
+          "record": {
+            "id": "past_tenses_and_experiences_vocabulary_037",
+            "french": "voyager",
+            "chinese": "旅行",
+            "english": "travel",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": null,
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": "assistant"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_23",
+        "entry_id": "travel_leisure_and_future_plans_vocabulary_078",
+        "source": {
+          "file": "french_unit_past_tenses_and_experiences.json",
+          "level": "A2–B1",
+          "source_unit_id": "past_tenses_and_experiences",
+          "record": {
+            "id": "past_tenses_and_experiences_vocabulary_039",
+            "french": "être",
+            "chinese": "是",
+            "english": "be",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": {
+              "participe_passé": "été"
+            },
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": "過去分詞",
+            "source_type": "textbook"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_30",
+        "entry_id": "opinions_preferences_and_impressions_vocabulary_042",
+        "source": {
+          "file": "french_unit_past_tenses_and_experiences.json",
+          "level": "A2–B1",
+          "source_unit_id": "past_tenses_and_experiences",
+          "record": {
+            "id": "past_tenses_and_experiences_vocabulary_042",
+            "french": "regarder",
+            "chinese": "觀看",
+            "english": "watch",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": {
+              "participe_passé": "regardé"
+            },
+            "example_fr": "Je suis allée au cinéma sans regarder la bande-annonce.",
+            "example_zh": "我沒看預告片就去電影院。",
+            "usage_notes": "過去分詞",
+            "source_type": "textbook"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_20",
+        "entry_id": "personality_habits_and_memories_vocabulary_018",
+        "source": {
+          "file": "french_unit_past_tenses_and_experiences.json",
+          "level": "A2–B1",
+          "source_unit_id": "past_tenses_and_experiences",
+          "record": {
+            "id": "past_tenses_and_experiences_vocabulary_046",
+            "french": "dormir",
+            "chinese": "睡覺",
+            "english": "sleep",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": {
+              "participe_passé": "dormi"
+            },
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": "過去分詞",
+            "source_type": "textbook"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_24",
+        "entry_id": "consumption_barter_and_diy_vocabulary_018",
+        "source": {
+          "file": "french_unit_past_tenses_and_experiences.json",
+          "level": "A2–B1",
+          "source_unit_id": "past_tenses_and_experiences",
+          "record": {
+            "id": "past_tenses_and_experiences_vocabulary_053",
+            "french": "apprendre",
+            "chinese": "學習",
+            "english": "learn",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": {
+              "participe_passé": "appris"
+            },
+            "example_fr": "Je suis allé(e) aux États-Unis pour apprendre l’anglais.",
+            "example_zh": "我去美國學英文。",
+            "usage_notes": "過去分詞",
+            "source_type": "textbook"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_25",
+        "entry_id": "languages_writing_and_evolution_vocabulary_051",
+        "source": {
+          "file": "french_unit_past_tenses_and_experiences.json",
+          "level": "A2–B1",
+          "source_unit_id": "past_tenses_and_experiences",
+          "record": {
+            "id": "past_tenses_and_experiences_vocabulary_054",
+            "french": "comprendre",
+            "chinese": "理解",
+            "english": "understand",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": {
+              "participe_passé": "compris"
+            },
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": "過去分詞",
+            "source_type": "textbook"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_23",
+        "entry_id": "travel_leisure_and_future_plans_vocabulary_079",
+        "source": {
+          "file": "french_unit_past_tenses_and_experiences.json",
+          "level": "A2–B1",
+          "source_unit_id": "past_tenses_and_experiences",
+          "record": {
+            "id": "past_tenses_and_experiences_vocabulary_059",
+            "french": "avoir",
+            "chinese": "有",
+            "english": "have",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": {
+              "participe_passé": "eu"
+            },
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": "過去分詞",
+            "source_type": "textbook"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_22",
+        "entry_id": "future_plans_and_wishes_vocabulary_056",
+        "source": {
+          "file": "french_unit_past_tenses_and_experiences.json",
+          "level": "A2–B1",
+          "source_unit_id": "past_tenses_and_experiences",
+          "record": {
+            "id": "past_tenses_and_experiences_vocabulary_061",
+            "french": "devoir",
+            "chinese": "必須",
+            "english": "must",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": {
+              "participe_passé": "dû"
+            },
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": "過去分詞",
+            "source_type": "textbook"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_25",
+        "entry_id": "languages_writing_and_evolution_vocabulary_049",
+        "source": {
+          "file": "french_unit_past_tenses_and_experiences.json",
+          "level": "A2–B1",
+          "source_unit_id": "past_tenses_and_experiences",
+          "record": {
+            "id": "past_tenses_and_experiences_vocabulary_064",
+            "french": "lire",
+            "chinese": "閱讀",
+            "english": "read",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": {
+              "participe_passé": "lu"
+            },
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": "過去分詞",
+            "source_type": "textbook"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_23",
+        "entry_id": "travel_leisure_and_future_plans_vocabulary_082",
+        "source": {
+          "file": "french_unit_past_tenses_and_experiences.json",
+          "level": "A2–B1",
+          "source_unit_id": "past_tenses_and_experiences",
+          "record": {
+            "id": "past_tenses_and_experiences_vocabulary_066",
+            "french": "pleuvoir",
+            "chinese": "下雨",
+            "english": "rain",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": {
+              "participe_passé": "plu"
+            },
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": "過去分詞",
+            "source_type": "textbook"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_22",
+        "entry_id": "future_plans_and_wishes_vocabulary_057",
+        "source": {
+          "file": "french_unit_past_tenses_and_experiences.json",
+          "level": "A2–B1",
+          "source_unit_id": "past_tenses_and_experiences",
+          "record": {
+            "id": "past_tenses_and_experiences_vocabulary_067",
+            "french": "pouvoir",
+            "chinese": "能夠",
+            "english": "can",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": {
+              "participe_passé": "pu"
+            },
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": "過去分詞",
+            "source_type": "textbook"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_22",
+        "entry_id": "future_plans_and_wishes_vocabulary_031",
+        "source": {
+          "file": "french_unit_past_tenses_and_experiences.json",
+          "level": "A2–B1",
+          "source_unit_id": "past_tenses_and_experiences",
+          "record": {
+            "id": "past_tenses_and_experiences_vocabulary_068",
+            "french": "recevoir",
+            "chinese": "收到",
+            "english": "receive",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": {
+              "participe_passé": "reçu"
+            },
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": "過去分詞",
+            "source_type": "textbook"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_22",
+        "entry_id": "future_plans_and_wishes_vocabulary_072",
+        "source": {
+          "file": "french_unit_past_tenses_and_experiences.json",
+          "level": "A2–B1",
+          "source_unit_id": "past_tenses_and_experiences",
+          "record": {
+            "id": "past_tenses_and_experiences_vocabulary_071",
+            "french": "venir",
+            "chinese": "來",
+            "english": "come",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": {
+              "participe_passé": "venu"
+            },
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": "過去分詞",
+            "source_type": "textbook"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_23",
+        "entry_id": "travel_leisure_and_future_plans_vocabulary_075",
+        "source": {
+          "file": "french_unit_past_tenses_and_experiences.json",
+          "level": "A2–B1",
+          "source_unit_id": "past_tenses_and_experiences",
+          "record": {
+            "id": "past_tenses_and_experiences_vocabulary_074",
+            "french": "vouloir",
+            "chinese": "想要",
+            "english": "want",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": {
+              "participe_passé": "voulu"
+            },
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": "過去分詞",
+            "source_type": "textbook"
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "past_tenses_and_experiences_grammar_001",
+        "title_fr": "Formation de l’imparfait",
+        "title_zh": "未完成過去式",
+        "level": "A2",
+        "explanation_zh": "描述過去習慣、狀態、背景或反覆行為。",
+        "formation": "nous 現在式去掉 -ons + ais, ais, ait, ions, iez, aient",
+        "usage": "描述過去習慣、狀態、背景或反覆行為。",
+        "conjugation_tables": [
+          {
+            "verb": "parler",
+            "forms": {
+              "je": "parlais",
+              "tu": "parlais",
+              "il/elle/on": "parlait",
+              "nous": "parlions",
+              "vous": "parliez",
+              "ils/elles": "parlaient"
+            }
+          },
+          {
+            "verb": "être",
+            "forms": {
+              "je": "étais",
+              "tu": "étais",
+              "il/elle/on": "était",
+              "nous": "étions",
+              "vous": "étiez",
+              "ils/elles": "étaient"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "fr": "Je me levais à 7h00 tous les matins parce que l’école commençait à 8h30.",
+            "zh_TW": "以前每天七點起床，因為八點半上課。",
+            "en": "I used to get up at seven every morning because school started at eight thirty.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "levais"
+              },
+              {
+                "kind": "form",
+                "text": "commençait"
+              }
+            ]
+          },
+          {
+            "fr": "Elle était curieuse.",
+            "zh_TW": "她當時很好奇。",
+            "en": "She was curious.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "était"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [
+          "être 使用 ét-；拼字依動詞調整。"
+        ],
+        "source_type": "assistant",
+        "name": "Formation de l’imparfait",
+        "source_id": "past_tenses_and_experiences_grammar_001",
+        "explanation_zh_TW": "描述過去習慣、狀態、背景或反覆行為。",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_grammar_001",
+              "title_fr": "Formation de l’imparfait",
+              "title_zh": "未完成過去式",
+              "level": "A2",
+              "explanation_zh": "描述過去習慣、狀態、背景或反覆行為。",
+              "formation": "nous 現在式去掉 -ons + ais, ais, ait, ions, iez, aient",
+              "usage": "描述過去習慣、狀態、背景或反覆行為。",
+              "conjugation_tables": [
+                {
+                  "pronoms": [
+                    "je",
+                    "tu",
+                    "il/elle/on",
+                    "nous",
+                    "vous",
+                    "ils/elles"
+                  ],
+                  "parler": [
+                    "parlais",
+                    "parlais",
+                    "parlait",
+                    "parlions",
+                    "parliez",
+                    "parlaient"
+                  ],
+                  "être": [
+                    "étais",
+                    "étais",
+                    "était",
+                    "étions",
+                    "étiez",
+                    "étaient"
+                  ]
+                }
+              ],
+              "examples": [
+                {
+                  "french": "Je me levais à 7h00 tous les matins parce que l’école commençait à 8h30.",
+                  "chinese": "以前每天七點起床，因為八點半上課。"
+                },
+                {
+                  "french": "Elle était curieuse.",
+                  "chinese": "她當時很好奇。"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [
+                "être 使用 ét-；拼字依動詞調整。"
+              ],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_grammar_002",
+        "title_fr": "Formation du passé composé",
+        "title_zh": "複合過去式",
+        "level": "A2",
+        "explanation_zh": "描述已完成事件。大多數動詞用 avoir；部分動詞及代名動詞用 être。",
+        "formation": "sujet + auxiliaire au présent + participe passé",
+        "usage": "描述已完成事件。大多數動詞用 avoir；部分動詞及代名動詞用 être。",
+        "conjugation_tables": [
+          {
+            "verb": "avoir",
+            "forms": {
+              "je": "ai",
+              "tu": "as",
+              "il/elle/on": "a",
+              "nous": "avons",
+              "vous": "avez",
+              "ils/elles": "ont"
+            }
+          },
+          {
+            "verb": "être",
+            "forms": {
+              "je": "suis",
+              "tu": "es",
+              "il/elle/on": "est",
+              "nous": "sommes",
+              "vous": "êtes",
+              "ils/elles": "sont"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "fr": "Elle est tombée.",
+            "zh_TW": "她跌倒了。",
+            "en": "She fell.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "est"
+              },
+              {
+                "kind": "form",
+                "text": "tombée"
+              }
+            ]
+          },
+          {
+            "fr": "Elle a marché.",
+            "zh_TW": "她走路了。",
+            "en": "She walked.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "a"
+              },
+              {
+                "kind": "form",
+                "text": "marché"
+              }
+            ]
+          },
+          {
+            "fr": "Ils ont attendu.",
+            "zh_TW": "他們等了。",
+            "en": "They waited.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "ont"
+              },
+              {
+                "kind": "form",
+                "text": "attendu"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [
+          "sortir、passer 等依及物用法可能改用 avoir；代名動詞配合有例外。"
+        ],
+        "source_type": [
+          "textbook",
+          "assistant"
+        ],
+        "name": "Formation du passé composé",
+        "source_id": "past_tenses_and_experiences_grammar_002",
+        "explanation_zh_TW": "描述已完成事件。大多數動詞用 avoir；部分動詞及代名動詞用 être。",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_grammar_002",
+              "title_fr": "Formation du passé composé",
+              "title_zh": "複合過去式",
+              "level": "A2",
+              "explanation_zh": "描述已完成事件。大多數動詞用 avoir；部分動詞及代名動詞用 être。",
+              "formation": "sujet + auxiliaire au présent + participe passé",
+              "usage": "描述已完成事件。大多數動詞用 avoir；部分動詞及代名動詞用 être。",
+              "conjugation_tables": [
+                {
+                  "pronoms": [
+                    "je",
+                    "tu",
+                    "il/elle/on",
+                    "nous",
+                    "vous",
+                    "ils/elles"
+                  ],
+                  "avoir": [
+                    "ai",
+                    "as",
+                    "a",
+                    "avons",
+                    "avez",
+                    "ont"
+                  ],
+                  "être": [
+                    "suis",
+                    "es",
+                    "est",
+                    "sommes",
+                    "êtes",
+                    "sont"
+                  ]
+                }
+              ],
+              "examples": [
+                {
+                  "french": "Elle est tombée.",
+                  "chinese": "她跌倒了。"
+                },
+                {
+                  "french": "Elle a marché.",
+                  "chinese": "她走路了。"
+                },
+                {
+                  "french": "Ils ont attendu.",
+                  "chinese": "他們等了。"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [
+                "sortir、passer 等依及物用法可能改用 avoir；代名動詞配合有例外。"
+              ],
+              "source_type": [
+                "textbook",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_grammar_003",
+        "title_fr": "Les participes passés",
+        "title_zh": "過去分詞分類",
+        "level": "A2–B1",
+        "explanation_zh": "按實際字尾分類；不能依原形機械推測。",
+        "formation": "參照字尾表",
+        "usage": "按實際字尾分類；不能依原形機械推測。",
+        "conjugation_tables": [
+          {
+            "verb": "é",
+            "forms": {
+              "": [
+                "arriver → arrivé",
+                "être → été",
+                "naître → né",
+                "passer → passé",
+                "regarder → regardé",
+                "tomber → tombé"
+              ]
+            }
+          },
+          {
+            "verb": "i",
+            "forms": {
+              "": [
+                "choisir → choisi",
+                "dormir → dormi",
+                "réussir → réussi",
+                "sortir → sorti",
+                "rire → ri"
+              ]
+            }
+          },
+          {
+            "verb": "it",
+            "forms": {
+              "": [
+                "dire → dit",
+                "écrire → écrit",
+                "faire → fait"
+              ]
+            }
+          },
+          {
+            "verb": "is",
+            "forms": {
+              "": [
+                "apprendre → appris",
+                "comprendre → compris",
+                "mettre → mis",
+                "permettre → permis",
+                "prendre → pris"
+              ]
+            }
+          },
+          {
+            "verb": "u",
+            "forms": {
+              "": [
+                "courir → couru",
+                "attendre → attendu",
+                "avoir → eu",
+                "croire → cru",
+                "devoir → dû",
+                "entendre → entendu",
+                "falloir → fallu",
+                "lire → lu",
+                "perdre → perdu",
+                "pleuvoir → plu",
+                "pouvoir → pu",
+                "recevoir → reçu",
+                "répondre → répondu",
+                "savoir → su",
+                "venir → venu",
+                "vivre → vécu",
+                "voir → vu",
+                "vouloir → voulu"
+              ]
+            }
+          },
+          {
+            "verb": "ert",
+            "forms": {
+              "": [
+                "offrir → offert",
+                "ouvrir → ouvert"
+              ]
+            }
+          },
+          {
+            "verb": "eint",
+            "forms": {
+              "": [
+                "éteindre → éteint",
+                "peindre → peint"
+              ]
+            }
+          },
+          {
+            "verb": "autre",
+            "forms": {
+              "": [
+                "mourir → mort"
+              ]
+            }
+          }
+        ],
+        "examples": [
+          {
+            "fr": "J’ai appris le français.",
+            "zh_TW": "我學了法文。",
+            "en": "I learned French.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "ai"
+              },
+              {
+                "kind": "form",
+                "text": "appris"
+              }
+            ]
+          }
+        ],
+        "comparisons": [
+          "prendre/apprendre/comprendre → pris/appris/compris；mettre/permettre → mis/permis；attendre/entendre/perdre/répondre → attendu/entendu/perdu/répondu"
+        ],
+        "common_mistakes": [
+          "先前 AI 誤把 couvrir 放 -i；fallu、né、ri 分別應為 -u、-é、-i；courir 是 couru，不是 couri。faire → fait 歸 -it。"
+        ],
+        "exceptions": [],
+        "source_type": [
+          "textbook",
+          "assistant"
+        ],
+        "name": "Les participes passés",
+        "source_id": "past_tenses_and_experiences_grammar_003",
+        "explanation_zh_TW": "按實際字尾分類；不能依原形機械推測。",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_grammar_003",
+              "title_fr": "Les participes passés",
+              "title_zh": "過去分詞分類",
+              "level": "A2–B1",
+              "explanation_zh": "按實際字尾分類；不能依原形機械推測。",
+              "formation": "參照字尾表",
+              "usage": "按實際字尾分類；不能依原形機械推測。",
+              "conjugation_tables": [
+                {
+                  "ending": "é",
+                  "forms": [
+                    "arriver → arrivé",
+                    "être → été",
+                    "naître → né",
+                    "passer → passé",
+                    "regarder → regardé",
+                    "tomber → tombé"
+                  ]
+                },
+                {
+                  "ending": "i",
+                  "forms": [
+                    "choisir → choisi",
+                    "dormir → dormi",
+                    "réussir → réussi",
+                    "sortir → sorti",
+                    "rire → ri"
+                  ]
+                },
+                {
+                  "ending": "it",
+                  "forms": [
+                    "dire → dit",
+                    "écrire → écrit",
+                    "faire → fait"
+                  ]
+                },
+                {
+                  "ending": "is",
+                  "forms": [
+                    "apprendre → appris",
+                    "comprendre → compris",
+                    "mettre → mis",
+                    "permettre → permis",
+                    "prendre → pris"
+                  ]
+                },
+                {
+                  "ending": "u",
+                  "forms": [
+                    "courir → couru",
+                    "attendre → attendu",
+                    "avoir → eu",
+                    "croire → cru",
+                    "devoir → dû",
+                    "entendre → entendu",
+                    "falloir → fallu",
+                    "lire → lu",
+                    "perdre → perdu",
+                    "pleuvoir → plu",
+                    "pouvoir → pu",
+                    "recevoir → reçu",
+                    "répondre → répondu",
+                    "savoir → su",
+                    "venir → venu",
+                    "vivre → vécu",
+                    "voir → vu",
+                    "vouloir → voulu"
+                  ]
+                },
+                {
+                  "ending": "ert",
+                  "forms": [
+                    "offrir → offert",
+                    "ouvrir → ouvert"
+                  ]
+                },
+                {
+                  "ending": "eint",
+                  "forms": [
+                    "éteindre → éteint",
+                    "peindre → peint"
+                  ]
+                },
+                {
+                  "ending": "autre",
+                  "forms": [
+                    "mourir → mort"
+                  ]
+                }
+              ],
+              "examples": [
+                {
+                  "french": "J’ai appris le français.",
+                  "chinese": "我學了法文。"
+                }
+              ],
+              "comparisons": [
+                "prendre/apprendre/comprendre → pris/appris/compris；mettre/permettre → mis/permis；attendre/entendre/perdre/répondre → attendu/entendu/perdu/répondu"
+              ],
+              "common_mistakes": [
+                "先前 AI 誤把 couvrir 放 -i；fallu、né、ri 分別應為 -u、-é、-i；courir 是 couru，不是 couri。faire → fait 歸 -it。"
+              ],
+              "exceptions": [],
+              "source_type": [
+                "textbook",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_grammar_004",
+        "title_fr": "Accord du participe passé",
+        "title_zh": "過去分詞配合",
+        "level": "A2–B1",
+        "explanation_zh": "être 一般配合主詞；avoir 通常不配合主詞，但前置 COD 需配合。",
+        "formation": "allé/allée/allés/allées",
+        "usage": "être 一般配合主詞；avoir 通常不配合主詞，但前置 COD 需配合。",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "Elle est sortie hier.",
+            "zh_TW": "她昨天出門。",
+            "en": "She went out yesterday.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "est"
+              },
+              {
+                "kind": "form",
+                "text": "sortie"
+              }
+            ]
+          },
+          {
+            "fr": "Je les ai trouvées sans intérêt.",
+            "zh_TW": "我覺得那些動作場面沒意思。",
+            "en": "I found them uninteresting.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "les"
+              },
+              {
+                "kind": "structure",
+                "text": "ai"
+              },
+              {
+                "kind": "form",
+                "text": "trouvées"
+              }
+            ]
+          },
+          {
+            "fr": "Je l’ai trouvé nul.",
+            "zh_TW": "我覺得電影很爛。",
+            "en": "I found it terrible.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "l’"
+              },
+              {
+                "kind": "structure",
+                "text": "ai"
+              },
+              {
+                "kind": "form",
+                "text": "trouvé"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [
+          "代名動詞不能一律依主詞配合；此處不擴充完整規則。"
+        ],
+        "source_type": [
+          "textbook",
+          "assistant"
+        ],
+        "name": "Accord du participe passé",
+        "source_id": "past_tenses_and_experiences_grammar_004",
+        "explanation_zh_TW": "être 一般配合主詞；avoir 通常不配合主詞，但前置 COD 需配合。",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_grammar_004",
+              "title_fr": "Accord du participe passé",
+              "title_zh": "過去分詞配合",
+              "level": "A2–B1",
+              "explanation_zh": "être 一般配合主詞；avoir 通常不配合主詞，但前置 COD 需配合。",
+              "formation": "allé/allée/allés/allées",
+              "usage": "être 一般配合主詞；avoir 通常不配合主詞，但前置 COD 需配合。",
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "Elle est sortie hier.",
+                  "chinese": "她昨天出門。"
+                },
+                {
+                  "french": "Je les ai trouvées sans intérêt.",
+                  "chinese": "我覺得那些動作場面沒意思。"
+                },
+                {
+                  "french": "Je l’ai trouvé nul.",
+                  "chinese": "我覺得電影很爛。"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [
+                "代名動詞不能一律依主詞配合；此處不擴充完整規則。"
+              ],
+              "source_type": [
+                "textbook",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_grammar_005",
+        "title_fr": "Négation et adverbes au passé composé",
+        "title_zh": "過去式否定與副詞",
+        "level": "A2",
+        "explanation_zh": "否定通常包住助動詞；代名動詞的反身代名詞置於助動詞前。beaucoup 常放在助動詞與過去分詞之間。",
+        "formation": "ne + (pronom) + auxiliaire + pas + participe",
+        "usage": "否定通常包住助動詞；代名動詞的反身代名詞置於助動詞前。beaucoup 常放在助動詞與過去分詞之間。",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "Ils ne se sont pas amusés.",
+            "zh_TW": "他們沒有玩得開心。",
+            "en": "They did not have fun.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "ne"
+              },
+              {
+                "kind": "structure",
+                "text": "se"
+              },
+              {
+                "kind": "structure",
+                "text": "sont"
+              },
+              {
+                "kind": "structure",
+                "text": "pas"
+              }
+            ]
+          },
+          {
+            "fr": "Je ne suis pas parti.",
+            "zh_TW": "我沒有離開。",
+            "en": "I did not leave.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "ne"
+              },
+              {
+                "kind": "structure",
+                "text": "suis"
+              },
+              {
+                "kind": "structure",
+                "text": "pas"
+              }
+            ]
+          },
+          {
+            "fr": "Nous avons beaucoup mangé.",
+            "zh_TW": "我們吃了很多。",
+            "en": "We ate a lot.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "avons"
+              },
+              {
+                "kind": "structure",
+                "text": "beaucoup"
+              },
+              {
+                "kind": "form",
+                "text": "mangé"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": "textbook",
+        "name": "Négation et adverbes au passé composé",
+        "source_id": "past_tenses_and_experiences_grammar_005",
+        "explanation_zh_TW": "否定通常包住助動詞；代名動詞的反身代名詞置於助動詞前。beaucoup 常放在助動詞與過去分詞之間。",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_grammar_005",
+              "title_fr": "Négation et adverbes au passé composé",
+              "title_zh": "過去式否定與副詞",
+              "level": "A2",
+              "explanation_zh": "否定通常包住助動詞；代名動詞的反身代名詞置於助動詞前。beaucoup 常放在助動詞與過去分詞之間。",
+              "formation": "ne + (pronom) + auxiliaire + pas + participe",
+              "usage": "否定通常包住助動詞；代名動詞的反身代名詞置於助動詞前。beaucoup 常放在助動詞與過去分詞之間。",
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "Ils ne se sont pas amusés.",
+                  "chinese": "他們沒有玩得開心。"
+                },
+                {
+                  "french": "Je ne suis pas parti.",
+                  "chinese": "我沒有離開。"
+                },
+                {
+                  "french": "Nous avons beaucoup mangé.",
+                  "chinese": "我們吃了很多。"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_grammar_006",
+        "title_fr": "Imparfait ou passé composé",
+        "title_zh": "兩種過去式比較",
+        "level": "A2–B1",
+        "explanation_zh": "imparfait 描述當時狀態、喜好與習慣；passé composé 描述具體完成事件。",
+        "formation": "imparfait：背景；passé composé：事件",
+        "usage": "imparfait 描述當時狀態、喜好與習慣；passé composé 描述具體完成事件。",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "Elle était curieuse, alors elle a appris à utiliser les réseaux sociaux.",
+            "zh_TW": "她當時很好奇，因此學會使用社群媒體。",
+            "en": "She was curious, so she learned to use social media.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "était"
+              },
+              {
+                "kind": "structure",
+                "text": " a"
+              },
+              {
+                "kind": "form",
+                "text": "appris"
+              }
+            ]
+          },
+          {
+            "fr": "J’aimais relever des défis.",
+            "zh_TW": "我以前喜歡接受挑戰。",
+            "en": "I used to like taking on challenges.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "aimais"
+              }
+            ]
+          },
+          {
+            "fr": "J’ai fait du bénévolat en Inde.",
+            "zh_TW": "我曾在印度當志工。",
+            "en": "I did volunteer work in India.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "ai"
+              },
+              {
+                "kind": "form",
+                "text": "fait"
+              }
+            ]
+          }
+        ],
+        "comparisons": [
+          "on partait/on allait/on passait 暗示習慣或背景；若三次是特定經歷，用 passé composé 更自然。"
+        ],
+        "common_mistakes": [
+          "先前 AI 將具體經歷全寫成 imparfait，可能改變原意；不列為使用者錯誤。"
+        ],
+        "exceptions": [],
+        "source_type": "assistant",
+        "name": "Imparfait ou passé composé",
+        "source_id": "past_tenses_and_experiences_grammar_006",
+        "explanation_zh_TW": "imparfait 描述當時狀態、喜好與習慣；passé composé 描述具體完成事件。",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_grammar_006",
+              "title_fr": "Imparfait ou passé composé",
+              "title_zh": "兩種過去式比較",
+              "level": "A2–B1",
+              "explanation_zh": "imparfait 描述當時狀態、喜好與習慣；passé composé 描述具體完成事件。",
+              "formation": "imparfait：背景；passé composé：事件",
+              "usage": "imparfait 描述當時狀態、喜好與習慣；passé composé 描述具體完成事件。",
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "Elle était curieuse, alors elle a appris à utiliser les réseaux sociaux.",
+                  "chinese": "她當時很好奇，因此學會使用社群媒體。"
+                },
+                {
+                  "french": "J’aimais relever des défis.",
+                  "chinese": "我以前喜歡接受挑戰。"
+                },
+                {
+                  "french": "J’ai fait du bénévolat en Inde.",
+                  "chinese": "我曾在印度當志工。"
+                }
+              ],
+              "comparisons": [
+                "on partait/on allait/on passait 暗示習慣或背景；若三次是特定經歷，用 passé composé 更自然。"
+              ],
+              "common_mistakes": [
+                "先前 AI 將具體經歷全寫成 imparfait，可能改變原意；不列為使用者錯誤。"
+              ],
+              "exceptions": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_grammar_007",
+        "title_fr": "Les constructions avec infinitif",
+        "title_zh": "不定詞搭配",
+        "level": "A2",
+        "explanation_zh": "à 用於 apprendre、passer du temps 等固定結構；pour 表目的；sans 表未做某事。",
+        "formation": "apprendre à / passer du temps à / pour / sans + infinitif",
+        "usage": "à 用於 apprendre、passer du temps 等固定結構；pour 表目的；sans 表未做某事。",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "Elle a appris à utiliser les réseaux sociaux.",
+            "zh_TW": "她學會使用社群媒體。",
+            "en": "She learned to use social media.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "à"
+              },
+              {
+                "kind": "form",
+                "text": "utiliser"
+              }
+            ]
+          },
+          {
+            "fr": "J’ai passé un mois à faire du surf.",
+            "zh_TW": "我花一個月衝浪。",
+            "en": "I spent a month surfing.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "à"
+              },
+              {
+                "kind": "form",
+                "text": "faire"
+              }
+            ]
+          },
+          {
+            "fr": "Je suis allée au cinéma sans regarder la bande-annonce.",
+            "zh_TW": "我沒看預告片就去電影院。",
+            "en": "I went to the cinema without watching the trailer.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "sans"
+              },
+              {
+                "kind": "form",
+                "text": "regarder"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": "assistant",
+        "name": "Les constructions avec infinitif",
+        "source_id": "past_tenses_and_experiences_grammar_007",
+        "explanation_zh_TW": "à 用於 apprendre、passer du temps 等固定結構；pour 表目的；sans 表未做某事。",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_grammar_007",
+              "title_fr": "Les constructions avec infinitif",
+              "title_zh": "不定詞搭配",
+              "level": "A2",
+              "explanation_zh": "à 用於 apprendre、passer du temps 等固定結構；pour 表目的；sans 表未做某事。",
+              "formation": "apprendre à / passer du temps à / pour / sans + infinitif",
+              "usage": "à 用於 apprendre、passer du temps 等固定結構；pour 表目的；sans 表未做某事。",
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "Elle a appris à utiliser les réseaux sociaux.",
+                  "chinese": "她學會使用社群媒體。"
+                },
+                {
+                  "french": "J’ai passé un mois à faire du surf.",
+                  "chinese": "我花一個月衝浪。"
+                },
+                {
+                  "french": "Je suis allée au cinéma sans regarder la bande-annonce.",
+                  "chinese": "我沒看預告片就去電影院。"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      }
+    ],
+    "expressions": [
+      {
+        "id": "past_tenses_and_experiences_expressions_001",
+        "french": "Quand j’étais petit(e)…",
+        "chinese": "我小時候…",
+        "english": "When I was little…",
+        "context": null,
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Quand j’étais petit(e)…",
+        "zh_TW": "我小時候…",
+        "en": "When I was little…",
+        "source_id": "past_tenses_and_experiences_expressions_001",
+        "context_zh_TW": "",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_expressions_001",
+              "french": "Quand j’étais petit(e)…",
+              "chinese": "我小時候…",
+              "english": "When I was little…",
+              "context": null,
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_expressions_002",
+        "french": "Quand j’avais 10 ans…",
+        "chinese": "我十歲時…",
+        "english": "When I was ten…",
+        "context": null,
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Quand j’avais 10 ans…",
+        "zh_TW": "我十歲時…",
+        "en": "When I was ten…",
+        "source_id": "past_tenses_and_experiences_expressions_002",
+        "context_zh_TW": "",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_expressions_002",
+              "french": "Quand j’avais 10 ans…",
+              "chinese": "我十歲時…",
+              "english": "When I was ten…",
+              "context": null,
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_expressions_003",
+        "french": "Je me levais à 7h00 tous les matins.",
+        "chinese": "我以前每天七點起床。",
+        "english": "I used to get up at seven every morning.",
+        "context": null,
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Je me levais à 7h00 tous les matins.",
+        "zh_TW": "我以前每天七點起床。",
+        "en": "I used to get up at seven every morning.",
+        "source_id": "past_tenses_and_experiences_expressions_003",
+        "context_zh_TW": "",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_expressions_003",
+              "french": "Je me levais à 7h00 tous les matins.",
+              "chinese": "我以前每天七點起床。",
+              "english": "I used to get up at seven every morning.",
+              "context": null,
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_expressions_004",
+        "french": "J’aimais passer du temps avec mes amis.",
+        "chinese": "我以前喜歡與朋友共度時光。",
+        "english": "I liked spending time with my friends.",
+        "context": null,
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "J’aimais passer du temps avec mes amis.",
+        "zh_TW": "我以前喜歡與朋友共度時光。",
+        "en": "I liked spending time with my friends.",
+        "source_id": "past_tenses_and_experiences_expressions_004",
+        "context_zh_TW": "",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_expressions_004",
+              "french": "J’aimais passer du temps avec mes amis.",
+              "chinese": "我以前喜歡與朋友共度時光。",
+              "english": "I liked spending time with my friends.",
+              "context": null,
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_expressions_005",
+        "french": "On aimait relever des défis ensemble.",
+        "chinese": "我們喜歡一起接受挑戰。",
+        "english": "We liked taking on challenges together.",
+        "context": null,
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "On aimait relever des défis ensemble.",
+        "zh_TW": "我們喜歡一起接受挑戰。",
+        "en": "We liked taking on challenges together.",
+        "source_id": "past_tenses_and_experiences_expressions_005",
+        "context_zh_TW": "",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_expressions_005",
+              "french": "On aimait relever des défis ensemble.",
+              "chinese": "我們喜歡一起接受挑戰。",
+              "english": "We liked taking on challenges together.",
+              "context": null,
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_expressions_006",
+        "french": "Je suis allé(e) aux États-Unis pour apprendre l’anglais.",
+        "chinese": "我去美國學英文。",
+        "english": "I went to the US to learn English.",
+        "context": null,
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Je suis allé(e) aux États-Unis pour apprendre l’anglais.",
+        "zh_TW": "我去美國學英文。",
+        "en": "I went to the US to learn English.",
+        "source_id": "past_tenses_and_experiences_expressions_006",
+        "context_zh_TW": "",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_expressions_006",
+              "french": "Je suis allé(e) aux États-Unis pour apprendre l’anglais.",
+              "chinese": "我去美國學英文。",
+              "english": "I went to the US to learn English.",
+              "context": null,
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_expressions_007",
+        "french": "J’ai fait du bénévolat en Inde.",
+        "chinese": "我去印度當志工。",
+        "english": "I volunteered in India.",
+        "context": null,
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "J’ai fait du bénévolat en Inde.",
+        "zh_TW": "我去印度當志工。",
+        "en": "I volunteered in India.",
+        "source_id": "past_tenses_and_experiences_expressions_007",
+        "context_zh_TW": "",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_expressions_007",
+              "french": "J’ai fait du bénévolat en Inde.",
+              "chinese": "我去印度當志工。",
+              "english": "I volunteered in India.",
+              "context": null,
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_expressions_008",
+        "french": "J’ai passé un mois à faire du surf.",
+        "chinese": "我花了一整個月衝浪。",
+        "english": "I spent a month surfing.",
+        "context": null,
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "J’ai passé un mois à faire du surf.",
+        "zh_TW": "我花了一整個月衝浪。",
+        "en": "I spent a month surfing.",
+        "source_id": "past_tenses_and_experiences_expressions_008",
+        "context_zh_TW": "",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_expressions_008",
+              "french": "J’ai passé un mois à faire du surf.",
+              "chinese": "我花了一整個月衝浪。",
+              "english": "I spent a month surfing.",
+              "context": null,
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_expressions_009",
+        "french": "On vivait des aventures ensemble.",
+        "chinese": "我們一起經歷冒險。",
+        "english": "We shared adventures.",
+        "context": null,
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "On vivait des aventures ensemble.",
+        "zh_TW": "我們一起經歷冒險。",
+        "en": "We shared adventures.",
+        "source_id": "past_tenses_and_experiences_expressions_009",
+        "context_zh_TW": "",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_expressions_009",
+              "french": "On vivait des aventures ensemble.",
+              "chinese": "我們一起經歷冒險。",
+              "english": "We shared adventures.",
+              "context": null,
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_expressions_010",
+        "french": "J’ai appris le français.",
+        "chinese": "我學了法文。",
+        "english": "I learned French.",
+        "context": null,
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "J’ai appris le français.",
+        "zh_TW": "我學了法文。",
+        "en": "I learned French.",
+        "source_id": "past_tenses_and_experiences_expressions_010",
+        "context_zh_TW": "",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_expressions_010",
+              "french": "J’ai appris le français.",
+              "chinese": "我學了法文。",
+              "english": "I learned French.",
+              "context": null,
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_expressions_011",
+        "french": "J’ai compris la question.",
+        "chinese": "我理解了問題。",
+        "english": "I understood the question.",
+        "context": null,
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "J’ai compris la question.",
+        "zh_TW": "我理解了問題。",
+        "en": "I understood the question.",
+        "source_id": "past_tenses_and_experiences_expressions_011",
+        "context_zh_TW": "",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_expressions_011",
+              "french": "J’ai compris la question.",
+              "chinese": "我理解了問題。",
+              "english": "I understood the question.",
+              "context": null,
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_expressions_012",
+        "french": "Je suis allé(e) en France.",
+        "chinese": "我去了法國。",
+        "english": "I went to France.",
+        "context": null,
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Je suis allé(e) en France.",
+        "zh_TW": "我去了法國。",
+        "en": "I went to France.",
+        "source_id": "past_tenses_and_experiences_expressions_012",
+        "context_zh_TW": "",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_expressions_012",
+              "french": "Je suis allé(e) en France.",
+              "chinese": "我去了法國。",
+              "english": "I went to France.",
+              "context": null,
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_expressions_013",
+        "french": "Elle est sortie hier.",
+        "chinese": "她昨天出門了。",
+        "english": "She went out yesterday.",
+        "context": null,
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Elle est sortie hier.",
+        "zh_TW": "她昨天出門了。",
+        "en": "She went out yesterday.",
+        "source_id": "past_tenses_and_experiences_expressions_013",
+        "context_zh_TW": "",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_expressions_013",
+              "french": "Elle est sortie hier.",
+              "chinese": "她昨天出門了。",
+              "english": "She went out yesterday.",
+              "context": null,
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_expressions_014",
+        "french": "Je suis allée au cinéma sans regarder la bande-annonce.",
+        "chinese": "我沒看預告片就去電影院。",
+        "english": "I went to the cinema without watching the trailer.",
+        "context": null,
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Je suis allée au cinéma sans regarder la bande-annonce.",
+        "zh_TW": "我沒看預告片就去電影院。",
+        "en": "I went to the cinema without watching the trailer.",
+        "source_id": "past_tenses_and_experiences_expressions_014",
+        "context_zh_TW": "",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_expressions_014",
+              "french": "Je suis allée au cinéma sans regarder la bande-annonce.",
+              "chinese": "我沒看預告片就去電影院。",
+              "english": "I went to the cinema without watching the trailer.",
+              "context": null,
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_expressions_015",
+        "french": "On cherche une nounou pour notre bébé.",
+        "chinese": "我們正在找保母。",
+        "english": "We're looking for a nanny for our baby.",
+        "context": null,
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "On cherche une nounou pour notre bébé.",
+        "zh_TW": "我們正在找保母。",
+        "en": "We're looking for a nanny for our baby.",
+        "source_id": "past_tenses_and_experiences_expressions_015",
+        "context_zh_TW": "",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_expressions_015",
+              "french": "On cherche une nounou pour notre bébé.",
+              "chinese": "我們正在找保母。",
+              "english": "We're looking for a nanny for our baby.",
+              "context": null,
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "past_tenses_and_experiences_expressions_016",
+        "french": "Quand j’étais petit, j’avais une nounou.",
+        "chinese": "我小時候有保母。",
+        "english": "I had a nanny when I was little.",
+        "context": null,
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Quand j’étais petit, j’avais une nounou.",
+        "zh_TW": "我小時候有保母。",
+        "en": "I had a nanny when I was little.",
+        "source_id": "past_tenses_and_experiences_expressions_016",
+        "context_zh_TW": "",
+        "sources": [
+          {
+            "file": "french_unit_past_tenses_and_experiences.json",
+            "level": "A2–B1",
+            "source_unit_id": "past_tenses_and_experiences",
+            "record": {
+              "id": "past_tenses_and_experiences_expressions_016",
+              "french": "Quand j’étais petit, j’avais une nounou.",
+              "chinese": "我小時候有保母。",
+              "english": "I had a nanny when I was little.",
+              "context": null,
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      }
+    ],
+    "corrections": [],
+    "learning_notes": [
+      {
+        "file": "french_unit_past_tenses_and_experiences.json",
+        "level": "A2–B1",
+        "source_unit_id": "past_tenses_and_experiences",
+        "record": {
+          "id": "past_tenses_and_experiences_learning_notes_001",
+          "title": "Liaison 連音",
+          "content_zh": "冠詞 les/des 後接母音或不發音 h 時必須連音，s 讀 /z/。複數名詞後通常不連音。",
+          "examples": [
+            "des aventures /de.z‿a.vɑ̃.tyʁ/",
+            "des amis /de.z‿a.mi/",
+            "des enfants /de.z‿ɑ̃.fɑ̃/",
+            "des expériences /de.z‿ɛk.spe.ʁjɑ̃s/",
+            "les étudiants /le.z‿e.ty.djɑ̃/",
+            "On vivait des aventures ensemble.：des 與 aventures 連音，aventures 與 ensemble 不連音。"
+          ],
+          "source_type": "assistant"
+        }
+      },
+      {
+        "file": "french_unit_past_tenses_and_experiences.json",
+        "level": "A2–B1",
+        "source_unit_id": "past_tenses_and_experiences",
+        "record": {
+          "id": "past_tenses_and_experiences_learning_notes_002",
+          "title": "保母詞彙",
+          "content_zh": "nounou 是口語，常指固定照顧孩子的人；nourrice 可指保母或乳母；baby-sitter 常指臨時照顧者。",
+          "examples": [],
+          "source_type": "assistant"
+        }
+      },
+      {
+        "file": "french_unit_past_tenses_and_experiences.json",
+        "level": "A2–B1",
+        "source_unit_id": "past_tenses_and_experiences",
+        "record": {
+          "id": "past_tenses_and_experiences_learning_notes_003",
+          "title": "手寫表格訂正",
+          "content_zh": "可見疑似 apprendru、comprendu、éteindu、peindu、faut 等寫法；正確為 appris、compris、éteint、peint、fallu。書寫者不明，不列入個人錯誤。",
+          "examples": [
+            "lire → lu",
+            "courir → couru",
+            "avoir → eu",
+            "naître → né",
+            "rire → ri"
+          ],
+          "source_type": "assistant"
+        }
+      }
+    ]
+  },
+  "activity": {
+    "title_zh": "描述過去、童年回憶與個人經歷",
+    "grammar": {}
+  },
+  "import_metadata": {
+    "source_file": "french_unit_past_tenses_and_experiences.json",
+    "source_unit_id": "past_tenses_and_experiences",
+    "description_zh": "描述過去、童年回憶與個人經歷：2026-11-12 課堂及對話知識整理",
+    "reading_status": "No reading passage supplied; no new text or exercises generated.",
+    "original_source": "sources/french_unit_past_tenses_and_experiences.json"
+  }
+}

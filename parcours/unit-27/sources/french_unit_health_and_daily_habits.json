@@ -1,0 +1,3094 @@
+{
+  "schema_version": "1.0",
+  "document_type": "french_learning_unit",
+  "unit_id": "health_and_daily_habits",
+  "title_fr": "Le corps, la santé et les habitudes de vie",
+  "title_zh": "身體、健康與生活習慣",
+  "description_zh": "整理本對話課本照片、手寫筆記與五回合默寫訂正；不展開後段時態教學。",
+  "level": "A2–A2+",
+  "source_conversation": "current_conversation_only",
+  "lesson_date": null,
+  "topics": [
+    "身體部位",
+    "疼痛",
+    "睡眠",
+    "生活習慣",
+    "日常感受"
+  ],
+  "tags": [
+    "infinitif",
+    "verbes pronominaux",
+    "comparatif",
+    "sommeil",
+    "santé"
+  ],
+  "vocabulary": [
+    {
+      "french": "le bras",
+      "chinese": "手臂",
+      "english": "arm",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "les bras",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_001"
+    },
+    {
+      "french": "le cerveau",
+      "chinese": "大腦",
+      "english": "brain",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "les cerveaux",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_002"
+    },
+    {
+      "french": "la cheville",
+      "chinese": "腳踝",
+      "english": "ankle",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "les chevilles",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_003"
+    },
+    {
+      "french": "la colonne vertébrale",
+      "chinese": "脊椎",
+      "english": "spine",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "les colonnes vertébrales",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_004"
+    },
+    {
+      "french": "le cou",
+      "chinese": "脖子",
+      "english": "neck",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "les cous",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_005"
+    },
+    {
+      "french": "la cuisse",
+      "chinese": "大腿",
+      "english": "thigh",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "les cuisses",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_006"
+    },
+    {
+      "french": "le dos",
+      "chinese": "背部",
+      "english": "back",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "les dos",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_007"
+    },
+    {
+      "french": "l'épaule",
+      "chinese": "肩膀",
+      "english": "shoulder",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "les épaules",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_008"
+    },
+    {
+      "french": "le genou",
+      "chinese": "膝蓋",
+      "english": "knee",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "les genoux",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_009"
+    },
+    {
+      "french": "la jambe",
+      "chinese": "腿",
+      "english": "leg",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "les jambes",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_010"
+    },
+    {
+      "french": "le pied",
+      "chinese": "腳",
+      "english": "foot",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "les pieds",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_011"
+    },
+    {
+      "french": "la tête",
+      "chinese": "頭",
+      "english": "head",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "les têtes",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_012"
+    },
+    {
+      "french": "le ventre",
+      "chinese": "腹部",
+      "english": "belly",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "les ventres",
+      "conjugation": null,
+      "example_fr": "Je vous déconseille de dormir sur le ventre.",
+      "example_zh": "我不建議趴睡。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_013"
+    },
+    {
+      "french": "avoir mal",
+      "chinese": "疼痛",
+      "english": "to hurt",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": "avoir mal à + 身體部位",
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_014"
+    },
+    {
+      "french": "la courbature",
+      "chinese": "肌肉痠痛",
+      "english": "muscle soreness",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "les courbatures",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_015"
+    },
+    {
+      "french": "souffrir",
+      "chinese": "受苦、疼痛",
+      "english": "to suffer",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_016"
+    },
+    {
+      "french": "soulager",
+      "chinese": "緩解",
+      "english": "to relieve",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_017"
+    },
+    {
+      "french": "la tension",
+      "chinese": "緊繃、張力",
+      "english": "tension",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "les tensions",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_018"
+    },
+    {
+      "french": "adopter de bonnes habitudes",
+      "chinese": "養成良好習慣",
+      "english": "adopt good habits",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Pour bien dormir, il est important d'adopter de bonnes habitudes.",
+      "example_zh": "為了睡得好，養成良好的習慣很重要。",
+      "usage_notes": "adopter 是採用，不是 adapter（調整）。",
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_019"
+    },
+    {
+      "french": "apaisé(e)",
+      "chinese": "平靜的",
+      "english": "calm",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_020"
+    },
+    {
+      "french": "être en pleine forme",
+      "chinese": "精神與體力極佳",
+      "english": "be in great shape",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_021"
+    },
+    {
+      "french": "masser",
+      "chinese": "按摩",
+      "english": "massage",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_022"
+    },
+    {
+      "french": "récupérer",
+      "chinese": "恢復體力",
+      "english": "recover",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": "課本同義詞 se remettre。",
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_023"
+    },
+    {
+      "french": "se remettre",
+      "chinese": "恢復",
+      "english": "recover",
+      "part_of_speech": "反身動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_024"
+    },
+    {
+      "french": "relâcher ses muscles",
+      "chinese": "放鬆肌肉",
+      "english": "relax one's muscles",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_025"
+    },
+    {
+      "french": "relaxé(e)",
+      "chinese": "放鬆的",
+      "english": "relaxed",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_026"
+    },
+    {
+      "french": "reposé(e)",
+      "chinese": "休息充足的",
+      "english": "rested",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_027"
+    },
+    {
+      "french": "se sentir léger/légère",
+      "chinese": "感覺輕盈",
+      "english": "feel light",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_028"
+    },
+    {
+      "french": "la sérénité",
+      "chinese": "平靜",
+      "english": "serenity",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "les sérénités",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_029"
+    },
+    {
+      "french": "le bâillement",
+      "chinese": "打哈欠",
+      "english": "yawn",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "les bâillements",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_030"
+    },
+    {
+      "french": "la fatigue",
+      "chinese": "疲倦",
+      "english": "fatigue",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "les fatigues",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_031"
+    },
+    {
+      "french": "manquer de sommeil",
+      "chinese": "睡眠不足",
+      "english": "lack sleep",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_032"
+    },
+    {
+      "french": "le repos",
+      "chinese": "休息",
+      "english": "rest",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "les repos",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_033"
+    },
+    {
+      "french": "la respiration",
+      "chinese": "呼吸",
+      "english": "breathing",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "les respirations",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_034"
+    },
+    {
+      "french": "le rêve",
+      "chinese": "夢",
+      "english": "dream",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "les rêves",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_035"
+    },
+    {
+      "french": "le réveil",
+      "chinese": "醒來、鬧鐘",
+      "english": "awakening, alarm clock",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "les réveils",
+      "conjugation": null,
+      "example_fr": "Je reste allongé après le réveil.",
+      "example_zh": "醒來後我繼續躺著。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_036"
+    },
+    {
+      "french": "le rythme cardiaque",
+      "chinese": "心率",
+      "english": "heart rate",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "les rythmes cardiaques",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_037"
+    },
+    {
+      "french": "s'endormir",
+      "chinese": "入睡",
+      "english": "fall asleep",
+      "part_of_speech": "反身動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        "m’endormir"
+      ],
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_038"
+    },
+    {
+      "french": "se réveiller",
+      "chinese": "醒來",
+      "english": "wake up",
+      "part_of_speech": "反身動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        "je me réveille"
+      ],
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": "不同於 se lever（起床）。",
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_039"
+    },
+    {
+      "french": "la sieste",
+      "chinese": "午睡",
+      "english": "nap",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "les siestes",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_040"
+    },
+    {
+      "french": "allongé(e)",
+      "chinese": "躺著的",
+      "english": "lying down",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Au réveil, restez allongé(e) quelques minutes et étirez-vous.",
+      "example_zh": "醒來時先躺幾分鐘並伸展。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_041"
+    },
+    {
+      "french": "assis(e)",
+      "chinese": "坐著的",
+      "english": "seated",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_042"
+    },
+    {
+      "french": "debout",
+      "chinese": "站著",
+      "english": "standing",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_043"
+    },
+    {
+      "french": "s'étirer",
+      "chinese": "伸展身體",
+      "english": "stretch",
+      "part_of_speech": "反身動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        "je m’étire"
+      ],
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "user",
+        "assistant"
+      ],
+      "id": "health_and_daily_habits_vocabulary_044"
+    },
+    {
+      "french": "se lever",
+      "chinese": "起床、站起來",
+      "english": "get up",
+      "part_of_speech": "反身動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        "je me lève",
+        "me lever",
+        "se lever"
+      ],
+      "example_fr": "Mon ami a du mal à se lever tôt parce qu'il se couche toujours tard.",
+      "example_zh": "我朋友很難早起，因為他總是很晚睡。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_045"
+    },
+    {
+      "french": "l'oreiller",
+      "chinese": "枕頭",
+      "english": "pillow",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "les oreillers",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_046"
+    },
+    {
+      "french": "sur le côté",
+      "chinese": "側躺",
+      "english": "on one's side",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Il est conseillé de dormir sur le côté.",
+      "example_zh": "建議側躺。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_047"
+    },
+    {
+      "french": "sur le dos",
+      "chinese": "仰躺",
+      "english": "on one's back",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_048"
+    },
+    {
+      "french": "sur le ventre",
+      "chinese": "趴睡",
+      "english": "on one's stomach",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Je vous déconseille de dormir sur le ventre.",
+      "example_zh": "我不建議趴睡。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_049"
+    },
+    {
+      "french": "la douleur musculaire",
+      "chinese": "肌肉疼痛",
+      "english": "muscle pain",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "les douleurs musculaires",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_050"
+    },
+    {
+      "french": "le vertige",
+      "chinese": "暈眩",
+      "english": "dizziness",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "les vertiges",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_051"
+    },
+    {
+      "french": "surélever",
+      "chinese": "墊高",
+      "english": "raise",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_052"
+    },
+    {
+      "french": "tordre",
+      "chinese": "扭轉",
+      "english": "twist",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Pour éviter de tordre votre colonne vertébrale, mettez un oreiller sous vos genoux.",
+      "example_zh": "為避免扭轉脊椎，在膝蓋下放枕頭。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_053"
+    },
+    {
+      "french": "calé(e)",
+      "chinese": "被固定支撐的",
+      "english": "supported",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_054"
+    },
+    {
+      "french": "aligné(e)",
+      "chinese": "對齊的",
+      "english": "aligned",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_055"
+    },
+    {
+      "french": "subir",
+      "chinese": "承受",
+      "english": "undergo",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_056"
+    },
+    {
+      "french": "au réveil",
+      "chinese": "醒來時",
+      "english": "upon waking",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Au réveil, restez allongé(e) quelques minutes et étirez-vous.",
+      "example_zh": "醒來時先躺幾分鐘並伸展。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_057"
+    },
+    {
+      "french": "pendant la nuit",
+      "chinese": "夜間",
+      "english": "during the night",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_058"
+    },
+    {
+      "french": "le matelas",
+      "chinese": "床墊",
+      "english": "mattress",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "les matelas",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_059"
+    },
+    {
+      "french": "la tisane",
+      "chinese": "花草茶",
+      "english": "herbal tea",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "les tisanes",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_060"
+    },
+    {
+      "french": "tendu(e)",
+      "chinese": "緊繃的",
+      "english": "tense",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_061"
+    },
+    {
+      "french": "l'inquiétude",
+      "chinese": "擔憂",
+      "english": "worry",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "les inquiétudes",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_062"
+    },
+    {
+      "french": "excité(e)",
+      "chinese": "興奮的",
+      "english": "excited",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_063"
+    },
+    {
+      "french": "fatigué(e)",
+      "chinese": "疲倦的",
+      "english": "tired",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_064"
+    },
+    {
+      "french": "être malade",
+      "chinese": "生病",
+      "english": "be ill",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_065"
+    },
+    {
+      "french": "manger gras",
+      "chinese": "吃油膩食物",
+      "english": "eat fatty food",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_vocabulary_066"
+    },
+    {
+      "french": "allonger",
+      "chinese": "拉長、伸直",
+      "english": "lengthen, extend",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        "allongé",
+        "allonger"
+      ],
+      "example_fr": "Je vais m'allonger un peu.",
+      "example_zh": "我要躺一下。",
+      "usage_notes": "及物動詞；躺下用 s'allonger。",
+      "source_type": [
+        "user",
+        "assistant"
+      ],
+      "id": "health_and_daily_habits_vocabulary_067"
+    },
+    {
+      "french": "s'allonger",
+      "chinese": "躺下",
+      "english": "lie down",
+      "part_of_speech": "反身動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "user",
+        "assistant"
+      ],
+      "id": "health_and_daily_habits_vocabulary_068"
+    },
+    {
+      "french": "se coucher",
+      "chinese": "上床睡覺",
+      "english": "go to bed",
+      "part_of_speech": "反身動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        "je me couche",
+        "il se couche"
+      ],
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_069"
+    },
+    {
+      "french": "se reposer",
+      "chinese": "休息",
+      "english": "rest",
+      "part_of_speech": "反身動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": "偏恢復體力；se détendre 偏放鬆。",
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_070"
+    },
+    {
+      "french": "se détendre",
+      "chinese": "放鬆",
+      "english": "relax",
+      "part_of_speech": "反身動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_071"
+    },
+    {
+      "french": "rester",
+      "chinese": "停留、維持狀態",
+      "english": "stay",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Pour rester en bonne santé, il est important de faire de l'exercice tous les jours.",
+      "example_zh": "為了保持健康，每天運動很重要。",
+      "usage_notes": "不等於休息。",
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_072"
+    },
+    {
+      "french": "retrouver de l'énergie",
+      "chinese": "恢復精神",
+      "english": "regain energy",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Quand je me sens fatigué, j'aime me reposer un peu pour retrouver de l'énergie.",
+      "example_zh": "當我覺得累的時候，我喜歡休息一下，讓自己恢復精神。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_073"
+    },
+    {
+      "french": "adapter",
+      "chinese": "調整",
+      "english": "adapt",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_074"
+    },
+    {
+      "french": "l'attitude",
+      "chinese": "態度",
+      "english": "attitude",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "les attitudes",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_075"
+    },
+    {
+      "french": "l'habitude",
+      "chinese": "習慣",
+      "english": "habit",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "les habitudes",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_076"
+    },
+    {
+      "french": "faire du sport",
+      "chinese": "運動",
+      "english": "exercise, play sports",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Faire du sport régulièrement nous aide à mieux dormir.",
+      "example_zh": "規律運動可以幫助我們睡得更好。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_077"
+    },
+    {
+      "french": "faire de l'exercice",
+      "chinese": "做運動",
+      "english": "exercise",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Pour rester en bonne santé, il est important de faire de l'exercice tous les jours.",
+      "example_zh": "為了保持健康，每天運動很重要。",
+      "usage_notes": "faire l'exercice 指特定練習。",
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_078"
+    },
+    {
+      "french": "écouter de la musique",
+      "chinese": "聽音樂",
+      "english": "listen to music",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Écouter de la musique m'aide à mieux dormir.",
+      "example_zh": "聽音樂可以幫助我睡得更好。",
+      "usage_notes": "泛指音樂；la musique 可指特定音樂。",
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_079"
+    },
+    {
+      "french": "boire du café",
+      "chinese": "喝咖啡",
+      "english": "drink coffee",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_080"
+    },
+    {
+      "french": "se promener",
+      "chinese": "散步",
+      "english": "go for a walk",
+      "part_of_speech": "反身動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_081"
+    },
+    {
+      "french": "passer du temps sur son téléphone",
+      "chinese": "花時間滑手機",
+      "english": "spend time on one's phone",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_082"
+    },
+    {
+      "french": "regarder son téléphone",
+      "chinese": "看手機",
+      "english": "look at one's phone",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_083"
+    },
+    {
+      "french": "faire défiler",
+      "chinese": "滑動瀏覽",
+      "english": "scroll",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_084"
+    },
+    {
+      "french": "ces derniers temps",
+      "chinese": "最近",
+      "english": "lately",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Je ne dors pas assez ces derniers temps, donc je me sens souvent fatigué pendant la journée.",
+      "example_zh": "我最近睡眠不足，所以白天常常覺得累。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_085"
+    },
+    {
+      "french": "dernièrement",
+      "chinese": "最近",
+      "english": "recently",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_086"
+    },
+    {
+      "french": "souvent",
+      "chinese": "經常",
+      "english": "often",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Je ne dors pas assez ces derniers temps, donc je me sens souvent fatigué pendant la journée.",
+      "example_zh": "我最近睡眠不足，所以白天常常覺得累。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_087"
+    },
+    {
+      "french": "généralement",
+      "chinese": "通常",
+      "english": "usually",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "J'évite généralement d'utiliser mon téléphone avant de me coucher.",
+      "example_zh": "我通常在睡覺前避免使用手機。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_088"
+    },
+    {
+      "french": "d'habitude",
+      "chinese": "通常",
+      "english": "usually",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Le week-end dernier, je suis allé me promener avec mes amis. Même s'il faisait plus froid que d'habitude, on s'est bien amusés.",
+      "example_zh": "上個週末，我和朋友去散步。雖然天氣比平常冷，但我們玩得很開心。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_089"
+    },
+    {
+      "french": "tôt",
+      "chinese": "早",
+      "english": "early",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Mon ami a du mal à se lever tôt parce qu'il se couche toujours tard.",
+      "example_zh": "我朋友很難早起，因為他總是很晚睡。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_090"
+    },
+    {
+      "french": "tard",
+      "chinese": "晚",
+      "english": "late",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Je me couche souvent tard ces derniers temps, donc j'ai du mal à me lever le matin.",
+      "example_zh": "我最近常常很晚睡，所以早上很難起床。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_091"
+    },
+    {
+      "french": "plus tard",
+      "chinese": "更晚、稍後",
+      "english": "later",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_092"
+    },
+    {
+      "french": "tous les jours",
+      "chinese": "每天",
+      "english": "every day",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Faire du sport tous les jours nous aide à mieux dormir.",
+      "example_zh": "每天運動可以幫助我們睡得更好。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_093"
+    },
+    {
+      "french": "tous les matins",
+      "chinese": "每天早上",
+      "english": "every morning",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Je bois du café tous les matins pour me sentir plus en forme.",
+      "example_zh": "我每天早上喝咖啡讓自己更有精神。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_094"
+    },
+    {
+      "french": "bien",
+      "chinese": "好地",
+      "english": "well",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Pour bien dormir, il est important d'adopter de bonnes habitudes.",
+      "example_zh": "為了睡得好，養成良好的習慣很重要。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_095"
+    },
+    {
+      "french": "mieux",
+      "chinese": "更好地",
+      "english": "better",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Faire du sport régulièrement nous aide à mieux dormir.",
+      "example_zh": "規律運動可以幫助我們睡得更好。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_096"
+    },
+    {
+      "french": "plus",
+      "chinese": "更、多",
+      "english": "more",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Quand je me réveille le matin, j'aime m'étirer pour me sentir plus en forme.",
+      "example_zh": "早上醒來時，我喜歡伸展身體，讓自己感覺更有精神。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_097"
+    },
+    {
+      "french": "moins",
+      "chinese": "較少",
+      "english": "less",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Depuis que j'ai commencé à faire du sport régulièrement, je me sens plus en forme et je me fatigue moins facilement qu'avant.",
+      "example_zh": "自從我開始規律運動後，我覺得自己比較有精神，而且不像以前那麼容易累。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_098"
+    },
+    {
+      "french": "très",
+      "chinese": "非常",
+      "english": "very",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Quand je suis très fatigué, j'ai besoin de me reposer un peu pour retrouver de l'énergie.",
+      "example_zh": "當我很累的時候，我需要休息一下來恢復精神。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_099"
+    },
+    {
+      "french": "aussi facilement",
+      "chinese": "同樣容易地",
+      "english": "as easily",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_100"
+    },
+    {
+      "french": "qu'avant",
+      "chinese": "比以前",
+      "english": "than before",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Je dors mieux qu'avant ces derniers temps parce que j'ai commencé à adopter des habitudes plus saines.",
+      "example_zh": "最近我比以前睡得更好，因為我開始養成比較健康的生活習慣。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_101"
+    },
+    {
+      "french": "que d'habitude",
+      "chinese": "比平常",
+      "english": "than usual",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Le week-end dernier, je suis allé me promener avec mes amis. Même s'il faisait plus froid que d'habitude, on s'est bien amusés.",
+      "example_zh": "上個週末，我和朋友去散步。雖然天氣比平常冷，但我們玩得很開心。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_102"
+    },
+    {
+      "french": "avant",
+      "chinese": "之前",
+      "english": "before",
+      "part_of_speech": "介系詞／副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Avant d'aller me coucher, j'essaie de me détendre et j'évite de regarder mon téléphone.",
+      "example_zh": "睡覺前，我會試著放鬆並且不看手機。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_103"
+    },
+    {
+      "french": "après",
+      "chinese": "之後",
+      "english": "after",
+      "part_of_speech": "介系詞／副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Après le travail, j'essaie de me détendre et j'évite d'utiliser mon téléphone.",
+      "example_zh": "工作之後，我會試著放鬆並且避免使用手機。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_104"
+    },
+    {
+      "french": "se fatiguer",
+      "chinese": "變累",
+      "english": "get tired",
+      "part_of_speech": "反身動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        "je me fatigue"
+      ],
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_105"
+    },
+    {
+      "french": "avoir du mal à",
+      "chinese": "難以做某事",
+      "english": "have trouble",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_106"
+    },
+    {
+      "french": "avoir besoin de",
+      "chinese": "需要",
+      "english": "need",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_107"
+    },
+    {
+      "french": "rester en bonne santé",
+      "chinese": "保持健康",
+      "english": "stay healthy",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Pour rester en bonne santé, il est important de faire de l'exercice tous les jours.",
+      "example_zh": "為了保持健康，每天運動很重要。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_108"
+    },
+    {
+      "french": "s'amuser",
+      "chinese": "玩得開心",
+      "english": "have fun",
+      "part_of_speech": "反身動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_109"
+    },
+    {
+      "french": "passer un bon moment",
+      "chinese": "度過愉快時光",
+      "english": "have a good time",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_110"
+    },
+    {
+      "french": "avoir du beau temps",
+      "chinese": "遇到好天氣",
+      "english": "have good weather",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_111"
+    },
+    {
+      "french": "sur",
+      "chinese": "在……上",
+      "english": "on",
+      "part_of_speech": "介系詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Avant, je passais souvent du temps sur mon téléphone avant de me coucher, mais maintenant, je préfère lire pour me détendre.",
+      "example_zh": "我以前經常在睡覺前滑手機，但現在我比較喜歡看書來放鬆。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_112"
+    },
+    {
+      "french": "arrière",
+      "chinese": "後部",
+      "english": "rear",
+      "part_of_speech": "名詞／形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_113"
+    },
+    {
+      "french": "derrière",
+      "chinese": "在後面",
+      "english": "behind",
+      "part_of_speech": "介系詞／副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_114"
+    },
+    {
+      "french": "dernier / dernière",
+      "chinese": "最後的、上一個",
+      "english": "last",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_115"
+    },
+    {
+      "french": "préférer",
+      "chinese": "比較喜歡",
+      "english": "prefer",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        "je préfère"
+      ],
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_116"
+    },
+    {
+      "french": "vouloir",
+      "chinese": "想要",
+      "english": "want",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_117"
+    },
+    {
+      "french": "essayer",
+      "chinese": "嘗試",
+      "english": "try",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        "j’essaie"
+      ],
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_118"
+    },
+    {
+      "french": "éviter",
+      "chinese": "避免",
+      "english": "avoid",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        "j’évite"
+      ],
+      "example_fr": "Pour éviter de tordre votre colonne vertébrale, mettez un oreiller sous vos genoux.",
+      "example_zh": "為避免扭轉脊椎，在膝蓋下放枕頭。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_119"
+    },
+    {
+      "french": "aider",
+      "chinese": "幫助",
+      "english": "help",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        "aide"
+      ],
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_120"
+    },
+    {
+      "french": "dormir",
+      "chinese": "睡覺",
+      "english": "sleep",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        "je dors",
+        "dormi"
+      ],
+      "example_fr": "Pour bien dormir, il est important d'adopter de bonnes habitudes.",
+      "example_zh": "為了睡得好，養成良好的習慣很重要。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_121"
+    },
+    {
+      "french": "travailler",
+      "chinese": "工作",
+      "english": "work",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        "j’ai travaillé"
+      ],
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_122"
+    },
+    {
+      "french": "commencer à",
+      "chinese": "開始做",
+      "english": "start to",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_123"
+    },
+    {
+      "french": "sain(e)",
+      "chinese": "健康的",
+      "english": "healthy",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_124"
+    },
+    {
+      "french": "se sentir",
+      "chinese": "感覺",
+      "english": "feel",
+      "part_of_speech": "反身動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        "je me sens"
+      ],
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_vocabulary_125"
+    }
+  ],
+  "grammar": [
+    {
+      "title_fr": "Il est + adjectif + de",
+      "title_zh": "非人稱形容詞句型",
+      "level": "A2",
+      "explanation_zh": "評價做某事的重要性、難度或必要性。C’est 常見於口語。",
+      "formation": "Il est / C’est + adjectif + de + infinitif",
+      "usage": "評價做某事的重要性、難度或必要性。C’est 常見於口語。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Il est important d’adopter de bonnes habitudes.",
+          "chinese": "養成良好習慣很重要。"
+        },
+        {
+          "french": "Il est difficile de parler français.",
+          "chinese": "說法文很難。"
+        },
+        {
+          "french": "Il est facile de lire ce livre.",
+          "chinese": "讀這本書很容易。"
+        },
+        {
+          "french": "Il est nécessaire de travailler.",
+          "chinese": "工作是必要的。"
+        },
+        {
+          "french": "Il est possible de partir.",
+          "chinese": "可以離開。"
+        },
+        {
+          "french": "Il est dangereux de fumer.",
+          "chinese": "抽菸很危險。"
+        },
+        {
+          "french": "C’est important de bien dormir.",
+          "chinese": "睡得好很重要。"
+        }
+      ],
+      "comparisons": [
+        "與具體主詞 + difficile/facile à 比較。"
+      ],
+      "common_mistakes": [
+        "il faut important à → il est important de"
+      ],
+      "exceptions": [
+        "不是所有形容詞都遵循此規則。"
+      ],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_grammar_001"
+    },
+    {
+      "title_fr": "Adjectif + à",
+      "title_zh": "具體對象的難易程度",
+      "level": "A2",
+      "explanation_zh": "主詞是後方動詞所作用的對象。",
+      "formation": "nom + être + facile/difficile + à + infinitif",
+      "usage": "主詞是後方動詞所作用的對象。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Le français est difficile à parler.",
+          "chinese": "法文很難說。"
+        },
+        {
+          "french": "Ce livre est facile à lire.",
+          "chinese": "這本書容易讀。"
+        }
+      ],
+      "comparisons": [
+        "Il est facile de lire ce livre 評價讀書這件事。"
+      ],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_grammar_002"
+    },
+    {
+      "title_fr": "Il faut",
+      "title_zh": "必要性",
+      "level": "A2",
+      "explanation_zh": "直接接動詞原形，不加 important à。",
+      "formation": "il faut + infinitif",
+      "usage": "直接接動詞原形，不加 important à。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Il faut poser votre tête au milieu de l’oreiller.",
+          "chinese": "必須把頭放在枕頭中央。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_grammar_003"
+    },
+    {
+      "title_fr": "Pour + infinitif",
+      "title_zh": "目的",
+      "level": "A2",
+      "explanation_zh": "表示為了做某事，後接原形而非變位。",
+      "formation": "pour + infinitif",
+      "usage": "表示為了做某事，後接原形而非變位。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Je bois du café tous les matins pour me sentir plus en forme.",
+          "chinese": "每天早上喝咖啡讓自己更有精神。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_grammar_004"
+    },
+    {
+      "title_fr": "Avant de",
+      "title_zh": "之前",
+      "level": "A2",
+      "explanation_zh": "接動詞用 avant de；接名詞用 avant。",
+      "formation": "avant de + infinitif",
+      "usage": "接動詞用 avant de；接名詞用 avant。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "J’aime lire avant de me coucher.",
+          "chinese": "我喜歡睡前閱讀。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_grammar_005"
+    },
+    {
+      "title_fr": "Après",
+      "title_zh": "之後",
+      "level": "A2",
+      "explanation_zh": "與 avant le travail 意思相反。",
+      "formation": "après + nom",
+      "usage": "與 avant le travail 意思相反。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Après le travail, je me repose.",
+          "chinese": "下班後我休息。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_grammar_006"
+    },
+    {
+      "title_fr": "Essayer de",
+      "title_zh": "嘗試",
+      "level": "A2",
+      "explanation_zh": "固定使用 de。",
+      "formation": "essayer de + infinitif",
+      "usage": "固定使用 de。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "J’essaie de me détendre.",
+          "chinese": "我試著放鬆。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_grammar_007"
+    },
+    {
+      "title_fr": "Éviter de",
+      "title_zh": "避免",
+      "level": "A2",
+      "explanation_zh": "固定使用 de，母音前省音。",
+      "formation": "éviter de + infinitif",
+      "usage": "固定使用 de，母音前省音。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "J’évite d’utiliser mon téléphone.",
+          "chinese": "我避免使用手機。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_grammar_008"
+    },
+    {
+      "title_fr": "Aider à",
+      "title_zh": "幫助",
+      "level": "A2",
+      "explanation_zh": "可省略受詞而泛指有助於。",
+      "formation": "aider quelqu’un à + infinitif",
+      "usage": "可省略受詞而泛指有助於。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Faire du sport nous aide à mieux dormir.",
+          "chinese": "運動幫助我們睡得更好。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_grammar_009"
+    },
+    {
+      "title_fr": "Avoir du mal à",
+      "title_zh": "做某事有困難",
+      "level": "A2",
+      "explanation_zh": "不可寫成 avoir mal au + 動詞。",
+      "formation": "avoir du mal à + infinitif",
+      "usage": "不可寫成 avoir mal au + 動詞。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "J’ai du mal à me lever.",
+          "chinese": "我很難起床。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_grammar_010"
+    },
+    {
+      "title_fr": "Avoir mal à",
+      "title_zh": "身體疼痛",
+      "level": "A2",
+      "explanation_zh": "à + le = au；à + les = aux。",
+      "formation": "avoir mal à + partie du corps",
+      "usage": "à + le = au；à + les = aux。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "J’ai mal au dos.",
+          "chinese": "我背痛。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_grammar_011"
+    },
+    {
+      "title_fr": "Avoir besoin de",
+      "title_zh": "需要",
+      "level": "A2",
+      "explanation_zh": "固定使用 de。",
+      "formation": "avoir besoin de + infinitif",
+      "usage": "固定使用 de。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "J’ai besoin de me reposer.",
+          "chinese": "我需要休息。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_grammar_012"
+    },
+    {
+      "title_fr": "Verbes pronominaux",
+      "title_zh": "反身動詞",
+      "level": "A2",
+      "explanation_zh": "原形前也保留對應主詞的反身代名詞；母音前 me → m’。",
+      "formation": "主詞 + me/te/se/nous/vous/se + 動詞",
+      "usage": "原形前也保留對應主詞的反身代名詞；母音前 me → m’。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Mon ami a du mal à se lever tôt.",
+          "chinese": "我朋友很難早起。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_grammar_013"
+    },
+    {
+      "title_fr": "Articles partitifs",
+      "title_zh": "部分冠詞",
+      "level": "A2",
+      "explanation_zh": "泛指未限定數量：de la musique、de l’exercice。",
+      "formation": "du / de la / de l’",
+      "usage": "泛指未限定數量：de la musique、de l’exercice。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Je bois du café.",
+          "chinese": "我喝咖啡。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_grammar_014"
+    },
+    {
+      "title_fr": "De devant un adjectif pluriel",
+      "title_zh": "複數形容詞前的 de",
+      "level": "A2",
+      "explanation_zh": "標準用法中前置形容詞常使 des 變成 de；不是所有固定詞組都如此。",
+      "formation": "des → de + adjectif + nom pluriel",
+      "usage": "標準用法中前置形容詞常使 des 變成 de；不是所有固定詞組都如此。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Adopter de bonnes habitudes.",
+          "chinese": "養成良好習慣。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_grammar_015"
+    },
+    {
+      "title_fr": "Le gérondif",
+      "title_zh": "副動詞",
+      "level": "A2–B1",
+      "explanation_zh": "表示同時進行的動作，通常與主句同主詞。",
+      "formation": "en + participe présent",
+      "usage": "表示同時進行的動作，通常與主句同主詞。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Je ne fume pas en marchant.",
+          "chinese": "我不會邊走邊抽菸。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_grammar_016"
+    },
+    {
+      "title_fr": "Le comparatif",
+      "title_zh": "比較級",
+      "level": "A2",
+      "explanation_zh": "比較程度；bien 的比較級為 mieux。très 表示很，不是比較。",
+      "formation": "plus / moins / aussi + adjectif ou adverbe + que",
+      "usage": "比較程度；bien 的比較級為 mieux。très 表示很，不是比較。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Je dors mieux qu’avant.",
+          "chinese": "我比以前睡得更好。"
+        },
+        {
+          "french": "Il faisait plus froid que d’habitude.",
+          "chinese": "天氣比平常冷。"
+        },
+        {
+          "french": "Je me fatigue moins facilement qu’avant.",
+          "chinese": "我不像以前那麼容易累。"
+        }
+      ],
+      "comparisons": [
+        "tard / plus tard；très / plus；qu’avant / que d’habitude"
+      ],
+      "common_mistakes": [
+        "bien dormir 不等於 mieux dormir"
+      ],
+      "exceptions": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_grammar_017"
+    }
+  ],
+  "expressions": [
+    {
+      "french": "Pour bien dormir, il est important d'adopter de bonnes habitudes.",
+      "chinese": "為了睡得好，養成良好的習慣很重要。",
+      "english": "To sleep well, it is important to develop good habits.",
+      "context": "第1回合訂正",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_expressions_001"
+    },
+    {
+      "french": "Je ne dors pas assez ces derniers temps, donc je me sens souvent fatigué pendant la journée.",
+      "chinese": "我最近睡眠不足，所以白天常常覺得累。",
+      "english": "I have not been getting enough sleep lately, so I often feel tired during the day.",
+      "context": "第1回合訂正",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_expressions_002"
+    },
+    {
+      "french": "Avant d'aller me coucher, j'essaie de me détendre et j'évite de regarder mon téléphone.",
+      "chinese": "睡覺前，我會試著放鬆並且不看手機。",
+      "english": "Before going to bed, I try to relax and avoid looking at my phone.",
+      "context": "第1回合訂正",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_expressions_003"
+    },
+    {
+      "french": "Faire du sport régulièrement nous aide à mieux dormir.",
+      "chinese": "規律運動可以幫助我們睡得更好。",
+      "english": "Regular exercise helps us sleep better.",
+      "context": "第1回合訂正",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_expressions_004"
+    },
+    {
+      "french": "Quand je me réveille le matin, j'aime m'étirer pour me sentir plus en forme.",
+      "chinese": "早上醒來時，我喜歡伸展身體，讓自己感覺更有精神。",
+      "english": "When I wake up in the morning, I like to stretch to feel more energetic.",
+      "context": "第1回合訂正",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_expressions_005"
+    },
+    {
+      "french": "Je me couche souvent tard ces derniers temps, donc j'ai du mal à me lever le matin.",
+      "chinese": "我最近常常很晚睡，所以早上很難起床。",
+      "english": "I have been going to bed late a lot recently, so I have trouble getting up in the morning.",
+      "context": "第2回合訂正",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_expressions_006"
+    },
+    {
+      "french": "Après le travail, j'essaie de me détendre et j'évite d'utiliser mon téléphone.",
+      "chinese": "工作之後，我會試著放鬆並且避免使用手機。",
+      "english": "After work, I try to relax and avoid using my phone.",
+      "context": "第2回合訂正",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_expressions_007"
+    },
+    {
+      "french": "Écouter de la musique m'aide à mieux dormir.",
+      "chinese": "聽音樂可以幫助我睡得更好。",
+      "english": "Listening to music helps me sleep better.",
+      "context": "第2回合訂正",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_expressions_008"
+    },
+    {
+      "french": "Quand je me sens fatigué, j'aime me reposer un peu pour retrouver de l'énergie.",
+      "chinese": "當我覺得累的時候，我喜歡休息一下，讓自己恢復精神。",
+      "english": "When I feel tired, I like to rest a little to recover my energy.",
+      "context": "第2回合訂正",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_expressions_009"
+    },
+    {
+      "french": "Je me couche souvent tard ces derniers temps, donc j'ai du mal à me lever le matin.",
+      "chinese": "我最近睡得很晚，所以早上很難起床。",
+      "english": "I have been going to bed late recently, so I have trouble getting up in the morning.",
+      "context": "第3回合訂正",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_expressions_010"
+    },
+    {
+      "french": "Après le travail, j'aime écouter de la musique pour me détendre.",
+      "chinese": "下班後，我喜歡聽音樂放鬆。",
+      "english": "After work, I like listening to music to relax.",
+      "context": "第3回合訂正",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_expressions_011"
+    },
+    {
+      "french": "J'évite généralement d'utiliser mon téléphone avant de me coucher.",
+      "chinese": "我通常在睡覺前避免使用手機。",
+      "english": "I usually avoid using my phone before going to bed.",
+      "context": "第3回合訂正",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_expressions_012"
+    },
+    {
+      "french": "Quand je suis très fatigué, j'ai besoin de me reposer un peu pour retrouver de l'énergie.",
+      "chinese": "當我很累的時候，我需要休息一下來恢復精神。",
+      "english": "When I am very tired, I need to rest a little to recover my energy.",
+      "context": "第3回合訂正",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_expressions_013"
+    },
+    {
+      "french": "Faire du sport tous les jours nous aide à mieux dormir.",
+      "chinese": "每天運動可以幫助我們睡得更好。",
+      "english": "Exercising every day helps us sleep better.",
+      "context": "第3回合訂正",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_expressions_014"
+    },
+    {
+      "french": "J'ai du mal à m'endormir avant 23 heures.",
+      "chinese": "我很難在晚上十一點前入睡。",
+      "english": "I have trouble falling asleep before 11 p.m.",
+      "context": "第4回合訂正",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_expressions_015"
+    },
+    {
+      "french": "Je dors mieux qu'avant ces derniers temps parce que j'ai commencé à adopter des habitudes plus saines.",
+      "chinese": "最近我比以前睡得更好，因為我開始養成比較健康的生活習慣。",
+      "english": "Lately, I have been sleeping better than before because I have started developing healthier habits.",
+      "context": "第5回合訂正",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_expressions_016"
+    },
+    {
+      "french": "Hier, j'ai travaillé tard, donc j'ai eu du mal à me lever ce matin.",
+      "chinese": "昨天我工作到很晚，所以今天早上我很難起床。",
+      "english": "Yesterday, I worked late, so I had trouble getting up this morning.",
+      "context": "第5回合訂正",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_expressions_017"
+    },
+    {
+      "french": "Avant, je passais souvent du temps sur mon téléphone avant de me coucher, mais maintenant, je préfère lire pour me détendre.",
+      "chinese": "我以前經常在睡覺前滑手機，但現在我比較喜歡看書來放鬆。",
+      "english": "I used to spend time on my phone before bed, but now I prefer reading to relax.",
+      "context": "第5回合訂正",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_expressions_018"
+    },
+    {
+      "french": "Le week-end dernier, je suis allé me promener avec mes amis. Même s'il faisait plus froid que d'habitude, on s'est bien amusés.",
+      "chinese": "上個週末，我和朋友去散步。雖然天氣比平常冷，但我們玩得很開心。",
+      "english": "Last weekend I went for a walk with my friends. Although it was colder than usual, we had fun.",
+      "context": "第5回合訂正",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_expressions_019"
+    },
+    {
+      "french": "Depuis que j'ai commencé à faire du sport régulièrement, je me sens plus en forme et je me fatigue moins facilement qu'avant.",
+      "chinese": "自從我開始規律運動後，我覺得自己比較有精神，而且不像以前那麼容易累。",
+      "english": "Since I started exercising regularly, I feel more energetic and get tired less easily than before.",
+      "context": "第5回合訂正",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_expressions_020"
+    },
+    {
+      "french": "Pour rester en bonne santé, il est important de faire de l'exercice tous les jours.",
+      "chinese": "為了保持健康，每天運動很重要。",
+      "english": "To stay healthy, it is important to exercise every day.",
+      "context": "正確個人作答",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "user",
+      "id": "health_and_daily_habits_expressions_021"
+    },
+    {
+      "french": "Je bois du café tous les matins pour me sentir plus en forme.",
+      "chinese": "我每天早上喝咖啡讓自己更有精神。",
+      "english": "I drink coffee every morning to feel more energetic.",
+      "context": "正確個人作答",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "user",
+      "id": "health_and_daily_habits_expressions_022"
+    },
+    {
+      "french": "Mon ami a du mal à se lever tôt parce qu'il se couche toujours tard.",
+      "chinese": "我朋友很難早起，因為他總是很晚睡。",
+      "english": "My friend has trouble getting up early because he always goes to bed late.",
+      "context": "正確個人作答",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "user",
+      "id": "health_and_daily_habits_expressions_023"
+    },
+    {
+      "french": "J'aime lire avant de me coucher pour me détendre.",
+      "chinese": "我喜歡睡前閱讀來放鬆。",
+      "english": "I like reading before bed to relax.",
+      "context": "正確個人作答",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "user",
+      "id": "health_and_daily_habits_expressions_024"
+    },
+    {
+      "french": "Je suis allongé sur mon lit.",
+      "chinese": "我躺在床上。",
+      "english": "I am lying on my bed.",
+      "context": "課本照片手寫筆記",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "user",
+      "id": "health_and_daily_habits_expressions_025"
+    },
+    {
+      "french": "Je reste allongé après le réveil.",
+      "chinese": "醒來後我繼續躺著。",
+      "english": "I stay lying down after waking up.",
+      "context": "課本照片手寫筆記",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "user",
+      "id": "health_and_daily_habits_expressions_026"
+    },
+    {
+      "french": "Je vais m'allonger un peu.",
+      "chinese": "我要躺一下。",
+      "english": "I am going to lie down for a bit.",
+      "context": "課本照片手寫筆記",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "user",
+      "id": "health_and_daily_habits_expressions_027"
+    },
+    {
+      "french": "Je vais allonger mes jambes.",
+      "chinese": "我要伸直雙腿。",
+      "english": "I am going to extend my legs.",
+      "context": "課本照片手寫筆記",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "user",
+      "id": "health_and_daily_habits_expressions_028"
+    },
+    {
+      "french": "Je m'étire tous les matins.",
+      "chinese": "我每天早上伸展。",
+      "english": "I stretch every morning.",
+      "context": "課本照片手寫筆記",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "user",
+      "id": "health_and_daily_habits_expressions_029"
+    },
+    {
+      "french": "Il est conseillé de dormir sur le côté.",
+      "chinese": "建議側躺。",
+      "english": "It is advisable to sleep on your side.",
+      "context": "課本 Pour bien dormir… 的語言例句，非個人醫療建議",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_expressions_030"
+    },
+    {
+      "french": "Je vous recommande également de placer un oreiller entre vos jambes.",
+      "chinese": "我也建議在雙腿間放枕頭。",
+      "english": "I also recommend placing a pillow between your legs.",
+      "context": "課本 Pour bien dormir… 的語言例句，非個人醫療建議",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_expressions_031"
+    },
+    {
+      "french": "Pour éviter de tordre votre colonne vertébrale, mettez un oreiller sous vos genoux.",
+      "chinese": "為避免扭轉脊椎，在膝蓋下放枕頭。",
+      "english": "To avoid twisting your spine, put a pillow under your knees.",
+      "context": "課本 Pour bien dormir… 的語言例句，非個人醫療建議",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_expressions_032"
+    },
+    {
+      "french": "Je vous déconseille de dormir sur le ventre.",
+      "chinese": "我不建議趴睡。",
+      "english": "I advise against sleeping on your stomach.",
+      "context": "課本 Pour bien dormir… 的語言例句，非個人醫療建議",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_expressions_033"
+    },
+    {
+      "french": "Au réveil, restez allongé(e) quelques minutes et étirez-vous.",
+      "chinese": "醒來時先躺幾分鐘並伸展。",
+      "english": "Upon waking, stay lying down for a few minutes and stretch.",
+      "context": "課本 Pour bien dormir… 的語言例句，非個人醫療建議",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_expressions_034"
+    },
+    {
+      "french": "Mettez-vous en position assise.",
+      "chinese": "坐起來。",
+      "english": "Get into a seated position.",
+      "context": "課本 Pour bien dormir… 的語言例句，非個人醫療建議",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_expressions_035"
+    },
+    {
+      "french": "Enfin levez-vous doucement.",
+      "chinese": "最後慢慢起身。",
+      "english": "Finally, get up slowly.",
+      "context": "課本 Pour bien dormir… 的語言例句，非個人醫療建議",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_expressions_036"
+    },
+    {
+      "french": "J’ai mal aux jambes.",
+      "chinese": "我腿痛。",
+      "english": "My legs hurt.",
+      "context": "對話補充例句",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_expressions_037"
+    },
+    {
+      "french": "Je reste à la maison.",
+      "chinese": "我待在家。",
+      "english": "I stay at home.",
+      "context": "對話補充例句",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_expressions_038"
+    },
+    {
+      "french": "Je me repose à la maison.",
+      "chinese": "我在家休息。",
+      "english": "I rest at home.",
+      "context": "對話補充例句",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_expressions_039"
+    },
+    {
+      "french": "Je me réveille à 7 h, mais je me lève à 8 h.",
+      "chinese": "我七點醒來，但八點起床。",
+      "english": "I wake up at seven but get up at eight.",
+      "context": "對話補充例句",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_expressions_040"
+    },
+    {
+      "french": "On a passé un très bon moment.",
+      "chinese": "我們度過了很棒的時光。",
+      "english": "We had a great time.",
+      "context": "對話補充例句",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_expressions_041"
+    },
+    {
+      "french": "Je ne fume pas en marchant.",
+      "chinese": "我不會邊走邊抽菸。",
+      "english": "I do not smoke while walking.",
+      "context": "對話補充例句",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_expressions_042"
+    }
+  ],
+  "corrections": [
+    {
+      "original": "Pour dormir bien, il faut important à développer bonne habitudes.",
+      "corrected": "Pour bien dormir, il est important d'adopter de bonnes habitudes.",
+      "chinese": "為了睡得好，養成良好的習慣很重要。",
+      "explanation_zh": "bien 通常置於原形前；il faut 與 il est important de 不可混用；bonnes 須陰性複數，前置形容詞用 de。",
+      "error_type": [
+        "word_order",
+        "preposition",
+        "agreement",
+        "article"
+      ],
+      "grammar_id": "health_and_daily_habits_grammar_001",
+      "correction_type": "actual_error",
+      "source_type": [
+        "user",
+        "assistant"
+      ],
+      "round": 1,
+      "id": "health_and_daily_habits_corrections_001"
+    },
+    {
+      "original": "Je n'ai pas assez dormi dernièrement, donc je me sens fatigué durant la journée.",
+      "corrected": "Je ne dors pas assez ces derniers temps, donc je me sens souvent fatigué pendant la journée.",
+      "chinese": "我最近睡眠不足，所以白天常常覺得累。",
+      "explanation_zh": "原句文法正確；現在式更突出持續狀態，補上 souvent。durant 也正確。",
+      "error_type": [
+        "tense",
+        "meaning"
+      ],
+      "grammar_id": null,
+      "correction_type": "optional_improvement",
+      "source_type": [
+        "user",
+        "assistant"
+      ],
+      "round": 1,
+      "id": "health_and_daily_habits_corrections_002"
+    },
+    {
+      "original": "Avant d'aller me coucher, j'essaie de me reposer et j'évite de regarder mon téléphone.",
+      "corrected": "Avant d'aller me coucher, j'essaie de me détendre et j'évite de regarder mon téléphone.",
+      "chinese": "睡覺前，我會試著放鬆並且不看手機。",
+      "explanation_zh": "se reposer 是休息，se détendre 是放鬆；原句正確。",
+      "error_type": [
+        "vocabulary"
+      ],
+      "grammar_id": "health_and_daily_habits_grammar_007",
+      "correction_type": "optional_improvement",
+      "source_type": [
+        "user",
+        "assistant"
+      ],
+      "round": 1,
+      "id": "health_and_daily_habits_corrections_003"
+    },
+    {
+      "original": "Faire du sport régulièrement nous aide à bien dormir.",
+      "corrected": "Faire du sport régulièrement nous aide à mieux dormir.",
+      "chinese": "規律運動可以幫助我們睡得更好。",
+      "explanation_zh": "bien 是好，mieux 是更好；原句文法正確。",
+      "error_type": [
+        "meaning"
+      ],
+      "grammar_id": "health_and_daily_habits_grammar_017",
+      "correction_type": "optional_improvement",
+      "source_type": [
+        "user",
+        "assistant"
+      ],
+      "round": 1,
+      "id": "health_and_daily_habits_corrections_004"
+    },
+    {
+      "original": "Quand je me réveille le matin, j'aime étirer mon corps pour me sentir en forme.",
+      "corrected": "Quand je me réveille le matin, j'aime m'étirer pour me sentir plus en forme.",
+      "chinese": "早上醒來時，我喜歡伸展身體，讓自己感覺更有精神。",
+      "explanation_zh": "s’étirer 更自然；plus 補足比較。",
+      "error_type": [
+        "vocabulary"
+      ],
+      "grammar_id": "health_and_daily_habits_grammar_013",
+      "correction_type": "optional_improvement",
+      "source_type": [
+        "user",
+        "assistant"
+      ],
+      "round": 1,
+      "id": "health_and_daily_habits_corrections_005"
+    },
+    {
+      "original": "Je me couche plus tard ces derniers temps, donc il est difficile de se réveiller le matin.",
+      "corrected": "Je me couche souvent tard ces derniers temps, donc j'ai du mal à me lever le matin.",
+      "chinese": "我最近常常很晚睡，所以早上很難起床。",
+      "explanation_zh": "plus tard 是更晚；se réveiller 是醒來，se lever 是起床。原句文法正確但語意不同。",
+      "error_type": [
+        "meaning"
+      ],
+      "grammar_id": "health_and_daily_habits_grammar_010",
+      "correction_type": "optional_improvement",
+      "source_type": [
+        "user",
+        "assistant"
+      ],
+      "round": 2,
+      "id": "health_and_daily_habits_corrections_006"
+    },
+    {
+      "original": "Avant le travail, j'essaie de me détendre et j'évite d'utiliser mon téléphone.",
+      "corrected": "Après le travail, j'essaie de me détendre et j'évite d'utiliser mon téléphone.",
+      "chinese": "工作之後，我會試著放鬆並且避免使用手機。",
+      "explanation_zh": "avant 與 après 意思相反；非文法錯誤。",
+      "error_type": [
+        "meaning"
+      ],
+      "grammar_id": "health_and_daily_habits_grammar_006",
+      "correction_type": "optional_improvement",
+      "source_type": [
+        "user",
+        "assistant"
+      ],
+      "round": 2,
+      "id": "health_and_daily_habits_corrections_007"
+    },
+    {
+      "original": "Écouter la musique m'aide à bien dormir.",
+      "corrected": "Écouter de la musique m'aide à mieux dormir.",
+      "chinese": "聽音樂可以幫助我睡得更好。",
+      "explanation_zh": "泛指聽音樂通常用 de la musique；la musique 可用於特定語境。mieux 表比較。",
+      "error_type": [
+        "article",
+        "meaning"
+      ],
+      "grammar_id": "health_and_daily_habits_grammar_014",
+      "correction_type": "optional_improvement",
+      "source_type": [
+        "user",
+        "assistant"
+      ],
+      "round": 2,
+      "id": "health_and_daily_habits_corrections_008"
+    },
+    {
+      "original": "Quand je me sens fatigué, je voudrais rester un peu à recover mon energie.",
+      "corrected": "Quand je me sens fatigué, j'aime me reposer un peu pour retrouver de l'énergie.",
+      "chinese": "當我覺得累的時候，我喜歡休息一下，讓自己恢復精神。",
+      "explanation_zh": "voudrais 是想要；rester 是停留；recover 是英文；目的用 pour；énergie 有重音。",
+      "error_type": [
+        "vocabulary",
+        "preposition",
+        "spelling"
+      ],
+      "grammar_id": "health_and_daily_habits_grammar_004",
+      "correction_type": "actual_error",
+      "source_type": [
+        "user",
+        "assistant"
+      ],
+      "round": 2,
+      "id": "health_and_daily_habits_corrections_009"
+    },
+    {
+      "original": "je me couche souvent tard ces derniers temps, donc j'ai mal au me lever le matin.",
+      "corrected": "Je me couche souvent tard ces derniers temps, donc j'ai du mal à me lever le matin.",
+      "chinese": "我最近睡得很晚，所以早上很難起床。",
+      "explanation_zh": "avoir mal au 用於疼痛；avoir du mal à 接動詞原形；句首大寫。",
+      "error_type": [
+        "preposition",
+        "spelling"
+      ],
+      "grammar_id": "health_and_daily_habits_grammar_010",
+      "correction_type": "actual_error",
+      "source_type": [
+        "user",
+        "assistant"
+      ],
+      "round": 3,
+      "id": "health_and_daily_habits_corrections_010"
+    },
+    {
+      "original": "Après le travail, j'aime écouter de la musique pour me reposer.",
+      "corrected": "Après le travail, j'aime écouter de la musique pour me détendre.",
+      "chinese": "下班後，我喜歡聽音樂放鬆。",
+      "explanation_zh": "原句正確；放鬆心情用 se détendre 更精準。",
+      "error_type": [
+        "meaning"
+      ],
+      "grammar_id": "health_and_daily_habits_grammar_004",
+      "correction_type": "optional_improvement",
+      "source_type": [
+        "user",
+        "assistant"
+      ],
+      "round": 3,
+      "id": "health_and_daily_habits_corrections_011"
+    },
+    {
+      "original": "J'évite souvent d'utiliser mon téléphone avant de me coucher.",
+      "corrected": "J'évite généralement d'utiliser mon téléphone avant de me coucher.",
+      "chinese": "我通常在睡覺前避免使用手機。",
+      "explanation_zh": "souvent 是經常，généralement 是通常。",
+      "error_type": [
+        "meaning"
+      ],
+      "grammar_id": "health_and_daily_habits_grammar_008",
+      "correction_type": "optional_improvement",
+      "source_type": [
+        "user",
+        "assistant"
+      ],
+      "round": 3,
+      "id": "health_and_daily_habits_corrections_012"
+    },
+    {
+      "original": "Quand je suis plus fatigué, j'ai besoin de me reposer un peu pour retrouve mon énegie.",
+      "corrected": "Quand je suis très fatigué, j'ai besoin de me reposer un peu pour retrouver de l'énergie.",
+      "chinese": "當我很累的時候，我需要休息一下來恢復精神。",
+      "explanation_zh": "très 非比較；pour 接原形 retrouver；énergie 拼字；mon énergie 在適當語境也成立。",
+      "error_type": [
+        "conjugation",
+        "spelling",
+        "meaning"
+      ],
+      "grammar_id": "health_and_daily_habits_grammar_004",
+      "correction_type": "actual_error",
+      "source_type": [
+        "user",
+        "assistant"
+      ],
+      "round": 3,
+      "id": "health_and_daily_habits_corrections_013"
+    },
+    {
+      "original": "Faire du sport tous les jours aide à mieux dormir.",
+      "corrected": "Faire du sport tous les jours nous aide à mieux dormir.",
+      "chinese": "每天運動可以幫助我們睡得更好。",
+      "explanation_zh": "原句泛指，補 nous 明確表示我們。",
+      "error_type": [
+        "meaning"
+      ],
+      "grammar_id": "health_and_daily_habits_grammar_009",
+      "correction_type": "optional_improvement",
+      "source_type": [
+        "user",
+        "assistant"
+      ],
+      "round": 3,
+      "id": "health_and_daily_habits_corrections_014"
+    },
+    {
+      "original": "J'ai du mal à m'endormir avant 11 p.m.",
+      "corrected": "J'ai du mal à m'endormir avant 23 heures.",
+      "chinese": "我很難在晚上十一點前入睡。",
+      "explanation_zh": "法文一般用 23 heures 或 onze heures du soir；原句句型正確。",
+      "error_type": [
+        "register"
+      ],
+      "grammar_id": "health_and_daily_habits_grammar_010",
+      "correction_type": "optional_improvement",
+      "source_type": [
+        "user",
+        "assistant"
+      ],
+      "round": 4,
+      "id": "health_and_daily_habits_corrections_015"
+    },
+    {
+      "original": "J'ai mieux dormir qu'avant ces derniers temps parce que j'ai adapté l'attitude plus saine.",
+      "corrected": "Je dors mieux qu'avant ces derniers temps parce que j'ai commencé à adopter des habitudes plus saines.",
+      "chinese": "最近我比以前睡得更好，因為我開始養成比較健康的生活習慣。",
+      "explanation_zh": "avoir 後應為 dormi；持續狀態可用現在式；adopter 不等於 adapter，habitude 不等於 attitude；saines 配合陰性複數。",
+      "error_type": [
+        "conjugation",
+        "vocabulary",
+        "agreement"
+      ],
+      "grammar_id": "health_and_daily_habits_grammar_017",
+      "correction_type": "actual_error",
+      "source_type": [
+        "user",
+        "assistant"
+      ],
+      "round": 5,
+      "id": "health_and_daily_habits_corrections_016"
+    },
+    {
+      "original": "Hier, j'ai travaillé tard, donc j'ai du mal à me lever ce matin.",
+      "corrected": "Hier, j'ai travaillé tard, donc j'ai eu du mal à me lever ce matin.",
+      "chinese": "昨天我工作到很晚，所以今天早上我很難起床。",
+      "explanation_zh": "若起床已完成，用 j’ai eu；若仍在起床過程，現在式可成立。",
+      "error_type": [
+        "tense"
+      ],
+      "grammar_id": "health_and_daily_habits_grammar_010",
+      "correction_type": "optional_improvement",
+      "source_type": [
+        "user",
+        "assistant"
+      ],
+      "round": 5,
+      "id": "health_and_daily_habits_corrections_017"
+    },
+    {
+      "original": "Je faisais sur mon téléphone avant de me coucher, mais je préfère lire pour me détendre maintenant.",
+      "corrected": "Avant, je passais souvent du temps sur mon téléphone avant de me coucher, mais maintenant, je préfère lire pour me détendre.",
+      "chinese": "我以前經常在睡覺前滑手機，但現在我比較喜歡看書來放鬆。",
+      "explanation_zh": "faire 單獨不能表達滑手機；原本過去習慣的時態方向正確；後半句正確。",
+      "error_type": [
+        "vocabulary"
+      ],
+      "grammar_id": "health_and_daily_habits_grammar_005",
+      "correction_type": "actual_error",
+      "source_type": [
+        "user",
+        "assistant"
+      ],
+      "round": 5,
+      "id": "health_and_daily_habits_corrections_018"
+    },
+    {
+      "original": "Le week-end dernier, je suis allé me promener avec mes amis.Bien qu'il ait fait plus froid qu'avant, on a eu du beau temps.",
+      "corrected": "Le week-end dernier, je suis allé me promener avec mes amis. Même s'il faisait plus froid que d'habitude, on s'est bien amusés.",
+      "chinese": "上個週末，我和朋友去散步。雖然天氣比平常冷，但我們玩得很開心。",
+      "explanation_zh": "bien qu’il ait fait 文法可成立；même si 較口語；que d’habitude 是比平常；avoir du beau temps 是遇到好天氣，不是玩得開心；補句間空格。",
+      "error_type": [
+        "meaning",
+        "spelling"
+      ],
+      "grammar_id": "health_and_daily_habits_grammar_017",
+      "correction_type": "actual_error",
+      "source_type": [
+        "user",
+        "assistant"
+      ],
+      "round": 5,
+      "id": "health_and_daily_habits_corrections_019"
+    },
+    {
+      "original": "Depuis que je faisais l'exercice régulièrement, je me sens plus en forme et je ne me sens pas fatigué aussi facilement qu'avant.",
+      "corrected": "Depuis que j'ai commencé à faire du sport régulièrement, je me sens plus en forme et je me fatigue moins facilement qu'avant.",
+      "chinese": "自從我開始規律運動後，我覺得自己比較有精神，而且不像以前那麼容易累。",
+      "explanation_zh": "持續到現在可用 depuis que je fais du sport；明確開始用 j’ai commencé；泛指運動用 de l’exercice；se fatiguer moins facilement 更自然。",
+      "error_type": [
+        "tense",
+        "article",
+        "vocabulary"
+      ],
+      "grammar_id": "health_and_daily_habits_grammar_017",
+      "correction_type": "actual_error",
+      "source_type": [
+        "user",
+        "assistant"
+      ],
+      "round": 5,
+      "id": "health_and_daily_habits_corrections_020"
+    }
+  ],
+  "learning_notes": [
+    {
+      "title": "位置與方向",
+      "content_zh": "sur 表在上方或表面；睡姿可用 sur le dos / sur le côté / sur le ventre。derrière 表在後方；arrière 表後部；dernier / dernière 表最後或上一個。早期完整講解未能核對。",
+      "examples": [
+        "sur mon lit",
+        "le week-end dernier"
+      ],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_learning_notes_001"
+    },
+    {
+      "title": "省音與時間",
+      "content_zh": "de、me 在母音前省音為 d’、m’。法文時間常寫 23 h 或 23 heures；口語可說 onze heures du soir。",
+      "examples": [
+        "d’adopter",
+        "m’endormir"
+      ],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_learning_notes_002"
+    },
+    {
+      "title": "手寫筆記的詞性修正",
+      "content_zh": "照片將 allonger 標成 lying down，須區分：allonger 是拉長、伸直；s’allonger 是躺下；allongé(e) 是躺著的狀態。",
+      "examples": [
+        "Je suis allongé sur mon lit.",
+        "Je vais allonger mes jambes."
+      ],
+      "source_type": [
+        "user",
+        "assistant"
+      ],
+      "id": "health_and_daily_habits_learning_notes_003"
+    },
+    {
+      "title": "先前 AI 說明的修正",
+      "content_zh": "avoir du mal à 與 avoir mal à 是不同搭配；原句文法正確但語意不同不應標成文法錯誤。pour dormir bien 並非所有語境都不合文法，pour bien dormir 是此處自然語序。j’ai du mal ce matin 若仍在起床可用現在式。",
+      "examples": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_learning_notes_004"
+    },
+    {
+      "title": "性數配合",
+      "content_zh": "fatigué、allé、allongé 等依說話者性別可用陰性 fatiguée、allée、allongée；保留使用者原本陽性，不推定性別。",
+      "examples": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_learning_notes_005"
+    },
+    {
+      "title": "學習進度",
+      "content_zh": "第四回合已正確使用 avoir du mal à、pour + infinitif、avant de + infinitif；第五回合仍需留意詞彙與時態，但依要求不展開時態教學。",
+      "examples": [],
+      "source_type": "assistant",
+      "id": "health_and_daily_habits_learning_notes_006"
+    },
+    {
+      "title": "課本文章摘要",
+      "content_zh": "Pour bien dormir… 以睡姿分類：sur le côté、sur le dos、sur le ventre，最後討論 au réveil 的動作。文章用 il est conseillé de、il faut、recommander de、déconseiller de、éviter de 及命令式提供建議。此處只作語言學習。",
+      "examples": [],
+      "source_type": "textbook",
+      "id": "health_and_daily_habits_learning_notes_007"
+    }
+  ],
+  "unverified_content": []
+}

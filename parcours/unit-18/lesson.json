@@ -1,0 +1,2354 @@
+{
+  "unit": {
+    "id": "unit_18",
+    "title_fr": "Technologies et détox numérique",
+    "title_zh_TW": "科技與數位排毒",
+    "level": "A2",
+    "topics_zh_TW": [
+      "數位排毒",
+      "手機使用習慣",
+      "專注與日常生活"
+    ],
+    "vocabulary": [
+      {
+        "id": "U18-V001",
+        "fr": "être accro à",
+        "zh_TW": "對⋯⋯上癮",
+        "en": "to be addicted to",
+        "pos": "expression",
+        "example_fr": "Comment être moins accro aux écrans ?",
+        "example_zh_TW": "如何減少對螢幕的依賴？",
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_001",
+              "french": "être accro à",
+              "chinese": "對⋯⋯上癮",
+              "english": "to be addicted to",
+              "part_of_speech": "expression",
+              "example_fr": "Comment être moins accro aux écrans ?",
+              "example_zh": "如何減少對螢幕的依賴？",
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V002",
+        "fr": "un écran",
+        "zh_TW": "螢幕",
+        "en": "screen",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_002",
+              "french": "un écran",
+              "chinese": "螢幕",
+              "english": "screen",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V003",
+        "fr": "un téléphone portable",
+        "zh_TW": "手機",
+        "en": "mobile phone",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_003",
+              "french": "un téléphone portable",
+              "chinese": "手機",
+              "english": "mobile phone",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V004",
+        "fr": "un smartphone",
+        "zh_TW": "智慧型手機",
+        "en": "smartphone",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_004",
+              "french": "un smartphone",
+              "chinese": "智慧型手機",
+              "english": "smartphone",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V005",
+        "fr": "un ordinateur",
+        "zh_TW": "電腦",
+        "en": "computer",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_005",
+              "french": "un ordinateur",
+              "chinese": "電腦",
+              "english": "computer",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V006",
+        "fr": "une télévision",
+        "zh_TW": "電視",
+        "en": "television",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_006",
+              "french": "une télévision",
+              "chinese": "電視",
+              "english": "television",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V007",
+        "fr": "une tablette",
+        "zh_TW": "平板電腦",
+        "en": "tablet",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_007",
+              "french": "une tablette",
+              "chinese": "平板電腦",
+              "english": "tablet",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V008",
+        "fr": "une application",
+        "zh_TW": "應用程式",
+        "en": "app",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_008",
+              "french": "une application",
+              "chinese": "應用程式",
+              "english": "app",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V009",
+        "fr": "télécharger",
+        "zh_TW": "下載",
+        "en": "to download",
+        "pos": "verb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_009",
+              "french": "télécharger",
+              "chinese": "下載",
+              "english": "to download",
+              "part_of_speech": "verb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V010",
+        "fr": "une notification",
+        "zh_TW": "通知",
+        "en": "notification",
+        "pos": "noun",
+        "example_fr": "Désactive les notifications des applications.",
+        "example_zh_TW": "關閉應用程式通知。",
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_010",
+              "french": "une notification",
+              "chinese": "通知",
+              "english": "notification",
+              "part_of_speech": "noun",
+              "example_fr": "Désactive les notifications des applications.",
+              "example_zh": "關閉應用程式通知。",
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V011",
+        "fr": "désactiver",
+        "zh_TW": "關閉、停用",
+        "en": "to disable",
+        "pos": "verb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_011",
+              "french": "désactiver",
+              "chinese": "關閉、停用",
+              "english": "to disable",
+              "part_of_speech": "verb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V012",
+        "fr": "le temps d’écran",
+        "zh_TW": "螢幕使用時間",
+        "en": "screen time",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_012",
+              "french": "le temps d’écran",
+              "chinese": "螢幕使用時間",
+              "english": "screen time",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V013",
+        "fr": "limiter",
+        "zh_TW": "限制",
+        "en": "to limit",
+        "pos": "verb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_013",
+              "french": "limiter",
+              "chinese": "限制",
+              "english": "to limit",
+              "part_of_speech": "verb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V014",
+        "fr": "se concentrer",
+        "zh_TW": "專注",
+        "en": "to focus",
+        "pos": "pronominal verb",
+        "example_fr": "Si tu veux te concentrer, tu peux télécharger Forest.",
+        "example_zh_TW": "如果你想專心，可以下載 Forest。",
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_014",
+              "french": "se concentrer",
+              "chinese": "專注",
+              "english": "to focus",
+              "part_of_speech": "pronominal verb",
+              "example_fr": "Si tu veux te concentrer, tu peux télécharger Forest.",
+              "example_zh": "如果你想專心，可以下載 Forest。",
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V015",
+        "fr": "planter un arbre",
+        "zh_TW": "種樹",
+        "en": "to plant a tree",
+        "pos": "expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_015",
+              "french": "planter un arbre",
+              "chinese": "種樹",
+              "english": "to plant a tree",
+              "part_of_speech": "expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V016",
+        "fr": "un arbre virtuel",
+        "zh_TW": "虛擬樹木",
+        "en": "virtual tree",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_016",
+              "french": "un arbre virtuel",
+              "chinese": "虛擬樹木",
+              "english": "virtual tree",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V017",
+        "fr": "grandir",
+        "zh_TW": "成長",
+        "en": "to grow",
+        "pos": "verb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_017",
+              "french": "grandir",
+              "chinese": "成長",
+              "english": "to grow",
+              "part_of_speech": "verb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V018",
+        "fr": "une détox numérique",
+        "zh_TW": "數位排毒",
+        "en": "digital detox",
+        "pos": "noun",
+        "example_fr": "J’ai essayé de vivre sans smartphone pendant deux mois.",
+        "example_zh_TW": "我試著兩個月不使用智慧型手機。",
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_018",
+              "french": "une détox numérique",
+              "chinese": "數位排毒",
+              "english": "digital detox",
+              "part_of_speech": "noun",
+              "example_fr": "J’ai essayé de vivre sans smartphone pendant deux mois.",
+              "example_zh": "我試著兩個月不使用智慧型手機。",
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V019",
+        "fr": "être connecté(e)",
+        "zh_TW": "連上網路的",
+        "en": "to be connected",
+        "pos": "adjective",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_019",
+              "french": "être connecté(e)",
+              "chinese": "連上網路的",
+              "english": "to be connected",
+              "part_of_speech": "adjective",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V020",
+        "fr": "être déconnecté(e)",
+        "zh_TW": "不連網的",
+        "en": "to be disconnected",
+        "pos": "adjective",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_020",
+              "french": "être déconnecté(e)",
+              "chinese": "不連網的",
+              "english": "to be disconnected",
+              "part_of_speech": "adjective",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V021",
+        "fr": "passer du temps sur",
+        "zh_TW": "花時間在⋯⋯上",
+        "en": "to spend time on",
+        "pos": "expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_021",
+              "french": "passer du temps sur",
+              "chinese": "花時間在⋯⋯上",
+              "english": "to spend time on",
+              "part_of_speech": "expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V022",
+        "fr": "moins souvent",
+        "zh_TW": "較不頻繁",
+        "en": "less often",
+        "pos": "adverb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_022",
+              "french": "moins souvent",
+              "chinese": "較不頻繁",
+              "english": "less often",
+              "part_of_speech": "adverb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V023",
+        "fr": "arrêter de",
+        "zh_TW": "停止做⋯⋯",
+        "en": "to stop doing",
+        "pos": "expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_023",
+              "french": "arrêter de",
+              "chinese": "停止做⋯⋯",
+              "english": "to stop doing",
+              "part_of_speech": "expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V024",
+        "fr": "essayer de",
+        "zh_TW": "試著做⋯⋯",
+        "en": "to try to",
+        "pos": "expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_024",
+              "french": "essayer de",
+              "chinese": "試著做⋯⋯",
+              "english": "to try to",
+              "part_of_speech": "expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V025",
+        "fr": "un itinéraire",
+        "zh_TW": "路線",
+        "en": "route",
+        "pos": "noun",
+        "example_fr": "Vous pouvez trouver l’itinéraire à l’avance.",
+        "example_zh_TW": "你可以事先查好路線。",
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_025",
+              "french": "un itinéraire",
+              "chinese": "路線",
+              "english": "route",
+              "part_of_speech": "noun",
+              "example_fr": "Vous pouvez trouver l’itinéraire à l’avance.",
+              "example_zh": "你可以事先查好路線。",
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V026",
+        "fr": "à l’avance",
+        "zh_TW": "事先",
+        "en": "in advance",
+        "pos": "adverbial phrase",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_026",
+              "french": "à l’avance",
+              "chinese": "事先",
+              "english": "in advance",
+              "part_of_speech": "adverbial phrase",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V027",
+        "fr": "se perdre",
+        "zh_TW": "迷路",
+        "en": "to get lost",
+        "pos": "pronominal verb",
+        "example_fr": "Si vous vous perdez, vous pourrez demander votre chemin.",
+        "example_zh_TW": "如果你迷路了，就可以問路。",
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_027",
+              "french": "se perdre",
+              "chinese": "迷路",
+              "english": "to get lost",
+              "part_of_speech": "pronominal verb",
+              "example_fr": "Si vous vous perdez, vous pourrez demander votre chemin.",
+              "example_zh": "如果你迷路了，就可以問路。",
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V028",
+        "fr": "demander son chemin",
+        "zh_TW": "問路",
+        "en": "to ask for directions",
+        "pos": "expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_028",
+              "french": "demander son chemin",
+              "chinese": "問路",
+              "english": "to ask for directions",
+              "part_of_speech": "expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V029",
+        "fr": "laisser",
+        "zh_TW": "留下",
+        "en": "to leave",
+        "pos": "verb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_029",
+              "french": "laisser",
+              "chinese": "留下",
+              "english": "to leave",
+              "part_of_speech": "verb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V030",
+        "fr": "sortir",
+        "zh_TW": "出門",
+        "en": "to go out",
+        "pos": "verb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_030",
+              "french": "sortir",
+              "chinese": "出門",
+              "english": "to go out",
+              "part_of_speech": "verb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V031",
+        "fr": "une journée entière",
+        "zh_TW": "一整天",
+        "en": "a whole day",
+        "pos": "noun phrase",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_031",
+              "french": "une journée entière",
+              "chinese": "一整天",
+              "english": "a whole day",
+              "part_of_speech": "noun phrase",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V032",
+        "fr": "une course",
+        "zh_TW": "採買、差事",
+        "en": "errand",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_032",
+              "french": "une course",
+              "chinese": "採買、差事",
+              "english": "errand",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V033",
+        "fr": "un supermarché",
+        "zh_TW": "超市",
+        "en": "supermarket",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_033",
+              "french": "un supermarché",
+              "chinese": "超市",
+              "english": "supermarket",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V034",
+        "fr": "envoyer un SMS",
+        "zh_TW": "傳簡訊",
+        "en": "to send a text",
+        "pos": "expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_034",
+              "french": "envoyer un SMS",
+              "chinese": "傳簡訊",
+              "english": "to send a text",
+              "part_of_speech": "expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V035",
+        "fr": "un appel",
+        "zh_TW": "電話通話",
+        "en": "phone call",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_035",
+              "french": "un appel",
+              "chinese": "電話通話",
+              "english": "phone call",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V036",
+        "fr": "décrocher",
+        "zh_TW": "接電話",
+        "en": "to pick up the phone",
+        "pos": "verb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_036",
+              "french": "décrocher",
+              "chinese": "接電話",
+              "english": "to pick up the phone",
+              "part_of_speech": "verb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V037",
+        "fr": "un téléphone fixe",
+        "zh_TW": "市內電話",
+        "en": "landline",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_037",
+              "french": "un téléphone fixe",
+              "chinese": "市內電話",
+              "english": "landline",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V038",
+        "fr": "un courriel",
+        "zh_TW": "電子郵件",
+        "en": "email",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_038",
+              "french": "un courriel",
+              "chinese": "電子郵件",
+              "english": "email",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V039",
+        "fr": "un proche",
+        "zh_TW": "親友",
+        "en": "loved one",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_039",
+              "french": "un proche",
+              "chinese": "親友",
+              "english": "loved one",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V040",
+        "fr": "un contact",
+        "zh_TW": "聯絡人",
+        "en": "contact",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_040",
+              "french": "un contact",
+              "chinese": "聯絡人",
+              "english": "contact",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V041",
+        "fr": "être joignable",
+        "zh_TW": "可以聯絡得到",
+        "en": "to be reachable",
+        "pos": "expression",
+        "example_fr": "En cas d’urgence, il faut être joignable quand même.",
+        "example_zh_TW": "遇到緊急情況，還是必須能被聯絡到。",
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_041",
+              "french": "être joignable",
+              "chinese": "可以聯絡得到",
+              "english": "to be reachable",
+              "part_of_speech": "expression",
+              "example_fr": "En cas d’urgence, il faut être joignable quand même.",
+              "example_zh": "遇到緊急情況，還是必須能被聯絡到。",
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V042",
+        "fr": "en cas d’urgence",
+        "zh_TW": "緊急情況下",
+        "en": "in case of emergency",
+        "pos": "expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_042",
+              "french": "en cas d’urgence",
+              "chinese": "緊急情況下",
+              "english": "in case of emergency",
+              "part_of_speech": "expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V043",
+        "fr": "abîmer",
+        "zh_TW": "損傷、弄壞",
+        "en": "to damage",
+        "pos": "verb",
+        "example_fr": "Regarder son téléphone trop longtemps peut abîmer les yeux.",
+        "example_zh_TW": "長時間看手機可能傷害眼睛。",
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_043",
+              "french": "abîmer",
+              "chinese": "損傷、弄壞",
+              "english": "to damage",
+              "part_of_speech": "verb",
+              "example_fr": "Regarder son téléphone trop longtemps peut abîmer les yeux.",
+              "example_zh": "長時間看手機可能傷害眼睛。",
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V044",
+        "fr": "fatiguer les yeux",
+        "zh_TW": "使眼睛疲勞",
+        "en": "to cause eye strain",
+        "pos": "expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_044",
+              "french": "fatiguer les yeux",
+              "chinese": "使眼睛疲勞",
+              "english": "to cause eye strain",
+              "part_of_speech": "expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V045",
+        "fr": "risquer de",
+        "zh_TW": "有⋯⋯風險",
+        "en": "to risk",
+        "pos": "expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_045",
+              "french": "risquer de",
+              "chinese": "有⋯⋯風險",
+              "english": "to risk",
+              "part_of_speech": "expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V046",
+        "fr": "des écouteurs",
+        "zh_TW": "耳塞式耳機",
+        "en": "earbuds",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_046",
+              "french": "des écouteurs",
+              "chinese": "耳塞式耳機",
+              "english": "earbuds",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V047",
+        "fr": "un casque audio",
+        "zh_TW": "頭戴式耳機",
+        "en": "headphones",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_047",
+              "french": "un casque audio",
+              "chinese": "頭戴式耳機",
+              "english": "headphones",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V048",
+        "fr": "une enceinte",
+        "zh_TW": "喇叭、音響",
+        "en": "speaker",
+        "pos": "noun",
+        "example_fr": "J’écoute de la musique sur mon enceinte Bluetooth.",
+        "example_zh_TW": "我用藍牙喇叭聽音樂。",
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_048",
+              "french": "une enceinte",
+              "chinese": "喇叭、音響",
+              "english": "speaker",
+              "part_of_speech": "noun",
+              "example_fr": "J’écoute de la musique sur mon enceinte Bluetooth.",
+              "example_zh": "我用藍牙喇叭聽音樂。",
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V049",
+        "fr": "une enceinte Bluetooth",
+        "zh_TW": "藍牙喇叭",
+        "en": "Bluetooth speaker",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_049",
+              "french": "une enceinte Bluetooth",
+              "chinese": "藍牙喇叭",
+              "english": "Bluetooth speaker",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-V050",
+        "fr": "enceinte",
+        "zh_TW": "懷孕的（形容詞）",
+        "en": "pregnant",
+        "pos": "adjective",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_050",
+              "french": "enceinte",
+              "chinese": "懷孕的（形容詞）",
+              "english": "pregnant",
+              "part_of_speech": "adjective",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "textbook",
+                "teacher",
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "id": "U18-G012",
+        "name": "Avoir l’habitude de / être habitué à",
+        "explanation_zh_TW": "兩種表達都表示習慣；avoir l’habitude de + infinitif，être habitué(e) à + infinitif / 名詞。",
+        "formation": "avoir l’habitude de + infinitif; être habitué(e) à + infinitif/nom.",
+        "usage": "描述平常使用手機習慣",
+        "examples": [
+          {
+            "fr": "J’ai l’habitude de regarder mon téléphone le matin.",
+            "zh_TW": "我習慣早上看手機。",
+            "en": "I am used to checking my phone in the morning.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "ai"
+              },
+              {
+                "kind": "structure",
+                "text": "l’habitude de"
+              },
+              {
+                "kind": "structure",
+                "text": "regarder"
+              }
+            ]
+          },
+          {
+            "fr": "Si vous êtes habitué(e) à sortir sans portable, essayez de le laisser à la maison.",
+            "zh_TW": "如果你習慣不帶手機出門，試著把它留在家裡。",
+            "en": "If you are used to going out without your phone, try leaving it at home.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "êtes habitué(e)"
+              },
+              {
+                "kind": "structure",
+                "text": "à sortir"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2-B1",
+            "record": {
+              "id": "grammar_012",
+              "title": "Avoir l’habitude de / être habitué à",
+              "unit_id": "unit_01",
+              "level": "A2-B1",
+              "explanation_zh": "兩種表達都表示習慣；avoir l’habitude de + infinitif，être habitué(e) à + infinitif / 名詞。",
+              "formation": "avoir l’habitude de + infinitif; être habitué(e) à + infinitif/nom.",
+              "usage": "描述平常使用手機習慣",
+              "examples": [
+                {
+                  "french": "J’ai l’habitude de regarder mon téléphone le matin.",
+                  "chinese": "我習慣早上看手機。",
+                  "english": "I am used to checking my phone in the morning."
+                },
+                {
+                  "french": "Si vous êtes habitué(e) à sortir sans portable, essayez de le laisser à la maison.",
+                  "chinese": "如果你習慣不帶手機出門，試著把它留在家裡。",
+                  "english": "If you are used to going out without your phone, try leaving it at home."
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [],
+              "source_type": [
+                "textbook",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-G013",
+        "name": "Essayer de / arrêter de + infinitif",
+        "explanation_zh_TW": "兩個動詞後面都接 de + 動詞原形；分別是嘗試做與停止做。",
+        "formation": "essayer de + infinitif; arrêter de + infinitif.",
+        "usage": "建議、戒除習慣",
+        "examples": [
+          {
+            "fr": "J’ai essayé de passer une période sans téléphone portable.",
+            "zh_TW": "我曾試著有段時間不用手機。",
+            "en": "I tried spending a period without a mobile phone.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "ai"
+              },
+              {
+                "kind": "form",
+                "text": "essayé"
+              },
+              {
+                "kind": "structure",
+                "text": "de passer"
+              }
+            ]
+          },
+          {
+            "fr": "Si tu veux arrêter d’utiliser les écrans, essaie de faire d’autres activités.",
+            "zh_TW": "如果你想停止使用螢幕，試著做其他活動。",
+            "en": "If you want to stop using screens, try other activities.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "arrêter d’utiliser"
+              },
+              {
+                "kind": "form",
+                "text": "essaie"
+              },
+              {
+                "kind": "structure",
+                "text": "de faire"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "grammar_013",
+              "title": "Essayer de / arrêter de + infinitif",
+              "unit_id": "unit_01",
+              "level": "A2",
+              "explanation_zh": "兩個動詞後面都接 de + 動詞原形；分別是嘗試做與停止做。",
+              "formation": "essayer de + infinitif; arrêter de + infinitif.",
+              "usage": "建議、戒除習慣",
+              "examples": [
+                {
+                  "french": "J’ai essayé de passer une période sans téléphone portable.",
+                  "chinese": "我曾試著有段時間不用手機。",
+                  "english": "I tried spending a period without a mobile phone."
+                },
+                {
+                  "french": "Si tu veux arrêter d’utiliser les écrans, essaie de faire d’autres activités.",
+                  "chinese": "如果你想停止使用螢幕，試著做其他活動。",
+                  "english": "If you want to stop using screens, try other activities."
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [],
+              "source_type": [
+                "teacher",
+                "textbook",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-G014",
+        "name": "Pour + infinitif",
+        "explanation_zh_TW": "pour + 動詞原形表示目的。",
+        "formation": "pour + infinitif.",
+        "usage": "說明帶手機的目的",
+        "examples": [
+          {
+            "fr": "J’avais mon téléphone juste pour être joignable.",
+            "zh_TW": "我帶手機只是為了讓人聯絡得到。",
+            "en": "I had my phone just to be reachable.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "pour être"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "grammar_014",
+              "title": "Pour + infinitif",
+              "unit_id": "unit_01",
+              "level": "A2",
+              "explanation_zh": "pour + 動詞原形表示目的。",
+              "formation": "pour + infinitif.",
+              "usage": "說明帶手機的目的",
+              "examples": [
+                {
+                  "french": "J’avais mon téléphone juste pour être joignable.",
+                  "chinese": "我帶手機只是為了讓人聯絡得到。",
+                  "english": "I had my phone just to be reachable."
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [],
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-G022",
+        "name": "Abîmer / s’abîmer les yeux",
+        "explanation_zh_TW": "abîmer + 受詞：傷害某物；s’abîmer les yeux：傷到自己的眼睛。較準確的螢幕健康表達可用 fatiguer les yeux，因為眼睛疲勞不等於永久損傷。",
+        "formation": "abîmer + nom; risquer de + infinitif; se + abîmer + les yeux.",
+        "usage": "談論螢幕與眼睛",
+        "examples": [
+          {
+            "fr": "Regarder son téléphone trop longtemps peut abîmer les yeux.",
+            "zh_TW": "看手機太久可能傷害眼睛。",
+            "en": "Looking at your phone for too long can damage your eyes.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "abîmer les yeux"
+              }
+            ]
+          },
+          {
+            "fr": "Les écrans fatiguent les yeux.",
+            "zh_TW": "螢幕使眼睛疲勞。",
+            "en": "Screens cause eye strain.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "fatiguent"
+              },
+              {
+                "kind": "structure",
+                "text": "les yeux"
+              }
+            ]
+          },
+          {
+            "fr": "Tu risques de t’abîmer les yeux.",
+            "zh_TW": "你可能傷到眼睛。",
+            "en": "You risk damaging your eyes.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "risques"
+              },
+              {
+                "kind": "structure",
+                "text": "de t’abîmer les yeux"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2-B1",
+            "record": {
+              "id": "grammar_022",
+              "title": "Abîmer / s’abîmer les yeux",
+              "unit_id": "unit_01",
+              "level": "A2-B1",
+              "explanation_zh": "abîmer + 受詞：傷害某物；s’abîmer les yeux：傷到自己的眼睛。較準確的螢幕健康表達可用 fatiguer les yeux，因為眼睛疲勞不等於永久損傷。",
+              "formation": "abîmer + nom; risquer de + infinitif; se + abîmer + les yeux.",
+              "usage": "談論螢幕與眼睛",
+              "examples": [
+                {
+                  "french": "Regarder son téléphone trop longtemps peut abîmer les yeux.",
+                  "chinese": "看手機太久可能傷害眼睛。",
+                  "english": "Looking at your phone for too long can damage your eyes."
+                },
+                {
+                  "french": "Les écrans fatiguent les yeux.",
+                  "chinese": "螢幕使眼睛疲勞。",
+                  "english": "Screens cause eye strain."
+                },
+                {
+                  "french": "Tu risques de t’abîmer les yeux.",
+                  "chinese": "你可能傷到眼睛。",
+                  "english": "You risk damaging your eyes."
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [],
+              "source_type": [
+                "user",
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-G025",
+        "name": "Être enceinte vs une enceinte",
+        "explanation_zh_TW": "同形詞：une enceinte 是喇叭；être enceinte 是懷孕。",
+        "formation": "une enceinte (nom féminin); être enceinte (adjectif).",
+        "usage": "電子產品、日常詞義辨析",
+        "examples": [
+          {
+            "fr": "J’écoute de la musique sur mon enceinte Bluetooth.",
+            "zh_TW": "我用藍牙喇叭聽音樂。",
+            "en": "I listen to music through my Bluetooth speaker.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "mon enceinte"
+              }
+            ]
+          },
+          {
+            "fr": "Elle est enceinte.",
+            "zh_TW": "她懷孕了。",
+            "en": "She is pregnant.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "est"
+              },
+              {
+                "kind": "structure",
+                "text": "enceinte"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "grammar_025",
+              "title": "Être enceinte vs une enceinte",
+              "unit_id": "unit_01",
+              "level": "A2",
+              "explanation_zh": "同形詞：une enceinte 是喇叭；être enceinte 是懷孕。",
+              "formation": "une enceinte (nom féminin); être enceinte (adjectif).",
+              "usage": "電子產品、日常詞義辨析",
+              "examples": [
+                {
+                  "french": "J’écoute de la musique sur mon enceinte Bluetooth.",
+                  "chinese": "我用藍牙喇叭聽音樂。",
+                  "english": "I listen to music through my Bluetooth speaker."
+                },
+                {
+                  "french": "Elle est enceinte.",
+                  "chinese": "她懷孕了。",
+                  "english": "She is pregnant."
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [],
+              "source_type": [
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "expressions": [
+      {
+        "id": "U18-E001",
+        "fr": "J’y passais cinq heures par jour, tu te rends compte ?",
+        "zh_TW": "我以前每天花五小時在上面，你能想像嗎？",
+        "context_zh_TW": "驚訝、螢幕時間",
+        "pattern": "Tu te rends compte ?",
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_001",
+              "french": "J’y passais cinq heures par jour, tu te rends compte ?",
+              "chinese": "我以前每天花五小時在上面，你能想像嗎？",
+              "context": "驚訝、螢幕時間",
+              "pattern": "Tu te rends compte ?",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-E002",
+        "fr": "Vous voulez utiliser moins souvent votre téléphone portable ?",
+        "zh_TW": "你想減少使用手機嗎？",
+        "context_zh_TW": "數位排毒",
+        "pattern": "Vouloir + infinitif",
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_002",
+              "french": "Vous voulez utiliser moins souvent votre téléphone portable ?",
+              "chinese": "你想減少使用手機嗎？",
+              "context": "數位排毒",
+              "pattern": "Vouloir + infinitif",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-E003",
+        "fr": "Suivez ces conseils.",
+        "zh_TW": "請遵循這些建議。",
+        "context_zh_TW": "提出建議",
+        "pattern": "impératif vous",
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_003",
+              "french": "Suivez ces conseils.",
+              "chinese": "請遵循這些建議。",
+              "context": "提出建議",
+              "pattern": "impératif vous",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-E004",
+        "fr": "Faites des recherches à l’avance sur les itinéraires.",
+        "zh_TW": "事先查詢路線。",
+        "context_zh_TW": "無手機出門",
+        "pattern": "faire des recherches à l’avance",
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_004",
+              "french": "Faites des recherches à l’avance sur les itinéraires.",
+              "chinese": "事先查詢路線。",
+              "context": "無手機出門",
+              "pattern": "faire des recherches à l’avance",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-E005",
+        "fr": "Faites d’autres activités.",
+        "zh_TW": "做其他活動。",
+        "context_zh_TW": "數位排毒",
+        "pattern": "faire + nom",
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_005",
+              "french": "Faites d’autres activités.",
+              "chinese": "做其他活動。",
+              "context": "數位排毒",
+              "pattern": "faire + nom",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-E006",
+        "fr": "Essayez de laisser votre portable à la maison quand vous sortez.",
+        "zh_TW": "出門時試著把手機留在家裡。",
+        "context_zh_TW": "減少手機使用",
+        "pattern": "essayer de + infinitif",
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_006",
+              "french": "Essayez de laisser votre portable à la maison quand vous sortez.",
+              "chinese": "出門時試著把手機留在家裡。",
+              "context": "減少手機使用",
+              "pattern": "essayer de + infinitif",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-E007",
+        "fr": "Informez vos contacts de votre nouveau moyen de communication.",
+        "zh_TW": "通知聯絡人你的新聯絡方式。",
+        "context_zh_TW": "數位排毒",
+        "pattern": "informer qqn de qqch",
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_007",
+              "french": "Informez vos contacts de votre nouveau moyen de communication.",
+              "chinese": "通知聯絡人你的新聯絡方式。",
+              "context": "數位排毒",
+              "pattern": "informer qqn de qqch",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-E008",
+        "fr": "Si tu veux te concentrer, tu peux télécharger une application qui s’appelle Forest.",
+        "zh_TW": "如果你想專心，可以下載一款叫 Forest 的 App。",
+        "context_zh_TW": "專注、手機",
+        "pattern": "si + présent → présent",
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_008",
+              "french": "Si tu veux te concentrer, tu peux télécharger une application qui s’appelle Forest.",
+              "chinese": "如果你想專心，可以下載一款叫 Forest 的 App。",
+              "context": "專注、手機",
+              "pattern": "si + présent → présent",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-E009",
+        "fr": "Tu plantes un arbre virtuel, et il grandit si tu n’utilises pas ton téléphone.",
+        "zh_TW": "你種下一棵虛擬樹，如果不使用手機，它就會成長。",
+        "context_zh_TW": "介紹 Forest",
+        "pattern": "si + présent",
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_009",
+              "french": "Tu plantes un arbre virtuel, et il grandit si tu n’utilises pas ton téléphone.",
+              "chinese": "你種下一棵虛擬樹，如果不使用手機，它就會成長。",
+              "context": "介紹 Forest",
+              "pattern": "si + présent",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-E010",
+        "fr": "Si tu veux mieux dormir, évite les écrans une heure avant de te coucher.",
+        "zh_TW": "如果想睡好，睡前一小時避免螢幕。",
+        "context_zh_TW": "健康建議",
+        "pattern": "si + présent → impératif",
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_010",
+              "french": "Si tu veux mieux dormir, évite les écrans une heure avant de te coucher.",
+              "chinese": "如果想睡好，睡前一小時避免螢幕。",
+              "context": "健康建議",
+              "pattern": "si + présent → impératif",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-E011",
+        "fr": "Si tu limites ton temps d’écran à deux heures par jour, tu auras plus de temps libre.",
+        "zh_TW": "如果每天限制螢幕兩小時，你會有更多空閒時間。",
+        "context_zh_TW": "數位排毒",
+        "pattern": "si + présent → futur",
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_011",
+              "french": "Si tu limites ton temps d’écran à deux heures par jour, tu auras plus de temps libre.",
+              "chinese": "如果每天限制螢幕兩小時，你會有更多空閒時間。",
+              "context": "數位排毒",
+              "pattern": "si + présent → futur",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U18-E012",
+        "fr": "Si tu écoutes de la musique trop fort avec tes écouteurs, tu risques d’abîmer tes oreilles.",
+        "zh_TW": "如果戴耳機聽太大聲，可能傷害耳朵。",
+        "context_zh_TW": "耳機健康",
+        "pattern": "risquer de + infinitif",
+        "sources": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_012",
+              "french": "Si tu écoutes de la musique trop fort avec tes écouteurs, tu risques d’abîmer tes oreilles.",
+              "chinese": "如果戴耳機聽太大聲，可能傷害耳朵。",
+              "context": "耳機健康",
+              "pattern": "risquer de + infinitif",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      }
+    ],
+    "import_sources": [
+      {
+        "file": "french_unit_01_2026-10-16.json",
+        "level": "A2",
+        "lesson_date": "2026-10-16",
+        "schema_version": "1.0",
+        "document_type": "french_learning_notes",
+        "source_conversation": "current_conversation_only",
+        "unit": {
+          "unit_id": "unit_01",
+          "title": "Technologies et détox numérique"
+        },
+        "archived_notes": [
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "note_001",
+              "title": "課本 D：聽力活動與題目",
+              "content_zh": "主題 J’y passais cinq heures par jour, tu te rends compte ?；兩位朋友 Eva、Marine 討論一週停止使用智慧型手機／電腦及健康與必要例外。題目包含 Eva 是否七天停用、是否認為科技不健康、必要時能否使用電腦、Marine 是否跟進；本對話未提供音檔或確定答案。",
+              "examples": [
+                "Quel est le sujet de conversation de ces deux amies ?",
+                "Est-ce que Marine va faire la même chose qu’Eva ? Pourquoi ?"
+              ],
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          },
+          {
+            "file": "french_unit_01_2026-10-16.json",
+            "level": "A2",
+            "record": {
+              "id": "note_002",
+              "title": "課本 E：Comment vivre sans téléphone portable ?",
+              "content_zh": "文章提出四個建議：提前查路線、用其他活動取代手機、出門把手機留家裡、告訴親友替代聯絡方式。課文與先前翻譯在對話中出現；原照片部分文字被遮擋，完整逐字稿需核對原課本。",
+              "examples": [
+                "Si vous vous perdez, vous pourrez demander votre chemin à quelqu’un.",
+                "Utilisez le temps que vous passez normalement sur votre smartphone pour faire d’autres activités.",
+                "Informez vos contacts de votre nouveau moyen de communication."
+              ],
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "activity": {
+    "title_zh": "科技與數位排毒",
+    "reading": {
+      "title": "Comment vivre sans téléphone portable ?",
+      "title_en": "How to Live Without a Mobile Phone",
+      "pairs": [
+        [
+          "Vous voulez utiliser moins souvent votre téléphone portable ?",
+          "Would you like to use your phone less often?"
+        ],
+        [
+          "Faites des recherches à l’avance sur les itinéraires.",
+          "Look up your routes ahead of time."
+        ],
+        [
+          "Faites d’autres activités.",
+          "Do other activities."
+        ],
+        [
+          "Essayez de laisser votre portable à la maison",
+          "Try leaving your phone at home"
+        ],
+        [
+          "quand vous sortez.",
+          "when you go out."
+        ],
+        [
+          "Informez vos contacts de votre nouveau moyen de communication.",
+          "Tell your contacts how to reach you another way."
+        ]
+      ],
+      "zh": "你想減少使用手機嗎？事先查詢路線。做其他活動。出門時試著把手機留在家裡。通知聯絡人你的新聯絡方式。",
+      "sources": [
+        {
+          "file": "french_unit_01_2026-10-16.json",
+          "level": "A2",
+          "record": {
+            "id": "expression_002",
+            "french": "Vous voulez utiliser moins souvent votre téléphone portable ?",
+            "chinese": "你想減少使用手機嗎？",
+            "context": "數位排毒",
+            "pattern": "Vouloir + infinitif",
+            "unit_id": "unit_01",
+            "source_type": "textbook"
+          }
+        },
+        {
+          "file": "french_unit_01_2026-10-16.json",
+          "level": "A2",
+          "record": {
+            "id": "expression_004",
+            "french": "Faites des recherches à l’avance sur les itinéraires.",
+            "chinese": "事先查詢路線。",
+            "context": "無手機出門",
+            "pattern": "faire des recherches à l’avance",
+            "unit_id": "unit_01",
+            "source_type": "textbook"
+          }
+        },
+        {
+          "file": "french_unit_01_2026-10-16.json",
+          "level": "A2",
+          "record": {
+            "id": "expression_005",
+            "french": "Faites d’autres activités.",
+            "chinese": "做其他活動。",
+            "context": "數位排毒",
+            "pattern": "faire + nom",
+            "unit_id": "unit_01",
+            "source_type": "textbook"
+          }
+        },
+        {
+          "file": "french_unit_01_2026-10-16.json",
+          "level": "A2",
+          "record": {
+            "id": "expression_006",
+            "french": "Essayez de laisser votre portable à la maison quand vous sortez.",
+            "chinese": "出門時試著把手機留在家裡。",
+            "context": "減少手機使用",
+            "pattern": "essayer de + infinitif",
+            "unit_id": "unit_01",
+            "source_type": "textbook"
+          }
+        },
+        {
+          "file": "french_unit_01_2026-10-16.json",
+          "level": "A2",
+          "record": {
+            "id": "expression_007",
+            "french": "Informez vos contacts de votre nouveau moyen de communication.",
+            "chinese": "通知聯絡人你的新聯絡方式。",
+            "context": "數位排毒",
+            "pattern": "informer qqn de qqch",
+            "unit_id": "unit_01",
+            "source_type": "textbook"
+          }
+        }
+      ]
+    },
+    "grammar": {}
+  }
+}

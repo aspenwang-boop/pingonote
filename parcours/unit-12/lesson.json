@@ -1,0 +1,964 @@
+{
+  "unit": {
+    "id": "unit_12",
+    "title_fr": "Gestes du quotidien et formules d’au revoir",
+    "title_zh_TW": "日常行動、告別與生活詞彙",
+    "level": "A2",
+    "topics_zh_TW": [
+      "日常行動",
+      "告別用語"
+    ],
+    "vocabulary": [
+      {
+        "id": "U12-V001",
+        "fr": "prendre l’air",
+        "zh_TW": "出去透透氣",
+        "en": "to get some fresh air",
+        "pos": "verbal expression",
+        "example_fr": "J'ai besoin de prendre l'air.",
+        "example_zh_TW": "我需要出去透透氣。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_044",
+              "french": "prendre l’air",
+              "chinese": "出去透透氣",
+              "english": "to get some fresh air",
+              "part_of_speech": "verbal expression",
+              "example_fr": "J'ai besoin de prendre l'air.",
+              "example_zh": "我需要出去透透氣。",
+              "unit_id": "unit_03",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U12-V002",
+        "fr": "avoir l’air",
+        "zh_TW": "看起來好像",
+        "en": "to look; to seem",
+        "pos": "verbal expression",
+        "example_fr": "Tu as l’air fatigué.",
+        "example_zh_TW": "你看起來很累。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_045",
+              "french": "avoir l’air",
+              "chinese": "看起來好像",
+              "english": "to look; to seem",
+              "part_of_speech": "verbal expression",
+              "example_fr": "Tu as l’air fatigué.",
+              "example_zh": "你看起來很累。",
+              "unit_id": "unit_03",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U12-V003",
+        "fr": "un instant",
+        "zh_TW": "瞬間、片刻",
+        "en": "an instant",
+        "pos": "noun",
+        "example_fr": "À cet instant, tout a changé.",
+        "example_zh_TW": "就在那一刻，一切都改變了。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_046",
+              "french": "un instant",
+              "chinese": "瞬間、片刻",
+              "english": "an instant",
+              "part_of_speech": "noun",
+              "example_fr": "À cet instant, tout a changé.",
+              "example_zh": "就在那一刻，一切都改變了。",
+              "unit_id": "unit_03",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U12-V004",
+        "fr": "gratter",
+        "zh_TW": "抓、刮",
+        "en": "to scratch; to scrape",
+        "pos": "verb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_047",
+              "french": "gratter",
+              "chinese": "抓、刮",
+              "english": "to scratch; to scrape",
+              "part_of_speech": "verb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U12-V005",
+        "fr": "une flèche",
+        "zh_TW": "箭頭、箭",
+        "en": "an arrow",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_048",
+              "french": "une flèche",
+              "chinese": "箭頭、箭",
+              "english": "an arrow",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U12-V006",
+        "fr": "dessous",
+        "zh_TW": "在下面",
+        "en": "underneath",
+        "pos": "adverb",
+        "example_fr": "J’étais dessous.",
+        "example_zh_TW": "我當時在下面。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_049",
+              "french": "dessous",
+              "chinese": "在下面",
+              "english": "underneath",
+              "part_of_speech": "adverb",
+              "example_fr": "J’étais dessous.",
+              "example_zh": "我當時在下面。",
+              "unit_id": "unit_03",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U12-V007",
+        "fr": "un casque",
+        "zh_TW": "安全帽",
+        "en": "a helmet",
+        "pos": "noun",
+        "example_fr": "Amélie et Nino ne portent pas de casque.",
+        "example_zh_TW": "艾蜜莉和尼諾沒有戴安全帽。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_050",
+              "french": "un casque",
+              "chinese": "安全帽",
+              "english": "a helmet",
+              "part_of_speech": "noun",
+              "example_fr": "Amélie et Nino ne portent pas de casque.",
+              "example_zh": "艾蜜莉和尼諾沒有戴安全帽。",
+              "unit_id": "unit_03",
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U12-V008",
+        "fr": "porter",
+        "zh_TW": "穿、戴",
+        "en": "to wear",
+        "pos": "verb",
+        "example_fr": "Ils ne portent pas de casque.",
+        "example_zh_TW": "他們沒有戴安全帽。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_051",
+              "french": "porter",
+              "chinese": "穿、戴",
+              "english": "to wear",
+              "part_of_speech": "verb",
+              "example_fr": "Ils ne portent pas de casque.",
+              "example_zh": "他們沒有戴安全帽。",
+              "unit_id": "unit_03",
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U12-V009",
+        "fr": "une moto",
+        "zh_TW": "摩托車",
+        "en": "a motorcycle",
+        "pos": "noun",
+        "example_fr": "Ils sont à moto dans Paris.",
+        "example_zh_TW": "他們在巴黎騎摩托車。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_052",
+              "french": "une moto",
+              "chinese": "摩托車",
+              "english": "a motorcycle",
+              "part_of_speech": "noun",
+              "example_fr": "Ils sont à moto dans Paris.",
+              "example_zh": "他們在巴黎騎摩托車。",
+              "unit_id": "unit_03",
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U12-V010",
+        "fr": "une mobylette",
+        "zh_TW": "輕型機車",
+        "en": "a moped",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_053",
+              "french": "une mobylette",
+              "chinese": "輕型機車",
+              "english": "a moped",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U12-V011",
+        "fr": "désirer",
+        "zh_TW": "渴望、想要",
+        "en": "to desire; to want",
+        "pos": "verb",
+        "example_fr": "Vous désirez ?",
+        "example_zh_TW": "您需要什麼？",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_074",
+              "french": "désirer",
+              "chinese": "渴望、想要",
+              "english": "to desire; to want",
+              "part_of_speech": "verb",
+              "example_fr": "Vous désirez ?",
+              "example_zh": "您需要什麼？",
+              "unit_id": "unit_03",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "id": "U12-G01",
+        "name": "en + savoir plus",
+        "explanation_zh_TW": "en 可指代前文提到的主題；en savoir plus 固定搭配，指對它進一步了解。",
+        "formation": "Je voudrais / J’aimerais + en savoir plus (+ sur + sujet)",
+        "usage": "詢問電影、公司或其他議題的更多資訊。",
+        "examples": [
+          {
+            "fr": "Je voudrais en savoir plus sur ce film.",
+            "zh_TW": "我想多了解這部電影。",
+            "en": "I'd like to know more about this film.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "en savoir plus"
+              }
+            ]
+          },
+          {
+            "fr": "J’aimerais en savoir plus.",
+            "zh_TW": "我想了解更多。",
+            "en": "I'd like to know more.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "en savoir plus"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Je voudrais en savoir pas.",
+            "correct": "Je voudrais en savoir plus.",
+            "why_zh": "若原意為「我想知道更多」，此處應用 plus；但使用者輸入可能是聽力轉錄，尚未由原音確認。"
+          }
+        ],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2–B1",
+            "record": {
+              "id": "grammar_012",
+              "title": "en + savoir plus",
+              "unit_id": "unit_03",
+              "level": "A2–B1",
+              "explanation_zh": "en 可指代前文提到的主題；en savoir plus 固定搭配，指對它進一步了解。",
+              "formation": "Je voudrais / J’aimerais + en savoir plus (+ sur + sujet)",
+              "usage": "詢問電影、公司或其他議題的更多資訊。",
+              "examples": [
+                {
+                  "fr": "Je voudrais en savoir plus sur ce film.",
+                  "zh": "我想多了解這部電影。",
+                  "en": "I'd like to know more about this film."
+                },
+                {
+                  "fr": "J’aimerais en savoir plus.",
+                  "zh": "我想了解更多。",
+                  "en": "I'd like to know more."
+                }
+              ],
+              "common_mistakes": [
+                {
+                  "wrong": "Je voudrais en savoir pas.",
+                  "correct": "Je voudrais en savoir plus.",
+                  "why_zh": "若原意為「我想知道更多」，此處應用 plus；但使用者輸入可能是聽力轉錄，尚未由原音確認。"
+                }
+              ],
+              "comparisons": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      }
+    ],
+    "expressions": [
+      {
+        "id": "U12-E01",
+        "fr": "À tout de suite !",
+        "zh_TW": "馬上見！",
+        "en": "See you in a moment!",
+        "context_zh_TW": "短暫分開",
+        "pattern": "À tout de suite !",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_017",
+              "french": "À tout de suite !",
+              "chinese": "馬上見！",
+              "context": "短暫分開",
+              "pattern": "À tout de suite !",
+              "unit_id": "unit_03",
+              "source_type": "assistant",
+              "english": "See you in a moment!"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U12-E02",
+        "fr": "À tout à l’heure !",
+        "zh_TW": "待會見！",
+        "en": "See you later!",
+        "context_zh_TW": "當天稍後再見",
+        "pattern": "À tout à l’heure !",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_018",
+              "french": "À tout à l’heure !",
+              "chinese": "待會見！",
+              "context": "當天稍後再見",
+              "pattern": "À tout à l’heure !",
+              "unit_id": "unit_03",
+              "source_type": "assistant",
+              "english": "See you later!"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U12-E03",
+        "fr": "À toute !",
+        "zh_TW": "待會見！（口語縮寫）",
+        "en": "See you in a bit!",
+        "context_zh_TW": "熟人道別",
+        "pattern": "À toute !",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_019",
+              "french": "À toute !",
+              "chinese": "待會見！（口語縮寫）",
+              "context": "熟人道別",
+              "pattern": "À toute !",
+              "unit_id": "unit_03",
+              "source_type": "assistant",
+              "english": "See you in a bit!"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U12-E04",
+        "fr": "À plus tard !",
+        "zh_TW": "晚點見！",
+        "en": "See you later!",
+        "context_zh_TW": "晚些再見",
+        "pattern": "À plus tard !",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_020",
+              "french": "À plus tard !",
+              "chinese": "晚點見！",
+              "context": "晚些再見",
+              "pattern": "À plus tard !",
+              "unit_id": "unit_03",
+              "source_type": "assistant",
+              "english": "See you later!"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U12-E05",
+        "fr": "À bientôt !",
+        "zh_TW": "希望很快再見！",
+        "en": "See you soon!",
+        "context_zh_TW": "未定確切重逢時間",
+        "pattern": "À bientôt !",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_021",
+              "french": "À bientôt !",
+              "chinese": "希望很快再見！",
+              "context": "未定確切重逢時間",
+              "pattern": "À bientôt !",
+              "unit_id": "unit_03",
+              "source_type": "assistant",
+              "english": "See you soon!"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U12-E06",
+        "fr": "À demain !",
+        "zh_TW": "明天見！",
+        "en": "See you tomorrow!",
+        "context_zh_TW": "明日再見",
+        "pattern": "À demain !",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_022",
+              "french": "À demain !",
+              "chinese": "明天見！",
+              "context": "明日再見",
+              "pattern": "À demain !",
+              "unit_id": "unit_03",
+              "source_type": "assistant",
+              "english": "See you tomorrow!"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U12-E07",
+        "fr": "À la prochaine !",
+        "zh_TW": "下次見！",
+        "en": "Until next time!",
+        "context_zh_TW": "下次相見",
+        "pattern": "À la prochaine !",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_023",
+              "french": "À la prochaine !",
+              "chinese": "下次見！",
+              "context": "下次相見",
+              "pattern": "À la prochaine !",
+              "unit_id": "unit_03",
+              "source_type": "assistant",
+              "english": "Until next time!"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U12-E08",
+        "fr": "Je vais prendre l’air.",
+        "zh_TW": "我要出去透透氣。",
+        "en": "I'm going to get some fresh air.",
+        "context_zh_TW": "需要短暫休息",
+        "pattern": "aller + prendre l’air",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_024",
+              "french": "Je vais prendre l’air.",
+              "chinese": "我要出去透透氣。",
+              "context": "需要短暫休息",
+              "pattern": "aller + prendre l’air",
+              "unit_id": "unit_03",
+              "source_type": "assistant",
+              "english": "I'm going to get some fresh air."
+            }
+          }
+        ]
+      },
+      {
+        "id": "U12-E09",
+        "fr": "J’ai besoin de prendre l’air.",
+        "zh_TW": "我需要出去透透氣。",
+        "en": "I need to get some fresh air.",
+        "context_zh_TW": "感到悶或想轉換心情",
+        "pattern": "avoir besoin de + infinitif",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_025",
+              "french": "J’ai besoin de prendre l’air.",
+              "chinese": "我需要出去透透氣。",
+              "context": "感到悶或想轉換心情",
+              "pattern": "avoir besoin de + infinitif",
+              "unit_id": "unit_03",
+              "source_type": "assistant",
+              "english": "I need to get some fresh air."
+            }
+          }
+        ]
+      },
+      {
+        "id": "U12-E10",
+        "fr": "Tu as l’air fatigué.",
+        "zh_TW": "你看起來很累。",
+        "en": "You look tired.",
+        "context_zh_TW": "觀察外表狀態",
+        "pattern": "avoir l’air + adjectif",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_026",
+              "french": "Tu as l’air fatigué.",
+              "chinese": "你看起來很累。",
+              "context": "觀察外表狀態",
+              "pattern": "avoir l’air + adjectif",
+              "unit_id": "unit_03",
+              "source_type": "assistant",
+              "english": "You look tired."
+            }
+          }
+        ]
+      },
+      {
+        "id": "U12-E11",
+        "fr": "Je voudrais en savoir plus.",
+        "zh_TW": "我想知道更多。",
+        "en": "I'd like to know more.",
+        "context_zh_TW": "禮貌詢問資訊",
+        "pattern": "Je voudrais en savoir plus (sur + sujet)",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_027",
+              "french": "Je voudrais en savoir plus.",
+              "chinese": "我想知道更多。",
+              "context": "禮貌詢問資訊",
+              "pattern": "Je voudrais en savoir plus (sur + sujet)",
+              "unit_id": "unit_03",
+              "source_type": "assistant",
+              "english": "I'd like to know more."
+            }
+          }
+        ]
+      },
+      {
+        "id": "U12-E12",
+        "fr": "J’aimerais en savoir plus.",
+        "zh_TW": "我想進一步了解。",
+        "en": "I'd like to know more.",
+        "context_zh_TW": "禮貌詢問",
+        "pattern": "J’aimerais en savoir plus",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_028",
+              "french": "J’aimerais en savoir plus.",
+              "chinese": "我想進一步了解。",
+              "context": "禮貌詢問",
+              "pattern": "J’aimerais en savoir plus",
+              "unit_id": "unit_03",
+              "source_type": "assistant",
+              "english": "I'd like to know more."
+            }
+          }
+        ]
+      },
+      {
+        "id": "U12-E13",
+        "fr": "Vous désirez ?",
+        "zh_TW": "您需要什麼？",
+        "en": "What would you like?",
+        "context_zh_TW": "商店、餐廳店員詢問",
+        "pattern": "Vous désirez ?",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_042",
+              "french": "Vous désirez ?",
+              "chinese": "您需要什麼？",
+              "context": "商店、餐廳店員詢問",
+              "pattern": "Vous désirez ?",
+              "unit_id": "unit_03",
+              "source_type": "assistant",
+              "english": "What would you like?"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U12-E14",
+        "fr": "Vous me désirez ?",
+        "zh_TW": "您想要我嗎？（可能有曖昧含意）",
+        "en": "Do you desire me?",
+        "context_zh_TW": "電影對白／強烈語境",
+        "pattern": "Vous + pronom objet + désirez ?",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_043",
+              "french": "Vous me désirez ?",
+              "chinese": "您想要我嗎？（可能有曖昧含意）",
+              "context": "電影對白／強烈語境",
+              "pattern": "Vous + pronom objet + désirez ?",
+              "unit_id": "unit_03",
+              "source_type": "assistant",
+              "english": "Do you desire me?"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U12-E15",
+        "fr": "Il n’est plus là ?",
+        "zh_TW": "他不在了嗎？",
+        "en": "Is he gone?",
+        "context_zh_TW": "確認某人／物是否離開",
+        "pattern": "ne…plus",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_044",
+              "french": "Il n’est plus là ?",
+              "chinese": "他不在了嗎？",
+              "context": "確認某人／物是否離開",
+              "pattern": "ne…plus",
+              "unit_id": "unit_03",
+              "source_type": "assistant",
+              "english": "Is he gone?"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U12-E16",
+        "fr": "Ils vont faire pareil.",
+        "zh_TW": "他們會照做。",
+        "en": "They're going to do the same.",
+        "context_zh_TW": "預測他人會做相同事",
+        "pattern": "aller + infinitif + pareil",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_045",
+              "french": "Ils vont faire pareil.",
+              "chinese": "他們會照做。",
+              "context": "預測他人會做相同事",
+              "pattern": "aller + infinitif + pareil",
+              "unit_id": "unit_03",
+              "source_type": "assistant",
+              "english": "They're going to do the same."
+            }
+          }
+        ]
+      },
+      {
+        "id": "U12-E17",
+        "fr": "J’étais dessous.",
+        "zh_TW": "我當時在下面。",
+        "en": "I was underneath.",
+        "context_zh_TW": "描述位置",
+        "pattern": "être (imparfait) + dessous",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_049",
+              "french": "J’étais dessous.",
+              "chinese": "我當時在下面。",
+              "context": "描述位置",
+              "pattern": "être (imparfait) + dessous",
+              "unit_id": "unit_03",
+              "source_type": "assistant",
+              "english": "I was underneath."
+            }
+          }
+        ]
+      }
+    ],
+    "learning_notes": [
+      {
+        "file": "french_notes_undated_4units.json",
+        "level": "A2",
+        "record": {
+          "id": "note_001",
+          "title": "法文口語「À toute」與完整式",
+          "content_zh": "完整告別語為 À tout à l’heure；À toute 是熟人口語縮寫，不應寫成 À toute à l’heure。",
+          "examples": [
+            {
+              "fr": "À tout à l’heure !",
+              "en": "See you later!",
+              "zh": "待會見！"
+            },
+            {
+              "fr": "À toute !",
+              "en": "See you in a bit!",
+              "zh": "待會見！（口語）"
+            }
+          ],
+          "unit_id": "unit_03",
+          "source_type": "assistant"
+        }
+      },
+      {
+        "file": "french_notes_undated_4units.json",
+        "level": "A2",
+        "record": {
+          "id": "note_004",
+          "title": "Prendre l’air 與 avoir l’air",
+          "content_zh": "prendre l’air 表示到戶外透氣；avoir l’air 表示看起來如何。",
+          "examples": [
+            {
+              "fr": "Je vais prendre l’air.",
+              "en": "I’m going to get some fresh air.",
+              "zh": "我出去透透氣。"
+            },
+            {
+              "fr": "Tu as l’air fatigué.",
+              "en": "You look tired.",
+              "zh": "你看起來很累。"
+            }
+          ],
+          "unit_id": "unit_03",
+          "source_type": "assistant"
+        }
+      },
+      {
+        "file": "french_notes_undated_4units.json",
+        "level": "A2",
+        "record": {
+          "id": "note_009",
+          "title": "聽寫不確定：Je voudrais en savoir pas",
+          "content_zh": "使用者輸入 Je voudrais en savoir pas；根據語意助理推測為 Je voudrais en savoir plus。「pas」在此若欲說「知道更多」確實不對，但沒有原始錄音，不能確定使用者真的說錯而非聽錯，因此不納入已確認的個人錯誤。",
+          "examples": [
+            {
+              "fr": "Je voudrais en savoir plus.",
+              "en": "I’d like to know more.",
+              "zh": "我想了解更多。"
+            }
+          ],
+          "unit_id": "unit_03",
+          "source_type": [
+            "user",
+            "assistant"
+          ],
+          "related_unit_ids": [
+            "unit_01"
+          ]
+        }
+      },
+      {
+        "file": "french_notes_undated_4units.json",
+        "level": "A2",
+        "record": {
+          "id": "note_010",
+          "title": "聽寫不確定：Pendre l’air",
+          "content_zh": "使用者輸入 Pendre l’air，助理推測指 prendre l’air；可能是語音辨識或拼寫問題。因未經使用者證實，不列已確認個人錯誤。",
+          "examples": [
+            {
+              "fr": "Prendre l’air.",
+              "en": "To get some fresh air.",
+              "zh": "出去透透氣。"
+            }
+          ],
+          "unit_id": "unit_03",
+          "source_type": [
+            "user",
+            "assistant"
+          ]
+        }
+      }
+    ],
+    "corrections": [
+      {
+        "file": "french_notes_undated_4units.json",
+        "level": "A2",
+        "record": {
+          "id": "correction_001",
+          "original": "À toute à l’heure",
+          "corrected": "À tout à l’heure !",
+          "explanation_zh": "完整固定說法為「À tout à l’heure !」；口語縮略形式才是「À toute !」。原句把兩種形式混用，拼寫應訂正。",
+          "grammar_id": null,
+          "unit_id": "unit_03",
+          "source_type": [
+            "user",
+            "assistant"
+          ],
+          "optional_improvement": false
+        }
+      }
+    ],
+    "import_sources": [
+      {
+        "file": "french_notes_undated_4units.json",
+        "level": "A2",
+        "unit": {
+          "unit_id": "unit_03",
+          "title_zh": "日常行動、告別與生活詞彙"
+        },
+        "lesson_date": null
+      }
+    ]
+  },
+  "activity": {
+    "title_zh": "日常行動、告別與生活詞彙",
+    "reading": {
+      "title": "Prendre l’air et avoir l’air",
+      "title_en": "Getting Some Fresh Air and Looking Tired",
+      "pairs": [
+        [
+          "Je vais prendre l’air.",
+          "I’m going to get some fresh air."
+        ],
+        [
+          "Tu as l’air fatigué.",
+          "You look tired."
+        ]
+      ],
+      "zh": "我出去透透氣。你看起來很累。",
+      "source": {
+        "file": "french_notes_undated_4units.json",
+        "level": "A2",
+        "record": {
+          "id": "note_004",
+          "title": "Prendre l’air 與 avoir l’air",
+          "content_zh": "prendre l’air 表示到戶外透氣；avoir l’air 表示看起來如何。",
+          "examples": [
+            {
+              "fr": "Je vais prendre l’air.",
+              "en": "I’m going to get some fresh air.",
+              "zh": "我出去透透氣。"
+            },
+            {
+              "fr": "Tu as l’air fatigué.",
+              "en": "You look tired.",
+              "zh": "你看起來很累。"
+            }
+          ],
+          "unit_id": "unit_03",
+          "source_type": "assistant"
+        }
+      }
+    },
+    "grammar": {}
+  }
+}

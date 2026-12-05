@@ -1,0 +1,1321 @@
+{
+  "unit": {
+    "id": "unit_11",
+    "title_fr": "Émotions, jugements et exclamations",
+    "title_zh_TW": "情緒、評價與口語感嘆",
+    "level": "A2",
+    "topics_zh_TW": [
+      "情緒與評價",
+      "口語感嘆"
+    ],
+    "vocabulary": [
+      {
+        "id": "U11-V001",
+        "fr": "malade",
+        "zh_TW": "生病的；身體不舒服的",
+        "en": "sick; ill",
+        "pos": "adjective",
+        "example_fr": "Ça me rend malade.",
+        "example_zh_TW": "這讓我難受。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_025",
+              "french": "malade",
+              "chinese": "生病的；身體不舒服的",
+              "english": "sick; ill",
+              "part_of_speech": "adjective",
+              "example_fr": "Ça me rend malade.",
+              "example_zh": "這讓我難受。",
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-V002",
+        "fr": "rendre",
+        "zh_TW": "使……變得",
+        "en": "to make; to render",
+        "pos": "verb",
+        "example_fr": "Ça me rend triste.",
+        "example_zh_TW": "這讓我難過。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_026",
+              "french": "rendre",
+              "chinese": "使……變得",
+              "english": "to make; to render",
+              "part_of_speech": "verb",
+              "example_fr": "Ça me rend triste.",
+              "example_zh": "這讓我難過。",
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-V003",
+        "fr": "triste",
+        "zh_TW": "傷心的",
+        "en": "sad",
+        "pos": "adjective",
+        "example_fr": "Ça me rend triste.",
+        "example_zh_TW": "這讓我難過。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_027",
+              "french": "triste",
+              "chinese": "傷心的",
+              "english": "sad",
+              "part_of_speech": "adjective",
+              "example_fr": "Ça me rend triste.",
+              "example_zh": "這讓我難過。",
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-V004",
+        "fr": "heureux / heureuse",
+        "zh_TW": "快樂的",
+        "en": "happy",
+        "pos": "adjective",
+        "example_fr": "Ça me rend heureux / heureuse.",
+        "example_zh_TW": "這讓我快樂。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_028",
+              "french": "heureux / heureuse",
+              "chinese": "快樂的",
+              "english": "happy",
+              "part_of_speech": "adjective",
+              "example_fr": "Ça me rend heureux / heureuse.",
+              "example_zh": "這讓我快樂。",
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-V005",
+        "fr": "fou / folle",
+        "zh_TW": "瘋狂的",
+        "en": "crazy",
+        "pos": "adjective",
+        "example_fr": "Ça me rend fou / folle.",
+        "example_zh_TW": "這讓我抓狂。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_029",
+              "french": "fou / folle",
+              "chinese": "瘋狂的",
+              "english": "crazy",
+              "part_of_speech": "adjective",
+              "example_fr": "Ça me rend fou / folle.",
+              "example_zh": "這讓我抓狂。",
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-V006",
+        "fr": "nerveux / nerveuse",
+        "zh_TW": "緊張的",
+        "en": "nervous",
+        "pos": "adjective",
+        "example_fr": "Ça me rend nerveux / nerveuse.",
+        "example_zh_TW": "這讓我緊張。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_030",
+              "french": "nerveux / nerveuse",
+              "chinese": "緊張的",
+              "english": "nervous",
+              "part_of_speech": "adjective",
+              "example_fr": "Ça me rend nerveux / nerveuse.",
+              "example_zh": "這讓我緊張。",
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-V007",
+        "fr": "jaloux / jalouse",
+        "zh_TW": "嫉妒的、吃醋的",
+        "en": "jealous",
+        "pos": "adjective",
+        "example_fr": "Ça me rend jaloux / jalouse.",
+        "example_zh_TW": "這讓我吃醋。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_031",
+              "french": "jaloux / jalouse",
+              "chinese": "嫉妒的、吃醋的",
+              "english": "jealous",
+              "part_of_speech": "adjective",
+              "example_fr": "Ça me rend jaloux / jalouse.",
+              "example_zh": "這讓我吃醋。",
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-V008",
+        "fr": "énerver",
+        "zh_TW": "惹怒、讓人心煩",
+        "en": "to annoy",
+        "pos": "verb",
+        "example_fr": "Ça m'énerve.",
+        "example_zh_TW": "這讓我很煩。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_032",
+              "french": "énerver",
+              "chinese": "惹怒、讓人心煩",
+              "english": "to annoy",
+              "part_of_speech": "verb",
+              "example_fr": "Ça m'énerve.",
+              "example_zh": "這讓我很煩。",
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-V009",
+        "fr": "dégoûter",
+        "zh_TW": "讓人反感、噁心",
+        "en": "to disgust",
+        "pos": "verb",
+        "example_fr": "Ça me dégoûte.",
+        "example_zh_TW": "這讓我噁心。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_033",
+              "french": "dégoûter",
+              "chinese": "讓人反感、噁心",
+              "english": "to disgust",
+              "part_of_speech": "verb",
+              "example_fr": "Ça me dégoûte.",
+              "example_zh": "這讓我噁心。",
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-V010",
+        "fr": "recommencer",
+        "zh_TW": "重新開始、再做一次",
+        "en": "to start again",
+        "pos": "verb",
+        "example_fr": "Ça recommence !",
+        "example_zh_TW": "又來了！",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_034",
+              "french": "recommencer",
+              "chinese": "重新開始、再做一次",
+              "english": "to start again",
+              "part_of_speech": "verb",
+              "example_fr": "Ça recommence !",
+              "example_zh": "又來了！",
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-V011",
+        "fr": "un pompon",
+        "zh_TW": "裝飾絨球；見固定片語",
+        "en": "a pompom",
+        "pos": "noun",
+        "example_fr": "C'est le pompon !",
+        "example_zh_TW": "這真是夠了！",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_035",
+              "french": "un pompon",
+              "chinese": "裝飾絨球；見固定片語",
+              "english": "a pompom",
+              "part_of_speech": "noun",
+              "example_fr": "C'est le pompon !",
+              "example_zh": "這真是夠了！",
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-V012",
+        "fr": "une foutaise",
+        "zh_TW": "胡說八道、荒唐事",
+        "en": "nonsense",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_036",
+              "french": "une foutaise",
+              "chinese": "胡說八道、荒唐事",
+              "english": "nonsense",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-V013",
+        "fr": "épatant / épatante",
+        "zh_TW": "令人驚嘆的",
+        "en": "amazing; impressive",
+        "pos": "adjective",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_037",
+              "french": "épatant / épatante",
+              "chinese": "令人驚嘆的",
+              "english": "amazing; impressive",
+              "part_of_speech": "adjective",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-V014",
+        "fr": "bouder",
+        "zh_TW": "鬧彆扭、生悶氣",
+        "en": "to sulk",
+        "pos": "verb",
+        "example_fr": "Il boude.",
+        "example_zh_TW": "他在生悶氣。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_038",
+              "french": "bouder",
+              "chinese": "鬧彆扭、生悶氣",
+              "english": "to sulk",
+              "part_of_speech": "verb",
+              "example_fr": "Il boude.",
+              "example_zh": "他在生悶氣。",
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-V015",
+        "fr": "rougir",
+        "zh_TW": "臉紅",
+        "en": "to blush",
+        "pos": "verb",
+        "example_fr": "Vous rougissez.",
+        "example_zh_TW": "您／你們臉紅了。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_039",
+              "french": "rougir",
+              "chinese": "臉紅",
+              "english": "to blush",
+              "part_of_speech": "verb",
+              "example_fr": "Vous rougissez.",
+              "example_zh": "您／你們臉紅了。",
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-V016",
+        "fr": "maigre",
+        "zh_TW": "瘦的",
+        "en": "thin; skinny",
+        "pos": "adjective",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_040",
+              "french": "maigre",
+              "chinese": "瘦的",
+              "english": "thin; skinny",
+              "part_of_speech": "adjective",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-V017",
+        "fr": "plutôt",
+        "zh_TW": "相當、還算",
+        "en": "rather; quite",
+        "pos": "adverb",
+        "example_fr": "Plutôt bien.",
+        "example_zh_TW": "還不錯。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_041",
+              "french": "plutôt",
+              "chinese": "相當、還算",
+              "english": "rather; quite",
+              "part_of_speech": "adverb",
+              "example_fr": "Plutôt bien.",
+              "example_zh": "還不錯。",
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-V018",
+        "fr": "quand même",
+        "zh_TW": "其實、還是、儘管如此",
+        "en": "still; actually; nevertheless",
+        "pos": "adverbial phrase",
+        "example_fr": "Je le regarde quand même assez souvent.",
+        "example_zh_TW": "其實我還滿常看這部電影。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_042",
+              "french": "quand même",
+              "chinese": "其實、還是、儘管如此",
+              "english": "still; actually; nevertheless",
+              "part_of_speech": "adverbial phrase",
+              "example_fr": "Je le regarde quand même assez souvent.",
+              "example_zh": "其實我還滿常看這部電影。",
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-V019",
+        "fr": "un coup de foudre",
+        "zh_TW": "一見鍾情",
+        "en": "love at first sight",
+        "pos": "noun phrase",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_043",
+              "french": "un coup de foudre",
+              "chinese": "一見鍾情",
+              "english": "love at first sight",
+              "part_of_speech": "noun phrase",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-V020",
+        "fr": "une face",
+        "zh_TW": "臉；面",
+        "en": "a face",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_075",
+              "french": "une face",
+              "chinese": "臉；面",
+              "english": "a face",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-V021",
+        "fr": "un fion",
+        "zh_TW": "屁股（粗俗）；見辱罵片語",
+        "en": "an arse (vulgar)",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_076",
+              "french": "un fion",
+              "chinese": "屁股（粗俗）；見辱罵片語",
+              "english": "an arse (vulgar)",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-V022",
+        "fr": "plutôt bien",
+        "zh_TW": "還不錯",
+        "en": "pretty good",
+        "pos": "adverbial expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_077",
+              "french": "plutôt bien",
+              "chinese": "還不錯",
+              "english": "pretty good",
+              "part_of_speech": "adverbial expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "id": "U11-G01",
+        "name": "rendre + 受詞 + 形容詞",
+        "explanation_zh_TW": "rendre 表示「使某人變成某種狀態」，主詞是造成感受的事物，受詞代名詞可放在變位動詞前。",
+        "formation": "Ça / Cela + me / te / le / la / nous / vous / les + rend + adjectif",
+        "usage": "表達事情讓某人難過、生氣、開心、身體不適。",
+        "examples": [
+          {
+            "fr": "Ça me rend malade.",
+            "zh_TW": "這讓我難受。",
+            "en": "It makes me sick.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "me"
+              },
+              {
+                "kind": "form",
+                "text": "rend"
+              }
+            ]
+          },
+          {
+            "fr": "Ça me rend triste.",
+            "zh_TW": "這讓我難過。",
+            "en": "It makes me sad.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "me"
+              },
+              {
+                "kind": "form",
+                "text": "rend"
+              }
+            ]
+          },
+          {
+            "fr": "Ça me rend jaloux / jalouse.",
+            "zh_TW": "這讓我吃醋。",
+            "en": "It makes me jealous.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "me"
+              },
+              {
+                "kind": "form",
+                "text": "rend"
+              },
+              {
+                "kind": "form",
+                "text": "jaloux / jalouse"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [
+          {
+            "item": "Ça m’énerve / Ça me dégoûte",
+            "difference_zh": "前者是讓我煩躁；後者是讓我反感；ça me rend malade 較強烈且可能是生理或心理不舒服。"
+          }
+        ],
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "grammar_001",
+              "title": "rendre + 受詞 + 形容詞",
+              "unit_id": "unit_02",
+              "level": "A2",
+              "explanation_zh": "rendre 表示「使某人變成某種狀態」，主詞是造成感受的事物，受詞代名詞可放在變位動詞前。",
+              "formation": "Ça / Cela + me / te / le / la / nous / vous / les + rend + adjectif",
+              "usage": "表達事情讓某人難過、生氣、開心、身體不適。",
+              "examples": [
+                {
+                  "fr": "Ça me rend malade.",
+                  "zh": "這讓我難受。",
+                  "en": "It makes me sick."
+                },
+                {
+                  "fr": "Ça me rend triste.",
+                  "zh": "這讓我難過。",
+                  "en": "It makes me sad."
+                },
+                {
+                  "fr": "Ça me rend jaloux / jalouse.",
+                  "zh": "這讓我吃醋。",
+                  "en": "It makes me jealous."
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [
+                {
+                  "item": "Ça m’énerve / Ça me dégoûte",
+                  "difference_zh": "前者是讓我煩躁；後者是讓我反感；ça me rend malade 較強烈且可能是生理或心理不舒服。"
+                }
+              ],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-G02",
+        "name": "re- 前綴與 recommencer",
+        "explanation_zh_TW": "recommencer 意為重新開始；Ça recommence! 常帶無奈的「又來了」。",
+        "formation": "commencer → recommencer；Ça + recommence",
+        "usage": "描述重複發生的事件或惹人不耐的行為。",
+        "examples": [
+          {
+            "fr": "Ça commence.",
+            "zh_TW": "開始了。",
+            "en": "It's starting.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "commence"
+              }
+            ]
+          },
+          {
+            "fr": "Ça recommence !",
+            "zh_TW": "又開始了！",
+            "en": "Here we go again!",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "re"
+              },
+              {
+                "kind": "form",
+                "text": "commence"
+              }
+            ]
+          },
+          {
+            "fr": "Tu recommences ?",
+            "zh_TW": "你又來這套？",
+            "en": "Are you doing this again?",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "re"
+              },
+              {
+                "kind": "form",
+                "text": "commences"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [
+          {
+            "item": "commencer vs recommencer",
+            "difference_zh": "commencer 是第一次開始；recommencer 表示再次開始。"
+          }
+        ],
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "grammar_002",
+              "title": "re- 前綴與 recommencer",
+              "unit_id": "unit_02",
+              "level": "A2",
+              "explanation_zh": "recommencer 意為重新開始；Ça recommence! 常帶無奈的「又來了」。",
+              "formation": "commencer → recommencer；Ça + recommence",
+              "usage": "描述重複發生的事件或惹人不耐的行為。",
+              "examples": [
+                {
+                  "fr": "Ça commence.",
+                  "zh": "開始了。",
+                  "en": "It's starting."
+                },
+                {
+                  "fr": "Ça recommence !",
+                  "zh": "又開始了！",
+                  "en": "Here we go again!"
+                },
+                {
+                  "fr": "Tu recommences ?",
+                  "zh": "你又來這套？",
+                  "en": "Are you doing this again?"
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [
+                {
+                  "item": "commencer vs recommencer",
+                  "difference_zh": "commencer 是第一次開始；recommencer 表示再次開始。"
+                }
+              ],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      }
+    ],
+    "expressions": [
+      {
+        "id": "U11-E01",
+        "fr": "Ça me rend malade.",
+        "zh_TW": "這讓我難受／噁心。",
+        "en": "It makes me sick.",
+        "context_zh_TW": "對事件感到強烈不適或厭惡",
+        "pattern": "Ça + pronom objet + rend + adjectif",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_001",
+              "french": "Ça me rend malade.",
+              "chinese": "這讓我難受／噁心。",
+              "context": "對事件感到強烈不適或厭惡",
+              "pattern": "Ça + pronom objet + rend + adjectif",
+              "unit_id": "unit_02",
+              "source_type": "assistant",
+              "english": "It makes me sick."
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-E02",
+        "fr": "Ça m’énerve.",
+        "zh_TW": "這讓我很煩。",
+        "en": "It annoys me.",
+        "context_zh_TW": "抱怨",
+        "pattern": "Ça + pronom objet + énerve",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_002",
+              "french": "Ça m’énerve.",
+              "chinese": "這讓我很煩。",
+              "context": "抱怨",
+              "pattern": "Ça + pronom objet + énerve",
+              "unit_id": "unit_02",
+              "source_type": "assistant",
+              "english": "It annoys me."
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-E03",
+        "fr": "Ça me dégoûte.",
+        "zh_TW": "這讓我反感／噁心。",
+        "en": "It disgusts me.",
+        "context_zh_TW": "表達厭惡",
+        "pattern": "Ça + pronom objet + dégoûte",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_003",
+              "french": "Ça me dégoûte.",
+              "chinese": "這讓我反感／噁心。",
+              "context": "表達厭惡",
+              "pattern": "Ça + pronom objet + dégoûte",
+              "unit_id": "unit_02",
+              "source_type": "assistant",
+              "english": "It disgusts me."
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-E04",
+        "fr": "J’en ai marre !",
+        "zh_TW": "我受夠了！",
+        "en": "I'm fed up!",
+        "context_zh_TW": "不耐煩",
+        "pattern": "J’en ai marre (de + nom/infinitif)",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_004",
+              "french": "J’en ai marre !",
+              "chinese": "我受夠了！",
+              "context": "不耐煩",
+              "pattern": "J’en ai marre (de + nom/infinitif)",
+              "unit_id": "unit_02",
+              "source_type": "assistant",
+              "english": "I'm fed up!"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-E05",
+        "fr": "Ça recommence !",
+        "zh_TW": "又來了！",
+        "en": "Here we go again!",
+        "context_zh_TW": "事件再度發生",
+        "pattern": "Ça recommence !",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_005",
+              "french": "Ça recommence !",
+              "chinese": "又來了！",
+              "context": "事件再度發生",
+              "pattern": "Ça recommence !",
+              "unit_id": "unit_02",
+              "source_type": "assistant",
+              "english": "Here we go again!"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-E06",
+        "fr": "Oh non, ça recommence !",
+        "zh_TW": "天啊，怎麼又來！",
+        "en": "Oh no, not again!",
+        "context_zh_TW": "不情願地看到重複事件",
+        "pattern": "Oh non, ça recommence !",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_006",
+              "french": "Oh non, ça recommence !",
+              "chinese": "天啊，怎麼又來！",
+              "context": "不情願地看到重複事件",
+              "pattern": "Oh non, ça recommence !",
+              "unit_id": "unit_02",
+              "source_type": "assistant",
+              "english": "Oh no, not again!"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-E07",
+        "fr": "Et voilà, ça recommence !",
+        "zh_TW": "你看吧，又來了！",
+        "en": "And here we go again!",
+        "context_zh_TW": "無奈、諷刺",
+        "pattern": "Et voilà + ça recommence",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_007",
+              "french": "Et voilà, ça recommence !",
+              "chinese": "你看吧，又來了！",
+              "context": "無奈、諷刺",
+              "pattern": "Et voilà + ça recommence",
+              "unit_id": "unit_02",
+              "source_type": "assistant",
+              "english": "And here we go again!"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-E08",
+        "fr": "Ça y est, ça recommence…",
+        "zh_TW": "好啦，又開始了……",
+        "en": "Here we go again…",
+        "context_zh_TW": "抱怨、諷刺",
+        "pattern": "Ça y est + ça recommence",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_008",
+              "french": "Ça y est, ça recommence…",
+              "chinese": "好啦，又開始了……",
+              "context": "抱怨、諷刺",
+              "pattern": "Ça y est + ça recommence",
+              "unit_id": "unit_02",
+              "source_type": "assistant",
+              "english": "Here we go again…"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-E09",
+        "fr": "C’est le pompon !",
+        "zh_TW": "真是夠了／太離譜！",
+        "en": "That's the last straw!",
+        "context_zh_TW": "接連出狀況後的誇張抱怨",
+        "pattern": "C’est le pompon !",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_009",
+              "french": "C’est le pompon !",
+              "chinese": "真是夠了／太離譜！",
+              "context": "接連出狀況後的誇張抱怨",
+              "pattern": "C’est le pompon !",
+              "unit_id": "unit_02",
+              "source_type": "assistant",
+              "english": "That's the last straw!"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-E10",
+        "fr": "C’est le bouquet !",
+        "zh_TW": "這也太離譜！",
+        "en": "That takes the cake!",
+        "context_zh_TW": "類似 c’est le pompon",
+        "pattern": "C’est le bouquet !",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_010",
+              "french": "C’est le bouquet !",
+              "chinese": "這也太離譜！",
+              "context": "類似 c’est le pompon",
+              "pattern": "C’est le bouquet !",
+              "unit_id": "unit_02",
+              "source_type": "assistant",
+              "english": "That takes the cake!"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-E11",
+        "fr": "C’est la goutte d’eau !",
+        "zh_TW": "這是壓垮駱駝的最後一根稻草！",
+        "en": "That's the last straw!",
+        "context_zh_TW": "最後的忍耐極限",
+        "pattern": "C’est la goutte d’eau !",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_011",
+              "french": "C’est la goutte d’eau !",
+              "chinese": "這是壓垮駱駝的最後一根稻草！",
+              "context": "最後的忍耐極限",
+              "pattern": "C’est la goutte d’eau !",
+              "unit_id": "unit_02",
+              "source_type": "assistant",
+              "english": "That's the last straw!"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-E12",
+        "fr": "C’est n’importe quoi !",
+        "zh_TW": "太扯了！",
+        "en": "That's ridiculous!",
+        "context_zh_TW": "荒謬或不合理",
+        "pattern": "C’est n’importe quoi !",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_012",
+              "french": "C’est n’importe quoi !",
+              "chinese": "太扯了！",
+              "context": "荒謬或不合理",
+              "pattern": "C’est n’importe quoi !",
+              "unit_id": "unit_02",
+              "source_type": "assistant",
+              "english": "That's ridiculous!"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-E13",
+        "fr": "Ça marche à tous les coups.",
+        "zh_TW": "每次都有效。",
+        "en": "It works every time.",
+        "context_zh_TW": "討論有效方法",
+        "pattern": "Ça marche à tous les coups.",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_013",
+              "french": "Ça marche à tous les coups.",
+              "chinese": "每次都有效。",
+              "context": "討論有效方法",
+              "pattern": "Ça marche à tous les coups.",
+              "unit_id": "unit_02",
+              "source_type": "assistant",
+              "english": "It works every time."
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-E14",
+        "fr": "C’est gagné !",
+        "zh_TW": "成功了！",
+        "en": "We've done it!",
+        "context_zh_TW": "達成目標",
+        "pattern": "C’est gagné !",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_014",
+              "french": "C’est gagné !",
+              "chinese": "成功了！",
+              "context": "達成目標",
+              "pattern": "C’est gagné !",
+              "unit_id": "unit_02",
+              "source_type": "assistant",
+              "english": "We've done it!"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-E15",
+        "fr": "Ça ira.",
+        "zh_TW": "會沒事／可以的。",
+        "en": "It'll be fine.",
+        "context_zh_TW": "安慰或自我鼓勵",
+        "pattern": "Ça ira.",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_015",
+              "french": "Ça ira.",
+              "chinese": "會沒事／可以的。",
+              "context": "安慰或自我鼓勵",
+              "pattern": "Ça ira.",
+              "unit_id": "unit_02",
+              "source_type": "assistant",
+              "english": "It'll be fine."
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-E16",
+        "fr": "Il boude.",
+        "zh_TW": "他在鬧彆扭。",
+        "en": "He's sulking.",
+        "context_zh_TW": "形容人的情緒",
+        "pattern": "Sujet + bouder",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_016",
+              "french": "Il boude.",
+              "chinese": "他在鬧彆扭。",
+              "context": "形容人的情緒",
+              "pattern": "Sujet + bouder",
+              "unit_id": "unit_02",
+              "source_type": "assistant",
+              "english": "He's sulking."
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-E17",
+        "fr": "Y a moyen.",
+        "zh_TW": "有辦法／有機會。",
+        "en": "There's a way / It's possible.",
+        "context_zh_TW": "非正式口語",
+        "pattern": "(Il) y a moyen (de + infinitif)",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_046",
+              "french": "Y a moyen.",
+              "chinese": "有辦法／有機會。",
+              "context": "非正式口語",
+              "pattern": "(Il) y a moyen (de + infinitif)",
+              "unit_id": "unit_02",
+              "source_type": "assistant",
+              "english": "There's a way / It's possible."
+            }
+          }
+        ]
+      },
+      {
+        "id": "U11-E18",
+        "fr": "Plutôt bien.",
+        "zh_TW": "還不錯。",
+        "en": "Pretty good.",
+        "context_zh_TW": "簡短評價",
+        "pattern": "plutôt + adverbe/adjectif",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_050",
+              "french": "Plutôt bien.",
+              "chinese": "還不錯。",
+              "context": "簡短評價",
+              "pattern": "plutôt + adverbe/adjectif",
+              "unit_id": "unit_02",
+              "source_type": "assistant",
+              "english": "Pretty good."
+            }
+          }
+        ]
+      }
+    ],
+    "learning_notes": [
+      {
+        "file": "french_notes_undated_4units.json",
+        "level": "A2",
+        "record": {
+          "id": "note_012",
+          "title": "法文常用語氣：Ça me rend malade",
+          "content_zh": "此句可指真正的生理噁心，也可指心理上的受不了，語氣通常強於 Ça m’énerve。",
+          "examples": [
+            {
+              "fr": "Cette odeur me rend malade.",
+              "en": "This smell makes me feel sick.",
+              "zh": "這味道讓我想吐。"
+            },
+            {
+              "fr": "Ça me rend malade de penser à ça.",
+              "en": "It makes me sick just thinking about it.",
+              "zh": "光想到這件事我就難受。"
+            }
+          ],
+          "unit_id": "unit_02",
+          "source_type": "assistant"
+        }
+      },
+      {
+        "file": "french_notes_undated_4units.json",
+        "level": "A2",
+        "record": {
+          "id": "note_013",
+          "title": "C’est le pompon 的語域",
+          "content_zh": "指一連串荒謬事件後的最後一擊，帶幽默、戲劇或較傳統的語感，不是字面上的絨球。",
+          "examples": [
+            {
+              "fr": "Non mais là, c’est le pompon !",
+              "en": "Seriously, that’s just too much!",
+              "zh": "不是吧，這真的太誇張了！"
+            }
+          ],
+          "unit_id": "unit_02",
+          "source_type": "assistant"
+        }
+      }
+    ],
+    "corrections": [],
+    "import_sources": [
+      {
+        "file": "french_notes_undated_4units.json",
+        "level": "A2",
+        "unit": {
+          "unit_id": "unit_02",
+          "title_zh": "情緒、評價與口語感嘆"
+        },
+        "lesson_date": null
+      }
+    ]
+  },
+  "activity": {
+    "title_zh": "情緒、評價與口語感嘆",
+    "reading": {
+      "title": "Extraits sur les réactions",
+      "title_en": "Excerpts About Reactions",
+      "pairs": [
+        [
+          "Cette odeur me rend malade.",
+          "This smell makes me feel sick."
+        ],
+        [
+          "Ça me rend malade de penser à ça.",
+          "It makes me sick just thinking about it."
+        ]
+      ],
+      "zh": "這味道讓我想吐。光想到這件事我就難受。",
+      "source": {
+        "file": "french_notes_undated_4units.json",
+        "level": "A2",
+        "record": {
+          "id": "note_012",
+          "title": "法文常用語氣：Ça me rend malade",
+          "content_zh": "此句可指真正的生理噁心，也可指心理上的受不了，語氣通常強於 Ça m’énerve。",
+          "examples": [
+            {
+              "fr": "Cette odeur me rend malade.",
+              "en": "This smell makes me feel sick.",
+              "zh": "這味道讓我想吐。"
+            },
+            {
+              "fr": "Ça me rend malade de penser à ça.",
+              "en": "It makes me sick just thinking about it.",
+              "zh": "光想到這件事我就難受。"
+            }
+          ],
+          "unit_id": "unit_02",
+          "source_type": "assistant"
+        }
+      }
+    },
+    "grammar": {}
+  }
+}

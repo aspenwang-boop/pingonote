@@ -1,0 +1,584 @@
+{
+  "unit": {
+    "id": "unit_01",
+    "title_fr": "Nouvelles vies",
+    "title_zh_TW": "我現在感覺更自在。",
+    "topics_zh_TW": [
+      "人生轉變",
+      "適應新城市",
+      "過去事件",
+      "時間表達"
+    ],
+    "vocabulary": [
+      {
+        "id": "U01-V001",
+        "fr": "déménager",
+        "zh_TW": "搬家",
+        "en": "to move",
+        "pos": "verbe",
+        "example_fr": "J’ai déménagé à Paris.",
+        "example_zh_TW": "我搬到巴黎了。"
+      },
+      {
+        "id": "U01-V002",
+        "fr": "arriver",
+        "zh_TW": "抵達",
+        "en": "to arrive",
+        "pos": "verbe",
+        "example_fr": "Je suis arrivée hier.",
+        "example_zh_TW": "我昨天抵達。"
+      },
+      {
+        "id": "U01-V003",
+        "fr": "rencontrer",
+        "zh_TW": "遇見；認識",
+        "en": "to meet",
+        "pos": "verbe",
+        "example_fr": "J’ai rencontré une amie.",
+        "example_zh_TW": "我認識了一位朋友。"
+      },
+      {
+        "id": "U01-V004",
+        "fr": "découvrir",
+        "zh_TW": "探索；發現",
+        "en": "to discover",
+        "pos": "verbe",
+        "example_fr": "J’ai découvert un quartier calme.",
+        "example_zh_TW": "我發現一個安靜的街區。"
+      },
+      {
+        "id": "U01-V005",
+        "fr": "s’habituer à",
+        "zh_TW": "習慣於",
+        "en": "to get used to",
+        "pos": "verbe pronominal",
+        "example_fr": "Je m’habitue à la vie ici.",
+        "example_zh_TW": "我正在習慣這裡的生活。"
+      },
+      {
+        "id": "U01-V006",
+        "fr": "commencer",
+        "zh_TW": "開始",
+        "en": "to begin",
+        "pos": "verbe",
+        "example_fr": "J’ai commencé le français.",
+        "example_zh_TW": "我開始學法文了。"
+      },
+      {
+        "id": "U01-V007",
+        "fr": "quitter",
+        "zh_TW": "離開",
+        "en": "to leave",
+        "pos": "verbe",
+        "example_fr": "Elle a quitté sa ville.",
+        "example_zh_TW": "她離開了她的城市。"
+      },
+      {
+        "id": "U01-V008",
+        "fr": "changer",
+        "zh_TW": "改變",
+        "en": "to change",
+        "pos": "verbe",
+        "example_fr": "Ma vie a beaucoup changé.",
+        "example_zh_TW": "我的生活改變很多。"
+      },
+      {
+        "id": "U01-V009",
+        "fr": "un quartier",
+        "zh_TW": "街區",
+        "en": "neighborhood",
+        "pos": "nom masculin",
+        "example_fr": "Ce quartier est agréable.",
+        "example_zh_TW": "這個街區很舒適。"
+      },
+      {
+        "id": "U01-V010",
+        "fr": "une habitude",
+        "zh_TW": "習慣",
+        "en": "habit",
+        "pos": "nom féminin",
+        "example_fr": "J’ai une nouvelle habitude.",
+        "example_zh_TW": "我有一個新習慣。"
+      },
+      {
+        "id": "U01-V011",
+        "fr": "au début",
+        "zh_TW": "一開始",
+        "en": "at first",
+        "pos": "locution",
+        "example_fr": "Au début, c’était difficile.",
+        "example_zh_TW": "一開始很困難。"
+      },
+      {
+        "id": "U01-V012",
+        "fr": "petit à petit",
+        "zh_TW": "漸漸地",
+        "en": "little by little",
+        "pos": "locution",
+        "example_fr": "Petit à petit, je progresse.",
+        "example_zh_TW": "我漸漸進步。"
+      },
+      {
+        "id": "U01-V013",
+        "fr": "depuis",
+        "zh_TW": "自從；持續至今",
+        "en": "since / for",
+        "pos": "préposition",
+        "example_fr": "J’habite ici depuis un an.",
+        "example_zh_TW": "我住這裡一年了。"
+      },
+      {
+        "id": "U01-V014",
+        "fr": "il y a",
+        "zh_TW": "在……之前",
+        "en": "ago",
+        "pos": "locution",
+        "example_fr": "Je suis arrivée il y a un an.",
+        "example_zh_TW": "我一年前抵達。"
+      },
+      {
+        "id": "U01-V015",
+        "fr": "pendant",
+        "zh_TW": "在……期間；持續",
+        "en": "during / for",
+        "pos": "préposition",
+        "example_fr": "J’ai étudié pendant deux heures.",
+        "example_zh_TW": "我讀了兩小時。"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "U01-G01",
+        "name": "Passé composé avec avoir",
+        "explanation_zh_TW": "多數動詞：主詞 + avoir 現在式 + 過去分詞。-er → -é；-ir（部分）→ -i；-re（部分）→ -u。",
+        "examples": [
+          {
+            "fr": "J’ai travaillé hier.",
+            "zh_TW": "我昨天工作了。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "ai"
+              },
+              {
+                "kind": "form",
+                "text": "travaillé"
+              }
+            ]
+          },
+          {
+            "fr": "Nous avons fini le cours.",
+            "zh_TW": "我們上完課了。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "avons"
+              },
+              {
+                "kind": "form",
+                "text": "fini"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "錯：J’ai travailler。對：J’ai travaillé。"
+      },
+      {
+        "id": "U01-G02",
+        "name": "Passé composé avec être",
+        "explanation_zh_TW": "常見移動／狀態變化動詞使用 être；過去分詞通常與主詞性數一致。",
+        "examples": [
+          {
+            "fr": "Elle est arrivée.",
+            "zh_TW": "她抵達了。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "est"
+              },
+              {
+                "kind": "form",
+                "text": "arrivée"
+              }
+            ]
+          },
+          {
+            "fr": "Ils sont partis tôt.",
+            "zh_TW": "他們很早離開了。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "sont"
+              },
+              {
+                "kind": "form",
+                "text": "partis"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "錯：Elle a arrivée。對：Elle est arrivée。"
+      },
+      {
+        "id": "U01-G03",
+        "name": "Participes passés irréguliers",
+        "explanation_zh_TW": "常見不規則過去分詞：faire→fait、prendre→pris、voir→vu、avoir→eu、être→été、mettre→mis、écrire→écrit。",
+        "examples": [
+          {
+            "fr": "J’ai fait du sport.",
+            "zh_TW": "我運動了。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "ai"
+              },
+              {
+                "kind": "form",
+                "text": "fait"
+              }
+            ]
+          },
+          {
+            "fr": "Elle a pris le métro.",
+            "zh_TW": "她搭了地鐵。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "a"
+              },
+              {
+                "kind": "form",
+                "text": "pris"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "錯：j’ai prendu。對：j’ai pris。"
+      },
+      {
+        "id": "U01-G04",
+        "name": "Verbes pronominaux au passé composé",
+        "explanation_zh_TW": "反身動詞通常以 être 組成複合過去式；過去分詞配合要看反身代名詞的句法功能。",
+        "examples": [
+          {
+            "fr": "Elle s’est levée tôt.",
+            "zh_TW": "她很早起床。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "s’est"
+              },
+              {
+                "kind": "form",
+                "text": "levée"
+              }
+            ]
+          },
+          {
+            "fr": "Ils se sont rencontrés.",
+            "zh_TW": "他們相遇了。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "se sont"
+              },
+              {
+                "kind": "form",
+                "text": "rencontrés"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "不能認為所有反身動詞的過去分詞都無條件配合：Elle s’est lavé les mains。"
+      },
+      {
+        "id": "U01-G05",
+        "name": "Négation au passé composé",
+        "explanation_zh_TW": "ne 放在助動詞前，pas／jamais／plus／rien 通常放在助動詞後；personne 常放在過去分詞後。",
+        "examples": [
+          {
+            "fr": "Je n’ai pas compris.",
+            "zh_TW": "我沒聽懂。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "n’"
+              },
+              {
+                "kind": "structure",
+                "text": "pas"
+              }
+            ]
+          },
+          {
+            "fr": "Je n’ai jamais visité Lyon.",
+            "zh_TW": "我從未去過里昂。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "n’"
+              },
+              {
+                "kind": "structure",
+                "text": "jamais"
+              }
+            ]
+          },
+          {
+            "fr": "Je n’ai vu personne.",
+            "zh_TW": "我沒看到任何人。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "n’"
+              },
+              {
+                "kind": "structure",
+                "text": "personne"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "錯：Je n’ai compris pas。對：Je n’ai pas compris。"
+      },
+      {
+        "id": "U01-G06",
+        "name": "Depuis / il y a / pendant",
+        "explanation_zh_TW": "depuis 表示從過去持續到現在；il y a 表示距今多久前發生；pendant 表示一段期間，是否已結束由上下文決定。",
+        "examples": [
+          {
+            "fr": "J’étudie depuis six mois.",
+            "zh_TW": "我學了六個月，現在仍在學。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "depuis"
+              }
+            ]
+          },
+          {
+            "fr": "J’ai commencé il y a six mois.",
+            "zh_TW": "我六個月前開始。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "il y a"
+              }
+            ]
+          },
+          {
+            "fr": "J’ai travaillé pendant trois heures.",
+            "zh_TW": "我工作了三小時。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "pendant"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "錯：J’habite ici il y a un an（仍住在這裡）。對：J’habite ici depuis un an。"
+      }
+    ],
+    "expressions": [
+      {
+        "id": "U01-E01",
+        "fr": "Je viens de Taïwan.",
+        "zh_TW": "我來自台灣。",
+        "context_zh_TW": "自我介紹"
+      },
+      {
+        "id": "U01-E02",
+        "fr": "Je suis arrivée à Paris il y a un an.",
+        "zh_TW": "我一年前抵達巴黎。",
+        "context_zh_TW": "分享搬家經歷"
+      },
+      {
+        "id": "U01-E03",
+        "fr": "Au début, c’était un peu difficile.",
+        "zh_TW": "一開始有點困難。",
+        "context_zh_TW": "描述適應過程"
+      },
+      {
+        "id": "U01-E04",
+        "fr": "Petit à petit, je me suis habituée à la vie ici.",
+        "zh_TW": "漸漸地我習慣了這裡的生活。",
+        "context_zh_TW": "描述改變"
+      },
+      {
+        "id": "U01-E05",
+        "fr": "Je ne connaissais personne.",
+        "zh_TW": "我當時一個人也不認識。",
+        "context_zh_TW": "描述過去狀態"
+      },
+      {
+        "id": "U01-E06",
+        "fr": "J’ai rencontré de nouveaux amis.",
+        "zh_TW": "我認識了新朋友。",
+        "context_zh_TW": "描述過去事件"
+      },
+      {
+        "id": "U01-E07",
+        "fr": "J’apprends le français depuis six mois.",
+        "zh_TW": "我學法文六個月了。",
+        "context_zh_TW": "描述持續活動"
+      },
+      {
+        "id": "U01-E08",
+        "fr": "Je me sens plus à l’aise maintenant.",
+        "zh_TW": "我現在感覺更自在。",
+        "context_zh_TW": "描述現況"
+      }
+    ]
+  },
+  "activity": {
+    "title_zh": "新生活",
+    "reading": {
+      "title": "Un an à Paris",
+      "pairs": [
+        [
+          "Je suis arrivée à Paris",
+          "I arrived in Paris"
+        ],
+        [
+          "il y a un an.",
+          "a year ago."
+        ],
+        [
+          "Au début,",
+          "At first,"
+        ],
+        [
+          "je ne connaissais personne",
+          "I didn’t know anyone,"
+        ],
+        [
+          "et j’ai passé deux semaines à chercher un appartement.",
+          "and I spent two weeks looking for an apartment."
+        ],
+        [
+          "Puis, j’ai rencontré de nouveaux amis dans mon quartier.",
+          "Then I made some new friends in my neighborhood."
+        ],
+        [
+          "Petit à petit,",
+          "Little by little,"
+        ],
+        [
+          "je me suis habituée à la vie ici.",
+          "I got used to life here."
+        ],
+        [
+          "J’habite dans le même quartier",
+          "I’ve been living in the same neighborhood"
+        ],
+        [
+          "depuis six mois",
+          "for six months,"
+        ],
+        [
+          "et je me sens plus à l’aise maintenant.",
+          "and I feel more at ease now."
+        ]
+      ],
+      "title_en": "A Year in Paris",
+      "zh": "我一年前抵達巴黎。起初，我一個人也不認識，還花了兩個星期找公寓。後來，我在住家附近認識了新朋友。漸漸地，我習慣了這裡的生活。我在同一個街區住了六個月，現在覺得更自在了。"
+    },
+    "grammar": {
+      "U01-G01": [
+        "Hier, nous ___ le cours.",
+        [
+          "avons finir",
+          "avons fini",
+          "sommes fini"
+        ],
+        1
+      ],
+      "U01-G02": [
+        "Lina et Zoé ___ à Paris.",
+        [
+          "ont arrivées",
+          "sont arrivés",
+          "sont arrivées"
+        ],
+        2
+      ],
+      "U01-G03": [
+        "J’ai ___ le métro ce matin.",
+        [
+          "pris",
+          "prendu",
+          "prendre"
+        ],
+        0
+      ],
+      "U01-G04": [
+        "Elle ___ les mains avant de manger.",
+        [
+          "s’est lavée",
+          "s’est lavé",
+          "s’a lavé"
+        ],
+        1
+      ],
+      "U01-G05": [
+        "Je n’ai ___ dans mon nouveau quartier.（我在新街區沒遇見任何人。）",
+        [
+          "personne rencontré",
+          "rencontré pas",
+          "rencontré personne"
+        ],
+        2
+      ],
+      "U01-G06": [
+        "J’habite toujours ici. J’y habite ___ un an.",
+        [
+          "depuis",
+          "pendant",
+          "il y a"
+        ],
+        0
+      ]
+    },
+    "context": "你要寫訊息給朋友，說明搬到巴黎後的生活。",
+    "quiz": [
+      [
+        "你想說「我搬家了」。哪一句合適？",
+        [
+          "J’ai déménagé.",
+          "Je suis restée chez moi.",
+          "J’ai fini le cours."
+        ],
+        0
+      ],
+      [
+        "Je suis arrivée à Paris ___ un an.（一年前）",
+        [
+          "depuis",
+          "il y a",
+          "pendant"
+        ],
+        1
+      ],
+      [
+        "你想說「一開始有點困難」。哪一句合適？",
+        [
+          "J’apprends le français depuis six mois.",
+          "Je me sens plus à l’aise maintenant.",
+          "Au début, c’était un peu difficile."
+        ],
+        2
+      ],
+      [
+        "你還沒去過新街區的博物館。哪一句合適？",
+        [
+          "Je n’ai jamais visité ce musée.",
+          "Je n’ai visité jamais ce musée.",
+          "Je n’ai plus visité ce musée."
+        ],
+        0
+      ]
+    ],
+    "practice": "用法文寫 4–6 句短訊息給朋友，描述搬家或初到新城市的經驗。試著用 il y a 說明抵達時間，用 depuis 描述一件持續到現在的事，再用一個否定句。"
+  }
+}

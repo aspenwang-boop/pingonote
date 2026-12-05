@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr" data-language="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="French Notes · A2. Un carnet interactif sur le corps, la santé et le sommeil.">
+<meta name="theme-color" content="#faf9f6">
+<title>Le corps et la santé — French Notes · A2</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23292c29'/%3E%3Cpath d='M9 23V9h14v14H9m4-9h6m-6 4h6' stroke='%23faf9f6' stroke-width='1.5' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="../../assets/unit-navigation.css">
+<script defer src="./data.js"></script>
+<script defer src="./app.js"></script>
+</head>
+<body>
+<a class="skip" href="#corps">Aller au carnet</a>
+<nav class="notebook-return" aria-label="筆記本" lang="zh-Hant">
+  <a href="../../index.html" aria-label="返回筆記本首頁" title="筆記本首頁"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m7-7-7 7 7 7"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h5v-7h4v7h5V9"/></svg></a>
+</nav>
+<header class="masthead">
+  <h1 class="shell">Le corps <em>et la santé</em></h1>
+  <nav class="shell chapter-nav" aria-label="Chapitres">
+    <a href="#corps" aria-current="location"><span>01</span> Corps</a><a href="#douleur"><span>02</span> Douleur</a><a href="#bien"><span>03</span> Se sentir bien</a><a href="#sommeil"><span>04</span> Sommeil</a><a href="#mouvements"><span>05</span> Mouvements</a><a href="#pratique"><span>06</span> Pratique</a>
+  </nav>
+</header>
+<main class="shell">
+  <section id="corps" aria-labelledby="corps-title" class="chapter first">
+    <div class="chapter-heading"><span class="chapter-number">01</span><h2 id="corps-title">Les parties du corps</h2></div>
+    <div class="body-grid">
+      <div class="body-card">
+        <div class="diagram-toolbar">
+          <div class="seg" role="group" aria-label="Mode du schéma"><button type="button" data-mode="labels">Étiquettes</button><button type="button" data-mode="recall">Mémo</button></div>
+          <div class="filters" role="group" aria-label="Filtrer par genre"><button type="button" data-filter="all">Tous</button><button type="button" data-filter="m"><i class="dot m"></i>Masculin</button><button type="button" data-filter="f"><i class="dot f"></i>Féminin</button></div>
+        </div>
+        <div id="diagram" class="diagram">
+          <svg class="anatomy" viewBox="0 0 760 480" aria-hidden="true">
+            <defs><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.85" fill="#e4e0d8"/></pattern></defs>
+            <rect x="245" y="13" width="270" height="450" rx="135" fill="url(#grid)"/>
+            <path class="axis" d="M380 17v445M242 242h276"/>
+            <path class="silhouette" d="M365 99c2 13-2 20-12 24l-25 9c-16 6-23 15-26 33l-9 56-15 52-5 15c-3 8 0 16 4 14l7-11-1 14c0 6 5 7 8 2l8-16 18-47 16-65 3 45-7 31c-5 22-5 43-1 65l8 41 3 32-2 30-9 16c-4 7 1 11 9 11h18c6-1 9-4 9-10l1-15 6-43 4-41 5-35 5 35 4 41 6 43 1 15c0 6 3 9 9 10h18c8 0 13-4 9-11l-9-16-2-30 3-32 8-41c4-22 4-43-1-65l-7-31 3-45 16 65 18 47 8 16c3 5 8 4 8-2l-1-14 7 11c4 2 7-6 4-14l-5-15-15-52-9-56c-3-18-10-27-26-33l-25-9c-10-4-14-11-12-24z"/>
+            <path class="silhouette" d="M380 40c-20 0-29 15-29 35 0 21 12 36 29 36s29-15 29-36c0-20-9-35-29-35z"/>
+            <path class="form-detail" d="M338 147q16-8 32-5m20 0q16-3 32 5m-42 8v93m-25 12q25 16 50 0m-64 99q10 5 22 0m34 0q12 5 22 0m-36-130a3 3 0 1 0-6 0 3 3 0 0 0 6 0"/>
+            <g id="body-regions"></g><g id="body-leaders"></g>
+          </svg>
+          <div id="body-labels"></div>
+        </div>
+        <div class="diagram-caption"><span>FIG. 01 <span class="caption-dash">—</span> VUE DE FACE</span><span class="caption-note" id="diagram-note"></span></div>
+      </div>
+      <aside class="body-aside" aria-label="Fiche du mot">
+        <div id="body-detail" class="detail-card"></div>
+      </aside>
+    </div>
+    <aside id="grammar-body" class="grammar"></aside>
+  </section>
+  <section id="douleur" aria-labelledby="douleur-title" class="chapter">
+    <div class="chapter-heading"><span class="chapter-number">02</span><h2 id="douleur-title">La douleur</h2></div>
+    <div id="pain-vocab"></div><div id="pain-exercise"></div>
+  </section>
+  <section id="bien" aria-labelledby="bien-title" class="chapter">
+    <div class="chapter-heading"><span class="chapter-number">03</span><h2 id="bien-title">Se sentir bien</h2></div>
+    <div id="well-vocab"></div><div id="well-exercise"></div>
+  </section>
+  <section id="sommeil" aria-labelledby="sommeil-title" class="chapter">
+    <div class="chapter-heading"><span class="chapter-number">04</span><h2 id="sommeil-title">Le sommeil</h2></div>
+    <div id="sleep-vocab"></div><div id="sleep-exercise"></div><aside id="grammar-sleep" class="grammar"></aside>
+  </section>
+  <section id="mouvements" aria-labelledby="mouvements-title" class="chapter">
+    <div class="chapter-heading"><span class="chapter-number">05</span><h2 id="mouvements-title">Les mouvements et positions</h2></div>
+    <div id="poses" class="pose-grid"></div>
+  </section>
+  <section id="pratique" aria-labelledby="pratique-title" class="chapter">
+    <div class="chapter-heading"><span class="chapter-number">06</span><h2 id="pratique-title">Pratique</h2></div>
+    <div id="oral"></div><div id="writing"></div>
+  </section>
+  <noscript>Activez JavaScript pour utiliser le schéma et les exercices.</noscript>
+</main>
+<footer class="shell footer"><span>French Notes · A2</span><a href="#">Haut de page <span aria-hidden="true">↑</span></a></footer>
+</body>
+</html>

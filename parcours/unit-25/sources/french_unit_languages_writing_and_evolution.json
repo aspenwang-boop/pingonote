@@ -1,0 +1,1950 @@
+{
+  "schema_version": "1.0",
+  "document_type": "french_learning_unit",
+  "unit_id": "languages_writing_and_evolution",
+  "title_fr": "Les langues, les écritures et leur évolution",
+  "title_zh": "語言、文字系統與歷史演變",
+  "description_zh": "依本對話可見內容及早期對話摘要整理：語言、文字系統與歷史演變",
+  "level": "A2",
+  "source_conversation": "current_conversation_only",
+  "lesson_date": null,
+  "topics": [
+    "語言比較",
+    "古典文學",
+    "文字演變"
+  ],
+  "tags": [
+    "language",
+    "writing",
+    "classical_chinese",
+    "imparfait",
+    "passé_composé"
+  ],
+  "vocabulary": [
+    {
+      "id": "languages_writing_and_evolution_vocabulary_001",
+      "french": "le mandarin",
+      "chinese": "普通話、華語",
+      "english": "Mandarin Chinese",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_002",
+      "french": "le chinois classique",
+      "chinese": "文言文",
+      "english": "Classical Chinese",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "En chinois classique, les phrases sont souvent très courtes, mais elles contiennent beaucoup de sens.",
+      "example_zh": "文言文句子很短但含義豐富。",
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_003",
+      "french": "le chinois moderne",
+      "chinese": "現代中文",
+      "english": "Modern Chinese",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Les textes sont courts, mais difficiles à comprendre, parce que les mots sont différents du chinois moderne.",
+      "example_zh": "古文很短但難懂，因為用詞與現代中文不同。",
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_004",
+      "french": "le français médiéval",
+      "chinese": "中古法文",
+      "english": "Medieval French",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_005",
+      "french": "le français actuel",
+      "chinese": "現代法文",
+      "english": "present-day French",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_006",
+      "french": "l’écriture",
+      "chinese": "書寫、文字系統",
+      "english": "writing/script",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Dans l’écriture chinoise ancienne, le caractère « eau » ressemblait à ça.",
+      "example_zh": "古代漢字的水長這樣。",
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_007",
+      "french": "un caractère chinois",
+      "chinese": "漢字",
+      "english": "Chinese character",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "des caractères chinois",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_008",
+      "french": "un alphabet",
+      "chinese": "字母系統",
+      "english": "alphabet",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Avant, les Coréens utilisaient aussi les caractères chinois, mais aujourd’hui, ils ont leur propre alphabet.",
+      "example_zh": "以前韓國人也使用漢字，現在有自己的字母系統。",
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_009",
+      "french": "la langue écrite",
+      "chinese": "書面語",
+      "english": "written language",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Et la langue écrite était aussi très différente. En chinois classique, les phrases étaient souvent beaucoup plus courtes qu’aujourd’hui.",
+      "example_zh": "書面語也不同，文言文句子通常比今天短很多。",
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_010",
+      "french": "un poème",
+      "chinese": "一首詩",
+      "english": "poem",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "des poèmes",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_011",
+      "french": "la poésie classique",
+      "chinese": "古典詩歌",
+      "english": "classical poetry",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_012",
+      "french": "une œuvre",
+      "chinese": "作品",
+      "english": "work",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "des œuvres",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_013",
+      "french": "la poésie de la dynastie Tang",
+      "chinese": "唐詩",
+      "english": "Tang poetry",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_014",
+      "french": "la prose classique chinoise",
+      "chinese": "古文",
+      "english": "classical Chinese prose",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_015",
+      "french": "une analyse",
+      "chinese": "分析",
+      "english": "analysis",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "des analyses",
+      "conjugation": null,
+      "example_fr": "C’est pour ça qu’on doit analyser les mots et le contexte historique pour bien comprendre.",
+      "example_zh": "所以必須分析字詞與歷史背景才能理解。",
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_016",
+      "french": "le contexte",
+      "chinese": "語境、背景",
+      "english": "context",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Le plus difficile, c’est qu’un même caractère peut avoir un sens différent selon le contexte, même dans un seul texte.",
+      "example_zh": "最難的是同一個字即使在同一篇文章也會因上下文而有不同意思。",
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_017",
+      "french": "le contexte historique",
+      "chinese": "歷史背景",
+      "english": "historical context",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "C’est pour ça qu’on doit analyser les mots et le contexte historique pour bien comprendre.",
+      "example_zh": "所以必須分析字詞與歷史背景才能理解。",
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_018",
+      "french": "un mot",
+      "chinese": "字詞",
+      "english": "word",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "des mots",
+      "conjugation": null,
+      "example_fr": "Ils utilisaient très peu de mots, mais ça voulait dire beaucoup de choses.",
+      "example_zh": "他們用很少的字，但表達很多意思。",
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_019",
+      "french": "une phrase",
+      "chinese": "句子",
+      "english": "sentence",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "des phrases",
+      "conjugation": null,
+      "example_fr": "En chinois classique, les phrases sont souvent très courtes, mais elles contiennent beaucoup de sens.",
+      "example_zh": "文言文句子很短但含義豐富。",
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_020",
+      "french": "le vocabulaire",
+      "chinese": "詞彙",
+      "english": "vocabulary",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Est-ce que le vocabulaire a beaucoup changé ou est-ce que c’est facile à comprendre ?",
+      "example_zh": "詞彙變化很大嗎，還是容易理解？",
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_021",
+      "french": "la place des mots",
+      "chinese": "語序",
+      "english": "word order",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_022",
+      "french": "la conjugaison",
+      "chinese": "動詞變位",
+      "english": "conjugation",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "les conjugaisons",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_023",
+      "french": "le passé",
+      "chinese": "過去",
+      "english": "past",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_024",
+      "french": "le présent",
+      "chinese": "現在",
+      "english": "present",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_025",
+      "french": "le futur",
+      "chinese": "未來",
+      "english": "future",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_026",
+      "french": "un indicateur de temps",
+      "chinese": "時間標記",
+      "english": "time marker",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "des indicateurs de temps",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_027",
+      "french": "la prononciation",
+      "chinese": "發音",
+      "english": "pronunciation",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "À Taïwan, on utilise le zhuyin pour apprendre la prononciation du chinois, alors qu’en Chine, on utilise le pinyin.",
+      "example_zh": "台灣用注音學中文發音，中國大陸則使用拼音。",
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_028",
+      "french": "un ton",
+      "chinese": "聲調",
+      "english": "tone",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "des tons",
+      "conjugation": null,
+      "example_fr": "Oui, c’est vrai. En chinois, les verbes ne changent pas selon le temps. Mais je pense que les caractères et les tons sont difficiles pour les étrangers.",
+      "example_zh": "對，中文動詞不隨時態變化，但漢字和聲調對外國人很難。",
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_029",
+      "french": "évoluer",
+      "chinese": "演變",
+      "english": "evolve",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        "a évolué"
+      ],
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_030",
+      "french": "l’évolution",
+      "chinese": "演變",
+      "english": "evolution",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_031",
+      "french": "changer",
+      "chinese": "改變",
+      "english": "change",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        "a changé"
+      ],
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_032",
+      "french": "le Moyen Âge",
+      "chinese": "中世紀",
+      "english": "Middle Ages",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Au Moyen Âge, le S, ça s’écrivait comme ça.",
+      "example_zh": "中世紀的 S 是這樣寫的。",
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_033",
+      "french": "les caractères traditionnels",
+      "chinese": "繁體字",
+      "english": "traditional characters",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "À Taïwan, on utilise les caractères traditionnels, alors qu’en Chine continentale, on utilise les caractères simplifiés.",
+      "example_zh": "台灣使用繁體字，中國大陸使用簡體字。",
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_034",
+      "french": "les caractères simplifiés",
+      "chinese": "簡體字",
+      "english": "simplified characters",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "À Taïwan, on utilise les caractères traditionnels, alors qu’en Chine continentale, on utilise les caractères simplifiés.",
+      "example_zh": "台灣使用繁體字，中國大陸使用簡體字。",
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_035",
+      "french": "le zhuyin",
+      "chinese": "注音",
+      "english": "Zhuyin",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Le zhuyin est utilisé principalement à Taïwan.",
+      "example_zh": "注音主要在台灣使用。",
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_036",
+      "french": "le pinyin",
+      "chinese": "拼音",
+      "english": "Pinyin",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "À Taïwan, on utilise le zhuyin pour apprendre la prononciation du chinois, alors qu’en Chine, on utilise le pinyin.",
+      "example_zh": "台灣用注音學中文發音，中國大陸則使用拼音。",
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_037",
+      "french": "le hangeul",
+      "chinese": "韓文字母",
+      "english": "Hangul",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_038",
+      "french": "le hanja",
+      "chinese": "韓國漢字",
+      "english": "Hanja",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_039",
+      "french": "énormément",
+      "chinese": "極大程度地",
+      "english": "enormously",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "La langue a énormément évolué.",
+      "example_zh": "語言演變非常大。",
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_040",
+      "french": "incroyablement",
+      "chinese": "令人難以置信地",
+      "english": "incredibly",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_041",
+      "french": "presque",
+      "chinese": "幾乎",
+      "english": "almost",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Ils sont presque impossibles à comprendre pour moi.",
+      "example_zh": "對我而言幾乎無法理解。",
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_042",
+      "french": "principalement",
+      "chinese": "主要地",
+      "english": "mainly",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Le zhuyin est utilisé principalement à Taïwan.",
+      "example_zh": "注音主要在台灣使用。",
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_043",
+      "french": "seulement",
+      "chinese": "只有",
+      "english": "only",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_044",
+      "french": "avec le temps",
+      "chinese": "隨著時間",
+      "english": "over time",
+      "part_of_speech": "固定搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "La langue a évolué, elle a changé avec le temps ?",
+      "example_zh": "語言隨時間演變了嗎？",
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_045",
+      "french": "en lui-même",
+      "chinese": "本身",
+      "english": "in itself",
+      "part_of_speech": "固定搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Mais le verbe en lui-même ne change pas beaucoup, n’est-ce pas ?",
+      "example_zh": "但動詞本身不太改變，對吧？",
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_046",
+      "french": "à peu près",
+      "chinese": "大致上",
+      "english": "roughly",
+      "part_of_speech": "副詞搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_047",
+      "french": "de la même façon",
+      "chinese": "以相同方式",
+      "english": "in the same way",
+      "part_of_speech": "固定搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_048",
+      "french": "selon le contexte",
+      "chinese": "根據上下文",
+      "english": "depending on context",
+      "part_of_speech": "固定搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Le plus difficile, c’est qu’un même caractère peut avoir un sens différent selon le contexte, même dans un seul texte.",
+      "example_zh": "最難的是同一個字即使在同一篇文章也會因上下文而有不同意思。",
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_049",
+      "french": "lire",
+      "chinese": "閱讀",
+      "english": "read",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_050",
+      "french": "écrire",
+      "chinese": "書寫",
+      "english": "write",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_051",
+      "french": "comprendre",
+      "chinese": "理解",
+      "english": "understand",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "C’est pour ça qu’on doit analyser les mots et le contexte historique pour bien comprendre.",
+      "example_zh": "所以必須分析字詞與歷史背景才能理解。",
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_052",
+      "french": "apprendre par cœur",
+      "chinese": "背熟",
+      "english": "memorize",
+      "part_of_speech": "固定搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Il faut les apprendre par cœur.",
+      "example_zh": "必須背熟它們。",
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_053",
+      "french": "court / courte",
+      "chinese": "短的",
+      "english": "short",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_054",
+      "french": "la façon d’écrire",
+      "chinese": "書寫方式",
+      "english": "way of writing",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_055",
+      "french": "presque impossible",
+      "chinese": "幾乎不可能",
+      "english": "almost impossible",
+      "part_of_speech": "形容詞搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Ils sont presque impossibles à comprendre pour moi.",
+      "example_zh": "對我而言幾乎無法理解。",
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_056",
+      "french": "ne… plus du tout",
+      "chinese": "完全不再",
+      "english": "no longer at all",
+      "part_of_speech": "否定搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_057",
+      "french": "un sens",
+      "chinese": "含義",
+      "english": "meaning",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "des sens",
+      "conjugation": null,
+      "example_fr": "Ils écrivaient très peu de mots, mais chaque mot avait beaucoup de sens.",
+      "example_zh": "他們寫很少的字，但每個字包含很多意思。",
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_058",
+      "french": "s’écrire",
+      "chinese": "寫成",
+      "english": "be written",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        "s’écrit",
+        "s’écrivait",
+        "s’écrivent"
+      ],
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_vocabulary_059",
+      "french": "leur propre alphabet",
+      "chinese": "他們自己的字母系統",
+      "english": "their own alphabet",
+      "part_of_speech": "名詞搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Avant, les Coréens utilisaient aussi les caractères chinois, mais aujourd’hui, ils ont leur propre alphabet.",
+      "example_zh": "以前韓國人也使用漢字，現在有自己的字母系統。",
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "languages_writing_and_evolution_grammar_001",
+      "title_fr": "Ce qui… c’est…",
+      "title_zh": "強調句型",
+      "level": "A2–B1",
+      "explanation_zh": "ce qui 作從句主詞，引出要強調的事物。",
+      "formation": "Ce qui + verbe, c’est + nom / infinitif",
+      "usage": "ce qui 作從句主詞，引出要強調的事物。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Ce qui était difficile, c’était de lire et d’écrire les caractères.",
+          "chinese": "困難的是讀寫漢字。"
+        },
+        {
+          "french": "Ce qui est intéressant, c’est la culture française.",
+          "chinese": "有趣的是法國文化。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_grammar_002",
+      "title_fr": "Le plus difficile, c’est que…",
+      "title_zh": "最難的是",
+      "level": "A2–B1",
+      "explanation_zh": "用最高級引出困難的部分，que 後接完整句。",
+      "formation": "Le plus + adjectif, c’est que + proposition",
+      "usage": "用最高級引出困難的部分，que 後接完整句。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Le plus difficile, c’est qu’un même caractère peut avoir plusieurs sens.",
+          "chinese": "最難的是同一個字可能有多種意思。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_grammar_003",
+      "title_fr": "Si interrogatif",
+      "title_zh": "間接問句的是否",
+      "level": "A2–B1",
+      "explanation_zh": "si 在間接是非問句表示是否，不是條件；此時可以使用 futur simple。",
+      "formation": "verbe + si + proposition",
+      "usage": "si 在間接是非問句表示是否，不是條件；此時可以使用 futur simple。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Je ne sais pas si c’est correct.",
+          "chinese": "我不知道是否正確。"
+        },
+        {
+          "french": "Je ne sais pas si elle viendra demain.",
+          "chinese": "我不知道她明天會不會來。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_grammar_004",
+      "title_fr": "Passé composé",
+      "title_zh": "複合過去式",
+      "level": "A2",
+      "explanation_zh": "描述已發生的演變。",
+      "formation": "avoir + participe passé",
+      "usage": "描述已發生的演變。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "La langue a énormément évolué.",
+          "chinese": "語言已經大幅演變。"
+        },
+        {
+          "french": "Est-ce que le vocabulaire a beaucoup changé ?",
+          "chinese": "詞彙變化很大嗎？"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_grammar_005",
+      "title_fr": "Imparfait",
+      "title_zh": "未完成過去式",
+      "level": "A2",
+      "explanation_zh": "描述過去習慣、狀態或背景。",
+      "formation": "imparfait",
+      "usage": "描述過去習慣、狀態或背景。",
+      "conjugation_tables": [
+        {
+          "attested_forms": [
+            "j’étais",
+            "ils utilisaient",
+            "chaque mot avait",
+            "ça voulait dire",
+            "ça s’écrivait",
+            "ils écrivaient"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "french": "Ils utilisaient très peu de mots.",
+          "chinese": "他們以前使用很少的字。"
+        },
+        {
+          "french": "Chaque mot avait beaucoup de sens.",
+          "chinese": "每個字包含很多意思。"
+        },
+        {
+          "french": "Ça voulait dire beaucoup de choses.",
+          "chinese": "那意味著很多事情。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_grammar_006",
+      "title_fr": "S’écrire",
+      "title_zh": "文字的寫法",
+      "level": "A2",
+      "explanation_zh": "代名詞式動詞可表示某字被寫成某種形式。",
+      "formation": "s’écrire + complément",
+      "usage": "代名詞式動詞可表示某字被寫成某種形式。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Ce mot s’écrit avec deux L.",
+          "chinese": "這個字寫兩個 L。"
+        },
+        {
+          "french": "Ça s’écrivait comme ça.",
+          "chinese": "以前是這樣寫的。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_grammar_007",
+      "title_fr": "Ne… plus du tout",
+      "title_zh": "完全不再",
+      "level": "A2",
+      "explanation_zh": "plus 表示不再，du tout 加強否定。",
+      "formation": "ne + verbe + plus du tout",
+      "usage": "plus 表示不再，du tout 加強否定。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Ces mots existent encore.",
+          "chinese": "這些詞仍存在。"
+        },
+        {
+          "french": "Ces mots n’existent plus.",
+          "chinese": "這些詞已不存在。"
+        },
+        {
+          "french": "Ces mots n’existent plus du tout.",
+          "chinese": "這些詞完全不存在了。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_grammar_008",
+      "title_fr": "Alors que",
+      "title_zh": "對比",
+      "level": "A2–B1",
+      "explanation_zh": "連接兩個對比的情況。",
+      "formation": "proposition + alors que + proposition",
+      "usage": "連接兩個對比的情況。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "À Taïwan, on utilise le zhuyin, alors qu’en Chine, on utilise le pinyin.",
+          "chinese": "台灣用注音，中國大陸則用拼音。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_grammar_009",
+      "title_fr": "Très peu de / beaucoup de",
+      "title_zh": "數量表達",
+      "level": "A1–A2",
+      "explanation_zh": "de 後接名詞；beaucoup de conjugaisons différentes 中名詞及形容詞用複數。",
+      "formation": "très peu de / beaucoup de + nom",
+      "usage": "de 後接名詞；beaucoup de conjugaisons différentes 中名詞及形容詞用複數。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Ils utilisaient très peu de mots.",
+          "chinese": "他們使用很少的字。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_grammar_010",
+      "title_fr": "Un même + nom",
+      "title_zh": "同一個事物",
+      "level": "A2–B1",
+      "explanation_zh": "même 放在名詞前強調同一個。",
+      "formation": "un même + nom",
+      "usage": "même 放在名詞前強調同一個。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Un même caractère peut avoir plusieurs sens.",
+          "chinese": "同一個字可能有多種意思。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_grammar_011",
+      "title_fr": "Selon + nom",
+      "title_zh": "根據",
+      "level": "A2",
+      "explanation_zh": "依據某種條件或上下文。",
+      "formation": "selon + nom",
+      "usage": "依據某種條件或上下文。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Selon le contexte.",
+          "chinese": "根據上下文。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_grammar_012",
+      "title_fr": "Même dans…",
+      "title_zh": "即使在",
+      "level": "A2",
+      "explanation_zh": "même 作副詞強調包含某情況。",
+      "formation": "même dans + nom",
+      "usage": "même 作副詞強調包含某情況。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Même dans un seul texte.",
+          "chinese": "即使在同一篇文章。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_grammar_013",
+      "title_fr": "N’est-ce pas ?",
+      "title_zh": "尋求確認",
+      "level": "A2",
+      "explanation_zh": "句尾詢問對方是否同意。",
+      "formation": "proposition + n’est-ce pas ?",
+      "usage": "句尾詢問對方是否同意。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Le verbe ne change pas beaucoup, n’est-ce pas ?",
+          "chinese": "動詞不太改變，對吧？"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_grammar_014",
+      "title_fr": "Être inspiré de",
+      "title_zh": "受到啟發",
+      "level": "A2–B1",
+      "explanation_zh": "過去分詞依主詞性數配合。",
+      "formation": "être + inspiré(e) de",
+      "usage": "過去分詞依主詞性數配合。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "L’écriture coréenne était inspirée du chinois.",
+          "chinese": "韓國書寫系統曾受中文啟發。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_grammar_015",
+      "title_fr": "Facile / difficile / impossible à",
+      "title_zh": "容易、困難或不可能做某事",
+      "level": "A2",
+      "explanation_zh": "描述某事物容易或難以被進行某動作。",
+      "formation": "nom + être + adjectif + à + infinitif",
+      "usage": "描述某事物容易或難以被進行某動作。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Ce texte est difficile à lire.",
+          "chinese": "這篇文章很難讀。"
+        },
+        {
+          "french": "Ce mot est difficile à prononcer.",
+          "chinese": "這個字很難發音。"
+        },
+        {
+          "french": "Cette règle est facile à apprendre.",
+          "chinese": "這個規則容易學。"
+        },
+        {
+          "french": "Ils sont difficiles à comprendre.",
+          "chinese": "它們很難理解。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_grammar_016",
+      "title_fr": "Quand + présent",
+      "title_zh": "一般情況",
+      "level": "A2",
+      "explanation_zh": "用現在式描述一般習慣。",
+      "formation": "Quand + présent, présent",
+      "usage": "用現在式描述一般習慣。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Quand on étudie des textes anciens, on doit comprendre le contexte historique.",
+          "chinese": "學古文時必須理解歷史背景。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "languages_writing_and_evolution_expressions_001",
+      "french": "Ils utilisaient très peu de mots, mais ça voulait dire beaucoup de choses.",
+      "chinese": "他們用很少的字，但表達很多意思。",
+      "english": "They used very few words, but conveyed a lot of meaning.",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_002",
+      "french": "Ils écrivaient très peu de mots, mais chaque mot avait beaucoup de sens.",
+      "chinese": "他們寫很少的字，但每個字包含很多意思。",
+      "english": "They wrote very few words, but each word carried a lot of meaning.",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_003",
+      "french": "Le plus difficile, c’est qu’un même caractère peut avoir plusieurs sens, même dans un seul texte.",
+      "chinese": "最難的是同一個字即使在同一篇文章也有多種意思。",
+      "english": "The hardest part is that the same character can have several meanings even within one text.",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_004",
+      "french": "Le plus difficile, c’est qu’un même caractère peut avoir un sens différent selon le contexte, même dans un seul texte.",
+      "chinese": "最難的是同一個字即使在同一篇文章也會因上下文而有不同意思。",
+      "english": "The hardest part is that the same character can have different meanings depending on context, even within one text.",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_005",
+      "french": "Le zhuyin est utilisé principalement à Taïwan.",
+      "chinese": "注音主要在台灣使用。",
+      "english": "Zhuyin is mainly used in Taiwan.",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_006",
+      "french": "À Taïwan, on utilise le zhuyin pour apprendre la prononciation du chinois, alors qu’en Chine, on utilise le pinyin.",
+      "chinese": "台灣用注音學中文發音，中國大陸則使用拼音。",
+      "english": "In Taiwan, Zhuyin is used to learn Chinese pronunciation, whereas in mainland China Pinyin is used.",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_007",
+      "french": "Dans l’écriture chinoise ancienne, le caractère « eau » ressemblait à ça.",
+      "chinese": "古代漢字的水長這樣。",
+      "english": "In ancient Chinese writing, the character for water looked like this.",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_008",
+      "french": "Avant, le caractère pour « eau » s’écrivait comme ça.",
+      "chinese": "以前水字是這樣寫的。",
+      "english": "In the past, the character for water was written like this.",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_009",
+      "french": "Oui, c’est vrai. En chinois, les verbes ne changent pas selon le temps. Mais je pense que les caractères et les tons sont difficiles pour les étrangers.",
+      "chinese": "對，中文動詞不隨時態變化，但漢字和聲調對外國人很難。",
+      "english": "Yes, that is true. Chinese verbs do not change according to tense, but I think characters and tones are difficult for foreigners.",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_010",
+      "french": "En chinois classique, les phrases sont souvent très courtes, mais elles contiennent beaucoup de sens.",
+      "chinese": "文言文句子很短但含義豐富。",
+      "english": "Classical Chinese sentences are often short but carry much meaning.",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_011",
+      "french": "Un seul caractère peut exprimer plusieurs idées.",
+      "chinese": "一個字可能表達多種含義。",
+      "english": "A single character can express several ideas.",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_012",
+      "french": "C’est pour ça qu’on doit analyser les mots et le contexte historique pour bien comprendre.",
+      "chinese": "所以必須分析字詞與歷史背景才能理解。",
+      "english": "That is why we must analyze words and historical context to understand.",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_013",
+      "french": "Les textes sont courts, mais difficiles à comprendre, parce que les mots sont différents du chinois moderne.",
+      "chinese": "古文很短但難懂，因為用詞與現代中文不同。",
+      "english": "The texts are short but difficult to understand because the words differ from modern Chinese.",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_014",
+      "french": "Oui, beaucoup ! Certains mots ont un sens différent aujourd’hui.",
+      "chinese": "對，變化很多，有些詞現在意思不同。",
+      "english": "Yes, a lot! Some words have a different meaning today.",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_015",
+      "french": "Oui, le chinois a beaucoup évolué. Les caractères anciens étaient très différents de ceux d’aujourd’hui. Mais certains caractères sont encore reconnaissables.",
+      "chinese": "中文演變很多，古代字形和現在不同，但部分仍可辨認。",
+      "english": "Chinese has evolved a lot. Ancient characters were very different from today's, but some remain recognizable.",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_016",
+      "french": "À Taïwan, on utilise les caractères traditionnels, alors qu’en Chine continentale, on utilise les caractères simplifiés.",
+      "chinese": "台灣使用繁體字，中國大陸使用簡體字。",
+      "english": "Taiwan uses traditional characters, whereas mainland China uses simplified characters.",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_017",
+      "french": "Et la langue écrite était aussi très différente. En chinois classique, les phrases étaient souvent beaucoup plus courtes qu’aujourd’hui.",
+      "chinese": "書面語也不同，文言文句子通常比今天短很多。",
+      "english": "Written language was also very different. Classical Chinese sentences were often much shorter than today.",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_018",
+      "french": "Avant, les Coréens utilisaient aussi les caractères chinois, mais aujourd’hui, ils ont leur propre alphabet.",
+      "chinese": "以前韓國人也使用漢字，現在有自己的字母系統。",
+      "english": "In the past Koreans also used Chinese characters, but today they have their own alphabet.",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_019",
+      "french": "Il faut les apprendre par cœur.",
+      "chinese": "必須背熟它們。",
+      "english": "They must be memorized.",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "teacher"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_020",
+      "french": "La langue a énormément évolué.",
+      "chinese": "語言演變非常大。",
+      "english": "The language has evolved enormously.",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "teacher"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_021",
+      "french": "La langue a évolué, elle a changé avec le temps ?",
+      "chinese": "語言隨時間演變了嗎？",
+      "english": "Has the language evolved over time?",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "teacher"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_022",
+      "french": "Pour le chinois, c’est pareil ?",
+      "chinese": "中文也是一樣嗎？",
+      "english": "Is it the same for Chinese?",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "teacher"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_023",
+      "french": "Est-ce que le vocabulaire a beaucoup changé ou est-ce que c’est facile à comprendre ?",
+      "chinese": "詞彙變化很大嗎，還是容易理解？",
+      "english": "Has the vocabulary changed a lot, or is it easy to understand?",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "teacher"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_024",
+      "french": "Est-ce que l’écriture est très différente ?",
+      "chinese": "書寫方式差很多嗎？",
+      "english": "Is the writing very different?",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "teacher"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_025",
+      "french": "Ils sont difficiles à comprendre.",
+      "chinese": "它們難以理解。",
+      "english": "They are difficult to understand.",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "teacher"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_026",
+      "french": "Ils sont presque impossibles à comprendre pour moi.",
+      "chinese": "對我而言幾乎無法理解。",
+      "english": "They are almost impossible for me to understand.",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "teacher"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_027",
+      "french": "Mais le verbe en lui-même ne change pas beaucoup, n’est-ce pas ?",
+      "chinese": "但動詞本身不太改變，對吧？",
+      "english": "But the verb itself does not change much, does it?",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "teacher"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_028",
+      "french": "Au Moyen Âge, le S, ça s’écrivait comme ça.",
+      "chinese": "中世紀的 S 是這樣寫的。",
+      "english": "In the Middle Ages, S was written like this.",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "teacher"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_029",
+      "french": "Ah bon ?",
+      "chinese": "真的嗎？",
+      "english": "Really?",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "口語",
+      "alternatives": [],
+      "source_type": "teacher"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_030",
+      "french": "Ouais.",
+      "chinese": "對。",
+      "english": "Yeah.",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "口語",
+      "alternatives": [],
+      "source_type": "teacher"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_031",
+      "french": "Voilà.",
+      "chinese": "就是這樣。",
+      "english": "There you go.",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "口語",
+      "alternatives": [],
+      "source_type": "teacher"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_032",
+      "french": "En fait",
+      "chinese": "其實",
+      "english": "Actually",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "teacher"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_033",
+      "french": "J’imagine",
+      "chinese": "我想應該是",
+      "english": "I imagine",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "teacher"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_034",
+      "french": "Je sais pas",
+      "chinese": "我不知道",
+      "english": "I don't know",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "teacher"
+    },
+    {
+      "id": "languages_writing_and_evolution_expressions_035",
+      "french": "Enfin",
+      "chinese": "或者說、總之",
+      "english": "Or rather / well",
+      "context": "語言、文字系統與歷史演變",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "teacher"
+    }
+  ],
+  "corrections": [],
+  "learning_notes": [
+    {
+      "id": "languages_writing_and_evolution_learning_notes_001",
+      "title": "中文與法文動詞",
+      "content_zh": "中文動詞不因時態而屈折變化，但時間詞及了、過、正在等體貌標記提供時間或動作狀態資訊。",
+      "examples": [
+        "我吃飯。 / Je mange.",
+        "我昨天吃了飯。 / J’ai mangé hier.",
+        "我明天會吃飯。 / Je mangerai demain."
+      ],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_learning_notes_002",
+      "title": "文言文的精簡與多義",
+      "content_zh": "文言文常省略成分；同一字在同一作品不同位置可能有不同含義，須依語境判斷。不能將每個字都理解為同時表達多種想法。",
+      "examples": [],
+      "source_type": [
+        "user",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_learning_notes_003",
+      "title": "注音與拼音",
+      "content_zh": "注音主要在台灣使用，而非全球只有台灣有人使用；principalement 比 seulement 精確。",
+      "examples": [],
+      "source_type": [
+        "user",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_learning_notes_004",
+      "title": "韓國文字",
+      "content_zh": "Hanja（한자）是韓國漢字；Hangeul（한글）是十五世紀朝鮮世宗時期創製的文字，並非直接從漢字演變。",
+      "examples": [
+        "물（水）",
+        "水（Hanja）"
+      ],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_learning_notes_005",
+      "title": "中古法文與字形",
+      "content_zh": "老師描述約西元1000年的法文文本難以理解，詞彙及拼寫隨時間變化。長 s（ſ）是可能的示例，但未看到老師實際展示的字形。",
+      "examples": [],
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "languages_writing_and_evolution_learning_notes_006",
+      "title": "課堂逐字稿訂正",
+      "content_zh": "le ce qui était difficile 中 le 為多餘詞；beaucoup de conjugaison différentes 應為 beaucoup de conjugaisons différentes；Chinois classique, les textes sont souvent courts 可整理為 En chinois classique, les textes sont souvent courts。這些不是已確認的使用者個人錯誤。",
+      "examples": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_learning_notes_007",
+      "title": "口語省略",
+      "content_zh": "Je sais pas 是口語省略 ne，完整形式 Je ne sais pas；ouais 比 oui 更口語。",
+      "examples": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "languages_writing_and_evolution_learning_notes_008",
+      "title": "老師的長問句",
+      "content_zh": "Et quand vous étudiez ces poèmes classiques, ces poésies classiques, est-ce que vous faites des analyses des œuvres, j’imagine, des analyses de la langue, des analyses, je sais pas, du contexte, des mots ? 意思是學古典詩歌時是否分析作品、語言、背景及字詞。",
+      "examples": [],
+      "source_type": "teacher"
+    },
+    {
+      "id": "languages_writing_and_evolution_learning_notes_009",
+      "title": "老師的語言演變提問",
+      "content_zh": "Mais je parle plus spécifiquement de l’évolution de la langue, enfin de la langue écrite, de l’écriture. 老師澄清關注書面語和文字的演變，而非單純歷史長度。",
+      "examples": [],
+      "source_type": "teacher"
+    }
+  ],
+  "unverified_content": [
+    {
+      "id": "languages_writing_and_evolution_unverified_content_001",
+      "original": "Chamdamgar",
+      "reason": "使用者記錄的聲音，語言及詞義不明。",
+      "source_type": "user"
+    },
+    {
+      "id": "languages_writing_and_evolution_unverified_content_002",
+      "original": "Mon mandarin, quand j’étais à l’université.",
+      "reason": "開頭缺漏，可能在說大學學中文。",
+      "source_type": "teacher"
+    },
+    {
+      "id": "languages_writing_and_evolution_unverified_content_003",
+      "original": "En langue 1000",
+      "reason": "可能是 en l’an 1000，未確認。",
+      "source_type": "teacher"
+    },
+    {
+      "id": "languages_writing_and_evolution_unverified_content_004",
+      "original": "Dixième, trois mille, six mille ans, quatre mille ans.",
+      "reason": "年代與語意不完整。",
+      "source_type": "teacher"
+    },
+    {
+      "id": "languages_writing_and_evolution_unverified_content_005",
+      "original": "Poèmes, c’est là ?",
+      "reason": "開頭不完整。",
+      "source_type": "teacher"
+    },
+    {
+      "id": "languages_writing_and_evolution_unverified_content_006",
+      "original": "Ah ! Pour comprendre.",
+      "reason": "不能確定為「我懂了」。",
+      "source_type": "teacher"
+    },
+    {
+      "id": "languages_writing_and_evolution_unverified_content_007",
+      "original": "C’est pas chinois, c’est hanji, c’est sino.",
+      "reason": "可能是 Hanja，未確認。",
+      "source_type": "teacher"
+    },
+    {
+      "id": "languages_writing_and_evolution_unverified_content_008",
+      "original": "Je n’ai pas compris, quand j’ai vu, que je regarde toi, coréen.",
+      "reason": "無法還原原意。",
+      "source_type": "teacher"
+    },
+    {
+      "id": "languages_writing_and_evolution_unverified_content_009",
+      "original": "C’est un très long ancien coréen classique. Et il y a quelques mots... on peut parler...",
+      "reason": "語句不完整。",
+      "source_type": "teacher"
+    },
+    {
+      "id": "languages_writing_and_evolution_unverified_content_010",
+      "original": "Au Moyen Âge, le S, ça s’écrivait comme ça.",
+      "reason": "未看到展示字形，不能確認為長 s。",
+      "source_type": "teacher"
+    },
+    {
+      "id": "languages_writing_and_evolution_unverified_content_011",
+      "original": "Oui, c’est facile à comprendre. / Ils sont difficiles à comprendre.",
+      "reason": "逐字稿前後矛盾，無法確認說話者與是否口誤。",
+      "source_type": "teacher"
+    }
+  ]
+}

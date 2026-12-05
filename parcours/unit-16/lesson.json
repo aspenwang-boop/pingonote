@@ -1,0 +1,1663 @@
+{
+  "unit": {
+    "id": "unit_16",
+    "title_fr": "L’impératif et les urgences",
+    "title_zh_TW": "命令式與緊急狀況",
+    "level": "A2",
+    "topics_zh_TW": [
+      "命令式",
+      "緊急求助",
+      "救援情境"
+    ],
+    "vocabulary": [
+      {
+        "id": "U16-V103",
+        "fr": "l’impératif",
+        "zh_TW": "命令式",
+        "en": "imperative",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_103",
+              "french": "l’impératif",
+              "chinese": "命令式",
+              "english": "imperative",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-V104",
+        "fr": "revoir",
+        "zh_TW": "複習",
+        "en": "to review",
+        "pos": "verb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_104",
+              "french": "revoir",
+              "chinese": "複習",
+              "english": "to review",
+              "part_of_speech": "verb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-V105",
+        "fr": "si besoin",
+        "zh_TW": "如果有需要",
+        "en": "if necessary",
+        "pos": "expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_105",
+              "french": "si besoin",
+              "chinese": "如果有需要",
+              "english": "if necessary",
+              "part_of_speech": "expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-V106",
+        "fr": "la prochaine leçon",
+        "zh_TW": "下一堂課",
+        "en": "next lesson",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_106",
+              "french": "la prochaine leçon",
+              "chinese": "下一堂課",
+              "english": "next lesson",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-V107",
+        "fr": "poser une question",
+        "zh_TW": "提出問題",
+        "en": "to ask a question",
+        "pos": "expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_107",
+              "french": "poser une question",
+              "chinese": "提出問題",
+              "english": "to ask a question",
+              "part_of_speech": "expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-V108",
+        "fr": "terminer",
+        "zh_TW": "結束",
+        "en": "to finish",
+        "pos": "verb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_108",
+              "french": "terminer",
+              "chinese": "結束",
+              "english": "to finish",
+              "part_of_speech": "verb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-V109",
+        "fr": "une urgence",
+        "zh_TW": "緊急情況",
+        "en": "emergency",
+        "pos": "noun",
+        "example_fr": "On peut envoyer un SMS au 114 en cas d’urgence.",
+        "example_zh_TW": "遇到緊急情況時，可以傳簡訊到 114。",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_109",
+              "french": "une urgence",
+              "chinese": "緊急情況",
+              "english": "emergency",
+              "part_of_speech": "noun",
+              "example_fr": "On peut envoyer un SMS au 114 en cas d’urgence.",
+              "example_zh": "遇到緊急情況時，可以傳簡訊到 114。",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-V110",
+        "fr": "une situation dangereuse",
+        "zh_TW": "危險情況",
+        "en": "dangerous situation",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_110",
+              "french": "une situation dangereuse",
+              "chinese": "危險情況",
+              "english": "dangerous situation",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-V111",
+        "fr": "un incendie",
+        "zh_TW": "火災",
+        "en": "fire",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_111",
+              "french": "un incendie",
+              "chinese": "火災",
+              "english": "fire",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-V112",
+        "fr": "le feu",
+        "zh_TW": "火",
+        "en": "fire",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_112",
+              "french": "le feu",
+              "chinese": "火",
+              "english": "fire",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-V114",
+        "fr": "les sapeurs-pompiers",
+        "zh_TW": "消防員",
+        "en": "firefighters",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_114",
+              "french": "les sapeurs-pompiers",
+              "chinese": "消防員",
+              "english": "firefighters",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-V115",
+        "fr": "intervenir",
+        "zh_TW": "介入、出動處理",
+        "en": "to intervene",
+        "pos": "verb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_115",
+              "french": "intervenir",
+              "chinese": "介入、出動處理",
+              "english": "to intervene",
+              "part_of_speech": "verb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-V116",
+        "fr": "être en danger",
+        "zh_TW": "處於危險中",
+        "en": "to be in danger",
+        "pos": "expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_116",
+              "french": "être en danger",
+              "chinese": "處於危險中",
+              "english": "to be in danger",
+              "part_of_speech": "expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-V117",
+        "fr": "être bloqué(e)",
+        "zh_TW": "被困住",
+        "en": "to be stuck",
+        "pos": "expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_117",
+              "french": "être bloqué(e)",
+              "chinese": "被困住",
+              "english": "to be stuck",
+              "part_of_speech": "expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-V118",
+        "fr": "être coincé(e)",
+        "zh_TW": "卡住、受困",
+        "en": "to be trapped",
+        "pos": "expression",
+        "example_fr": "Je suis coincée dans l’ascenseur.",
+        "example_zh_TW": "我被困在電梯裡。",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_118",
+              "french": "être coincé(e)",
+              "chinese": "卡住、受困",
+              "english": "to be trapped",
+              "part_of_speech": "expression",
+              "example_fr": "Je suis coincée dans l’ascenseur.",
+              "example_zh": "我被困在電梯裡。",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-V119",
+        "fr": "être perdu(e)",
+        "zh_TW": "迷路",
+        "en": "to be lost",
+        "pos": "expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_119",
+              "french": "être perdu(e)",
+              "chinese": "迷路",
+              "english": "to be lost",
+              "part_of_speech": "expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-V120",
+        "fr": "la forêt",
+        "zh_TW": "森林",
+        "en": "forest",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_120",
+              "french": "la forêt",
+              "chinese": "森林",
+              "english": "forest",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-V121",
+        "fr": "la montagne",
+        "zh_TW": "山",
+        "en": "mountain",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_121",
+              "french": "la montagne",
+              "chinese": "山",
+              "english": "mountain",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-V122",
+        "fr": "une ambulance",
+        "zh_TW": "救護車",
+        "en": "ambulance",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_122",
+              "french": "une ambulance",
+              "chinese": "救護車",
+              "english": "ambulance",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-V123",
+        "fr": "un médecin",
+        "zh_TW": "醫生",
+        "en": "doctor",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_123",
+              "french": "un médecin",
+              "chinese": "醫生",
+              "english": "doctor",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-V124",
+        "fr": "l’hôpital",
+        "zh_TW": "醫院",
+        "en": "hospital",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_124",
+              "french": "l’hôpital",
+              "chinese": "醫院",
+              "english": "hospital",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-V125",
+        "fr": "un centre spécialisé",
+        "zh_TW": "專科中心",
+        "en": "specialized center",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_125",
+              "french": "un centre spécialisé",
+              "chinese": "專科中心",
+              "english": "specialized center",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-V126",
+        "fr": "le plus proche",
+        "zh_TW": "最近的",
+        "en": "the nearest",
+        "pos": "adjective",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_126",
+              "french": "le plus proche",
+              "chinese": "最近的",
+              "english": "the nearest",
+              "part_of_speech": "adjective",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-V127",
+        "fr": "mettre en contact avec",
+        "zh_TW": "幫忙聯繫",
+        "en": "to put in contact with",
+        "pos": "expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_127",
+              "french": "mettre en contact avec",
+              "chinese": "幫忙聯繫",
+              "english": "to put in contact with",
+              "part_of_speech": "expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-V128",
+        "fr": "envoyer",
+        "zh_TW": "派遣、送出",
+        "en": "to send",
+        "pos": "verb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_128",
+              "french": "envoyer",
+              "chinese": "派遣、送出",
+              "english": "to send",
+              "part_of_speech": "verb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-V129",
+        "fr": "appeler",
+        "zh_TW": "打電話",
+        "en": "to call",
+        "pos": "verb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_129",
+              "french": "appeler",
+              "chinese": "打電話",
+              "english": "to call",
+              "part_of_speech": "verb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-V130",
+        "fr": "le SAMU",
+        "zh_TW": "緊急醫療救護服務",
+        "en": "emergency medical service",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_130",
+              "french": "le SAMU",
+              "chinese": "緊急醫療救護服務",
+              "english": "emergency medical service",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-V131",
+        "fr": "la police / la gendarmerie",
+        "zh_TW": "警察／憲兵",
+        "en": "police / gendarmerie",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_131",
+              "french": "la police / la gendarmerie",
+              "chinese": "警察／憲兵",
+              "english": "police / gendarmerie",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-V132",
+        "fr": "les personnes sourdes",
+        "zh_TW": "聾人",
+        "en": "deaf people",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_132",
+              "french": "les personnes sourdes",
+              "chinese": "聾人",
+              "english": "deaf people",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-V133",
+        "fr": "les personnes malentendantes",
+        "zh_TW": "聽力受損者",
+        "en": "hard-of-hearing people",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_133",
+              "french": "les personnes malentendantes",
+              "chinese": "聽力受損者",
+              "english": "hard-of-hearing people",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-V134",
+        "fr": "la langue des signes",
+        "zh_TW": "手語",
+        "en": "sign language",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_134",
+              "french": "la langue des signes",
+              "chinese": "手語",
+              "english": "sign language",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-V135",
+        "fr": "un SMS",
+        "zh_TW": "簡訊",
+        "en": "text message",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_135",
+              "french": "un SMS",
+              "chinese": "簡訊",
+              "english": "text message",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "id": "U16-G005",
+        "name": "Impératif：三個人稱及一般變位",
+        "explanation_zh_TW": "命令式用來下指令、給建議或請求；只用 tu、nous、vous 並省略主詞。",
+        "formation": "通常沿用現在式 tu/nous/vous 變位，省略主詞。parler: parle, parlons, parlez；finir: finis, finissons, finissez；prendre: prends, prenons, prenez。一般 -er 動詞 tu 形式去掉 s。",
+        "usage": "日常提醒、請求、指示。",
+        "examples": [
+          {
+            "fr": "Écoutez !",
+            "zh_TW": "請聽！",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "Écoutez"
+              }
+            ]
+          },
+          {
+            "fr": "Pensez à revoir l’impératif si besoin.",
+            "zh_TW": "如果有需要，記得複習命令式。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "Pensez"
+              }
+            ]
+          },
+          {
+            "fr": "Regarde !",
+            "zh_TW": "看！",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "Regarde"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [
+          "錯：Parles !（一般 -er 動詞 tu 命令式）；正：Parle !"
+        ],
+        "comparisons": [
+          "現在式 Tu écoutes. 有主詞；命令式 Écoute ! 省略主詞。"
+        ],
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "grammar_005",
+              "title": "Impératif：三個人稱及一般變位",
+              "unit_id": "unit_03",
+              "level": "A2",
+              "explanation_zh": "命令式用來下指令、給建議或請求；只用 tu、nous、vous 並省略主詞。",
+              "formation": "通常沿用現在式 tu/nous/vous 變位，省略主詞。parler: parle, parlons, parlez；finir: finis, finissons, finissez；prendre: prends, prenons, prenez。一般 -er 動詞 tu 形式去掉 s。",
+              "usage": "日常提醒、請求、指示。",
+              "examples": [
+                {
+                  "fr": "Écoutez !",
+                  "zh": "請聽！"
+                },
+                {
+                  "fr": "Pensez à revoir l’impératif si besoin.",
+                  "zh": "如果有需要，記得複習命令式。"
+                },
+                {
+                  "fr": "Regarde !",
+                  "zh": "看！"
+                }
+              ],
+              "common_mistakes": [
+                "錯：Parles !（一般 -er 動詞 tu 命令式）；正：Parle !"
+              ],
+              "comparisons": [
+                "現在式 Tu écoutes. 有主詞；命令式 Écoute ! 省略主詞。"
+              ],
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-G006",
+        "name": "Impératif：不規則與 y/en 例外",
+        "explanation_zh_TW": "être、avoir、savoir、aller 命令式須特別記憶；一般 -er 動詞 tu 命令式若接 y 或 en，通常加回 s 以利發音。",
+        "formation": "être: sois, soyons, soyez；avoir: aie, ayons, ayez；savoir: sache, sachons, sachez；aller: va, allons, allez；但 vas-y, manges-en。",
+        "usage": "勸告、指示與短句。",
+        "examples": [
+          {
+            "fr": "Sois prudent !",
+            "zh_TW": "小心！",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "Sois"
+              }
+            ]
+          },
+          {
+            "fr": "Vas-y !",
+            "zh_TW": "去吧！",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "Vas"
+              },
+              {
+                "kind": "structure",
+                "text": "y"
+              }
+            ]
+          },
+          {
+            "fr": "Manges-en !",
+            "zh_TW": "吃一些吧！",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "Manges"
+              },
+              {
+                "kind": "structure",
+                "text": "en"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [
+          "錯：Va-y !；正：Vas-y !"
+        ],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2-B1",
+            "record": {
+              "id": "grammar_006",
+              "title": "Impératif：不規則與 y/en 例外",
+              "unit_id": "unit_03",
+              "level": "A2-B1",
+              "explanation_zh": "être、avoir、savoir、aller 命令式須特別記憶；一般 -er 動詞 tu 命令式若接 y 或 en，通常加回 s 以利發音。",
+              "formation": "être: sois, soyons, soyez；avoir: aie, ayons, ayez；savoir: sache, sachons, sachez；aller: va, allons, allez；但 vas-y, manges-en。",
+              "usage": "勸告、指示與短句。",
+              "examples": [
+                {
+                  "fr": "Sois prudent !",
+                  "zh": "小心！"
+                },
+                {
+                  "fr": "Vas-y !",
+                  "zh": "去吧！"
+                },
+                {
+                  "fr": "Manges-en !",
+                  "zh": "吃一些吧！"
+                }
+              ],
+              "common_mistakes": [
+                "錯：Va-y !；正：Vas-y !"
+              ],
+              "comparisons": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-G007",
+        "name": "Impératif：否定式",
+        "explanation_zh_TW": "否定命令式以 ne…pas 包住命令式動詞。",
+        "formation": "Ne/N’ + impératif + pas。",
+        "usage": "禁止、提醒不要做某事。",
+        "examples": [
+          {
+            "fr": "Ne parle pas !",
+            "zh_TW": "不要說話！",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Ne"
+              },
+              {
+                "kind": "form",
+                "text": "parle"
+              },
+              {
+                "kind": "structure",
+                "text": "pas"
+              }
+            ]
+          },
+          {
+            "fr": "Ne bougez pas !",
+            "zh_TW": "請不要動！",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Ne"
+              },
+              {
+                "kind": "form",
+                "text": "bougez"
+              },
+              {
+                "kind": "structure",
+                "text": "pas"
+              }
+            ]
+          },
+          {
+            "fr": "N’oubliez pas !",
+            "zh_TW": "不要忘記！",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "N’"
+              },
+              {
+                "kind": "form",
+                "text": "oubliez"
+              },
+              {
+                "kind": "structure",
+                "text": "pas"
+              }
+            ]
+          },
+          {
+            "fr": "Ne soyez pas en retard !",
+            "zh_TW": "請不要遲到！",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Ne"
+              },
+              {
+                "kind": "form",
+                "text": "soyez"
+              },
+              {
+                "kind": "structure",
+                "text": "pas"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "grammar_007",
+              "title": "Impératif：否定式",
+              "unit_id": "unit_03",
+              "level": "A2",
+              "explanation_zh": "否定命令式以 ne…pas 包住命令式動詞。",
+              "formation": "Ne/N’ + impératif + pas。",
+              "usage": "禁止、提醒不要做某事。",
+              "examples": [
+                {
+                  "fr": "Ne parle pas !",
+                  "zh": "不要說話！"
+                },
+                {
+                  "fr": "Ne bougez pas !",
+                  "zh": "請不要動！"
+                },
+                {
+                  "fr": "N’oubliez pas !",
+                  "zh": "不要忘記！"
+                },
+                {
+                  "fr": "Ne soyez pas en retard !",
+                  "zh": "請不要遲到！"
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-G016",
+        "name": "Si jamais / en cas de",
+        "explanation_zh_TW": "si jamais + 子句表示萬一；en cas de + 名詞表示發生某種情況時。",
+        "formation": "Si jamais + proposition；en cas de/d’ + nom。",
+        "usage": "緊急情況說明與指示。",
+        "examples": [
+          {
+            "fr": "Si jamais quelqu’un entre chez vous, appelez le 17.",
+            "zh_TW": "萬一有人闖進你家，就打 17。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Si jamais"
+              }
+            ]
+          },
+          {
+            "fr": "En cas d’incendie, appelez les pompiers.",
+            "zh_TW": "發生火災時，請打給消防隊。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "En cas d’"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [
+          "si jamais 後接完整子句；en cas de 後接名詞。"
+        ],
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "grammar_016",
+              "title": "Si jamais / en cas de",
+              "unit_id": "unit_03",
+              "level": "A2",
+              "explanation_zh": "si jamais + 子句表示萬一；en cas de + 名詞表示發生某種情況時。",
+              "formation": "Si jamais + proposition；en cas de/d’ + nom。",
+              "usage": "緊急情況說明與指示。",
+              "examples": [
+                {
+                  "fr": "Si jamais quelqu’un entre chez vous, appelez le 17.",
+                  "zh": "萬一有人闖進你家，就打 17。"
+                },
+                {
+                  "fr": "En cas d’incendie, appelez les pompiers.",
+                  "zh": "發生火災時，請打給消防隊。"
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [
+                "si jamais 後接完整子句；en cas de 後接名詞。"
+              ],
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-G017",
+        "name": "Ne…pas uniquement…mais aussi / non seulement…mais aussi",
+        "explanation_zh_TW": "不只……也……，用來擴充某機構或事物的功能。",
+        "formation": "ne…pas uniquement…mais aussi…；non seulement…mais aussi…。",
+        "usage": "說明消防隊不只處理火災。",
+        "examples": [
+          {
+            "fr": "Les pompiers interviennent non seulement en cas d’incendie, mais aussi dans d’autres situations dangereuses.",
+            "zh_TW": "消防隊不只處理火災，也會處理其他危險情況。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "non seulement"
+              },
+              {
+                "kind": "structure",
+                "text": "mais aussi"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "B1",
+            "record": {
+              "id": "grammar_017",
+              "title": "Ne…pas uniquement…mais aussi / non seulement…mais aussi",
+              "unit_id": "unit_03",
+              "level": "B1",
+              "explanation_zh": "不只……也……，用來擴充某機構或事物的功能。",
+              "formation": "ne…pas uniquement…mais aussi…；non seulement…mais aussi…。",
+              "usage": "說明消防隊不只處理火災。",
+              "examples": [
+                {
+                  "fr": "Les pompiers interviennent non seulement en cas d’incendie, mais aussi dans d’autres situations dangereuses.",
+                  "zh": "消防隊不只處理火災，也會處理其他危險情況。"
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [],
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "expressions": [
+      {
+        "id": "U16-E027",
+        "fr": "Pensez à revoir l’impératif si besoin.",
+        "zh_TW": "有需要的話記得複習命令式。",
+        "context_zh_TW": "老師提醒",
+        "pattern": "penser à + infinitif",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_027",
+              "french": "Pensez à revoir l’impératif si besoin.",
+              "chinese": "有需要的話記得複習命令式。",
+              "context": "老師提醒",
+              "pattern": "penser à + infinitif",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-E028",
+        "fr": "Si vous avez des questions, vous pouvez me les poser.",
+        "zh_TW": "如果有問題，你們可以問我。",
+        "context_zh_TW": "課堂提問",
+        "pattern": "Si + présent, pouvoir + infinitif",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_028",
+              "french": "Si vous avez des questions, vous pouvez me les poser.",
+              "chinese": "如果有問題，你們可以問我。",
+              "context": "課堂提問",
+              "pattern": "Si + présent, pouvoir + infinitif",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-E029",
+        "fr": "Si jamais quelqu’un entre chez vous, appelez le 17.",
+        "zh_TW": "萬一有人闖進家裡，就打 17。",
+        "context_zh_TW": "安全提醒",
+        "pattern": "si jamais + proposition",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_029",
+              "french": "Si jamais quelqu’un entre chez vous, appelez le 17.",
+              "chinese": "萬一有人闖進家裡，就打 17。",
+              "context": "安全提醒",
+              "pattern": "si jamais + proposition",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-E030",
+        "fr": "En cas d’incendie, appelez les pompiers.",
+        "zh_TW": "發生火災時，請打給消防隊。",
+        "context_zh_TW": "求救",
+        "pattern": "en cas de + nom",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_030",
+              "french": "En cas d’incendie, appelez les pompiers.",
+              "chinese": "發生火災時，請打給消防隊。",
+              "context": "求救",
+              "pattern": "en cas de + nom",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-E031",
+        "fr": "Je suis coincée dans l’ascenseur.",
+        "zh_TW": "我被困在電梯裡。",
+        "context_zh_TW": "求救",
+        "pattern": "être coincé(e) dans + lieu",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_031",
+              "french": "Je suis coincée dans l’ascenseur.",
+              "chinese": "我被困在電梯裡。",
+              "context": "求救",
+              "pattern": "être coincé(e) dans + lieu",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-E032",
+        "fr": "Je suis perdue.",
+        "zh_TW": "我迷路了。",
+        "context_zh_TW": "求救",
+        "pattern": "être perdu(e)",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_032",
+              "french": "Je suis perdue.",
+              "chinese": "我迷路了。",
+              "context": "求救",
+              "pattern": "être perdu(e)",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-E033",
+        "fr": "J’ai besoin d’aide !",
+        "zh_TW": "我需要幫忙！",
+        "context_zh_TW": "求救",
+        "pattern": "avoir besoin de + nom",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_033",
+              "french": "J’ai besoin d’aide !",
+              "chinese": "我需要幫忙！",
+              "context": "求救",
+              "pattern": "avoir besoin de + nom",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-E034",
+        "fr": "Il y a un incendie !",
+        "zh_TW": "發生火災了！",
+        "context_zh_TW": "求救",
+        "pattern": "il y a + nom",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_034",
+              "french": "Il y a un incendie !",
+              "chinese": "發生火災了！",
+              "context": "求救",
+              "pattern": "il y a + nom",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-E035",
+        "fr": "Pouvez-vous envoyer une ambulance ?",
+        "zh_TW": "可以派救護車嗎？",
+        "context_zh_TW": "醫療求救",
+        "pattern": "Pouvez-vous + infinitif ?",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_035",
+              "french": "Pouvez-vous envoyer une ambulance ?",
+              "chinese": "可以派救護車嗎？",
+              "context": "醫療求救",
+              "pattern": "Pouvez-vous + infinitif ?",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-E036",
+        "fr": "Je ne parle pas bien français.",
+        "zh_TW": "我的法文不太好。",
+        "context_zh_TW": "求救／溝通",
+        "pattern": "ne pas bien parler + langue",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_036",
+              "french": "Je ne parle pas bien français.",
+              "chinese": "我的法文不太好。",
+              "context": "求救／溝通",
+              "pattern": "ne pas bien parler + langue",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-E037",
+        "fr": "On peut envoyer un SMS au 114 en cas d’urgence.",
+        "zh_TW": "緊急時可以發簡訊到 114。",
+        "context_zh_TW": "無障礙求救",
+        "pattern": "envoyer un SMS à + numéro",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_037",
+              "french": "On peut envoyer un SMS au 114 en cas d’urgence.",
+              "chinese": "緊急時可以發簡訊到 114。",
+              "context": "無障礙求救",
+              "pattern": "envoyer un SMS à + numéro",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U16-E038",
+        "fr": "Le SAMU vous met en contact avec un médecin.",
+        "zh_TW": "SAMU 會幫你聯繫醫生。",
+        "context_zh_TW": "醫療救援",
+        "pattern": "mettre quelqu’un en contact avec",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_038",
+              "french": "Le SAMU vous met en contact avec un médecin.",
+              "chinese": "SAMU 會幫你聯繫醫生。",
+              "context": "醫療救援",
+              "pattern": "mettre quelqu’un en contact avec",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      }
+    ],
+    "learning_notes": [
+      {
+        "file": "french_notes_2026-10-15_units_01-04.json",
+        "level": "A2",
+        "record": {
+          "id": "note_007",
+          "title": "法國緊急電話 15 / 17 / 18 / 112 / 114",
+          "content_zh": "15：SAMU 緊急醫療；17：警察／憲兵；18：消防與救援；112：歐盟通用緊急求助；114：提供給聾人、聽力或說話困難者的文字／視訊等緊急求助管道。112 不保證能使用自己的母語。114 也可發送 SMS。",
+          "examples": [
+            {
+              "fr": "Le 114 est un numéro d’urgence pour les personnes sourdes et malentendantes.",
+              "zh": "114 是為聾人及聽障者設立的緊急求助號碼。"
+            }
+          ],
+          "unit_id": "unit_03",
+          "source_type": [
+            "teacher",
+            "assistant"
+          ]
+        }
+      }
+    ],
+    "corrections": [],
+    "import_sources": [
+      {
+        "file": "french_notes_2026-10-15_units_01-04.json",
+        "level": "A2",
+        "unit": {
+          "id": "unit_03",
+          "title": "L’impératif et les urgences",
+          "topics": [
+            "impératif",
+            "numéros d’urgence",
+            "secours"
+          ]
+        },
+        "lesson_date": "2026-10-15",
+        "schema_version": "1.0",
+        "document_type": "french_learning_notes",
+        "source_conversation": "current_conversation_only",
+        "archived_notes": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "note_009",
+              "title": "老師下課提醒",
+              "content_zh": "下堂課前複習 l’impératif 與 le futur，尤其命令式 tu/nous/vous、futur simple 字尾與不規則詞根。",
+              "examples": [
+                {
+                  "fr": "Pensez à revoir l’impératif si besoin pour notre prochaine leçon.",
+                  "zh": "有需要的話，記得在下一堂課前複習命令式。"
+                }
+              ],
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      }
+    ],
+    "vocabulary_refs": [
+      {
+        "unit_id": "unit_13",
+        "entry_id": "U13-V003",
+        "source": {
+          "file": "french_notes_2026-10-15_units_01-04.json",
+          "level": "A2",
+          "record": {
+            "id": "vocab_113",
+            "french": "la fumée",
+            "chinese": "煙霧",
+            "english": "smoke",
+            "part_of_speech": "noun",
+            "example_fr": null,
+            "example_zh": null,
+            "unit_id": "unit_03",
+            "source_type": "teacher"
+          }
+        }
+      }
+    ]
+  },
+  "activity": {
+    "title_zh": "命令式與緊急狀況",
+    "reading": {
+      "title": "Appeler les secours",
+      "title_en": "Calling Emergency Services",
+      "pairs": [
+        [
+          "Si jamais quelqu’un entre chez vous,",
+          "If someone ever enters your home,"
+        ],
+        [
+          "appelez le 17.",
+          "call 17."
+        ],
+        [
+          "En cas d’incendie,",
+          "In case of a fire,"
+        ],
+        [
+          "appelez les pompiers.",
+          "call the fire department."
+        ]
+      ],
+      "zh": "萬一有人闖進你家，就打 17。發生火災時，請打給消防隊。",
+      "sources": [
+        {
+          "file": "french_notes_2026-10-15_units_01-04.json",
+          "level": "A2",
+          "record": {
+            "id": "grammar_016",
+            "title": "Si jamais / en cas de",
+            "unit_id": "unit_03",
+            "level": "A2",
+            "explanation_zh": "si jamais + 子句表示萬一；en cas de + 名詞表示發生某種情況時。",
+            "formation": "Si jamais + proposition；en cas de/d’ + nom。",
+            "usage": "緊急情況說明與指示。",
+            "examples": [
+              {
+                "fr": "Si jamais quelqu’un entre chez vous, appelez le 17.",
+                "zh": "萬一有人闖進你家，就打 17。"
+              },
+              {
+                "fr": "En cas d’incendie, appelez les pompiers.",
+                "zh": "發生火災時，請打給消防隊。"
+              }
+            ],
+            "common_mistakes": [],
+            "comparisons": [
+              "si jamais 後接完整子句；en cas de 後接名詞。"
+            ],
+            "source_type": [
+              "teacher",
+              "assistant"
+            ]
+          }
+        }
+      ]
+    },
+    "grammar": {}
+  }
+}

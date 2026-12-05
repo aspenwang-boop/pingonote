@@ -1,0 +1,26 @@
+.annotation-tools { position: fixed; top: max(12px, env(safe-area-inset-top)); right: max(16px, env(safe-area-inset-right)); z-index: 100; display: flex; align-items: center; gap: 3px; padding: 4px; background: #fffffff0; border: 1px solid #dedede; border-radius: 999px; box-shadow: 0 2px 6px #2626260d; }
+.annotation-tool { display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 50%; background: transparent; color: #555; cursor: pointer; }
+.annotation-tool[aria-pressed="true"] { background: #292929; color: #fff; }
+.annotation-tool svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.annotation-colors { display: flex; gap: 2px; padding-inline: 3px; }
+.annotation-colors button { width: 32px; height: 36px; border: 0; border-radius: 50%; background: transparent; padding: 6px; cursor: pointer; }
+.annotation-colors button::after { content: ''; display: block; width: 20px; height: 20px; border-radius: 50%; }
+.annotation-colors [data-color="olive"]::after { background: #cad09b; }
+.annotation-colors [data-color="gray"]::after { background: #dededa; }
+.annotation-colors button[aria-pressed="true"]::after { outline: 1px solid #555; outline-offset: 3px; }
+.annotation-tools button:focus-visible { outline: 2px solid #555; outline-offset: 2px; }
+.annotation-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.user-highlight { color: inherit; padding: 0; border-radius: 2px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.highlight-olive { background: #cad09b99; }
+.highlight-gray { background: #dededab3; }
+html[data-annotation-mode="paint"] .reading-pair, html[data-annotation-mode="paint"] .reading-source { cursor: text; user-select: text; -webkit-user-select: text; }
+html[data-annotation-mode="erase"] .user-highlight { cursor: pointer; }
+html[data-annotation-mode] .reading-source.is-highlighted, html[data-annotation-mode] .reading-english .is-highlighted { background: transparent; }
+@media (pointer:coarse) { .annotation-tool { width:44px; height:44px; } .annotation-colors button { width:40px; height:44px; padding:10px; } }
+
+.reading-focus { cursor: pointer; border-radius: 3px; transition: background-color 140ms ease; }
+.reading-focus.is-highlighted { background: #ffed91; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.reading-focus:focus-visible { outline: 2px solid #777; outline-offset: 2px; }
+html[data-annotation-mode="paint"] .reading-focus { cursor: text; }
+html[data-annotation-mode] .reading-focus.is-highlighted { background: transparent; }
+@media (prefers-reduced-motion: reduce) { .reading-focus { transition: none; } }

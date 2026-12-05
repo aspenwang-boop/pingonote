@@ -1,0 +1,2393 @@
+{
+  "unit": {
+    "id": "unit_09",
+    "title_fr": "Vie quotidienne, achats, mode et loisirs",
+    "title_zh_TW": "日常生活、購物、時尚與休閒",
+    "level": "A2",
+    "topics_zh_TW": [
+      "購物與二手市場",
+      "服飾、DIY 與休閒",
+      "生活安排與旅行"
+    ],
+    "vocabulary": [
+      {
+        "id": "U09-V001",
+        "fr": "un achat",
+        "zh_TW": "購買、購物",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_200",
+              "french": "un achat",
+              "chinese": "購買、購物",
+              "english": "purchase",
+              "part_of_speech": "nom masculin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "purchase",
+        "pos": "nom masculin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V002",
+        "fr": "neuf / neuve",
+        "zh_TW": "全新的",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_201",
+              "french": "neuf / neuve",
+              "chinese": "全新的",
+              "english": "new; brand-new",
+              "part_of_speech": "adjectif",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "new; brand-new",
+        "pos": "adjectif",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V003",
+        "fr": "d'occasion",
+        "zh_TW": "二手的",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_202",
+              "french": "d'occasion",
+              "chinese": "二手的",
+              "english": "second-hand",
+              "part_of_speech": "locution adjectivale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "second-hand",
+        "pos": "locution adjectivale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V004",
+        "fr": "économiser de l'argent",
+        "zh_TW": "省錢",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_203",
+              "french": "économiser de l'argent",
+              "chinese": "省錢",
+              "english": "save money",
+              "part_of_speech": "locution verbale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "save money",
+        "pos": "locution verbale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V005",
+        "fr": "dépenser",
+        "zh_TW": "花費",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_204",
+              "french": "dépenser",
+              "chinese": "花費",
+              "english": "spend",
+              "part_of_speech": "verbe",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "spend",
+        "pos": "verbe",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V006",
+        "fr": "réduire",
+        "zh_TW": "減少",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_205",
+              "french": "réduire",
+              "chinese": "減少",
+              "english": "reduce",
+              "part_of_speech": "verbe",
+              "example_fr": "Réduisons nos achats !",
+              "example_zh": "讓我們減少購物！",
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "reduce",
+        "pos": "verbe",
+        "example_fr": "Réduisons nos achats !",
+        "example_zh_TW": "讓我們減少購物！"
+      },
+      {
+        "id": "U09-V007",
+        "fr": "emprunter",
+        "zh_TW": "借用",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_206",
+              "french": "emprunter",
+              "chinese": "借用",
+              "english": "borrow",
+              "part_of_speech": "verbe",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "borrow",
+        "pos": "verbe",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V008",
+        "fr": "partager",
+        "zh_TW": "分享",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_207",
+              "french": "partager",
+              "chinese": "分享",
+              "english": "share",
+              "part_of_speech": "verbe",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "share",
+        "pos": "verbe",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V009",
+        "fr": "un don",
+        "zh_TW": "捐贈",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_208",
+              "french": "un don",
+              "chinese": "捐贈",
+              "english": "donation",
+              "part_of_speech": "nom masculin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "donation",
+        "pos": "nom masculin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V010",
+        "fr": "le partage",
+        "zh_TW": "分享",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_209",
+              "french": "le partage",
+              "chinese": "分享",
+              "english": "sharing",
+              "part_of_speech": "nom masculin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "sharing",
+        "pos": "nom masculin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V011",
+        "fr": "une étagère",
+        "zh_TW": "架子、層架",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_210",
+              "french": "une étagère",
+              "chinese": "架子、層架",
+              "english": "shelf",
+              "part_of_speech": "nom féminin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "shelf",
+        "pos": "nom féminin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V012",
+        "fr": "les soldes",
+        "zh_TW": "折扣季",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_211",
+              "french": "les soldes",
+              "chinese": "折扣季",
+              "english": "sales",
+              "part_of_speech": "nom féminin pluriel",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "sales",
+        "pos": "nom féminin pluriel",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V013",
+        "fr": "en promotion",
+        "zh_TW": "特價中",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_212",
+              "french": "en promotion",
+              "chinese": "特價中",
+              "english": "on sale",
+              "part_of_speech": "locution",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "on sale",
+        "pos": "locution",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V014",
+        "fr": "résister",
+        "zh_TW": "抵抗、克制",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_213",
+              "french": "résister",
+              "chinese": "抵抗、克制",
+              "english": "resist",
+              "part_of_speech": "verbe",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "resist",
+        "pos": "verbe",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V015",
+        "fr": "un vendeur / une vendeuse",
+        "zh_TW": "賣家、店員",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_214",
+              "french": "un vendeur / une vendeuse",
+              "chinese": "賣家、店員",
+              "english": "seller; salesperson",
+              "part_of_speech": "nom",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "seller; salesperson",
+        "pos": "nom",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V016",
+        "fr": "un acheteur / une acheteuse",
+        "zh_TW": "買家",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_215",
+              "french": "un acheteur / une acheteuse",
+              "chinese": "買家",
+              "english": "buyer",
+              "part_of_speech": "nom",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "buyer",
+        "pos": "nom",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V017",
+        "fr": "un consommateur / une consommatrice",
+        "zh_TW": "消費者",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_216",
+              "french": "un consommateur / une consommatrice",
+              "chinese": "消費者",
+              "english": "consumer",
+              "part_of_speech": "nom",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "consumer",
+        "pos": "nom",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V018",
+        "fr": "un utilisateur / une utilisatrice",
+        "zh_TW": "使用者",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_217",
+              "french": "un utilisateur / une utilisatrice",
+              "chinese": "使用者",
+              "english": "user",
+              "part_of_speech": "nom",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "user",
+        "pos": "nom",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V019",
+        "fr": "une annonce",
+        "zh_TW": "廣告、刊登資訊",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_218",
+              "french": "une annonce",
+              "chinese": "廣告、刊登資訊",
+              "english": "listing; advertisement",
+              "part_of_speech": "nom féminin",
+              "example_fr": "Publier une annonce.",
+              "example_zh": "刊登一則資訊。",
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "listing; advertisement",
+        "pos": "nom féminin",
+        "example_fr": "Publier une annonce.",
+        "example_zh_TW": "刊登一則資訊。"
+      },
+      {
+        "id": "U09-V020",
+        "fr": "publier une annonce",
+        "zh_TW": "刊登廣告",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_219",
+              "french": "publier une annonce",
+              "chinese": "刊登廣告",
+              "english": "post a listing",
+              "part_of_speech": "locution verbale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "post a listing",
+        "pos": "locution verbale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V021",
+        "fr": "préciser",
+        "zh_TW": "具體說明",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_220",
+              "french": "préciser",
+              "chinese": "具體說明",
+              "english": "specify",
+              "part_of_speech": "verbe",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "specify",
+        "pos": "verbe",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V022",
+        "fr": "un truc",
+        "zh_TW": "東西、事情（口語）",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_221",
+              "french": "un truc",
+              "chinese": "東西、事情（口語）",
+              "english": "thing; stuff",
+              "part_of_speech": "nom masculin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "thing; stuff",
+        "pos": "nom masculin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V023",
+        "fr": "mettre en valeur",
+        "zh_TW": "凸顯、呈現優點",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_222",
+              "french": "mettre en valeur",
+              "chinese": "凸顯、呈現優點",
+              "english": "highlight; show to advantage",
+              "part_of_speech": "locution verbale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "highlight; show to advantage",
+        "pos": "locution verbale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V024",
+        "fr": "fixer un prix",
+        "zh_TW": "定價",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_223",
+              "french": "fixer un prix",
+              "chinese": "定價",
+              "english": "set a price",
+              "part_of_speech": "locution verbale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "set a price",
+        "pos": "locution verbale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V025",
+        "fr": "négocier",
+        "zh_TW": "議價、協商",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_224",
+              "french": "négocier",
+              "chinese": "議價、協商",
+              "english": "negotiate",
+              "part_of_speech": "verbe",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "negotiate",
+        "pos": "verbe",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V026",
+        "fr": "le troc",
+        "zh_TW": "以物易物",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_225",
+              "french": "le troc",
+              "chinese": "以物易物",
+              "english": "barter",
+              "part_of_speech": "nom masculin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "barter",
+        "pos": "nom masculin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V027",
+        "fr": "troquer A contre B",
+        "zh_TW": "用 A 換 B",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_226",
+              "french": "troquer A contre B",
+              "chinese": "用 A 換 B",
+              "english": "trade A for B",
+              "part_of_speech": "locution verbale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "trade A for B",
+        "pos": "locution verbale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V028",
+        "fr": "un bricoleur / une bricoleuse",
+        "zh_TW": "DIY 愛好者",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_227",
+              "french": "un bricoleur / une bricoleuse",
+              "chinese": "DIY 愛好者",
+              "english": "DIYer; handy person",
+              "part_of_speech": "nom",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "DIYer; handy person",
+        "pos": "nom",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V029",
+        "fr": "bricoler",
+        "zh_TW": "做 DIY、修繕",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_228",
+              "french": "bricoler",
+              "chinese": "做 DIY、修繕",
+              "english": "do DIY; tinker",
+              "part_of_speech": "verbe",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "do DIY; tinker",
+        "pos": "verbe",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V030",
+        "fr": "un menuisier / une menuisière",
+        "zh_TW": "木工",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_229",
+              "french": "un menuisier / une menuisière",
+              "chinese": "木工",
+              "english": "carpenter; joiner",
+              "part_of_speech": "nom",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "carpenter; joiner",
+        "pos": "nom",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V031",
+        "fr": "un magasin de bricolage",
+        "zh_TW": "五金／DIY 賣場",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_230",
+              "french": "un magasin de bricolage",
+              "chinese": "五金／DIY 賣場",
+              "english": "DIY store",
+              "part_of_speech": "locution nominale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "DIY store",
+        "pos": "locution nominale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V032",
+        "fr": "assembler un meuble",
+        "zh_TW": "組裝家具",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_231",
+              "french": "assembler un meuble",
+              "chinese": "組裝家具",
+              "english": "assemble furniture",
+              "part_of_speech": "locution verbale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "assemble furniture",
+        "pos": "locution verbale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V033",
+        "fr": "monter un meuble",
+        "zh_TW": "組裝家具（常用）",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_232",
+              "french": "monter un meuble",
+              "chinese": "組裝家具（常用）",
+              "english": "put together furniture",
+              "part_of_speech": "locution verbale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "put together furniture",
+        "pos": "locution verbale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V034",
+        "fr": "le fait maison",
+        "zh_TW": "自製、手作",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_233",
+              "french": "le fait maison",
+              "chinese": "自製、手作",
+              "english": "homemade; DIY",
+              "part_of_speech": "locution nominale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "homemade; DIY",
+        "pos": "locution nominale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V035",
+        "fr": "le jardinage",
+        "zh_TW": "園藝",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_234",
+              "french": "le jardinage",
+              "chinese": "園藝",
+              "english": "gardening",
+              "part_of_speech": "nom masculin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "gardening",
+        "pos": "nom masculin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V036",
+        "fr": "la couture",
+        "zh_TW": "縫紉",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_235",
+              "french": "la couture",
+              "chinese": "縫紉",
+              "english": "sewing",
+              "part_of_speech": "nom féminin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "sewing",
+        "pos": "nom féminin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V037",
+        "fr": "le tricot",
+        "zh_TW": "編織、針織",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_236",
+              "french": "le tricot",
+              "chinese": "編織、針織",
+              "english": "knitting",
+              "part_of_speech": "nom masculin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "knitting",
+        "pos": "nom masculin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V038",
+        "fr": "tricoter",
+        "zh_TW": "編織",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_237",
+              "french": "tricoter",
+              "chinese": "編織",
+              "english": "knit",
+              "part_of_speech": "verbe",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "knit",
+        "pos": "verbe",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V039",
+        "fr": "une mercerie",
+        "zh_TW": "手工縫紉用品店",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_238",
+              "french": "une mercerie",
+              "chinese": "手工縫紉用品店",
+              "english": "haberdashery",
+              "part_of_speech": "nom féminin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "haberdashery",
+        "pos": "nom féminin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V040",
+        "fr": "un tutoriel",
+        "zh_TW": "教學指南",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_239",
+              "french": "un tutoriel",
+              "chinese": "教學指南",
+              "english": "tutorial",
+              "part_of_speech": "nom masculin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "tutorial",
+        "pos": "nom masculin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V041",
+        "fr": "un atelier créatif",
+        "zh_TW": "創作工作坊",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_240",
+              "french": "un atelier créatif",
+              "chinese": "創作工作坊",
+              "english": "creative workshop",
+              "part_of_speech": "locution nominale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "creative workshop",
+        "pos": "locution nominale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V042",
+        "fr": "une écharpe en laine",
+        "zh_TW": "羊毛圍巾",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_241",
+              "french": "une écharpe en laine",
+              "chinese": "羊毛圍巾",
+              "english": "wool scarf",
+              "part_of_speech": "locution nominale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "wool scarf",
+        "pos": "locution nominale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V043",
+        "fr": "un mouchoir en tissu",
+        "zh_TW": "布手帕",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_242",
+              "french": "un mouchoir en tissu",
+              "chinese": "布手帕",
+              "english": "cloth handkerchief",
+              "part_of_speech": "locution nominale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "cloth handkerchief",
+        "pos": "locution nominale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V044",
+        "fr": "un produit ménager",
+        "zh_TW": "清潔用品",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_243",
+              "french": "un produit ménager",
+              "chinese": "清潔用品",
+              "english": "household cleaning product",
+              "part_of_speech": "locution nominale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "household cleaning product",
+        "pos": "locution nominale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V045",
+        "fr": "un débardeur",
+        "zh_TW": "背心",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_244",
+              "french": "un débardeur",
+              "chinese": "背心",
+              "english": "tank top",
+              "part_of_speech": "nom masculin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "tank top",
+        "pos": "nom masculin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V046",
+        "fr": "des mules",
+        "zh_TW": "露後跟拖鞋",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_245",
+              "french": "des mules",
+              "chinese": "露後跟拖鞋",
+              "english": "mules; backless shoes",
+              "part_of_speech": "nom féminin pluriel",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "mules; backless shoes",
+        "pos": "nom féminin pluriel",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V047",
+        "fr": "des pantoufles / des chaussons",
+        "zh_TW": "室內拖鞋",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_246",
+              "french": "des pantoufles / des chaussons",
+              "chinese": "室內拖鞋",
+              "english": "slippers",
+              "part_of_speech": "nom pluriel",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "slippers",
+        "pos": "nom pluriel",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V048",
+        "fr": "des espadrilles",
+        "zh_TW": "草編鞋",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_247",
+              "french": "des espadrilles",
+              "chinese": "草編鞋",
+              "english": "espadrilles",
+              "part_of_speech": "nom féminin pluriel",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "espadrilles",
+        "pos": "nom féminin pluriel",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V049",
+        "fr": "rayé(e)",
+        "zh_TW": "條紋的",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_248",
+              "french": "rayé(e)",
+              "chinese": "條紋的",
+              "english": "striped",
+              "part_of_speech": "adjectif",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "striped",
+        "pos": "adjectif",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V050",
+        "fr": "à rayures",
+        "zh_TW": "有條紋的",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_249",
+              "french": "à rayures",
+              "chinese": "有條紋的",
+              "english": "striped",
+              "part_of_speech": "locution adjectivale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "striped",
+        "pos": "locution adjectivale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V051",
+        "fr": "clouté(e)",
+        "zh_TW": "有鉚釘裝飾的",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_250",
+              "french": "clouté(e)",
+              "chinese": "有鉚釘裝飾的",
+              "english": "studded",
+              "part_of_speech": "adjectif",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "studded",
+        "pos": "adjectif",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V052",
+        "fr": "argenté(e)",
+        "zh_TW": "銀色的",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_251",
+              "french": "argenté(e)",
+              "chinese": "銀色的",
+              "english": "silver-coloured",
+              "part_of_speech": "adjectif",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "silver-coloured",
+        "pos": "adjectif",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V053",
+        "fr": "doré(e)",
+        "zh_TW": "金色的",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_252",
+              "french": "doré(e)",
+              "chinese": "金色的",
+              "english": "golden; gold-coloured",
+              "part_of_speech": "adjectif",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "golden; gold-coloured",
+        "pos": "adjectif",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V054",
+        "fr": "sans manches",
+        "zh_TW": "無袖的",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_253",
+              "french": "sans manches",
+              "chinese": "無袖的",
+              "english": "sleeveless",
+              "part_of_speech": "locution adjectivale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "sleeveless",
+        "pos": "locution adjectivale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V055",
+        "fr": "une tenue",
+        "zh_TW": "穿著、服裝",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_254",
+              "french": "une tenue",
+              "chinese": "穿著、服裝",
+              "english": "outfit",
+              "part_of_speech": "nom féminin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "outfit",
+        "pos": "nom féminin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V056",
+        "fr": "un look",
+        "zh_TW": "造型",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_255",
+              "french": "un look",
+              "chinese": "造型",
+              "english": "look",
+              "part_of_speech": "nom masculin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "look",
+        "pos": "nom masculin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V057",
+        "fr": "une taille haute",
+        "zh_TW": "高腰",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_256",
+              "french": "une taille haute",
+              "chinese": "高腰",
+              "english": "high waist",
+              "part_of_speech": "locution nominale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "high waist",
+        "pos": "locution nominale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V058",
+        "fr": "une coupe droite",
+        "zh_TW": "直筒剪裁",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_257",
+              "french": "une coupe droite",
+              "chinese": "直筒剪裁",
+              "english": "straight cut",
+              "part_of_speech": "locution nominale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "straight cut",
+        "pos": "locution nominale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V059",
+        "fr": "un pantalon à pinces",
+        "zh_TW": "有褶飾的褲子",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_258",
+              "french": "un pantalon à pinces",
+              "chinese": "有褶飾的褲子",
+              "english": "pleated trousers",
+              "part_of_speech": "locution nominale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "pleated trousers",
+        "pos": "locution nominale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V060",
+        "fr": "un pli",
+        "zh_TW": "摺痕、褶",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_259",
+              "french": "un pli",
+              "chinese": "摺痕、褶",
+              "english": "pleat; crease",
+              "part_of_speech": "nom masculin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "pleat; crease",
+        "pos": "nom masculin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V061",
+        "fr": "un sweat à capuche",
+        "zh_TW": "連帽上衣",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_260",
+              "french": "un sweat à capuche",
+              "chinese": "連帽上衣",
+              "english": "hoodie",
+              "part_of_speech": "locution nominale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "hoodie",
+        "pos": "locution nominale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V062",
+        "fr": "un trench-coat",
+        "zh_TW": "風衣",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_261",
+              "french": "un trench-coat",
+              "chinese": "風衣",
+              "english": "trench coat",
+              "part_of_speech": "nom masculin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "trench coat",
+        "pos": "nom masculin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V063",
+        "fr": "une dentelle",
+        "zh_TW": "蕾絲",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_262",
+              "french": "une dentelle",
+              "chinese": "蕾絲",
+              "english": "lace",
+              "part_of_speech": "nom féminin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "lace",
+        "pos": "nom féminin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V064",
+        "fr": "une blouse à volants",
+        "zh_TW": "荷葉邊上衣",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_263",
+              "french": "une blouse à volants",
+              "chinese": "荷葉邊上衣",
+              "english": "ruffled blouse",
+              "part_of_speech": "locution nominale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "ruffled blouse",
+        "pos": "locution nominale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V065",
+        "fr": "une touche de couleur",
+        "zh_TW": "一抹顏色",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_264",
+              "french": "une touche de couleur",
+              "chinese": "一抹顏色",
+              "english": "touch of colour",
+              "part_of_speech": "locution nominale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "touch of colour",
+        "pos": "locution nominale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V066",
+        "fr": "un vêtement bien coupé",
+        "zh_TW": "剪裁良好的衣服",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_265",
+              "french": "un vêtement bien coupé",
+              "chinese": "剪裁良好的衣服",
+              "english": "well-cut garment",
+              "part_of_speech": "locution nominale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "well-cut garment",
+        "pos": "locution nominale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V067",
+        "fr": "polyvalent(e)",
+        "zh_TW": "百搭、多用途的",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_266",
+              "french": "polyvalent(e)",
+              "chinese": "百搭、多用途的",
+              "english": "versatile",
+              "part_of_speech": "adjectif",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "versatile",
+        "pos": "adjectif",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V068",
+        "fr": "sobre",
+        "zh_TW": "低調、樸素的",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_267",
+              "french": "sobre",
+              "chinese": "低調、樸素的",
+              "english": "understated; sober",
+              "part_of_speech": "adjectif",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "understated; sober",
+        "pos": "adjectif",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V069",
+        "fr": "flashy",
+        "zh_TW": "鮮豔搶眼的",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_268",
+              "french": "flashy",
+              "chinese": "鮮豔搶眼的",
+              "english": "flashy",
+              "part_of_speech": "adjectif",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "flashy",
+        "pos": "adjectif",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V070",
+        "fr": "démodé(e)",
+        "zh_TW": "過時、不流行的",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_269",
+              "french": "démodé(e)",
+              "chinese": "過時、不流行的",
+              "english": "out of fashion",
+              "part_of_speech": "adjectif",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "out of fashion",
+        "pos": "adjectif",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V071",
+        "fr": "tendance",
+        "zh_TW": "時髦的、潮流",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_270",
+              "french": "tendance",
+              "chinese": "時髦的、潮流",
+              "english": "trendy; trend",
+              "part_of_speech": "adjectif / nom",
+              "example_fr": "C'est très tendance.",
+              "example_zh": "這非常時髦。",
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "trendy; trend",
+        "pos": "adjectif / nom",
+        "example_fr": "C'est très tendance.",
+        "example_zh_TW": "這非常時髦。"
+      },
+      {
+        "id": "U09-V072",
+        "fr": "une période de congés",
+        "zh_TW": "休假期間",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_271",
+              "french": "une période de congés",
+              "chinese": "休假期間",
+              "english": "holiday period",
+              "part_of_speech": "locution nominale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "holiday period",
+        "pos": "locution nominale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V073",
+        "fr": "une randonnée",
+        "zh_TW": "健行、登山",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_272",
+              "french": "une randonnée",
+              "chinese": "健行、登山",
+              "english": "hike",
+              "part_of_speech": "nom féminin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "hike",
+        "pos": "nom féminin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V074",
+        "fr": "un embouteillage",
+        "zh_TW": "塞車",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_273",
+              "french": "un embouteillage",
+              "chinese": "塞車",
+              "english": "traffic jam",
+              "part_of_speech": "nom masculin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "traffic jam",
+        "pos": "nom masculin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V075",
+        "fr": "un bouchon",
+        "zh_TW": "塞車（口語）",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_274",
+              "french": "un bouchon",
+              "chinese": "塞車（口語）",
+              "english": "traffic jam",
+              "part_of_speech": "nom masculin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "traffic jam",
+        "pos": "nom masculin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V076",
+        "fr": "la vie quotidienne",
+        "zh_TW": "日常生活",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_275",
+              "french": "la vie quotidienne",
+              "chinese": "日常生活",
+              "english": "daily life",
+              "part_of_speech": "locution nominale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "daily life",
+        "pos": "locution nominale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V077",
+        "fr": "le dynamisme",
+        "zh_TW": "活力、積極度",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_276",
+              "french": "le dynamisme",
+              "chinese": "活力、積極度",
+              "english": "drive; dynamism",
+              "part_of_speech": "nom masculin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "drive; dynamism",
+        "pos": "nom masculin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V078",
+        "fr": "un supérieur hiérarchique",
+        "zh_TW": "直屬主管",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_277",
+              "french": "un supérieur hiérarchique",
+              "chinese": "直屬主管",
+              "english": "line manager; supervisor",
+              "part_of_speech": "locution nominale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "line manager; supervisor",
+        "pos": "locution nominale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V079",
+        "fr": "quotidien(ne)",
+        "zh_TW": "每日的",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_278",
+              "french": "quotidien(ne)",
+              "chinese": "每日的",
+              "english": "daily",
+              "part_of_speech": "adjectif",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "daily",
+        "pos": "adjectif",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V080",
+        "fr": "hebdomadaire",
+        "zh_TW": "每週的",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_279",
+              "french": "hebdomadaire",
+              "chinese": "每週的",
+              "english": "weekly",
+              "part_of_speech": "adjectif",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "weekly",
+        "pos": "adjectif",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V081",
+        "fr": "mensuel(le)",
+        "zh_TW": "每月的",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_280",
+              "french": "mensuel(le)",
+              "chinese": "每月的",
+              "english": "monthly",
+              "part_of_speech": "adjectif",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "monthly",
+        "pos": "adjectif",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U09-V082",
+        "fr": "annuel(le)",
+        "zh_TW": "每年的",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_281",
+              "french": "annuel(le)",
+              "chinese": "每年的",
+              "english": "annual",
+              "part_of_speech": "adjectif",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "en": "annual",
+        "pos": "adjectif",
+        "example_fr": null,
+        "example_zh_TW": null
+      }
+    ],
+    "grammar": [],
+    "expressions": [
+      {
+        "id": "U09-E01",
+        "fr": "Tu devrais choisir ton prix.",
+        "zh_TW": "你應該自己決定價格。",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "exp_039",
+              "french": "Tu devrais choisir ton prix.",
+              "chinese": "你應該自己決定價格。",
+              "context": "二手買賣建議",
+              "pattern": "tu devrais + infinitif",
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "context_zh_TW": "二手買賣建議",
+        "pattern": "tu devrais + infinitif"
+      },
+      {
+        "id": "U09-E02",
+        "fr": "C’est mieux de + infinitif.",
+        "zh_TW": "做某件事比較好。",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "exp_040",
+              "french": "C’est mieux de + infinitif.",
+              "chinese": "做某件事比較好。",
+              "context": "提出建議",
+              "pattern": "c’est mieux de + infinitif",
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "context_zh_TW": "提出建議",
+        "pattern": "c’est mieux de + infinitif"
+      },
+      {
+        "id": "U09-E03",
+        "fr": "Ça réduit le stress.",
+        "zh_TW": "這能減輕壓力。",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "exp_041",
+              "french": "Ça réduit le stress.",
+              "chinese": "這能減輕壓力。",
+              "context": "描述好處",
+              "pattern": "ça réduit + nom",
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "context_zh_TW": "描述好處",
+        "pattern": "ça réduit + nom"
+      },
+      {
+        "id": "U09-E04",
+        "fr": "Ça te plaît ?",
+        "zh_TW": "你喜歡嗎？",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "exp_042",
+              "french": "Ça te plaît ?",
+              "chinese": "你喜歡嗎？",
+              "context": "購物與喜好",
+              "pattern": "ça + COI + plaît ?",
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "context_zh_TW": "購物與喜好",
+        "pattern": "ça + COI + plaît ?"
+      },
+      {
+        "id": "U09-E05",
+        "fr": "Je me couche rarement après minuit.",
+        "zh_TW": "我很少超過午夜才睡。",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "exp_043",
+              "french": "Je me couche rarement après minuit.",
+              "chinese": "我很少超過午夜才睡。",
+              "context": "描述作息",
+              "pattern": "se coucher + adverbe",
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "context_zh_TW": "描述作息",
+        "pattern": "se coucher + adverbe"
+      },
+      {
+        "id": "U09-E06",
+        "fr": "J’ai un rythme de papi.",
+        "zh_TW": "我的作息像老爺爺。",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "exp_044",
+              "french": "J’ai un rythme de papi.",
+              "chinese": "我的作息像老爺爺。",
+              "context": "幽默描述作息",
+              "pattern": "avoir un rythme de + nom",
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "context_zh_TW": "幽默描述作息",
+        "pattern": "avoir un rythme de + nom"
+      },
+      {
+        "id": "U09-E07",
+        "fr": "J’ai déjà passé ma commande.",
+        "zh_TW": "我已經下單。",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "exp_045",
+              "french": "J’ai déjà passé ma commande.",
+              "chinese": "我已經下單。",
+              "context": "購物",
+              "pattern": "passer une commande",
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "context_zh_TW": "購物",
+        "pattern": "passer une commande"
+      },
+      {
+        "id": "U09-E08",
+        "fr": "C’est plus trop…",
+        "zh_TW": "已經不太……了。",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "exp_046",
+              "french": "C’est plus trop…",
+              "chinese": "已經不太……了。",
+              "context": "口語談變化",
+              "pattern": "ce n’est plus trop + adjectif",
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "context_zh_TW": "口語談變化",
+        "pattern": "ce n’est plus trop + adjectif"
+      },
+      {
+        "id": "U09-E09",
+        "fr": "Nickel !",
+        "zh_TW": "完美、沒問題！",
+        "sources": [
+          {
+            "file": "french_notes_unit_05_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "exp_047",
+              "french": "Nickel !",
+              "chinese": "完美、沒問題！",
+              "context": "口語回應",
+              "pattern": "nickel !",
+              "unit_id": "unit_05",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "context_zh_TW": "口語回應",
+        "pattern": "nickel !"
+      }
+    ],
+    "learning_notes": [
+      {
+        "file": "french_notes_unit_05_undated.json",
+        "level": "A2",
+        "record": {
+          "id": "note_014",
+          "title": "二手購物與 DIY 詞彙情境",
+          "content_zh": "對話內曾學過減少購物、二手、以物易物、刊登買賣資訊、居家修繕、手作與時尚風格相關詞彙。這些詞來自課文或課堂補充，未加入新購物題。",
+          "examples": [
+            "Réduisons nos achats !",
+            "Publier une annonce."
+          ],
+          "unit_id": "unit_05",
+          "source_type": "assistant"
+        }
+      },
+      {
+        "file": "french_notes_unit_05_undated.json",
+        "level": "A2",
+        "record": {
+          "id": "note_015",
+          "title": "bon/bien 與 meilleur/mieux 的討論範圍",
+          "content_zh": "對話歷史包含 bon/bien、meilleur/mieux 的詞形區別與比較主題，但可見內容沒有完整原始逐句解說可稽核；為避免無中生有，不補充未確認的詳細規則及例句。",
+          "examples": [],
+          "unit_id": "unit_05",
+          "source_type": "assistant"
+        }
+      }
+    ],
+    "import_sources": [
+      {
+        "file": "french_notes_unit_05_undated.json",
+        "level": "A2",
+        "unit": {
+          "unit_id": "unit_05",
+          "title": "Vie quotidienne, achats, mode et loisirs",
+          "scope": "購物、二手市場、服飾、DIY、生活安排與旅行"
+        },
+        "lesson_date": null
+      }
+    ]
+  },
+  "activity": {
+    "title_zh": "日常生活、購物、時尚與休閒",
+    "grammar": {}
+  }
+}

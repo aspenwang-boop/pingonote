@@ -1,0 +1,2574 @@
+{
+  "unit": {
+    "id": "unit_14",
+    "title_fr": "Les sciences et les techniques",
+    "title_zh_TW": "科學與技術",
+    "level": "A2",
+    "topics_zh_TW": [
+      "科技展",
+      "機器與創新",
+      "用途與運作方式"
+    ],
+    "vocabulary": [
+      {
+        "id": "U14-V001",
+        "fr": "le progrès",
+        "zh_TW": "進步、發展",
+        "en": "progress",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_001",
+              "french": "le progrès",
+              "chinese": "進步、發展",
+              "english": "progress",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V002",
+        "fr": "le chercheur / la chercheuse",
+        "zh_TW": "研究人員",
+        "en": "researcher",
+        "pos": "noun",
+        "example_fr": "Les chercheurs veulent l’utiliser pour étudier les océans.",
+        "example_zh_TW": "研究人員希望用它研究海洋。",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_002",
+              "french": "le chercheur / la chercheuse",
+              "chinese": "研究人員",
+              "english": "researcher",
+              "part_of_speech": "noun",
+              "example_fr": "Les chercheurs veulent l’utiliser pour étudier les océans.",
+              "example_zh": "研究人員希望用它研究海洋。",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V003",
+        "fr": "la découverte",
+        "zh_TW": "發現",
+        "en": "discovery",
+        "pos": "noun",
+        "example_fr": "Ce chercheur fait une découverte incroyable.",
+        "example_zh_TW": "這位研究人員有了一項驚人的發現。",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_003",
+              "french": "la découverte",
+              "chinese": "發現",
+              "english": "discovery",
+              "part_of_speech": "noun",
+              "example_fr": "Ce chercheur fait une découverte incroyable.",
+              "example_zh": "這位研究人員有了一項驚人的發現。",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V004",
+        "fr": "l’énergie solaire",
+        "zh_TW": "太陽能",
+        "en": "solar energy",
+        "pos": "noun",
+        "example_fr": "Son moteur électrique marche à l’énergie solaire.",
+        "example_zh_TW": "它的電動馬達使用太陽能運作。",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_004",
+              "french": "l’énergie solaire",
+              "chinese": "太陽能",
+              "english": "solar energy",
+              "part_of_speech": "noun",
+              "example_fr": "Son moteur électrique marche à l’énergie solaire.",
+              "example_zh": "它的電動馬達使用太陽能運作。",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V005",
+        "fr": "l’évolution",
+        "zh_TW": "演變、進化",
+        "en": "evolution",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_005",
+              "french": "l’évolution",
+              "chinese": "演變、進化",
+              "english": "evolution",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V006",
+        "fr": "fabriquer",
+        "zh_TW": "製造",
+        "en": "to manufacture",
+        "pos": "verb",
+        "example_fr": "Les ingénieurs de cette start-up comptent fabriquer un nouveau robot.",
+        "example_zh_TW": "這間新創公司的工程師打算製造一台新機器人。",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_006",
+              "french": "fabriquer",
+              "chinese": "製造",
+              "english": "to manufacture",
+              "part_of_speech": "verb",
+              "example_fr": "Les ingénieurs de cette start-up comptent fabriquer un nouveau robot.",
+              "example_zh": "這間新創公司的工程師打算製造一台新機器人。",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V007",
+        "fr": "l’innovation",
+        "zh_TW": "創新",
+        "en": "innovation",
+        "pos": "noun",
+        "example_fr": "Cette machine est une innovation qui va révolutionner le monde.",
+        "example_zh_TW": "這台機器是一項將徹底改變世界的創新。",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_007",
+              "french": "l’innovation",
+              "chinese": "創新",
+              "english": "innovation",
+              "part_of_speech": "noun",
+              "example_fr": "Cette machine est une innovation qui va révolutionner le monde.",
+              "example_zh": "這台機器是一項將徹底改變世界的創新。",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V009",
+        "fr": "l’inventeur / l’inventrice",
+        "zh_TW": "發明家",
+        "en": "inventor",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_009",
+              "french": "l’inventeur / l’inventrice",
+              "chinese": "發明家",
+              "english": "inventor",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V010",
+        "fr": "l’invention",
+        "zh_TW": "發明",
+        "en": "invention",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_010",
+              "french": "l’invention",
+              "chinese": "發明",
+              "english": "invention",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V011",
+        "fr": "la nouveauté",
+        "zh_TW": "新事物、新產品",
+        "en": "novelty",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_011",
+              "french": "la nouveauté",
+              "chinese": "新事物、新產品",
+              "english": "novelty",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V012",
+        "fr": "la technologie",
+        "zh_TW": "科技、技術",
+        "en": "technology",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_012",
+              "french": "la technologie",
+              "chinese": "科技、技術",
+              "english": "technology",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V013",
+        "fr": "l’appareil",
+        "zh_TW": "設備、裝置",
+        "en": "device / appliance",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_013",
+              "french": "l’appareil",
+              "chinese": "設備、裝置",
+              "english": "device / appliance",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V014",
+        "fr": "le moteur",
+        "zh_TW": "引擎、馬達",
+        "en": "engine / motor",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_014",
+              "french": "le moteur",
+              "chinese": "引擎、馬達",
+              "english": "engine / motor",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V015",
+        "fr": "la navette",
+        "zh_TW": "接駁工具、太空梭",
+        "en": "shuttle",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_015",
+              "french": "la navette",
+              "chinese": "接駁工具、太空梭",
+              "english": "shuttle",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V016",
+        "fr": "la navette spatiale",
+        "zh_TW": "太空梭",
+        "en": "space shuttle",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_016",
+              "french": "la navette spatiale",
+              "chinese": "太空梭",
+              "english": "space shuttle",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V017",
+        "fr": "le robot",
+        "zh_TW": "機器人",
+        "en": "robot",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_017",
+              "french": "le robot",
+              "chinese": "機器人",
+              "english": "robot",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V018",
+        "fr": "fonctionner",
+        "zh_TW": "運作",
+        "en": "to function",
+        "pos": "verb",
+        "example_fr": "Cet avion fonctionne avec un moteur électrique.",
+        "example_zh_TW": "這架飛機使用電動馬達運作。",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_018",
+              "french": "fonctionner",
+              "chinese": "運作",
+              "english": "to function",
+              "part_of_speech": "verb",
+              "example_fr": "Cet avion fonctionne avec un moteur électrique.",
+              "example_zh": "這架飛機使用電動馬達運作。",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V019",
+        "fr": "marcher",
+        "zh_TW": "運作；走路",
+        "en": "to work / walk",
+        "pos": "verb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_019",
+              "french": "marcher",
+              "chinese": "運作；走路",
+              "english": "to work / walk",
+              "part_of_speech": "verb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V020",
+        "fr": "être en panne",
+        "zh_TW": "處於故障狀態",
+        "en": "to be broken down",
+        "pos": "expression",
+        "example_fr": "Mon ordinateur est en panne.",
+        "example_zh_TW": "我的電腦壞了。",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_020",
+              "french": "être en panne",
+              "chinese": "處於故障狀態",
+              "english": "to be broken down",
+              "part_of_speech": "expression",
+              "example_fr": "Mon ordinateur est en panne.",
+              "example_zh": "我的電腦壞了。",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V021",
+        "fr": "tomber en panne",
+        "zh_TW": "發生故障",
+        "en": "to break down",
+        "pos": "expression",
+        "example_fr": "Ma voiture est tombée en panne hier.",
+        "example_zh_TW": "我的車昨天拋錨了。",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_021",
+              "french": "tomber en panne",
+              "chinese": "發生故障",
+              "english": "to break down",
+              "part_of_speech": "expression",
+              "example_fr": "Ma voiture est tombée en panne hier.",
+              "example_zh": "我的車昨天拋錨了。",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V022",
+        "fr": "réparer",
+        "zh_TW": "修理",
+        "en": "to repair",
+        "pos": "verb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_022",
+              "french": "réparer",
+              "chinese": "修理",
+              "english": "to repair",
+              "part_of_speech": "verb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V023",
+        "fr": "automatique",
+        "zh_TW": "自動的",
+        "en": "automatic",
+        "pos": "adjective",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_023",
+              "french": "automatique",
+              "chinese": "自動的",
+              "english": "automatic",
+              "part_of_speech": "adjective",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V024",
+        "fr": "autonome",
+        "zh_TW": "自主運作的",
+        "en": "autonomous",
+        "pos": "adjective",
+        "example_fr": "C’est un bateau totalement robotisé et autonome.",
+        "example_zh_TW": "這是一艘完全機器人化且能自主運作的船。",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_024",
+              "french": "autonome",
+              "chinese": "自主運作的",
+              "english": "autonomous",
+              "part_of_speech": "adjective",
+              "example_fr": "C’est un bateau totalement robotisé et autonome.",
+              "example_zh": "這是一艘完全機器人化且能自主運作的船。",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V026",
+        "fr": "futuriste",
+        "zh_TW": "未來感的",
+        "en": "futuristic",
+        "pos": "adjective",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_026",
+              "french": "futuriste",
+              "chinese": "未來感的",
+              "english": "futuristic",
+              "part_of_speech": "adjective",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V027",
+        "fr": "indispensable",
+        "zh_TW": "不可或缺的",
+        "en": "essential",
+        "pos": "adjective",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_027",
+              "french": "indispensable",
+              "chinese": "不可或缺的",
+              "english": "essential",
+              "part_of_speech": "adjective",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V028",
+        "fr": "pratique",
+        "zh_TW": "實用的",
+        "en": "practical / convenient",
+        "pos": "adjective",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_028",
+              "french": "pratique",
+              "chinese": "實用的",
+              "english": "practical / convenient",
+              "part_of_speech": "adjective",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V029",
+        "fr": "robotisé(e)",
+        "zh_TW": "機器人化的",
+        "en": "robotized",
+        "pos": "adjective",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_029",
+              "french": "robotisé(e)",
+              "chinese": "機器人化的",
+              "english": "robotized",
+              "part_of_speech": "adjective",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V030",
+        "fr": "utile",
+        "zh_TW": "有用的",
+        "en": "useful",
+        "pos": "adjective",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_030",
+              "french": "utile",
+              "chinese": "有用的",
+              "english": "useful",
+              "part_of_speech": "adjective",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V031",
+        "fr": "inutile",
+        "zh_TW": "沒用的",
+        "en": "useless",
+        "pos": "adjective",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_031",
+              "french": "inutile",
+              "chinese": "沒用的",
+              "english": "useless",
+              "part_of_speech": "adjective",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V032",
+        "fr": "le GPS",
+        "zh_TW": "全球定位系統",
+        "en": "GPS",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_032",
+              "french": "le GPS",
+              "chinese": "全球定位系統",
+              "english": "GPS",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V033",
+        "fr": "l’hologramme",
+        "zh_TW": "全像投影",
+        "en": "hologram",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_033",
+              "french": "l’hologramme",
+              "chinese": "全像投影",
+              "english": "hologram",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V034",
+        "fr": "l’imprimante 3D",
+        "zh_TW": "3D 列印機",
+        "en": "3D printer",
+        "pos": "noun",
+        "example_fr": "J’ai découvert l’imprimante 3D alimentaire.",
+        "example_zh_TW": "我發現了食物 3D 列印機。",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_034",
+              "french": "l’imprimante 3D",
+              "chinese": "3D 列印機",
+              "english": "3D printer",
+              "part_of_speech": "noun",
+              "example_fr": "J’ai découvert l’imprimante 3D alimentaire.",
+              "example_zh": "我發現了食物 3D 列印機。",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V036",
+        "fr": "le logiciel",
+        "zh_TW": "軟體",
+        "en": "software",
+        "pos": "noun",
+        "example_fr": "La machine marche avec un logiciel sur un ordinateur.",
+        "example_zh_TW": "這台機器透過電腦上的軟體運作。",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_036",
+              "french": "le logiciel",
+              "chinese": "軟體",
+              "english": "software",
+              "part_of_speech": "noun",
+              "example_fr": "La machine marche avec un logiciel sur un ordinateur.",
+              "example_zh": "這台機器透過電腦上的軟體運作。",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V037",
+        "fr": "la reconnaissance faciale",
+        "zh_TW": "臉部辨識",
+        "en": "facial recognition",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_037",
+              "french": "la reconnaissance faciale",
+              "chinese": "臉部辨識",
+              "english": "facial recognition",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V038",
+        "fr": "la tablette",
+        "zh_TW": "平板電腦",
+        "en": "tablet",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_038",
+              "french": "la tablette",
+              "chinese": "平板電腦",
+              "english": "tablet",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V039",
+        "fr": "la soucoupe volante",
+        "zh_TW": "飛碟",
+        "en": "flying saucer",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_039",
+              "french": "la soucoupe volante",
+              "chinese": "飛碟",
+              "english": "flying saucer",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V040",
+        "fr": "la téléportation",
+        "zh_TW": "瞬間移動",
+        "en": "teleportation",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_040",
+              "french": "la téléportation",
+              "chinese": "瞬間移動",
+              "english": "teleportation",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V041",
+        "fr": "la science",
+        "zh_TW": "科學",
+        "en": "science",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_041",
+              "french": "la science",
+              "chinese": "科學",
+              "english": "science",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V042",
+        "fr": "la technique",
+        "zh_TW": "技術、技巧",
+        "en": "technique",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_042",
+              "french": "la technique",
+              "chinese": "技術、技巧",
+              "english": "technique",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V043",
+        "fr": "révolutionner",
+        "zh_TW": "徹底改變",
+        "en": "to revolutionize",
+        "pos": "verb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_043",
+              "french": "révolutionner",
+              "chinese": "徹底改變",
+              "english": "to revolutionize",
+              "part_of_speech": "verb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V044",
+        "fr": "incroyable",
+        "zh_TW": "難以置信的",
+        "en": "incredible",
+        "pos": "adjective",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_044",
+              "french": "incroyable",
+              "chinese": "難以置信的",
+              "english": "incredible",
+              "part_of_speech": "adjective",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V045",
+        "fr": "le salon des technologies",
+        "zh_TW": "科技展覽會",
+        "en": "technology exhibition",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_045",
+              "french": "le salon des technologies",
+              "chinese": "科技展覽會",
+              "english": "technology exhibition",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V046",
+        "fr": "la science-fiction",
+        "zh_TW": "科幻",
+        "en": "science fiction",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_046",
+              "french": "la science-fiction",
+              "chinese": "科幻",
+              "english": "science fiction",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V047",
+        "fr": "entièrement",
+        "zh_TW": "完全地",
+        "en": "entirely",
+        "pos": "adverb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_047",
+              "french": "entièrement",
+              "chinese": "完全地",
+              "english": "entirely",
+              "part_of_speech": "adverb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V048",
+        "fr": "devenir",
+        "zh_TW": "變成",
+        "en": "to become",
+        "pos": "verb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_048",
+              "french": "devenir",
+              "chinese": "變成",
+              "english": "to become",
+              "part_of_speech": "verb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V049",
+        "fr": "servir à",
+        "zh_TW": "用來做某事",
+        "en": "to be used for",
+        "pos": "expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_049",
+              "french": "servir à",
+              "chinese": "用來做某事",
+              "english": "to be used for",
+              "part_of_speech": "expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V050",
+        "fr": "un jour",
+        "zh_TW": "有一天",
+        "en": "one day",
+        "pos": "adverbial",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_050",
+              "french": "un jour",
+              "chinese": "有一天",
+              "english": "one day",
+              "part_of_speech": "adverbial",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V051",
+        "fr": "bientôt",
+        "zh_TW": "不久後",
+        "en": "soon",
+        "pos": "adverb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_051",
+              "french": "bientôt",
+              "chinese": "不久後",
+              "english": "soon",
+              "part_of_speech": "adverb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V052",
+        "fr": "le visiteur / la visiteuse",
+        "zh_TW": "參觀者",
+        "en": "visitor",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_052",
+              "french": "le visiteur / la visiteuse",
+              "chinese": "參觀者",
+              "english": "visitor",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V053",
+        "fr": "à la sortie de",
+        "zh_TW": "在……出口",
+        "en": "at the exit of",
+        "pos": "expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_053",
+              "french": "à la sortie de",
+              "chinese": "在……出口",
+              "english": "at the exit of",
+              "part_of_speech": "expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V054",
+        "fr": "demander l’avis de",
+        "zh_TW": "詢問……的意見",
+        "en": "to ask for an opinion",
+        "pos": "expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_054",
+              "french": "demander l’avis de",
+              "chinese": "詢問……的意見",
+              "english": "to ask for an opinion",
+              "part_of_speech": "expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V055",
+        "fr": "génial(e)",
+        "zh_TW": "太棒了",
+        "en": "awesome",
+        "pos": "adjective",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_055",
+              "french": "génial(e)",
+              "chinese": "太棒了",
+              "english": "awesome",
+              "part_of_speech": "adjective",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V056",
+        "fr": "alimentaire",
+        "zh_TW": "食品相關的",
+        "en": "food-related",
+        "pos": "adjective",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_056",
+              "french": "alimentaire",
+              "chinese": "食品相關的",
+              "english": "food-related",
+              "part_of_speech": "adjective",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V057",
+        "fr": "un plat",
+        "zh_TW": "一道料理",
+        "en": "dish",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_057",
+              "french": "un plat",
+              "chinese": "一道料理",
+              "english": "dish",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V058",
+        "fr": "une pâtisserie",
+        "zh_TW": "糕點",
+        "en": "pastry",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_058",
+              "french": "une pâtisserie",
+              "chinese": "糕點",
+              "english": "pastry",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V059",
+        "fr": "une forme",
+        "zh_TW": "形狀",
+        "en": "shape",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_059",
+              "french": "une forme",
+              "chinese": "形狀",
+              "english": "shape",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V060",
+        "fr": "une décoration",
+        "zh_TW": "裝飾",
+        "en": "decoration",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_060",
+              "french": "une décoration",
+              "chinese": "裝飾",
+              "english": "decoration",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V061",
+        "fr": "original(e)",
+        "zh_TW": "獨特的",
+        "en": "original",
+        "pos": "adjective",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_061",
+              "french": "original(e)",
+              "chinese": "獨特的",
+              "english": "original",
+              "part_of_speech": "adjective",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V062",
+        "fr": "transformer",
+        "zh_TW": "轉變、改造",
+        "en": "to transform",
+        "pos": "verb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_062",
+              "french": "transformer",
+              "chinese": "轉變、改造",
+              "english": "to transform",
+              "part_of_speech": "verb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V063",
+        "fr": "amusant(e)",
+        "zh_TW": "有趣的",
+        "en": "amusing",
+        "pos": "adjective",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_063",
+              "french": "amusant(e)",
+              "chinese": "有趣的",
+              "english": "amusing",
+              "part_of_speech": "adjective",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V064",
+        "fr": "impressionnant(e)",
+        "zh_TW": "令人印象深刻的",
+        "en": "impressive",
+        "pos": "adjective",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_064",
+              "french": "impressionnant(e)",
+              "chinese": "令人印象深刻的",
+              "english": "impressive",
+              "part_of_speech": "adjective",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V065",
+        "fr": "étudier",
+        "zh_TW": "研究、學習",
+        "en": "to study",
+        "pos": "verb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_065",
+              "french": "étudier",
+              "chinese": "研究、學習",
+              "english": "to study",
+              "part_of_speech": "verb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-V066",
+        "fr": "un océan",
+        "zh_TW": "海洋",
+        "en": "ocean",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_066",
+              "french": "un océan",
+              "chinese": "海洋",
+              "english": "ocean",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "id": "U14-G011",
+        "name": "Permettre de / permettre à quelqu’un de",
+        "explanation_zh_TW": "表示某物使某個行為成為可能，或使某人能做某事。",
+        "formation": "permettre de + infinitif；permettre à + personne + de + infinitif。",
+        "usage": "說明科技的功能。",
+        "examples": [
+          {
+            "fr": "Elle permet de créer différents types de plats.",
+            "zh_TW": "它可以製作不同種類的料理。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "permet"
+              },
+              {
+                "kind": "structure",
+                "text": "de"
+              },
+              {
+                "kind": "structure",
+                "text": "créer"
+              }
+            ]
+          },
+          {
+            "fr": "Cette application permet aux utilisateurs de communiquer.",
+            "zh_TW": "這個應用程式讓使用者能夠交流。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "permet"
+              },
+              {
+                "kind": "structure",
+                "text": "aux utilisateurs"
+              },
+              {
+                "kind": "structure",
+                "text": "de"
+              },
+              {
+                "kind": "structure",
+                "text": "communiquer"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2-B1",
+            "record": {
+              "id": "grammar_011",
+              "title": "Permettre de / permettre à quelqu’un de",
+              "unit_id": "unit_01",
+              "level": "A2-B1",
+              "explanation_zh": "表示某物使某個行為成為可能，或使某人能做某事。",
+              "formation": "permettre de + infinitif；permettre à + personne + de + infinitif。",
+              "usage": "說明科技的功能。",
+              "examples": [
+                {
+                  "fr": "Elle permet de créer différents types de plats.",
+                  "zh": "它可以製作不同種類的料理。"
+                },
+                {
+                  "fr": "Cette application permet aux utilisateurs de communiquer.",
+                  "zh": "這個應用程式讓使用者能夠交流。"
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [],
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-G012",
+        "name": "Pour + infinitif：目的",
+        "explanation_zh_TW": "pour 後接動詞原形表示「為了」。",
+        "formation": "pour + infinitif。",
+        "usage": "解釋科技或行動的目的。",
+        "examples": [
+          {
+            "fr": "Les chercheurs veulent l’utiliser pour étudier les océans.",
+            "zh_TW": "研究人員想利用它研究海洋。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "pour étudier"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "grammar_012",
+              "title": "Pour + infinitif：目的",
+              "unit_id": "unit_01",
+              "level": "A2",
+              "explanation_zh": "pour 後接動詞原形表示「為了」。",
+              "formation": "pour + infinitif。",
+              "usage": "解釋科技或行動的目的。",
+              "examples": [
+                {
+                  "fr": "Les chercheurs veulent l’utiliser pour étudier les océans.",
+                  "zh": "研究人員想利用它研究海洋。"
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [],
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-G013",
+        "name": "直接受詞代名詞 l’",
+        "explanation_zh_TW": "l’ 在 l’utiliser 中代替前面已提及的 le bateau，避免重複名詞。",
+        "formation": "le/la → l’（在母音前），置於不定詞前：l’utiliser。",
+        "usage": "延續前文談論同一物品。",
+        "examples": [
+          {
+            "fr": "Les chercheurs veulent l’utiliser pour étudier les océans.",
+            "zh_TW": "研究人員想利用它研究海洋。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "l’"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "grammar_013",
+              "title": "直接受詞代名詞 l’",
+              "unit_id": "unit_01",
+              "level": "A2",
+              "explanation_zh": "l’ 在 l’utiliser 中代替前面已提及的 le bateau，避免重複名詞。",
+              "formation": "le/la → l’（在母音前），置於不定詞前：l’utiliser。",
+              "usage": "延續前文談論同一物品。",
+              "examples": [
+                {
+                  "fr": "Les chercheurs veulent l’utiliser pour étudier les océans.",
+                  "zh": "研究人員想利用它研究海洋。"
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [],
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-G022",
+        "name": "Fonctionner / marcher / être en panne / tomber en panne",
+        "explanation_zh_TW": "fonctionner 和 marcher 都可指機器運作；être en panne 描述故障狀態；tomber en panne 描述故障事件。",
+        "formation": "fonctionner/marcher + avec/à；être en panne；tomber en panne。",
+        "usage": "描述機器、汽車及電子設備。",
+        "examples": [
+          {
+            "fr": "Cet appareil ne fonctionne pas, je pense qu’il est en panne.",
+            "zh_TW": "這個設備不能運作，我想它故障了。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "fonctionne"
+              },
+              {
+                "kind": "structure",
+                "text": "est en panne"
+              }
+            ]
+          },
+          {
+            "fr": "Ma voiture est tombée en panne hier.",
+            "zh_TW": "我的車昨天拋錨了。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "est"
+              },
+              {
+                "kind": "form",
+                "text": "tombée"
+              },
+              {
+                "kind": "structure",
+                "text": "en panne"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [
+          "être en panne 是狀態；tomber en panne 是變成故障的事件。"
+        ],
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "grammar_022",
+              "title": "Fonctionner / marcher / être en panne / tomber en panne",
+              "unit_id": "unit_01",
+              "level": "A2",
+              "explanation_zh": "fonctionner 和 marcher 都可指機器運作；être en panne 描述故障狀態；tomber en panne 描述故障事件。",
+              "formation": "fonctionner/marcher + avec/à；être en panne；tomber en panne。",
+              "usage": "描述機器、汽車及電子設備。",
+              "examples": [
+                {
+                  "fr": "Cet appareil ne fonctionne pas, je pense qu’il est en panne.",
+                  "zh": "這個設備不能運作，我想它故障了。"
+                },
+                {
+                  "fr": "Ma voiture est tombée en panne hier.",
+                  "zh": "我的車昨天拋錨了。"
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [
+                "être en panne 是狀態；tomber en panne 是變成故障的事件。"
+              ],
+              "source_type": [
+                "textbook",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-G023",
+        "name": "Inventer / découvrir / innover / fabriquer",
+        "explanation_zh_TW": "inventer 是發明不存在的東西；découvrir 是發現原本存在的東西；innover 是引入創新；fabriquer 是製造。",
+        "formation": "inventer + objet；découvrir + objet；innover；fabriquer + objet。",
+        "usage": "科技、研究、發明。",
+        "examples": [
+          {
+            "fr": "Marie Curie a découvert le radium.",
+            "zh_TW": "居禮夫人發現了鐳。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "a"
+              },
+              {
+                "kind": "form",
+                "text": "découvert"
+              }
+            ]
+          },
+          {
+            "fr": "Les ingénieurs ont inventé un nouveau robot.",
+            "zh_TW": "工程師發明了一款新機器人。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "ont"
+              },
+              {
+                "kind": "form",
+                "text": "inventé"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "grammar_023",
+              "title": "Inventer / découvrir / innover / fabriquer",
+              "unit_id": "unit_01",
+              "level": "A2",
+              "explanation_zh": "inventer 是發明不存在的東西；découvrir 是發現原本存在的東西；innover 是引入創新；fabriquer 是製造。",
+              "formation": "inventer + objet；découvrir + objet；innover；fabriquer + objet。",
+              "usage": "科技、研究、發明。",
+              "examples": [
+                {
+                  "fr": "Marie Curie a découvert le radium.",
+                  "zh": "居禮夫人發現了鐳。"
+                },
+                {
+                  "fr": "Les ingénieurs ont inventé un nouveau robot.",
+                  "zh": "工程師發明了一款新機器人。"
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [],
+              "source_type": [
+                "textbook",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-G024",
+        "name": "Automatique / autonome",
+        "explanation_zh_TW": "automatique 指依照預設程序自動運作；autonome 指具有自主運作能力。",
+        "formation": "être automatique / être autonome。",
+        "usage": "介紹未來機器與交通工具。",
+        "examples": [
+          {
+            "fr": "Cette machine est automatique.",
+            "zh_TW": "這台機器是自動化的。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "automatique"
+              }
+            ]
+          },
+          {
+            "fr": "Les voitures autonomes peuvent conduire sans conducteur.",
+            "zh_TW": "自動駕駛汽車可以在沒有駕駛員的情況下行駛。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "autonomes"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "grammar_024",
+              "title": "Automatique / autonome",
+              "unit_id": "unit_01",
+              "level": "A2",
+              "explanation_zh": "automatique 指依照預設程序自動運作；autonome 指具有自主運作能力。",
+              "formation": "être automatique / être autonome。",
+              "usage": "介紹未來機器與交通工具。",
+              "examples": [
+                {
+                  "fr": "Cette machine est automatique.",
+                  "zh": "這台機器是自動化的。"
+                },
+                {
+                  "fr": "Les voitures autonomes peuvent conduire sans conducteur.",
+                  "zh": "自動駕駛汽車可以在沒有駕駛員的情況下行駛。"
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [],
+              "source_type": [
+                "textbook",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "expressions": [
+      {
+        "id": "U14-E001",
+        "fr": "Ça sert à nettoyer la maison.",
+        "zh_TW": "這是用來打掃房子的。",
+        "context_zh_TW": "說明用途",
+        "pattern": "Ça sert à + infinitif",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_001",
+              "french": "Ça sert à nettoyer la maison.",
+              "chinese": "這是用來打掃房子的。",
+              "context": "說明用途",
+              "pattern": "Ça sert à + infinitif",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-E002",
+        "fr": "Cette application permet aux utilisateurs de communiquer.",
+        "zh_TW": "這個應用程式讓使用者能夠交流。",
+        "context_zh_TW": "科技功能",
+        "pattern": "permettre à quelqu’un de + infinitif",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_002",
+              "french": "Cette application permet aux utilisateurs de communiquer.",
+              "chinese": "這個應用程式讓使用者能夠交流。",
+              "context": "科技功能",
+              "pattern": "permettre à quelqu’un de + infinitif",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-E003",
+        "fr": "J’ai besoin d’un nouvel ordinateur.",
+        "zh_TW": "我需要一台新電腦。",
+        "context_zh_TW": "表達需求",
+        "pattern": "avoir besoin de + nom",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_003",
+              "french": "J’ai besoin d’un nouvel ordinateur.",
+              "chinese": "我需要一台新電腦。",
+              "context": "表達需求",
+              "pattern": "avoir besoin de + nom",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-E004",
+        "fr": "Il faut prendre une navette spatiale pour aller dans l’espace.",
+        "zh_TW": "要去太空必須搭太空梭。",
+        "context_zh_TW": "表達必要性",
+        "pattern": "il faut + infinitif",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_004",
+              "french": "Il faut prendre une navette spatiale pour aller dans l’espace.",
+              "chinese": "要去太空必須搭太空梭。",
+              "context": "表達必要性",
+              "pattern": "il faut + infinitif",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-E005",
+        "fr": "Qu’avez-vous pensé des nouveautés de ce salon ?",
+        "zh_TW": "您覺得展覽的新產品怎麼樣？",
+        "context_zh_TW": "詢問意見",
+        "pattern": "Que penser de + nom ?",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_005",
+              "french": "Qu’avez-vous pensé des nouveautés de ce salon ?",
+              "chinese": "您覺得展覽的新產品怎麼樣？",
+              "context": "詢問意見",
+              "pattern": "Que penser de + nom ?",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-E006",
+        "fr": "C’était génial !",
+        "zh_TW": "太棒了！",
+        "context_zh_TW": "分享感想",
+        "pattern": "C’était + adjectif",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_006",
+              "french": "C’était génial !",
+              "chinese": "太棒了！",
+              "context": "分享感想",
+              "pattern": "C’était + adjectif",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-E007",
+        "fr": "Et comment ça marche ?",
+        "zh_TW": "那它怎麼運作？",
+        "context_zh_TW": "詢問裝置功能",
+        "pattern": "Comment ça marche ?",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_007",
+              "french": "Et comment ça marche ?",
+              "chinese": "那它怎麼運作？",
+              "context": "詢問裝置功能",
+              "pattern": "Comment ça marche ?",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-E008",
+        "fr": "Quelle est votre découverte préférée ?",
+        "zh_TW": "您最喜歡的發現是什麼？",
+        "context_zh_TW": "訪問",
+        "pattern": "Quel(le) est votre + nom + préféré(e) ?",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_008",
+              "french": "Quelle est votre découverte préférée ?",
+              "chinese": "您最喜歡的發現是什麼？",
+              "context": "訪問",
+              "pattern": "Quel(le) est votre + nom + préféré(e) ?",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-E009",
+        "fr": "Vous pouvez nous expliquer ?",
+        "zh_TW": "您可以向我們解釋嗎？",
+        "context_zh_TW": "請求解釋",
+        "pattern": "Pouvez-vous nous expliquer ?",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_009",
+              "french": "Vous pouvez nous expliquer ?",
+              "chinese": "您可以向我們解釋嗎？",
+              "context": "請求解釋",
+              "pattern": "Pouvez-vous nous expliquer ?",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-E010",
+        "fr": "Je suis impressionné.",
+        "zh_TW": "我印象深刻。",
+        "context_zh_TW": "表達驚訝",
+        "pattern": "être impressionné(e)",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_010",
+              "french": "Je suis impressionné.",
+              "chinese": "我印象深刻。",
+              "context": "表達驚訝",
+              "pattern": "être impressionné(e)",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-E011",
+        "fr": "On va pouvoir voyager sur ce bateau ?",
+        "zh_TW": "我們以後能搭這艘船旅行嗎？",
+        "context_zh_TW": "詢問可能性",
+        "pattern": "aller + pouvoir + infinitif",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_011",
+              "french": "On va pouvoir voyager sur ce bateau ?",
+              "chinese": "我們以後能搭這艘船旅行嗎？",
+              "context": "詢問可能性",
+              "pattern": "aller + pouvoir + infinitif",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-E012",
+        "fr": "Son moteur électrique marche à l’énergie solaire.",
+        "zh_TW": "它的電動馬達使用太陽能。",
+        "context_zh_TW": "描述能源",
+        "pattern": "marcher à + énergie",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_012",
+              "french": "Son moteur électrique marche à l’énergie solaire.",
+              "chinese": "它的電動馬達使用太陽能。",
+              "context": "描述能源",
+              "pattern": "marcher à + énergie",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U14-E013",
+        "fr": "Les chercheurs veulent l’utiliser pour étudier les océans.",
+        "zh_TW": "研究人員想用它研究海洋。",
+        "context_zh_TW": "說明研究目的",
+        "pattern": "vouloir + infinitif / pour + infinitif",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_013",
+              "french": "Les chercheurs veulent l’utiliser pour étudier les océans.",
+              "chinese": "研究人員想用它研究海洋。",
+              "context": "說明研究目的",
+              "pattern": "vouloir + infinitif / pour + infinitif",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      }
+    ],
+    "learning_notes": [
+      {
+        "file": "french_notes_2026-10-15_units_01-04.json",
+        "level": "A2",
+        "record": {
+          "id": "note_005",
+          "title": "科技展聽力：食物 3D 列印機",
+          "content_zh": "巴黎科技展受訪者說食物 3D 列印機透過電腦軟體運作，能製作料理、糕點、創意形狀與裝飾；她希望未來能用來讓孩子更願意吃蔬菜。",
+          "examples": [
+            {
+              "fr": "Quand j’aurai cette imprimante, je pourrai transformer les légumes en plats amusants pour mes enfants.",
+              "zh": "等我有這台列印機，我就能把蔬菜變成有趣的料理給孩子吃。"
+            }
+          ],
+          "unit_id": "unit_01",
+          "source_type": "teacher",
+          "related_unit_ids": [
+            "unit_02"
+          ]
+        }
+      },
+      {
+        "file": "french_notes_2026-10-15_units_01-04.json",
+        "level": "A2",
+        "record": {
+          "id": "note_006",
+          "title": "科技展聽力：智慧研究船",
+          "content_zh": "受訪者介紹智慧船為完全機器人化、自主運作、以人工智慧與太陽能電動馬達驅動，供研究海洋使用。原聽力說「Il ne peut donc pas tomber en panne」，這是受訪者的主張，不代表太陽能船客觀上不會故障。",
+          "examples": [
+            {
+              "fr": "C’est un bateau totalement robotisé et autonome qui fonctionne avec une intelligence artificielle.",
+              "zh": "這是一艘完全機器人化且可自主運作、使用人工智慧的船。"
+            },
+            {
+              "fr": "Il ne peut donc pas tomber en panne.",
+              "zh": "所以它不可能故障。（原文主張）"
+            }
+          ],
+          "unit_id": "unit_01",
+          "source_type": "teacher",
+          "related_unit_ids": [
+            "unit_02"
+          ]
+        }
+      },
+      {
+        "file": "french_notes_2026-10-15_units_01-04.json",
+        "level": "A2",
+        "record": {
+          "id": "note_010",
+          "title": "課本詞彙練習：科技",
+          "content_zh": "第一張照片中的練習包含選詞、填空、形容詞配對；對話已解說答案，如 énergie solaire、nouveautés、innovation、fabriquer、découverte、moteur、navette、robot、appareil、en panne、fonctionner。原第 3 題形容詞配對可能有多組語義合理答案，不能視為唯一解。",
+          "examples": [],
+          "unit_id": "unit_01",
+          "source_type": [
+            "textbook",
+            "assistant"
+          ]
+        }
+      },
+      {
+        "file": "french_notes_2026-10-15_units_01-04.json",
+        "level": "A2",
+        "record": {
+          "id": "note_011",
+          "title": "課本及聽力用語：appareil",
+          "content_zh": "appareil 可指不同裝置，例如 un appareil photo（相機）、un appareil électrique（電器設備）、un appareil électronique（電子裝置）。",
+          "examples": [
+            {
+              "fr": "Cet appareil ne fonctionne pas.",
+              "zh": "這個裝置無法運作。"
+            }
+          ],
+          "unit_id": "unit_01",
+          "source_type": "assistant"
+        }
+      }
+    ],
+    "corrections": [],
+    "import_sources": [
+      {
+        "file": "french_notes_2026-10-15_units_01-04.json",
+        "level": "A2",
+        "unit": {
+          "id": "unit_01",
+          "title": "Les sciences et les techniques",
+          "topics": [
+            "progrès",
+            "innovations",
+            "machines",
+            "fonctionnement",
+            "salon technologique"
+          ]
+        },
+        "lesson_date": "2026-10-15",
+        "schema_version": "1.0",
+        "document_type": "french_learning_notes",
+        "source_conversation": "current_conversation_only",
+        "archived_notes": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "note_015",
+              "title": "跨 Unit 關聯",
+              "content_zh": "unit_01 科技展聽力與 unit_02 futur simple 交叉：quand j’aurai / je pourrai；unit_01 機器故障與 unit_03 緊急狀況詞彙有語境關聯；unit_04 AI、科技與 unit_02 未來城市討論交叉。",
+              "examples": [],
+              "unit_id": "unit_01",
+              "source_type": "assistant",
+              "related_unit_ids": [
+                "unit_02",
+                "unit_03",
+                "unit_04"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "vocabulary_refs": [
+      {
+        "unit_id": "unit_05",
+        "entry_id": "U05-V011",
+        "source": {
+          "file": "french_notes_2026-10-15_units_01-04.json",
+          "level": "A2",
+          "record": {
+            "id": "vocab_008",
+            "french": "inventer",
+            "chinese": "發明",
+            "english": "to invent",
+            "part_of_speech": "verb",
+            "example_fr": null,
+            "example_zh": null,
+            "unit_id": "unit_01",
+            "source_type": "textbook"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_05",
+        "entry_id": "U05-V008",
+        "source": {
+          "file": "french_notes_2026-10-15_units_01-04.json",
+          "level": "A2",
+          "record": {
+            "id": "vocab_025",
+            "french": "électrique",
+            "chinese": "電動的",
+            "english": "electric",
+            "part_of_speech": "adjective",
+            "example_fr": null,
+            "example_zh": null,
+            "unit_id": "unit_01",
+            "source_type": "textbook"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_05",
+        "entry_id": "U05-V004",
+        "source": {
+          "file": "french_notes_2026-10-15_units_01-04.json",
+          "level": "A2",
+          "record": {
+            "id": "vocab_035",
+            "french": "l’intelligence artificielle",
+            "chinese": "人工智慧",
+            "english": "artificial intelligence",
+            "part_of_speech": "noun",
+            "example_fr": null,
+            "example_zh": null,
+            "unit_id": "unit_01",
+            "source_type": "textbook"
+          }
+        }
+      }
+    ]
+  },
+  "activity": {
+    "title_zh": "科學與技術",
+    "reading": {
+      "title": "Au salon des technologies",
+      "title_en": "At the Technology Exhibition",
+      "pairs": [
+        [
+          "Quand j’aurai cette imprimante, je pourrai transformer les légumes en plats amusants pour mes enfants.",
+          "When I have this printer, I’ll be able to turn vegetables into fun dishes for my children."
+        ],
+        [
+          "C’est un bateau totalement robotisé et autonome qui fonctionne avec une intelligence artificielle.",
+          "It’s a fully robotic, autonomous boat that runs on artificial intelligence."
+        ]
+      ],
+      "zh": "等我有這台列印機，我就能把蔬菜變成有趣的料理給孩子吃。這是一艘完全機器人化且可自主運作、使用人工智慧的船。",
+      "sources": [
+        {
+          "file": "french_notes_2026-10-15_units_01-04.json",
+          "level": "A2",
+          "record": {
+            "id": "note_005",
+            "title": "科技展聽力：食物 3D 列印機",
+            "content_zh": "巴黎科技展受訪者說食物 3D 列印機透過電腦軟體運作，能製作料理、糕點、創意形狀與裝飾；她希望未來能用來讓孩子更願意吃蔬菜。",
+            "examples": [
+              {
+                "fr": "Quand j’aurai cette imprimante, je pourrai transformer les légumes en plats amusants pour mes enfants.",
+                "zh": "等我有這台列印機，我就能把蔬菜變成有趣的料理給孩子吃。"
+              }
+            ],
+            "unit_id": "unit_01",
+            "source_type": "teacher",
+            "related_unit_ids": [
+              "unit_02"
+            ]
+          }
+        },
+        {
+          "file": "french_notes_2026-10-15_units_01-04.json",
+          "level": "A2",
+          "record": {
+            "id": "note_006",
+            "title": "科技展聽力：智慧研究船",
+            "content_zh": "受訪者介紹智慧船為完全機器人化、自主運作、以人工智慧與太陽能電動馬達驅動，供研究海洋使用。原聽力說「Il ne peut donc pas tomber en panne」，這是受訪者的主張，不代表太陽能船客觀上不會故障。",
+            "examples": [
+              {
+                "fr": "C’est un bateau totalement robotisé et autonome qui fonctionne avec une intelligence artificielle.",
+                "zh": "這是一艘完全機器人化且可自主運作、使用人工智慧的船。"
+              },
+              {
+                "fr": "Il ne peut donc pas tomber en panne.",
+                "zh": "所以它不可能故障。（原文主張）"
+              }
+            ],
+            "unit_id": "unit_01",
+            "source_type": "teacher",
+            "related_unit_ids": [
+              "unit_02"
+            ]
+          }
+        }
+      ]
+    },
+    "grammar": {}
+  }
+}

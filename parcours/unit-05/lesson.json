@@ -1,0 +1,604 @@
+{
+  "unit": {
+    "id": "unit_05",
+    "title_fr": "En route vers le futur !",
+    "title_zh_TW": "在我看來，生活將會不同。",
+    "topics_zh_TW": [
+      "未來城市",
+      "科技",
+      "環境",
+      "職涯規劃"
+    ],
+    "vocabulary": [
+      {
+        "id": "U05-V001",
+        "fr": "l’avenir",
+        "zh_TW": "未來",
+        "en": "future",
+        "pos": "nom masculin",
+        "example_fr": "Je pense souvent à l’avenir.",
+        "example_zh_TW": "我常想到未來。"
+      },
+      {
+        "id": "U05-V002",
+        "fr": "une prévision",
+        "zh_TW": "預測",
+        "en": "forecast",
+        "pos": "nom féminin",
+        "example_fr": "C’est une prévision pour 2050.",
+        "example_zh_TW": "這是對 2050 年的預測。"
+      },
+      {
+        "id": "U05-V003",
+        "fr": "un robot",
+        "zh_TW": "機器人",
+        "en": "robot",
+        "pos": "nom masculin",
+        "example_fr": "Les robots aideront les gens.",
+        "example_zh_TW": "機器人將幫助人們。"
+      },
+      {
+        "id": "U05-V004",
+        "fr": "l’intelligence artificielle",
+        "zh_TW": "人工智慧",
+        "en": "artificial intelligence",
+        "pos": "nom féminin",
+        "example_fr": "L’intelligence artificielle changera le travail.",
+        "example_zh_TW": "人工智慧將改變工作。"
+      },
+      {
+        "id": "U05-V005",
+        "fr": "une technologie",
+        "zh_TW": "科技",
+        "en": "technology",
+        "pos": "nom féminin",
+        "example_fr": "Cette technologie est utile.",
+        "example_zh_TW": "這項科技很有用。"
+      },
+      {
+        "id": "U05-V006",
+        "fr": "écologique",
+        "zh_TW": "環保的",
+        "en": "eco-friendly",
+        "pos": "adjectif",
+        "example_fr": "La ville sera plus écologique.",
+        "example_zh_TW": "城市將更環保。"
+      },
+      {
+        "id": "U05-V007",
+        "fr": "durable",
+        "zh_TW": "永續的",
+        "en": "sustainable",
+        "pos": "adjectif",
+        "example_fr": "Nous voulons une vie plus durable.",
+        "example_zh_TW": "我們希望生活更永續。"
+      },
+      {
+        "id": "U05-V008",
+        "fr": "électrique",
+        "zh_TW": "電動的",
+        "en": "electric",
+        "pos": "adjectif",
+        "example_fr": "J’achèterai un vélo électrique.",
+        "example_zh_TW": "我會買一台電動腳踏車。"
+      },
+      {
+        "id": "U05-V009",
+        "fr": "polluer",
+        "zh_TW": "污染",
+        "en": "to pollute",
+        "pos": "verbe",
+        "example_fr": "Les voitures polluent l’air.",
+        "example_zh_TW": "汽車污染空氣。"
+      },
+      {
+        "id": "U05-V010",
+        "fr": "protéger",
+        "zh_TW": "保護",
+        "en": "to protect",
+        "pos": "verbe",
+        "example_fr": "Il faut protéger la planète.",
+        "example_zh_TW": "必須保護地球。"
+      },
+      {
+        "id": "U05-V011",
+        "fr": "inventer",
+        "zh_TW": "發明",
+        "en": "to invent",
+        "pos": "verbe",
+        "example_fr": "On inventera de nouvelles machines.",
+        "example_zh_TW": "人們將發明新機器。"
+      },
+      {
+        "id": "U05-V012",
+        "fr": "améliorer",
+        "zh_TW": "改善",
+        "en": "to improve",
+        "pos": "verbe",
+        "example_fr": "Cela améliorera notre vie.",
+        "example_zh_TW": "這將改善我們的生活。"
+      },
+      {
+        "id": "U05-V013",
+        "fr": "peut-être",
+        "zh_TW": "也許",
+        "en": "maybe",
+        "pos": "adverbe",
+        "example_fr": "Je vivrai peut-être ailleurs.",
+        "example_zh_TW": "我也許會住在別處。"
+      },
+      {
+        "id": "U05-V014",
+        "fr": "dans dix ans",
+        "zh_TW": "十年後",
+        "en": "in ten years",
+        "pos": "locution",
+        "example_fr": "Dans dix ans, j’aurai trente-cinq ans.",
+        "example_zh_TW": "十年後我會三十五歲。"
+      },
+      {
+        "id": "U05-V015",
+        "fr": "un projet",
+        "zh_TW": "計畫",
+        "en": "project / plan",
+        "pos": "nom masculin",
+        "example_fr": "J’ai un projet pour l’avenir.",
+        "example_zh_TW": "我有一個未來計畫。"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "U05-G01",
+        "name": "Futur simple régulier",
+        "explanation_zh_TW": "原形動詞（-re 動詞先去掉最後 e）+ -ai、-as、-a、-ons、-ez、-ont。",
+        "examples": [
+          {
+            "fr": "Je travaillerai demain.",
+            "zh_TW": "我明天會工作。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "travailler"
+              },
+              {
+                "kind": "form",
+                "text": "ai"
+              }
+            ]
+          },
+          {
+            "fr": "Nous finirons bientôt.",
+            "zh_TW": "我們很快會完成。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "finir"
+              },
+              {
+                "kind": "form",
+                "text": "ons"
+              }
+            ]
+          },
+          {
+            "fr": "Elle prendra le train.",
+            "zh_TW": "她會搭火車。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "prendr"
+              },
+              {
+                "kind": "form",
+                "text": "a"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "錯：je travaillerais（條件式）。未來式：je travaillerai。"
+      },
+      {
+        "id": "U05-G02",
+        "name": "Futur simple irrégulier",
+        "explanation_zh_TW": "常見字根：être→ser-、avoir→aur-、aller→ir-、faire→fer-、voir→verr-、pouvoir→pourr-、vouloir→voudr-、devoir→devr-、venir→viendr-、savoir→saur-、falloir→faudr-。",
+        "examples": [
+          {
+            "fr": "Il y aura plus de jardins.",
+            "zh_TW": "將會有更多花園。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "aur"
+              },
+              {
+                "kind": "form",
+                "text": "a"
+              }
+            ]
+          },
+          {
+            "fr": "Je pourrai travailler ici.",
+            "zh_TW": "我將能在這裡工作。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "pourr"
+              },
+              {
+                "kind": "form",
+                "text": "ai"
+              }
+            ]
+          },
+          {
+            "fr": "Il faudra changer nos habitudes.",
+            "zh_TW": "我們將必須改變習慣。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "faudr"
+              },
+              {
+                "kind": "form",
+                "text": "a"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "錯：je serai 用於 avoir。être→je serai；avoir→j’aurai。"
+      },
+      {
+        "id": "U05-G03",
+        "name": "Si + présent + futur",
+        "explanation_zh_TW": "真實可能發生的未來條件：si + 現在式，主句用 futur simple（也可依語意用現在式或命令式）。",
+        "examples": [
+          {
+            "fr": "Si j’ai le temps, je voyagerai.",
+            "zh_TW": "如果我有時間，我會旅行。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Si"
+              },
+              {
+                "kind": "form",
+                "text": "j’ai"
+              },
+              {
+                "kind": "form",
+                "text": "voyagerai"
+              }
+            ]
+          },
+          {
+            "fr": "Si tu viens, nous sortirons.",
+            "zh_TW": "如果你來，我們就出去。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Si"
+              },
+              {
+                "kind": "form",
+                "text": "viens"
+              },
+              {
+                "kind": "form",
+                "text": "sortirons"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "錯：Si j’aurai le temps。對：Si j’ai le temps。"
+      },
+      {
+        "id": "U05-G04",
+        "name": "Quand + futur",
+        "explanation_zh_TW": "描述未來先後事件時，quand 引導的子句通常也使用 futur simple。",
+        "examples": [
+          {
+            "fr": "Quand j’aurai un travail, je déménagerai.",
+            "zh_TW": "等我有工作後，我會搬家。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Quand"
+              },
+              {
+                "kind": "form",
+                "text": "j’aurai"
+              },
+              {
+                "kind": "form",
+                "text": "déménagerai"
+              }
+            ]
+          },
+          {
+            "fr": "Quand tu arriveras, appelle-moi.",
+            "zh_TW": "你到了就打給我。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Quand"
+              },
+              {
+                "kind": "form",
+                "text": "arriveras"
+              },
+              {
+                "kind": "form",
+                "text": "appelle-moi"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "不要把英文 when + present 的規則直接套到法文。"
+      },
+      {
+        "id": "U05-G05",
+        "name": "On",
+        "explanation_zh_TW": "on 常用於口語代替 nous，動詞以第三人稱單數變位；也能表示一般人／大家。",
+        "examples": [
+          {
+            "fr": "On utilisera moins de plastique.",
+            "zh_TW": "我們將使用更少塑膠。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "On"
+              },
+              {
+                "kind": "form",
+                "text": "utilisera"
+              }
+            ]
+          },
+          {
+            "fr": "En France, on mange souvent du pain.",
+            "zh_TW": "在法國，人們常吃麵包。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "on"
+              },
+              {
+                "kind": "form",
+                "text": "mange"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "錯：On utiliserons。對：On utilisera。"
+      },
+      {
+        "id": "U05-G06",
+        "name": "Futur proche vs futur simple",
+        "explanation_zh_TW": "futur proche：aller 現在式 + 原形動詞，常表示近期計畫；futur simple 可用於預測、承諾、較一般的未來敘述。兩者有重疊，並非依時間遠近硬性區分。",
+        "examples": [
+          {
+            "fr": "Je vais étudier ce soir.",
+            "zh_TW": "我今晚打算讀書。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "vais"
+              },
+              {
+                "kind": "structure",
+                "text": "étudier"
+              }
+            ]
+          },
+          {
+            "fr": "Un jour, je travaillerai à Paris.",
+            "zh_TW": "有一天我會在巴黎工作。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "travaillerai"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "不要說 futur simple 只能用於遙遠未來。"
+      }
+    ],
+    "expressions": [
+      {
+        "id": "U05-E01",
+        "fr": "Dans dix ans, je travaillerai peut-être à Paris.",
+        "zh_TW": "十年後我也許會在巴黎工作。",
+        "context_zh_TW": "職涯"
+      },
+      {
+        "id": "U05-E02",
+        "fr": "Je pense que les villes seront plus vertes.",
+        "zh_TW": "我認為城市將更綠化。",
+        "context_zh_TW": "預測"
+      },
+      {
+        "id": "U05-E03",
+        "fr": "Il y aura plus de transports électriques.",
+        "zh_TW": "將有更多電動交通工具。",
+        "context_zh_TW": "科技"
+      },
+      {
+        "id": "U05-E04",
+        "fr": "Les robots nous aideront à la maison.",
+        "zh_TW": "機器人將在家中幫助我們。",
+        "context_zh_TW": "科技"
+      },
+      {
+        "id": "U05-E05",
+        "fr": "Si j’ai assez d’argent, je voyagerai davantage.",
+        "zh_TW": "如果我有足夠的錢，我會旅行更多。",
+        "context_zh_TW": "條件"
+      },
+      {
+        "id": "U05-E06",
+        "fr": "Quand j’aurai fini mes études, je chercherai un travail.",
+        "zh_TW": "等我完成學業，我會找工作。",
+        "context_zh_TW": "未來計畫"
+      },
+      {
+        "id": "U05-E07",
+        "fr": "J’espère pouvoir rester en France.",
+        "zh_TW": "我希望能留在法國。",
+        "context_zh_TW": "願望"
+      },
+      {
+        "id": "U05-E08",
+        "fr": "À mon avis, la vie sera différente.",
+        "zh_TW": "在我看來，生活將會不同。",
+        "context_zh_TW": "意見"
+      }
+    ]
+  },
+  "activity": {
+    "title_zh": "邁向未來",
+    "reading": {
+      "title": "Ma ville en 2050",
+      "pairs": [
+        [
+          "En 2050,",
+          "In 2050,"
+        ],
+        [
+          "ma ville sera plus verte.",
+          "my city will be greener."
+        ],
+        [
+          "Il y aura plus de bus électriques",
+          "There will be more electric buses"
+        ],
+        [
+          "et moins de voitures dans le centre.",
+          "and fewer cars downtown."
+        ],
+        [
+          "Les robots aideront les gens à la maison.",
+          "Robots will help people at home."
+        ],
+        [
+          "On utilisera aussi l’intelligence artificielle au travail.",
+          "People will also use artificial intelligence at work."
+        ],
+        [
+          "Si les transports deviennent plus pratiques,",
+          "If public transportation gets more convenient,"
+        ],
+        [
+          "je prendrai moins souvent la voiture.",
+          "I’ll drive less often."
+        ],
+        [
+          "Quand j’aurai un travail,",
+          "When I have a job,"
+        ],
+        [
+          "je chercherai un appartement près d’une gare.",
+          "I’ll look for an apartment near a train station."
+        ]
+      ],
+      "title_en": "My City in 2050",
+      "zh": "2050 年，我的城市會更加綠化。市中心會有更多電動公車，汽車則會更少。機器人會在家裡幫忙，人們工作時也會使用人工智慧。如果交通更方便，我就會少開車。等我有了工作，我會在車站附近找一間公寓。"
+    },
+    "grammar": {
+      "U05-G01": [
+        "Dans dix ans, nous ___ peut-être à Paris.（travailler 的簡單未來式）",
+        [
+          "travaillons",
+          "travaillerons",
+          "travailleront"
+        ],
+        1
+      ],
+      "U05-G02": [
+        "En 2050, les villes ___ différentes.（être 的簡單未來式）",
+        [
+          "auront",
+          "serons",
+          "seront"
+        ],
+        2
+      ],
+      "U05-G03": [
+        "Si j’___ le temps demain, je visiterai le musée.",
+        [
+          "ai",
+          "aurai",
+          "aurais"
+        ],
+        0
+      ],
+      "U05-G04": [
+        "Quand je ___ à Paris demain, je t’appellerai.（arriver 的簡單未來式）",
+        [
+          "arrive",
+          "arriverai",
+          "arriveras"
+        ],
+        1
+      ],
+      "U05-G05": [
+        "On ___ le bus électrique.（prendre 的簡單未來式）",
+        [
+          "prendrons",
+          "prendront",
+          "prendra"
+        ],
+        2
+      ],
+      "U05-G06": [
+        "哪一句使用 futur proche？",
+        [
+          "Nous allons prendre le bus.",
+          "Nous prendrons le bus.",
+          "Nous avons pris le bus."
+        ],
+        0
+      ]
+    },
+    "context": "你在課堂上分享對 2050 年城市與生活的想像。",
+    "quiz": [
+      [
+        "哪個詞形容「電動的」？",
+        [
+          "durable",
+          "électrique",
+          "écologique"
+        ],
+        1
+      ],
+      [
+        "Il y ___ plus de bus électriques.（將會有）",
+        [
+          "sera",
+          "avait",
+          "aura"
+        ],
+        2
+      ],
+      [
+        "你想表達「在我看來，生活將會不同」。哪一句合適？",
+        [
+          "À mon avis, la vie sera différente.",
+          "Les robots nous aideront à la maison.",
+          "J’espère pouvoir rester en France."
+        ],
+        0
+      ],
+      [
+        "Si les bus ___ plus pratiques, je prendrai moins souvent la voiture.",
+        [
+          "deviendront",
+          "deviennent",
+          "deviendraient"
+        ],
+        1
+      ]
+    ],
+    "practice": "想像你在 2050 年的城市生活。提出兩項未來預測，再用一句 si + présent 和一句 quand + futur simple 描述你會做什麼。"
+  }
+}

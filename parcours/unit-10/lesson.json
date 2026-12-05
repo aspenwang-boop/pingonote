@@ -1,0 +1,1900 @@
+{
+  "unit": {
+    "id": "unit_10",
+    "title_fr": "Personnages, récit et discussion autour d’un film",
+    "title_zh_TW": "電影人物、敘事與觀影討論",
+    "level": "A2",
+    "topics_zh_TW": [
+      "電影人物與故事",
+      "觀影討論"
+    ],
+    "vocabulary": [
+      {
+        "id": "U10-V001",
+        "fr": "un écrivain raté",
+        "zh_TW": "不得志的作家；失敗的作家",
+        "en": "a failed writer",
+        "pos": "noun phrase",
+        "example_fr": "C'est un écrivain raté.",
+        "example_zh_TW": "他是個失敗的作家。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_001",
+              "french": "un écrivain raté",
+              "chinese": "不得志的作家；失敗的作家",
+              "english": "a failed writer",
+              "part_of_speech": "noun phrase",
+              "example_fr": "C'est un écrivain raté.",
+              "example_zh": "他是個失敗的作家。",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-V002",
+        "fr": "un écrivain / une écrivaine",
+        "zh_TW": "作家",
+        "en": "a writer",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_002",
+              "french": "un écrivain / une écrivaine",
+              "chinese": "作家",
+              "english": "a writer",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-V003",
+        "fr": "raté / ratée",
+        "zh_TW": "失敗的、不成功的；有時帶貶義",
+        "en": "failed; unsuccessful",
+        "pos": "adjective",
+        "example_fr": "Il se considère comme un écrivain raté.",
+        "example_zh_TW": "他認為自己是個不得志的作家。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_003",
+              "french": "raté / ratée",
+              "chinese": "失敗的、不成功的；有時帶貶義",
+              "english": "failed; unsuccessful",
+              "part_of_speech": "adjective",
+              "example_fr": "Il se considère comme un écrivain raté.",
+              "example_zh": "他認為自己是個不得志的作家。",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-V004",
+        "fr": "rater",
+        "zh_TW": "錯過；考試失敗；搞砸",
+        "en": "to miss; to fail",
+        "pos": "verb",
+        "example_fr": "J'ai raté mon examen.",
+        "example_zh_TW": "我考試沒通過。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_004",
+              "french": "rater",
+              "chinese": "錯過；考試失敗；搞砸",
+              "english": "to miss; to fail",
+              "part_of_speech": "verb",
+              "example_fr": "J'ai raté mon examen.",
+              "example_zh": "我考試沒通過。",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-V005",
+        "fr": "un tableau",
+        "zh_TW": "畫作",
+        "en": "a painting",
+        "pos": "noun",
+        "example_fr": "Il peint le même tableau.",
+        "example_zh_TW": "他畫同一幅畫。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_005",
+              "french": "un tableau",
+              "chinese": "畫作",
+              "english": "a painting",
+              "part_of_speech": "noun",
+              "example_fr": "Il peint le même tableau.",
+              "example_zh": "他畫同一幅畫。",
+              "unit_id": "unit_01",
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-V006",
+        "fr": "peindre",
+        "zh_TW": "畫畫",
+        "en": "to paint",
+        "pos": "verb",
+        "example_fr": "Il peint quelque chose de différent.",
+        "example_zh_TW": "他畫某個不一樣的東西。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_006",
+              "french": "peindre",
+              "chinese": "畫畫",
+              "english": "to paint",
+              "part_of_speech": "verb",
+              "example_fr": "Il peint quelque chose de différent.",
+              "example_zh": "他畫某個不一樣的東西。",
+              "unit_id": "unit_01",
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-V007",
+        "fr": "différent / différente",
+        "zh_TW": "不同的",
+        "en": "different",
+        "pos": "adjective",
+        "example_fr": "Il peint de façon différente.",
+        "example_zh_TW": "他用不同方式畫畫。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_007",
+              "french": "différent / différente",
+              "chinese": "不同的",
+              "english": "different",
+              "part_of_speech": "adjective",
+              "example_fr": "Il peint de façon différente.",
+              "example_zh": "他用不同方式畫畫。",
+              "unit_id": "unit_01",
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-V008",
+        "fr": "le même / la même",
+        "zh_TW": "相同的",
+        "en": "the same",
+        "pos": "determiner",
+        "example_fr": "Peut-être le même tableau.",
+        "example_zh_TW": "也許是同一幅畫。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_008",
+              "french": "le même / la même",
+              "chinese": "相同的",
+              "english": "the same",
+              "part_of_speech": "determiner",
+              "example_fr": "Peut-être le même tableau.",
+              "example_zh": "也許是同一幅畫。",
+              "unit_id": "unit_01",
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-V009",
+        "fr": "un poulet",
+        "zh_TW": "雞",
+        "en": "a chicken",
+        "pos": "noun",
+        "example_fr": "À la fin, avec son poulet.",
+        "example_zh_TW": "最後那幕，和他的雞。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_009",
+              "french": "un poulet",
+              "chinese": "雞",
+              "english": "a chicken",
+              "part_of_speech": "noun",
+              "example_fr": "À la fin, avec son poulet.",
+              "example_zh": "最後那幕，和他的雞。",
+              "unit_id": "unit_01",
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-V010",
+        "fr": "un inconnu / une inconnue",
+        "zh_TW": "陌生人；不認識的人",
+        "en": "a stranger; an unknown person",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_010",
+              "french": "un inconnu / une inconnue",
+              "chinese": "陌生人；不認識的人",
+              "english": "a stranger; an unknown person",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-V011",
+        "fr": "égaré / égarée",
+        "zh_TW": "遺失的；迷路的",
+        "en": "lost; misplaced",
+        "pos": "adjective",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_011",
+              "french": "égaré / égarée",
+              "chinese": "遺失的；迷路的",
+              "english": "lost; misplaced",
+              "part_of_speech": "adjective",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-V012",
+        "fr": "réservé / réservée",
+        "zh_TW": "內斂、不善表達的",
+        "en": "reserved",
+        "pos": "adjective",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_012",
+              "french": "réservé / réservée",
+              "chinese": "內斂、不善表達的",
+              "english": "reserved",
+              "part_of_speech": "adjective",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-V013",
+        "fr": "original / originale",
+        "zh_TW": "特別的、獨創的",
+        "en": "original; quirky",
+        "pos": "adjective",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_013",
+              "french": "original / originale",
+              "chinese": "特別的、獨創的",
+              "english": "original; quirky",
+              "part_of_speech": "adjective",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-V014",
+        "fr": "un photomaton",
+        "zh_TW": "自動拍照機",
+        "en": "a photo booth",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_014",
+              "french": "un photomaton",
+              "chinese": "自動拍照機",
+              "english": "a photo booth",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-V015",
+        "fr": "une photo d'identité",
+        "zh_TW": "證件照",
+        "en": "an ID photo",
+        "pos": "noun",
+        "example_fr": "Nino collectionne les photos d'identité abandonnées.",
+        "example_zh_TW": "尼諾收集被丟棄的證件照。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_015",
+              "french": "une photo d'identité",
+              "chinese": "證件照",
+              "english": "an ID photo",
+              "part_of_speech": "noun",
+              "example_fr": "Nino collectionne les photos d'identité abandonnées.",
+              "example_zh": "尼諾收集被丟棄的證件照。",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-V016",
+        "fr": "collectionner",
+        "zh_TW": "收集",
+        "en": "to collect",
+        "pos": "verb",
+        "example_fr": "Nino collectionne les photos d'identité abandonnées.",
+        "example_zh_TW": "尼諾收集被丟棄的證件照。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_016",
+              "french": "collectionner",
+              "chinese": "收集",
+              "english": "to collect",
+              "part_of_speech": "verb",
+              "example_fr": "Nino collectionne les photos d'identité abandonnées.",
+              "example_zh": "尼諾收集被丟棄的證件照。",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-V017",
+        "fr": "tomber amoureux / amoureuse de",
+        "zh_TW": "愛上……",
+        "en": "to fall in love with",
+        "pos": "verbal expression",
+        "example_fr": "Amélie tombe amoureuse de Nino.",
+        "example_zh_TW": "艾蜜莉愛上尼諾。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_017",
+              "french": "tomber amoureux / amoureuse de",
+              "chinese": "愛上……",
+              "english": "to fall in love with",
+              "part_of_speech": "verbal expression",
+              "example_fr": "Amélie tombe amoureuse de Nino.",
+              "example_zh": "艾蜜莉愛上尼諾。",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-V018",
+        "fr": "charmant / charmante",
+        "zh_TW": "迷人的",
+        "en": "charming",
+        "pos": "adjective",
+        "example_fr": "Un Paris très charmant.",
+        "example_zh_TW": "非常迷人的巴黎。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_018",
+              "french": "charmant / charmante",
+              "chinese": "迷人的",
+              "english": "charming",
+              "part_of_speech": "adjective",
+              "example_fr": "Un Paris très charmant.",
+              "example_zh": "非常迷人的巴黎。",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-V019",
+        "fr": "une ambiance",
+        "zh_TW": "氛圍",
+        "en": "an atmosphere",
+        "pos": "noun",
+        "example_fr": "J'aime beaucoup les images et l'ambiance du film.",
+        "example_zh_TW": "我很喜歡電影的畫面與氛圍。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_019",
+              "french": "une ambiance",
+              "chinese": "氛圍",
+              "english": "an atmosphere",
+              "part_of_speech": "noun",
+              "example_fr": "J'aime beaucoup les images et l'ambiance du film.",
+              "example_zh": "我很喜歡電影的畫面與氛圍。",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-V020",
+        "fr": "un dialogue",
+        "zh_TW": "對白、對話",
+        "en": "a dialogue",
+        "pos": "noun",
+        "example_fr": "Je trouve que les dialogues sont parfois difficiles à comprendre.",
+        "example_zh_TW": "我覺得對白有時很難理解。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_020",
+              "french": "un dialogue",
+              "chinese": "對白、對話",
+              "english": "a dialogue",
+              "part_of_speech": "noun",
+              "example_fr": "Je trouve que les dialogues sont parfois difficiles à comprendre.",
+              "example_zh": "我覺得對白有時很難理解。",
+              "unit_id": "unit_01",
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-V021",
+        "fr": "une expression",
+        "zh_TW": "表達方式、慣用語",
+        "en": "an expression",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_021",
+              "french": "une expression",
+              "chinese": "表達方式、慣用語",
+              "english": "an expression",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-V022",
+        "fr": "une tournure de phrase",
+        "zh_TW": "句型、措辭方式",
+        "en": "a turn of phrase; sentence structure",
+        "pos": "noun phrase",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_022",
+              "french": "une tournure de phrase",
+              "chinese": "句型、措辭方式",
+              "english": "a turn of phrase; sentence structure",
+              "part_of_speech": "noun phrase",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-V023",
+        "fr": "essentiel / essentielle",
+        "zh_TW": "必要的；最重要的",
+        "en": "essential",
+        "pos": "adjective",
+        "example_fr": "L'essentiel du dialogue.",
+        "example_zh_TW": "對話的重要部分。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_023",
+              "french": "essentiel / essentielle",
+              "chinese": "必要的；最重要的",
+              "english": "essential",
+              "part_of_speech": "adjective",
+              "example_fr": "L'essentiel du dialogue.",
+              "example_zh": "對話的重要部分。",
+              "unit_id": "unit_01",
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-V024",
+        "fr": "avancé / avancée",
+        "zh_TW": "進階的",
+        "en": "advanced",
+        "pos": "adjective",
+        "example_fr": "Des expressions plutôt avancées.",
+        "example_zh_TW": "比較進階的表達。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_024",
+              "french": "avancé / avancée",
+              "chinese": "進階的",
+              "english": "advanced",
+              "part_of_speech": "adjective",
+              "example_fr": "Des expressions plutôt avancées.",
+              "example_zh": "比較進階的表達。",
+              "unit_id": "unit_01",
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "id": "U10-G01",
+        "name": "形容詞陰陽性與一致",
+        "explanation_zh_TW": "形容詞通常需隨所修飾的名詞或主詞之性別及數量調整；例如 raté/ratée、différent/différente。",
+        "formation": "un écrivain raté → une écrivaine ratée；de façon + 形容詞陰性（façon 是陰性名詞）",
+        "usage": "描述人物特質、作畫方式、感受。",
+        "examples": [
+          {
+            "fr": "Un écrivain raté.",
+            "zh_TW": "一位不得志的男性作家。",
+            "en": "A failed male writer.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "raté"
+              }
+            ]
+          },
+          {
+            "fr": "Une écrivaine ratée.",
+            "zh_TW": "一位不得志的女性作家。",
+            "en": "A failed female writer.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "ratée"
+              }
+            ]
+          },
+          {
+            "fr": "De façon différente.",
+            "zh_TW": "以不同方式。",
+            "en": "In a different way.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "différente"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "une écrivaine raté",
+            "correct": "une écrivaine ratée",
+            "why_zh": "形容詞應與陰性單數 écrivaine 一致。"
+          }
+        ],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A1–A2",
+            "record": {
+              "id": "grammar_003",
+              "title": "形容詞陰陽性與一致",
+              "unit_id": "unit_01",
+              "level": "A1–A2",
+              "explanation_zh": "形容詞通常需隨所修飾的名詞或主詞之性別及數量調整；例如 raté/ratée、différent/différente。",
+              "formation": "un écrivain raté → une écrivaine ratée；de façon + 形容詞陰性（façon 是陰性名詞）",
+              "usage": "描述人物特質、作畫方式、感受。",
+              "examples": [
+                {
+                  "fr": "Un écrivain raté.",
+                  "zh": "一位不得志的男性作家。",
+                  "en": "A failed male writer."
+                },
+                {
+                  "fr": "Une écrivaine ratée.",
+                  "zh": "一位不得志的女性作家。",
+                  "en": "A failed female writer."
+                },
+                {
+                  "fr": "De façon différente.",
+                  "zh": "以不同方式。",
+                  "en": "In a different way."
+                }
+              ],
+              "common_mistakes": [
+                {
+                  "wrong": "une écrivaine raté",
+                  "correct": "une écrivaine ratée",
+                  "why_zh": "形容詞應與陰性單數 écrivaine 一致。"
+                }
+              ],
+              "comparisons": [],
+              "source_type": "assistant",
+              "related_unit_ids": [
+                "unit_02"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-G02",
+        "name": "cet：母音或啞音 h 前的陽性指示形容詞",
+        "explanation_zh_TW": "ce 用於一般陽性單數名詞；cet 用於母音或啞音 h 開頭的陽性單數名詞；cette 用於陰性。",
+        "formation": "ce + masculine consonant noun；cet + masculine vowel/silent-h noun；cette + feminine noun",
+        "usage": "說「這個瞬間／這一刻」。",
+        "examples": [
+          {
+            "fr": "À cet instant, tout a changé.",
+            "zh_TW": "就在那一刻，一切改變了。",
+            "en": "At that moment, everything changed.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "cet"
+              }
+            ]
+          },
+          {
+            "fr": "À ce moment-là.",
+            "zh_TW": "在那個時候。",
+            "en": "At that moment.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "ce"
+              }
+            ]
+          },
+          {
+            "fr": "Cette minute.",
+            "zh_TW": "這一分鐘。",
+            "en": "This minute.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "Cette"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "à ce instant",
+            "correct": "à cet instant",
+            "why_zh": "instant 是母音 i 開頭的陽性名詞。"
+          }
+        ],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A1–A2",
+            "record": {
+              "id": "grammar_004",
+              "title": "cet：母音或啞音 h 前的陽性指示形容詞",
+              "unit_id": "unit_01",
+              "level": "A1–A2",
+              "explanation_zh": "ce 用於一般陽性單數名詞；cet 用於母音或啞音 h 開頭的陽性單數名詞；cette 用於陰性。",
+              "formation": "ce + masculine consonant noun；cet + masculine vowel/silent-h noun；cette + feminine noun",
+              "usage": "說「這個瞬間／這一刻」。",
+              "examples": [
+                {
+                  "fr": "À cet instant, tout a changé.",
+                  "zh": "就在那一刻，一切改變了。",
+                  "en": "At that moment, everything changed."
+                },
+                {
+                  "fr": "À ce moment-là.",
+                  "zh": "在那個時候。",
+                  "en": "At that moment."
+                },
+                {
+                  "fr": "Cette minute.",
+                  "zh": "這一分鐘。",
+                  "en": "This minute."
+                }
+              ],
+              "common_mistakes": [
+                {
+                  "wrong": "à ce instant",
+                  "correct": "à cet instant",
+                  "why_zh": "instant 是母音 i 開頭的陽性名詞。"
+                }
+              ],
+              "comparisons": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-G03",
+        "name": "時間副詞片語：à cet instant / en ce moment / pour l’instant",
+        "explanation_zh_TW": "à cet instant 聚焦敘事中的特定瞬間；en ce moment 指目前；pour l’instant 指暫時。",
+        "formation": "à cet instant；à ce moment-là；en ce moment；pour l’instant",
+        "usage": "理解電影旁白與敘事時間。",
+        "examples": [
+          {
+            "fr": "À cet instant, elle a compris la vérité.",
+            "zh_TW": "就在那瞬間她明白了真相。",
+            "en": "At that moment, she understood the truth.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "À cet instant"
+              }
+            ]
+          },
+          {
+            "fr": "En ce moment.",
+            "zh_TW": "目前。",
+            "en": "Right now.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "En ce moment"
+              }
+            ]
+          },
+          {
+            "fr": "Pour l’instant.",
+            "zh_TW": "暫時。",
+            "en": "For now.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Pour l’instant"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [
+          {
+            "item": "à cet instant vs à ce moment-là",
+            "difference_zh": "兩者皆可表示「那個時候」，但 à cet instant 更強調精確、短暫的瞬間。"
+          }
+        ],
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "grammar_005",
+              "title": "時間副詞片語：à cet instant / en ce moment / pour l’instant",
+              "unit_id": "unit_01",
+              "level": "A2",
+              "explanation_zh": "à cet instant 聚焦敘事中的特定瞬間；en ce moment 指目前；pour l’instant 指暫時。",
+              "formation": "à cet instant；à ce moment-là；en ce moment；pour l’instant",
+              "usage": "理解電影旁白與敘事時間。",
+              "examples": [
+                {
+                  "fr": "À cet instant, elle a compris la vérité.",
+                  "zh": "就在那瞬間她明白了真相。",
+                  "en": "At that moment, she understood the truth."
+                },
+                {
+                  "fr": "En ce moment.",
+                  "zh": "目前。",
+                  "en": "Right now."
+                },
+                {
+                  "fr": "Pour l’instant.",
+                  "zh": "暫時。",
+                  "en": "For now."
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [
+                {
+                  "item": "à cet instant vs à ce moment-là",
+                  "difference_zh": "兩者皆可表示「那個時候」，但 à cet instant 更強調精確、短暫的瞬間。"
+                }
+              ],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-G04",
+        "name": "à chaque fois que + 子句",
+        "explanation_zh_TW": "表示「每當……時」，後接完整子句。",
+        "formation": "À chaque fois que + sujet + verbe, proposition principale",
+        "usage": "描述反覆看電影時的觀察。",
+        "examples": [
+          {
+            "fr": "À chaque fois que je regarde ce film, je remarque quelque chose de nouveau.",
+            "zh_TW": "每次看這部電影，我都會注意到新東西。",
+            "en": "Every time I watch this film, I notice something new.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "À chaque fois que"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2–B1",
+            "record": {
+              "id": "grammar_008",
+              "title": "à chaque fois que + 子句",
+              "unit_id": "unit_01",
+              "level": "A2–B1",
+              "explanation_zh": "表示「每當……時」，後接完整子句。",
+              "formation": "À chaque fois que + sujet + verbe, proposition principale",
+              "usage": "描述反覆看電影時的觀察。",
+              "examples": [
+                {
+                  "fr": "À chaque fois que je regarde ce film, je remarque quelque chose de nouveau.",
+                  "zh": "每次看這部電影，我都會注意到新東西。",
+                  "en": "Every time I watch this film, I notice something new."
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [],
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-G05",
+        "name": "直接受詞代名詞 le / la / l’",
+        "explanation_zh_TW": "直接受詞可被 le、la、l’ 取代，置於變位動詞前；在 passé composé 的助動詞前。",
+        "formation": "Sujet + le/la/l’ + verbe；Vous + l’ + avez + vu",
+        "usage": "詢問是否看見人物，避免重複人名。",
+        "examples": [
+          {
+            "fr": "Vous l’avez vu ?",
+            "zh_TW": "你們有看到他嗎？",
+            "en": "Did you see him?",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "l’"
+              },
+              {
+                "kind": "form",
+                "text": "avez vu"
+              }
+            ]
+          },
+          {
+            "fr": "Je le regarde quand même assez souvent.",
+            "zh_TW": "其實我還滿常看這部電影。",
+            "en": "I actually watch it quite often.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "le"
+              },
+              {
+                "kind": "form",
+                "text": "regarde"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "grammar_009",
+              "title": "直接受詞代名詞 le / la / l’",
+              "unit_id": "unit_01",
+              "level": "A2",
+              "explanation_zh": "直接受詞可被 le、la、l’ 取代，置於變位動詞前；在 passé composé 的助動詞前。",
+              "formation": "Sujet + le/la/l’ + verbe；Vous + l’ + avez + vu",
+              "usage": "詢問是否看見人物，避免重複人名。",
+              "examples": [
+                {
+                  "fr": "Vous l’avez vu ?",
+                  "zh": "你們有看到他嗎？",
+                  "en": "Did you see him?"
+                },
+                {
+                  "fr": "Je le regarde quand même assez souvent.",
+                  "zh": "其實我還滿常看這部電影。",
+                  "en": "I actually watch it quite often."
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [],
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-G06",
+        "name": "間接受詞代名詞 leur",
+        "explanation_zh_TW": "leur 表示「給他們／對他們」，常搭配 dire à quelqu’un；不同於直接受詞 les。",
+        "formation": "dire à des gens → leur dire",
+        "usage": "向別人推薦電影、轉述話語。",
+        "examples": [
+          {
+            "fr": "Est-ce que vous leur direz : « Ah, regarde Amélie » ?",
+            "zh_TW": "你們會跟他們說「去看《艾蜜莉的異想世界》」嗎？",
+            "en": "Would you tell them: “Watch Amélie”?",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "leur"
+              },
+              {
+                "kind": "form",
+                "text": "direz"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "grammar_010",
+              "title": "間接受詞代名詞 leur",
+              "unit_id": "unit_01",
+              "level": "A2",
+              "explanation_zh": "leur 表示「給他們／對他們」，常搭配 dire à quelqu’un；不同於直接受詞 les。",
+              "formation": "dire à des gens → leur dire",
+              "usage": "向別人推薦電影、轉述話語。",
+              "examples": [
+                {
+                  "fr": "Est-ce que vous leur direz : « Ah, regarde Amélie » ?",
+                  "zh": "你們會跟他們說「去看《艾蜜莉的異想世界》」嗎？",
+                  "en": "Would you tell them: “Watch Amélie”?"
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [],
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-G07",
+        "name": "條件式禮貌表達：voudrais / pourriez",
+        "explanation_zh_TW": "voudrais（vouloir 的 conditionnel）比 veux 禮貌；pourriez（pouvoir 的 conditionnel）可用於委婉建議或假設。",
+        "formation": "je voudrais + infinitif；vous pourriez + infinitif",
+        "usage": "詢問資訊、討論是否推薦電影。",
+        "examples": [
+          {
+            "fr": "Je voudrais en savoir plus.",
+            "zh_TW": "我想進一步了解。",
+            "en": "I'd like to know more.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "voudrais"
+              }
+            ]
+          },
+          {
+            "fr": "Est-ce que c’est un film que vous pourriez conseiller ?",
+            "zh_TW": "這是你們會推薦的電影嗎？",
+            "en": "Is this a film you could recommend?",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "pourriez"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [
+          {
+            "item": "Je veux vs Je voudrais",
+            "difference_zh": "Je veux 較直接；Je voudrais 更委婉。"
+          },
+          {
+            "item": "vous pouvez vs vous pourriez",
+            "difference_zh": "前者表實際能力；後者表假設、婉轉可能性。"
+          }
+        ],
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2–B1",
+            "record": {
+              "id": "grammar_011",
+              "title": "條件式禮貌表達：voudrais / pourriez",
+              "unit_id": "unit_01",
+              "level": "A2–B1",
+              "explanation_zh": "voudrais（vouloir 的 conditionnel）比 veux 禮貌；pourriez（pouvoir 的 conditionnel）可用於委婉建議或假設。",
+              "formation": "je voudrais + infinitif；vous pourriez + infinitif",
+              "usage": "詢問資訊、討論是否推薦電影。",
+              "examples": [
+                {
+                  "fr": "Je voudrais en savoir plus.",
+                  "zh": "我想進一步了解。",
+                  "en": "I'd like to know more."
+                },
+                {
+                  "fr": "Est-ce que c’est un film que vous pourriez conseiller ?",
+                  "zh": "這是你們會推薦的電影嗎？",
+                  "en": "Is this a film you could recommend?"
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [
+                {
+                  "item": "Je veux vs Je voudrais",
+                  "difference_zh": "Je veux 較直接；Je voudrais 更委婉。"
+                },
+                {
+                  "item": "vous pouvez vs vous pourriez",
+                  "difference_zh": "前者表實際能力；後者表假設、婉轉可能性。"
+                }
+              ],
+              "source_type": [
+                "teacher",
+                "assistant"
+              ],
+              "related_unit_ids": [
+                "unit_03"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-G08",
+        "name": "關係代名詞 que / qui：課堂用例",
+        "explanation_zh_TW": "que 在從句擔任直接受詞，qui 在從句擔任主詞；老師逐字稿兩種都有。",
+        "formation": "nom + que + sujet + verbe；nom + qui + verbe",
+        "usage": "理解老師長句中的修飾語。",
+        "examples": [
+          {
+            "fr": "Une chose que je remarque.",
+            "zh_TW": "一件我注意到的事。",
+            "en": "Something that I notice.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "que"
+              }
+            ]
+          },
+          {
+            "fr": "Des gens qui veulent regarder un film français.",
+            "zh_TW": "想看法國電影的人們。",
+            "en": "People who want to watch a French film.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "qui"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [
+          {
+            "item": "que vs qui",
+            "difference_zh": "que 後通常接主詞；qui 後可直接接動詞。只歸納本對話用過的例句。"
+          }
+        ],
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2–B1",
+            "record": {
+              "id": "grammar_016",
+              "title": "關係代名詞 que / qui：課堂用例",
+              "unit_id": "unit_01",
+              "level": "A2–B1",
+              "explanation_zh": "que 在從句擔任直接受詞，qui 在從句擔任主詞；老師逐字稿兩種都有。",
+              "formation": "nom + que + sujet + verbe；nom + qui + verbe",
+              "usage": "理解老師長句中的修飾語。",
+              "examples": [
+                {
+                  "fr": "Une chose que je remarque.",
+                  "zh": "一件我注意到的事。",
+                  "en": "Something that I notice."
+                },
+                {
+                  "fr": "Des gens qui veulent regarder un film français.",
+                  "zh": "想看法國電影的人們。",
+                  "en": "People who want to watch a French film."
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [
+                {
+                  "item": "que vs qui",
+                  "difference_zh": "que 後通常接主詞；qui 後可直接接動詞。只歸納本對話用過的例句。"
+                }
+              ],
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-G09",
+        "name": "de façon + adjectif",
+        "explanation_zh_TW": "表示「以某種方式」，façon 是陰性名詞，因此後面的形容詞用陰性形式。",
+        "formation": "de façon + adjectif féminin",
+        "usage": "描述同一幅畫採取不同畫法或看事情的不同角度。",
+        "examples": [
+          {
+            "fr": "Il peint le même tableau, mais de façon différente.",
+            "zh_TW": "他畫同一幅畫，但是以不同方式。",
+            "en": "He paints the same picture, but differently.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "de façon"
+              },
+              {
+                "kind": "form",
+                "text": "différente"
+              }
+            ]
+          },
+          {
+            "fr": "Elle voit les choses de façon différente.",
+            "zh_TW": "她用不同的方式看事情。",
+            "en": "She sees things differently.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "de façon"
+              },
+              {
+                "kind": "form",
+                "text": "différente"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2–B1",
+            "record": {
+              "id": "grammar_017",
+              "title": "de façon + adjectif",
+              "unit_id": "unit_01",
+              "level": "A2–B1",
+              "explanation_zh": "表示「以某種方式」，façon 是陰性名詞，因此後面的形容詞用陰性形式。",
+              "formation": "de façon + adjectif féminin",
+              "usage": "描述同一幅畫採取不同畫法或看事情的不同角度。",
+              "examples": [
+                {
+                  "fr": "Il peint le même tableau, mais de façon différente.",
+                  "zh": "他畫同一幅畫，但是以不同方式。",
+                  "en": "He paints the same picture, but differently."
+                },
+                {
+                  "fr": "Elle voit les choses de façon différente.",
+                  "zh": "她用不同的方式看事情。",
+                  "en": "She sees things differently."
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [],
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-G10",
+        "name": "現時態與將來式 direz / 條件式 diriez（辨識備註）",
+        "explanation_zh_TW": "老師逐字稿是 vous leur direz（簡單未來式），但在假設問答中也可用 vous leur diriez（條件式）；不可直接宣稱錄音一定是其中之一。",
+        "formation": "dire：vous direz (futur simple)；vous diriez (conditionnel présent)",
+        "usage": "辨認老師提問中時態的意思。",
+        "examples": [
+          {
+            "fr": "Vous leur direz : « Regarde Amélie » ?",
+            "zh_TW": "你們會跟他們說「去看艾蜜莉」嗎？",
+            "en": "Will you tell them: “Watch Amélie”?",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "direz"
+              }
+            ]
+          },
+          {
+            "fr": "Vous leur diriez : « Regarde Amélie » ?",
+            "zh_TW": "你們會（假設）跟他們說「去看艾蜜莉」嗎？",
+            "en": "Would you tell them: “Watch Amélie”?",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "diriez"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [
+          {
+            "item": "direz vs diriez",
+            "difference_zh": "direz 是未來式；diriez 是條件式，較偏假設／委婉。原音需核對。"
+          }
+        ],
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2–B1",
+            "record": {
+              "id": "grammar_020",
+              "title": "現時態與將來式 direz / 條件式 diriez（辨識備註）",
+              "unit_id": "unit_01",
+              "level": "A2–B1",
+              "explanation_zh": "老師逐字稿是 vous leur direz（簡單未來式），但在假設問答中也可用 vous leur diriez（條件式）；不可直接宣稱錄音一定是其中之一。",
+              "formation": "dire：vous direz (futur simple)；vous diriez (conditionnel présent)",
+              "usage": "辨認老師提問中時態的意思。",
+              "examples": [
+                {
+                  "fr": "Vous leur direz : « Regarde Amélie » ?",
+                  "zh": "你們會跟他們說「去看艾蜜莉」嗎？",
+                  "en": "Will you tell them: “Watch Amélie”?"
+                },
+                {
+                  "fr": "Vous leur diriez : « Regarde Amélie » ?",
+                  "zh": "你們會（假設）跟他們說「去看艾蜜莉」嗎？",
+                  "en": "Would you tell them: “Watch Amélie”?"
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [
+                {
+                  "item": "direz vs diriez",
+                  "difference_zh": "direz 是未來式；diriez 是條件式，較偏假設／委婉。原音需核對。"
+                }
+              ],
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "expressions": [
+      {
+        "id": "U10-E01",
+        "fr": "À cet instant, tout a changé.",
+        "zh_TW": "就在那一刻一切改變了。",
+        "en": "At that moment, everything changed.",
+        "context_zh_TW": "電影／故事敘述",
+        "pattern": "À cet instant + proposition",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_029",
+              "french": "À cet instant, tout a changé.",
+              "chinese": "就在那一刻一切改變了。",
+              "context": "電影／故事敘述",
+              "pattern": "À cet instant + proposition",
+              "unit_id": "unit_01",
+              "source_type": "assistant",
+              "english": "At that moment, everything changed."
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-E02",
+        "fr": "À ce moment-là.",
+        "zh_TW": "在那個時候。",
+        "en": "At that time.",
+        "context_zh_TW": "敘述過去",
+        "pattern": "À ce moment-là",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_030",
+              "french": "À ce moment-là.",
+              "chinese": "在那個時候。",
+              "context": "敘述過去",
+              "pattern": "À ce moment-là",
+              "unit_id": "unit_01",
+              "source_type": "assistant",
+              "english": "At that time."
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-E03",
+        "fr": "À chaque fois que je regarde ce film…",
+        "zh_TW": "每次我看這部電影……",
+        "en": "Every time I watch this film…",
+        "context_zh_TW": "電影討論、重複經驗",
+        "pattern": "À chaque fois que + proposition",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_037",
+              "french": "À chaque fois que je regarde ce film…",
+              "chinese": "每次我看這部電影……",
+              "context": "電影討論、重複經驗",
+              "pattern": "À chaque fois que + proposition",
+              "unit_id": "unit_01",
+              "source_type": "assistant",
+              "english": "Every time I watch this film…"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-E04",
+        "fr": "De façon différente.",
+        "zh_TW": "以不同方式。",
+        "en": "In a different way.",
+        "context_zh_TW": "解釋畫法或想法",
+        "pattern": "de façon + adjectif féminin",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_038",
+              "french": "De façon différente.",
+              "chinese": "以不同方式。",
+              "context": "解釋畫法或想法",
+              "pattern": "de façon + adjectif féminin",
+              "unit_id": "unit_01",
+              "source_type": "assistant",
+              "english": "In a different way."
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-E05",
+        "fr": "Vous l’avez vu ?",
+        "zh_TW": "你們有看到他嗎？",
+        "en": "Did you see him?",
+        "context_zh_TW": "課堂提問",
+        "pattern": "Vous + le/la/l’ + avoir + vu ?",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_039",
+              "french": "Vous l’avez vu ?",
+              "chinese": "你們有看到他嗎？",
+              "context": "課堂提問",
+              "pattern": "Vous + le/la/l’ + avoir + vu ?",
+              "unit_id": "unit_01",
+              "source_type": "assistant",
+              "english": "Did you see him?"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-E06",
+        "fr": "Je trouve que les dialogues sont parfois difficiles à comprendre.",
+        "zh_TW": "我覺得對白有時難懂。",
+        "en": "I find the dialogue difficult to understand sometimes.",
+        "context_zh_TW": "電影評論",
+        "pattern": "Je trouve que + proposition",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_040",
+              "french": "Je trouve que les dialogues sont parfois difficiles à comprendre.",
+              "chinese": "我覺得對白有時難懂。",
+              "context": "電影評論",
+              "pattern": "Je trouve que + proposition",
+              "unit_id": "unit_01",
+              "source_type": "assistant",
+              "english": "I find the dialogue difficult to understand sometimes."
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-E07",
+        "fr": "Pas forcément.",
+        "zh_TW": "不一定。",
+        "en": "Not necessarily.",
+        "context_zh_TW": "溫和表達保留",
+        "pattern": "Pas forcément.",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_041",
+              "french": "Pas forcément.",
+              "chinese": "不一定。",
+              "context": "溫和表達保留",
+              "pattern": "Pas forcément.",
+              "unit_id": "unit_01",
+              "source_type": "assistant",
+              "english": "Not necessarily."
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-E08",
+        "fr": "Le coup de foudre.",
+        "zh_TW": "一見鍾情。",
+        "en": "Love at first sight.",
+        "context_zh_TW": "感情／電影敘事",
+        "pattern": "avoir le coup de foudre pour + personne",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_047",
+              "french": "Le coup de foudre.",
+              "chinese": "一見鍾情。",
+              "context": "感情／電影敘事",
+              "pattern": "avoir le coup de foudre pour + personne",
+              "unit_id": "unit_01",
+              "source_type": "assistant",
+              "english": "Love at first sight."
+            }
+          }
+        ]
+      },
+      {
+        "id": "U10-E09",
+        "fr": "Je n’ai jamais vu ce film.",
+        "zh_TW": "我從沒看過這部電影。",
+        "en": "I've never seen this movie.",
+        "context_zh_TW": "談電影經驗",
+        "pattern": "ne…jamais + passé composé",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_048",
+              "french": "Je n’ai jamais vu ce film.",
+              "chinese": "我從沒看過這部電影。",
+              "context": "談電影經驗",
+              "pattern": "ne…jamais + passé composé",
+              "unit_id": "unit_01",
+              "source_type": "assistant",
+              "english": "I've never seen this movie."
+            }
+          }
+        ]
+      }
+    ],
+    "learning_notes": [
+      {
+        "file": "french_notes_undated_4units.json",
+        "level": "A2",
+        "record": {
+          "id": "note_005",
+          "title": "電影情節、角色與拼音",
+          "content_zh": "此對話中的電影是《Le Fabuleux Destin d’Amélie Poulain》。Nino 是男性角色名，喜歡收集自動拍照機遺棄的照片；畫家 Dufayel 反覆畫同一幅畫；老師詢問結尾角色變化。老師逐字稿出現 Bretonneau，可能指 Bretodeau，但需查原音。",
+          "examples": [
+            {
+              "fr": "Amélie tombe amoureuse de Nino.",
+              "en": "Amélie falls in love with Nino.",
+              "zh": "艾蜜莉愛上尼諾。"
+            },
+            {
+              "fr": "Nino collectionne les photos d’identité abandonnées.",
+              "en": "Nino collects discarded ID photos.",
+              "zh": "尼諾收集被遺棄的證件照。"
+            }
+          ],
+          "unit_id": "unit_01",
+          "source_type": [
+            "teacher",
+            "assistant"
+          ]
+        }
+      },
+      {
+        "file": "french_notes_undated_4units.json",
+        "level": "A2",
+        "record": {
+          "id": "note_006",
+          "title": "老師的教學焦點：理解對白主旨",
+          "content_zh": "老師指出電影含大量較進階或平常少用的詞彙與句型；觀影應先掌握對話的主要意思，再辨識表達。",
+          "examples": [
+            {
+              "fr": "Il y a beaucoup de mots, de tournures de phrases, d’expressions qui sont plutôt avancées.",
+              "en": "There are many words, turns of phrase and expressions that are quite advanced.",
+              "zh": "有許多單字、句型與表達方式比較進階。"
+            }
+          ],
+          "unit_id": "unit_01",
+          "source_type": "teacher"
+        }
+      },
+      {
+        "file": "french_notes_undated_4units.json",
+        "level": "A2",
+        "record": {
+          "id": "note_008",
+          "title": "聽寫不確定：De la venu le",
+          "content_zh": "使用者輸入 De la venu le，當時助理提出 de la venue de、de l’avenue、elle est devenue 等候選，但無錄音驗證，不應把任何候選寫作確定原句。",
+          "examples": [
+            {
+              "fr": "De la venue de…",
+              "en": "About the arrival of…",
+              "zh": "關於……的到來（僅候選）。"
+            },
+            {
+              "fr": "Elle est devenue célèbre.",
+              "en": "She became famous.",
+              "zh": "她變有名了（僅語法例句，非原音確認）。"
+            }
+          ],
+          "unit_id": "unit_01",
+          "source_type": [
+            "user",
+            "assistant"
+          ]
+        }
+      },
+      {
+        "file": "french_notes_undated_4units.json",
+        "level": "A2",
+        "record": {
+          "id": "note_011",
+          "title": "課堂逐字稿不完整與人名",
+          "content_zh": "老師的「essentiel du dialogue」前半句缺失；「Ou alors Paris, plus charmant ?」語意斷裂；Bretonneau 可能是 Bretodeau；「Georgette donne le tabac」可疑（可能指賣菸）；「vous leur direz」也可能與 diriez 聽混。保留不確定性，不能當作已確認逐字稿。",
+          "examples": [
+            {
+              "fr": "Ou alors Paris, plus charmant ?",
+              "en": "Or perhaps Paris, more charming? (uncertain transcript)",
+              "zh": "或是巴黎更迷人的一面？（逐字稿不完整）"
+            },
+            {
+              "fr": "Est-ce que vous leur direz : « Ah, regarde Amélie » ?",
+              "en": "Will you tell them: “Watch Amélie”?",
+              "zh": "你們會跟他們說去看艾蜜莉嗎？（動詞原音待核）"
+            }
+          ],
+          "unit_id": "unit_01",
+          "source_type": [
+            "teacher",
+            "assistant"
+          ]
+        }
+      },
+      {
+        "file": "french_notes_undated_4units.json",
+        "level": "A2",
+        "record": {
+          "id": "note_014",
+          "title": "Raté 的貶義",
+          "content_zh": "écrivain raté 有貶抑或自嘲意味，比單純「不成功」更尖銳；依人際情況慎用。",
+          "examples": [
+            {
+              "fr": "Il se considère comme un écrivain raté.",
+              "en": "He considers himself a failed writer.",
+              "zh": "他自認為是個不得志的作家。"
+            }
+          ],
+          "unit_id": "unit_01",
+          "source_type": "assistant"
+        }
+      },
+      {
+        "file": "french_notes_undated_4units.json",
+        "level": "A2",
+        "record": {
+          "id": "note_015",
+          "title": "電影討論的三種可採用立場",
+          "content_zh": "老師問是否推薦電影；助理提供推薦、覺得對白難但喜歡氛圍、以及不一定推薦三種簡單口說立場。這裡僅保留已有的口說表達，非寫作範本。",
+          "examples": [
+            {
+              "fr": "Oui, je pourrais conseiller ce film parce qu’il est original et qu’il montre un Paris très charmant.",
+              "en": "Yes, I could recommend the film because it is original and shows a charming Paris.",
+              "zh": "會，因為它很有創意，也展現巴黎迷人的一面。"
+            },
+            {
+              "fr": "Pas forcément. Je trouve le film intéressant, mais l’histoire est un peu bizarre pour moi.",
+              "en": "Not necessarily. I find the film interesting, but the story is a bit strange to me.",
+              "zh": "不一定；電影有趣，但我覺得故事有點奇怪。"
+            }
+          ],
+          "unit_id": "unit_01",
+          "source_type": "assistant"
+        }
+      },
+      {
+        "file": "french_notes_undated_4units.json",
+        "level": "A2",
+        "record": {
+          "id": "note_016",
+          "title": "老師提到的其他早前電影片段詞彙",
+          "content_zh": "早前同一對話出現「face de fion」（粗俗辱罵）、rougissez、flèches、égaré、maigre、épatant 等詞；部分來自聽寫片段，無法還原完整上下文。",
+          "examples": [
+            {
+              "fr": "Il boude.",
+              "en": "He is sulking.",
+              "zh": "他在生悶氣。"
+            },
+            {
+              "fr": "Vous rougissez.",
+              "en": "You are blushing.",
+              "zh": "你臉紅了。"
+            }
+          ],
+          "unit_id": "unit_01",
+          "source_type": "assistant"
+        }
+      },
+      {
+        "file": "french_notes_undated_4units.json",
+        "level": "A2",
+        "record": {
+          "id": "note_017",
+          "title": "其他含混的聽力片段（不當成標準例句）",
+          "content_zh": "對話早前出現 En plein de、De son visage a galé、Ce sera jamais rire de、Quand même pas vous、Faut pas ce passer 等不穩定轉錄；缺乏足夠上下文，保留為待核對片段，不納入文法或個人訂正。",
+          "examples": [
+            {
+              "raw": "En plein de"
+            },
+            {
+              "raw": "De son visage a galé"
+            },
+            {
+              "raw": "Ce sera jamais rire de"
+            },
+            {
+              "raw": "Quand même pas vous"
+            },
+            {
+              "raw": "Faut pas ce passer"
+            }
+          ],
+          "unit_id": "unit_01",
+          "source_type": [
+            "user",
+            "assistant"
+          ]
+        }
+      }
+    ],
+    "corrections": [],
+    "import_sources": [
+      {
+        "file": "french_notes_undated_4units.json",
+        "level": "A2",
+        "unit": {
+          "unit_id": "unit_01",
+          "title_zh": "電影人物、敘事與觀影討論"
+        },
+        "lesson_date": null
+      }
+    ]
+  },
+  "activity": {
+    "title_zh": "電影人物、敘事與觀影討論",
+    "reading": {
+      "title": "Extraits sur Amélie et Nino",
+      "title_en": "Excerpts About Amélie and Nino",
+      "pairs": [
+        [
+          "Amélie tombe amoureuse de Nino.",
+          "Amélie falls in love with Nino."
+        ],
+        [
+          "Nino collectionne les photos d’identité abandonnées.",
+          "Nino collects discarded ID photos."
+        ]
+      ],
+      "zh": "艾蜜莉愛上尼諾。尼諾收集被遺棄的證件照。",
+      "source": {
+        "file": "french_notes_undated_4units.json",
+        "level": "A2",
+        "record": {
+          "id": "note_005",
+          "title": "電影情節、角色與拼音",
+          "content_zh": "此對話中的電影是《Le Fabuleux Destin d’Amélie Poulain》。Nino 是男性角色名，喜歡收集自動拍照機遺棄的照片；畫家 Dufayel 反覆畫同一幅畫；老師詢問結尾角色變化。老師逐字稿出現 Bretonneau，可能指 Bretodeau，但需查原音。",
+          "examples": [
+            {
+              "fr": "Amélie tombe amoureuse de Nino.",
+              "en": "Amélie falls in love with Nino.",
+              "zh": "艾蜜莉愛上尼諾。"
+            },
+            {
+              "fr": "Nino collectionne les photos d’identité abandonnées.",
+              "en": "Nino collects discarded ID photos.",
+              "zh": "尼諾收集被遺棄的證件照。"
+            }
+          ],
+          "unit_id": "unit_01",
+          "source_type": [
+            "teacher",
+            "assistant"
+          ]
+        }
+      }
+    },
+    "grammar": {}
+  }
+}

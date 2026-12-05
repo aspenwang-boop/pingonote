@@ -1,0 +1,2191 @@
+{
+  "unit": {
+    "id": "unit_26",
+    "title_fr": "L’éducation et l’apprentissage",
+    "title_zh_TW": "教育制度與學習經驗",
+    "level": "A2",
+    "topics_zh_TW": [
+      "教育制度",
+      "學習經驗",
+      "未來式",
+      "社會壓力"
+    ],
+    "source_unit_id": "education_and_learning",
+    "vocabulary": [
+      {
+        "id": "education_and_learning_vocabulary_001",
+        "french": "l’école primaire",
+        "chinese": "小學",
+        "english": "primary school",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "l’école primaire",
+        "zh_TW": "小學",
+        "en": "primary school",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "education_and_learning_vocabulary_001",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_vocabulary_001",
+              "french": "l’école primaire",
+              "chinese": "小學",
+              "english": "primary school",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_vocabulary_002",
+        "french": "le collège",
+        "chinese": "初中",
+        "english": "middle school",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "le collège",
+        "zh_TW": "初中",
+        "en": "middle school",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "education_and_learning_vocabulary_002",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_vocabulary_002",
+              "french": "le collège",
+              "chinese": "初中",
+              "english": "middle school",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_vocabulary_003",
+        "french": "le lycée",
+        "chinese": "高中",
+        "english": "high school",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "le lycée",
+        "zh_TW": "高中",
+        "en": "high school",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "education_and_learning_vocabulary_003",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_vocabulary_003",
+              "french": "le lycée",
+              "chinese": "高中",
+              "english": "high school",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_vocabulary_004",
+        "french": "l’université",
+        "chinese": "大學",
+        "english": "university",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "l’université",
+        "zh_TW": "大學",
+        "en": "university",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "education_and_learning_vocabulary_004",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_vocabulary_004",
+              "french": "l’université",
+              "chinese": "大學",
+              "english": "university",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_vocabulary_005",
+        "french": "sixième",
+        "chinese": "六年級（法國初中第一年）",
+        "english": "sixth grade",
+        "part_of_speech": "名詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "sixième",
+        "zh_TW": "六年級（法國初中第一年）",
+        "en": "sixth grade",
+        "pos": "名詞",
+        "example_zh_TW": null,
+        "source_id": "education_and_learning_vocabulary_005",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_vocabulary_005",
+              "french": "sixième",
+              "chinese": "六年級（法國初中第一年）",
+              "english": "sixth grade",
+              "part_of_speech": "名詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_vocabulary_006",
+        "french": "cinquième",
+        "chinese": "法國初中第二年",
+        "english": "grade seven",
+        "part_of_speech": "名詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "cinquième",
+        "zh_TW": "法國初中第二年",
+        "en": "grade seven",
+        "pos": "名詞",
+        "example_zh_TW": null,
+        "source_id": "education_and_learning_vocabulary_006",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_vocabulary_006",
+              "french": "cinquième",
+              "chinese": "法國初中第二年",
+              "english": "grade seven",
+              "part_of_speech": "名詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_vocabulary_007",
+        "french": "quatrième",
+        "chinese": "法國初中第三年",
+        "english": "grade eight",
+        "part_of_speech": "名詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "quatrième",
+        "zh_TW": "法國初中第三年",
+        "en": "grade eight",
+        "pos": "名詞",
+        "example_zh_TW": null,
+        "source_id": "education_and_learning_vocabulary_007",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_vocabulary_007",
+              "french": "quatrième",
+              "chinese": "法國初中第三年",
+              "english": "grade eight",
+              "part_of_speech": "名詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_vocabulary_008",
+        "french": "troisième",
+        "chinese": "法國初中第四年",
+        "english": "grade nine",
+        "part_of_speech": "名詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "troisième",
+        "zh_TW": "法國初中第四年",
+        "en": "grade nine",
+        "pos": "名詞",
+        "example_zh_TW": null,
+        "source_id": "education_and_learning_vocabulary_008",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_vocabulary_008",
+              "french": "troisième",
+              "chinese": "法國初中第四年",
+              "english": "grade nine",
+              "part_of_speech": "名詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_vocabulary_009",
+        "french": "seconde",
+        "chinese": "法國高中第一年",
+        "english": "grade ten",
+        "part_of_speech": "名詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "seconde",
+        "zh_TW": "法國高中第一年",
+        "en": "grade ten",
+        "pos": "名詞",
+        "example_zh_TW": null,
+        "source_id": "education_and_learning_vocabulary_009",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_vocabulary_009",
+              "french": "seconde",
+              "chinese": "法國高中第一年",
+              "english": "grade ten",
+              "part_of_speech": "名詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_vocabulary_010",
+        "french": "première",
+        "chinese": "法國高中第二年",
+        "english": "grade eleven",
+        "part_of_speech": "名詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "première",
+        "zh_TW": "法國高中第二年",
+        "en": "grade eleven",
+        "pos": "名詞",
+        "example_zh_TW": null,
+        "source_id": "education_and_learning_vocabulary_010",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_vocabulary_010",
+              "french": "première",
+              "chinese": "法國高中第二年",
+              "english": "grade eleven",
+              "part_of_speech": "名詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_vocabulary_011",
+        "french": "terminale",
+        "chinese": "法國高中最後一年",
+        "english": "final year",
+        "part_of_speech": "名詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "terminale",
+        "zh_TW": "法國高中最後一年",
+        "en": "final year",
+        "pos": "名詞",
+        "example_zh_TW": null,
+        "source_id": "education_and_learning_vocabulary_011",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_vocabulary_011",
+              "french": "terminale",
+              "chinese": "法國高中最後一年",
+              "english": "final year",
+              "part_of_speech": "名詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_vocabulary_012",
+        "french": "étudier",
+        "chinese": "學習",
+        "english": "study",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "étudier",
+        "zh_TW": "學習",
+        "en": "study",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "education_and_learning_vocabulary_012",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_vocabulary_012",
+              "french": "étudier",
+              "chinese": "學習",
+              "english": "study",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_vocabulary_017",
+        "french": "la grammaire",
+        "chinese": "文法",
+        "english": "grammar",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "la grammaire",
+        "zh_TW": "文法",
+        "en": "grammar",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "education_and_learning_vocabulary_017",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_vocabulary_017",
+              "french": "la grammaire",
+              "chinese": "文法",
+              "english": "grammar",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_vocabulary_020",
+        "french": "la dissertation",
+        "chinese": "論述文章",
+        "english": "essay",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "la dissertation",
+        "zh_TW": "論述文章",
+        "en": "essay",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "education_and_learning_vocabulary_020",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_vocabulary_020",
+              "french": "la dissertation",
+              "chinese": "論述文章",
+              "english": "essay",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_vocabulary_021",
+        "french": "le commentaire de texte",
+        "chinese": "文本分析",
+        "english": "textual commentary",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "le commentaire de texte",
+        "zh_TW": "文本分析",
+        "en": "textual commentary",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "education_and_learning_vocabulary_021",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_vocabulary_021",
+              "french": "le commentaire de texte",
+              "chinese": "文本分析",
+              "english": "textual commentary",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_vocabulary_023",
+        "french": "les conditions de travail",
+        "chinese": "工作或學習條件",
+        "english": "working conditions",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "les conditions de travail",
+        "zh_TW": "工作或學習條件",
+        "en": "working conditions",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "education_and_learning_vocabulary_023",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_vocabulary_023",
+              "french": "les conditions de travail",
+              "chinese": "工作或學習條件",
+              "english": "working conditions",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_vocabulary_024",
+        "french": "la mentalité",
+        "chinese": "觀念、心態",
+        "english": "mindset",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": "C’est la mentalité.",
+        "example_zh": "這就是那種觀念。",
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "la mentalité",
+        "zh_TW": "觀念、心態",
+        "en": "mindset",
+        "pos": "nom féminin",
+        "example_zh_TW": "這就是那種觀念。",
+        "source_id": "education_and_learning_vocabulary_024",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_vocabulary_024",
+              "french": "la mentalité",
+              "chinese": "觀念、心態",
+              "english": "mindset",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": "C’est la mentalité.",
+              "example_zh": "這就是那種觀念。",
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_vocabulary_025",
+        "french": "les attentes de la société",
+        "chinese": "社會期待",
+        "english": "societal expectations",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "les attentes de la société",
+        "zh_TW": "社會期待",
+        "en": "societal expectations",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "education_and_learning_vocabulary_025",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_vocabulary_025",
+              "french": "les attentes de la société",
+              "chinese": "社會期待",
+              "english": "societal expectations",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_vocabulary_026",
+        "french": "la pression sociale",
+        "chinese": "社會壓力",
+        "english": "social pressure",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": "Je pense que c’est surtout la pression sociale.",
+        "example_zh": "我覺得主要是社會壓力。",
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "la pression sociale",
+        "zh_TW": "社會壓力",
+        "en": "social pressure",
+        "pos": "nom féminin",
+        "example_zh_TW": "我覺得主要是社會壓力。",
+        "source_id": "education_and_learning_vocabulary_026",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_vocabulary_026",
+              "french": "la pression sociale",
+              "chinese": "社會壓力",
+              "english": "social pressure",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": "Je pense que c’est surtout la pression sociale.",
+              "example_zh": "我覺得主要是社會壓力。",
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_vocabulary_027",
+        "french": "de moins en moins",
+        "chinese": "越來越少",
+        "english": "less and less",
+        "part_of_speech": "副詞搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "de moins en moins",
+        "zh_TW": "越來越少",
+        "en": "less and less",
+        "pos": "副詞搭配",
+        "example_zh_TW": null,
+        "source_id": "education_and_learning_vocabulary_027",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_vocabulary_027",
+              "french": "de moins en moins",
+              "chinese": "越來越少",
+              "english": "less and less",
+              "part_of_speech": "副詞搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_vocabulary_028",
+        "french": "poser problème",
+        "chinese": "造成問題",
+        "english": "pose a problem",
+        "part_of_speech": "固定搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "poser problème",
+        "zh_TW": "造成問題",
+        "en": "pose a problem",
+        "pos": "固定搭配",
+        "example_zh_TW": null,
+        "source_id": "education_and_learning_vocabulary_028",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_vocabulary_028",
+              "french": "poser problème",
+              "chinese": "造成問題",
+              "english": "pose a problem",
+              "part_of_speech": "固定搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_vocabulary_029",
+        "french": "être obligé de",
+        "chinese": "不得不",
+        "english": "be obliged to",
+        "part_of_speech": "固定搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "être obligé de",
+        "zh_TW": "不得不",
+        "en": "be obliged to",
+        "pos": "固定搭配",
+        "example_zh_TW": null,
+        "source_id": "education_and_learning_vocabulary_029",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_vocabulary_029",
+              "french": "être obligé de",
+              "chinese": "不得不",
+              "english": "be obliged to",
+              "part_of_speech": "固定搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_vocabulary_030",
+        "french": "avoir raison d’être en colère",
+        "chinese": "有理由生氣",
+        "english": "be right to be angry",
+        "part_of_speech": "固定搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "avoir raison d’être en colère",
+        "zh_TW": "有理由生氣",
+        "en": "be right to be angry",
+        "pos": "固定搭配",
+        "example_zh_TW": null,
+        "source_id": "education_and_learning_vocabulary_030",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_vocabulary_030",
+              "french": "avoir raison d’être en colère",
+              "chinese": "有理由生氣",
+              "english": "be right to be angry",
+              "part_of_speech": "固定搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_vocabulary_031",
+        "french": "et pourtant",
+        "chinese": "然而",
+        "english": "and yet",
+        "part_of_speech": "連接語",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "et pourtant",
+        "zh_TW": "然而",
+        "en": "and yet",
+        "pos": "連接語",
+        "example_zh_TW": null,
+        "source_id": "education_and_learning_vocabulary_031",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_vocabulary_031",
+              "french": "et pourtant",
+              "chinese": "然而",
+              "english": "and yet",
+              "part_of_speech": "連接語",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      }
+    ],
+    "vocabulary_refs": [
+      {
+        "unit_id": "unit_24",
+        "entry_id": "consumption_barter_and_diy_vocabulary_018",
+        "source": {
+          "file": "french_unit_education_and_learning.json",
+          "level": "A2",
+          "source_unit_id": "education_and_learning",
+          "record": {
+            "id": "education_and_learning_vocabulary_013",
+            "french": "apprendre",
+            "chinese": "學習",
+            "english": "learn",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": null,
+            "example_fr": "Je dois apprendre ces verbes par cœur.",
+            "example_zh": "我必須背熟這些動詞。",
+            "usage_notes": null,
+            "source_type": "assistant"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_25",
+        "entry_id": "languages_writing_and_evolution_vocabulary_049",
+        "source": {
+          "file": "french_unit_education_and_learning.json",
+          "level": "A2",
+          "source_unit_id": "education_and_learning",
+          "record": {
+            "id": "education_and_learning_vocabulary_014",
+            "french": "lire",
+            "chinese": "閱讀",
+            "english": "read",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": null,
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": "assistant"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_25",
+        "entry_id": "languages_writing_and_evolution_vocabulary_050",
+        "source": {
+          "file": "french_unit_education_and_learning.json",
+          "level": "A2",
+          "source_unit_id": "education_and_learning",
+          "record": {
+            "id": "education_and_learning_vocabulary_015",
+            "french": "écrire",
+            "chinese": "書寫",
+            "english": "write",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": null,
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": "assistant"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_25",
+        "entry_id": "languages_writing_and_evolution_vocabulary_051",
+        "source": {
+          "file": "french_unit_education_and_learning.json",
+          "level": "A2",
+          "source_unit_id": "education_and_learning",
+          "record": {
+            "id": "education_and_learning_vocabulary_016",
+            "french": "comprendre",
+            "chinese": "理解",
+            "english": "understand",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": null,
+            "example_fr": "Je ne me souviens plus très bien, mais on étudie beaucoup de textes anciens et on essaie de comprendre ce que les auteurs voulaient dire.",
+            "example_zh": "我記不太清楚了，但我們學很多古文並試著理解作者想表達什麼。",
+            "usage_notes": null,
+            "source_type": "assistant"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_17",
+        "entry_id": "U17-V173",
+        "source": {
+          "file": "french_unit_education_and_learning.json",
+          "level": "A2",
+          "source_unit_id": "education_and_learning",
+          "record": {
+            "id": "education_and_learning_vocabulary_018",
+            "french": "la littérature",
+            "chinese": "文學",
+            "english": "literature",
+            "part_of_speech": "名詞",
+            "gender": "f",
+            "plural": null,
+            "conjugation": null,
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": "assistant"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_25",
+        "entry_id": "languages_writing_and_evolution_vocabulary_022",
+        "source": {
+          "file": "french_unit_education_and_learning.json",
+          "level": "A2",
+          "source_unit_id": "education_and_learning",
+          "record": {
+            "id": "education_and_learning_vocabulary_019",
+            "french": "la conjugaison",
+            "chinese": "動詞變位",
+            "english": "conjugation",
+            "part_of_speech": "名詞",
+            "gender": "f",
+            "plural": "les conjugaisons",
+            "conjugation": null,
+            "example_fr": "Je dois apprendre les conjugaisons du futur simple par cœur.",
+            "example_zh": "我必須背熟簡單將來式的變位。",
+            "usage_notes": null,
+            "source_type": "assistant"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_25",
+        "entry_id": "languages_writing_and_evolution_vocabulary_052",
+        "source": {
+          "file": "french_unit_education_and_learning.json",
+          "level": "A2",
+          "source_unit_id": "education_and_learning",
+          "record": {
+            "id": "education_and_learning_vocabulary_022",
+            "french": "apprendre par cœur",
+            "chinese": "背熟",
+            "english": "memorize",
+            "part_of_speech": "固定搭配",
+            "gender": null,
+            "plural": null,
+            "conjugation": null,
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": "assistant"
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "education_and_learning_grammar_001",
+        "title_fr": "Le futur simple",
+        "title_zh": "簡單將來式",
+        "level": "A2",
+        "explanation_zh": "描述未來事件、預測或計畫。規則動詞以原形為字根，-re 動詞去掉最後的 e。",
+        "formation": "字根 + ai, as, a, ons, ez, ont",
+        "usage": "描述未來事件、預測或計畫。規則動詞以原形為字根，-re 動詞去掉最後的 e。",
+        "conjugation_tables": [
+          {
+            "verb": "Terminaisons",
+            "forms": {
+              "je": "-ai",
+              "tu": "-as",
+              "il/elle": "-a",
+              "nous": "-ons",
+              "vous": "-ez",
+              "ils/elles": "-ont"
+            }
+          },
+          {
+            "verb": "Radicaux irréguliers",
+            "forms": {
+              "être": "ser-",
+              "avoir": "aur-",
+              "aller": "ir-",
+              "faire": "fer-",
+              "pouvoir": "pourr-",
+              "vouloir": "voudr-",
+              "savoir": "saur-",
+              "voir": "verr-",
+              "venir": "viendr-",
+              "devoir": "devr-"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "fr": "Je mangerai demain.",
+            "zh_TW": "我明天會吃飯。",
+            "en": "I will eat tomorrow.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "mangerai"
+              }
+            ]
+          },
+          {
+            "fr": "Je ne sais pas si elle viendra demain.",
+            "zh_TW": "我不知道她明天會不會來。",
+            "en": "I do not know whether she will come tomorrow.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "si"
+              },
+              {
+                "kind": "form",
+                "text": "viendra"
+              }
+            ]
+          }
+        ],
+        "comparisons": [
+          "futur proche 強調已形成的意圖或與現在相連的未來；futur simple 常用於預測或較中性的未來敘述，並非單純以遠近區分。"
+        ],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": "assistant",
+        "name": "Le futur simple",
+        "source_id": "education_and_learning_grammar_001",
+        "explanation_zh_TW": "描述未來事件、預測或計畫。規則動詞以原形為字根，-re 動詞去掉最後的 e。",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_grammar_001",
+              "title_fr": "Le futur simple",
+              "title_zh": "簡單將來式",
+              "level": "A2",
+              "explanation_zh": "描述未來事件、預測或計畫。規則動詞以原形為字根，-re 動詞去掉最後的 e。",
+              "formation": "字根 + ai, as, a, ons, ez, ont",
+              "usage": "描述未來事件、預測或計畫。規則動詞以原形為字根，-re 動詞去掉最後的 e。",
+              "conjugation_tables": [
+                {
+                  "endings": {
+                    "je": "-ai",
+                    "tu": "-as",
+                    "il/elle": "-a",
+                    "nous": "-ons",
+                    "vous": "-ez",
+                    "ils/elles": "-ont"
+                  }
+                },
+                {
+                  "irregular_stems": {
+                    "être": "ser-",
+                    "avoir": "aur-",
+                    "aller": "ir-",
+                    "faire": "fer-",
+                    "pouvoir": "pourr-",
+                    "vouloir": "voudr-",
+                    "savoir": "saur-",
+                    "voir": "verr-",
+                    "venir": "viendr-",
+                    "devoir": "devr-"
+                  }
+                }
+              ],
+              "examples": [
+                {
+                  "french": "Je mangerai demain.",
+                  "chinese": "我明天會吃飯。"
+                },
+                {
+                  "french": "Je ne sais pas si elle viendra demain.",
+                  "chinese": "我不知道她明天會不會來。"
+                }
+              ],
+              "comparisons": [
+                "futur proche 強調已形成的意圖或與現在相連的未來；futur simple 常用於預測或較中性的未來敘述，並非單純以遠近區分。"
+              ],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_grammar_002",
+        "title_fr": "Le futur proche",
+        "title_zh": "近期將來式",
+        "level": "A1–A2",
+        "explanation_zh": "使用 aller 的現在式加動詞原形。",
+        "formation": "aller au présent + infinitif",
+        "usage": "使用 aller 的現在式加動詞原形。",
+        "conjugation_tables": [
+          {
+            "verb": "aller",
+            "forms": {
+              "je": "vais",
+              "tu": "vas",
+              "il/elle": "va",
+              "nous": "allons",
+              "vous": "allez",
+              "ils/elles": "vont"
+            }
+          }
+        ],
+        "examples": [],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": "assistant",
+        "name": "Le futur proche",
+        "source_id": "education_and_learning_grammar_002",
+        "explanation_zh_TW": "使用 aller 的現在式加動詞原形。",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A1–A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_grammar_002",
+              "title_fr": "Le futur proche",
+              "title_zh": "近期將來式",
+              "level": "A1–A2",
+              "explanation_zh": "使用 aller 的現在式加動詞原形。",
+              "formation": "aller au présent + infinitif",
+              "usage": "使用 aller 的現在式加動詞原形。",
+              "conjugation_tables": [
+                {
+                  "aller": {
+                    "je": "vais",
+                    "tu": "vas",
+                    "il/elle": "va",
+                    "nous": "allons",
+                    "vous": "allez",
+                    "ils/elles": "vont"
+                  }
+                }
+              ],
+              "examples": [],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_grammar_003",
+        "title_fr": "Il est trop tard pour",
+        "title_zh": "做某事已經太晚",
+        "level": "A2",
+        "explanation_zh": "pour 後接動詞原形；否定表示仍來得及。",
+        "formation": "Il (n’)est (pas) trop tard pour + infinitif",
+        "usage": "pour 後接動詞原形；否定表示仍來得及。",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "Il n’est pas trop tard pour changer cette mentalité.",
+            "zh_TW": "改變這種觀念還不算太晚。",
+            "en": "It is not too late to change this mindset.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "n’est pas trop tard pour"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": "assistant",
+        "name": "Il est trop tard pour",
+        "source_id": "education_and_learning_grammar_003",
+        "explanation_zh_TW": "pour 後接動詞原形；否定表示仍來得及。",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_grammar_003",
+              "title_fr": "Il est trop tard pour",
+              "title_zh": "做某事已經太晚",
+              "level": "A2",
+              "explanation_zh": "pour 後接動詞原形；否定表示仍來得及。",
+              "formation": "Il (n’)est (pas) trop tard pour + infinitif",
+              "usage": "pour 後接動詞原形；否定表示仍來得及。",
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "Il n’est pas trop tard pour changer cette mentalité.",
+                  "chinese": "改變這種觀念還不算太晚。"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_grammar_004",
+        "title_fr": "L’imparfait",
+        "title_zh": "未完成過去式",
+        "level": "A2",
+        "explanation_zh": "描述過去的狀態、習慣或背景。",
+        "formation": "imparfait",
+        "usage": "描述過去的狀態、習慣或背景。",
+        "conjugation_tables": [
+          {
+            "verb": "Formes relevées",
+            "forms": {
+              "": [
+                "j’étais",
+                "les auteurs voulaient"
+              ]
+            }
+          }
+        ],
+        "examples": [
+          {
+            "fr": "Quand j’étais à l’université.",
+            "zh_TW": "當我在大學時。",
+            "en": "When I was at university.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "étais"
+              }
+            ]
+          },
+          {
+            "fr": "Ce que les auteurs voulaient dire.",
+            "zh_TW": "作者當時想表達的意思。",
+            "en": "What the authors wanted to say.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "voulaient"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": "assistant",
+        "name": "L’imparfait",
+        "source_id": "education_and_learning_grammar_004",
+        "explanation_zh_TW": "描述過去的狀態、習慣或背景。",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_grammar_004",
+              "title_fr": "L’imparfait",
+              "title_zh": "未完成過去式",
+              "level": "A2",
+              "explanation_zh": "描述過去的狀態、習慣或背景。",
+              "formation": "imparfait",
+              "usage": "描述過去的狀態、習慣或背景。",
+              "conjugation_tables": [
+                {
+                  "attested_forms": [
+                    "j’étais",
+                    "les auteurs voulaient"
+                  ]
+                }
+              ],
+              "examples": [
+                {
+                  "french": "Quand j’étais à l’université.",
+                  "chinese": "當我在大學時。"
+                },
+                {
+                  "french": "Ce que les auteurs voulaient dire.",
+                  "chinese": "作者當時想表達的意思。"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_grammar_005",
+        "title_fr": "Il faut",
+        "title_zh": "必須",
+        "level": "A2",
+        "explanation_zh": "必須；依構成公式使用。",
+        "formation": "Il faut + infinitif",
+        "usage": "必須；依構成公式使用。",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "Il faut les apprendre par cœur.",
+            "zh_TW": "必須背熟它們。",
+            "en": "They must be learned by heart.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Il faut"
+              },
+              {
+                "kind": "form",
+                "text": "apprendre"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": "assistant",
+        "name": "Il faut",
+        "source_id": "education_and_learning_grammar_005",
+        "explanation_zh_TW": "必須；依構成公式使用。",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_grammar_005",
+              "title_fr": "Il faut",
+              "title_zh": "必須",
+              "level": "A2",
+              "explanation_zh": "必須；依構成公式使用。",
+              "formation": "Il faut + infinitif",
+              "usage": "必須；依構成公式使用。",
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "Il faut les apprendre par cœur.",
+                  "chinese": "必須背熟它們。"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_grammar_006",
+        "title_fr": "Être obligé de",
+        "title_zh": "不得不",
+        "level": "A2",
+        "explanation_zh": "不得不；依構成公式使用。",
+        "formation": "être obligé de + infinitif",
+        "usage": "不得不；依構成公式使用。",
+        "conjugation_tables": [],
+        "examples": [],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": "assistant",
+        "name": "Être obligé de",
+        "source_id": "education_and_learning_grammar_006",
+        "explanation_zh_TW": "不得不；依構成公式使用。",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_grammar_006",
+              "title_fr": "Être obligé de",
+              "title_zh": "不得不",
+              "level": "A2",
+              "explanation_zh": "不得不；依構成公式使用。",
+              "formation": "être obligé de + infinitif",
+              "usage": "不得不；依構成公式使用。",
+              "conjugation_tables": [],
+              "examples": [],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_grammar_007",
+        "title_fr": "De moins en moins",
+        "title_zh": "越來越少",
+        "level": "A2",
+        "explanation_zh": "越來越少；依構成公式使用。",
+        "formation": "de moins en moins",
+        "usage": "越來越少；依構成公式使用。",
+        "conjugation_tables": [],
+        "examples": [],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": "assistant",
+        "name": "De moins en moins",
+        "source_id": "education_and_learning_grammar_007",
+        "explanation_zh_TW": "越來越少；依構成公式使用。",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_grammar_007",
+              "title_fr": "De moins en moins",
+              "title_zh": "越來越少",
+              "level": "A2",
+              "explanation_zh": "越來越少；依構成公式使用。",
+              "formation": "de moins en moins",
+              "usage": "越來越少；依構成公式使用。",
+              "conjugation_tables": [],
+              "examples": [],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_grammar_008",
+        "title_fr": "Quand + présent",
+        "title_zh": "描述一般情況",
+        "level": "A2",
+        "explanation_zh": "描述一般情況；依構成公式使用。",
+        "formation": "Quand + présent, présent",
+        "usage": "描述一般情況；依構成公式使用。",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "Quand on étudie des textes anciens, on doit comprendre le contexte historique.",
+            "zh_TW": "學習古文時，必須理解歷史背景。",
+            "en": "When studying ancient texts, you must understand the historical context.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Quand"
+              },
+              {
+                "kind": "form",
+                "text": "étudie"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": "assistant",
+        "name": "Quand + présent",
+        "source_id": "education_and_learning_grammar_008",
+        "explanation_zh_TW": "描述一般情況；依構成公式使用。",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_grammar_008",
+              "title_fr": "Quand + présent",
+              "title_zh": "描述一般情況",
+              "level": "A2",
+              "explanation_zh": "描述一般情況；依構成公式使用。",
+              "formation": "Quand + présent, présent",
+              "usage": "描述一般情況；依構成公式使用。",
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "Quand on étudie des textes anciens, on doit comprendre le contexte historique.",
+                  "chinese": "學習古文時，必須理解歷史背景。"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_grammar_009",
+        "title_fr": "Ce qui… c’est…",
+        "title_zh": "強調句型",
+        "level": "A2",
+        "explanation_zh": "強調句型；依構成公式使用。",
+        "formation": "Ce qui + verbe, c’est + complément",
+        "usage": "強調句型；依構成公式使用。",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "Ce qui est difficile pour moi, c’est la conjugaison française.",
+            "zh_TW": "對我而言困難的是法文變位。",
+            "en": "What is difficult for me is French conjugation.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Ce qui"
+              },
+              {
+                "kind": "structure",
+                "text": "c’est"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": "assistant",
+        "name": "Ce qui… c’est…",
+        "source_id": "education_and_learning_grammar_009",
+        "explanation_zh_TW": "強調句型；依構成公式使用。",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_grammar_009",
+              "title_fr": "Ce qui… c’est…",
+              "title_zh": "強調句型",
+              "level": "A2",
+              "explanation_zh": "強調句型；依構成公式使用。",
+              "formation": "Ce qui + verbe, c’est + complément",
+              "usage": "強調句型；依構成公式使用。",
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "Ce qui est difficile pour moi, c’est la conjugaison française.",
+                  "chinese": "對我而言困難的是法文變位。"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_grammar_010",
+        "title_fr": "Facile / difficile à",
+        "title_zh": "容易或難以做某事",
+        "level": "A2",
+        "explanation_zh": "容易或難以做某事；依構成公式使用。",
+        "formation": "adjectif + à + infinitif",
+        "usage": "容易或難以做某事；依構成公式使用。",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "Ce texte est difficile à lire.",
+            "zh_TW": "這篇文章很難讀。",
+            "en": "This text is difficult to read.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "difficile"
+              },
+              {
+                "kind": "structure",
+                "text": "à"
+              },
+              {
+                "kind": "form",
+                "text": "lire"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": "assistant",
+        "name": "Facile / difficile à",
+        "source_id": "education_and_learning_grammar_010",
+        "explanation_zh_TW": "容易或難以做某事；依構成公式使用。",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_grammar_010",
+              "title_fr": "Facile / difficile à",
+              "title_zh": "容易或難以做某事",
+              "level": "A2",
+              "explanation_zh": "容易或難以做某事；依構成公式使用。",
+              "formation": "adjectif + à + infinitif",
+              "usage": "容易或難以做某事；依構成公式使用。",
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "Ce texte est difficile à lire.",
+                  "chinese": "這篇文章很難讀。"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      }
+    ],
+    "expressions": [
+      {
+        "id": "education_and_learning_expressions_001",
+        "french": "C’est la mentalité.",
+        "chinese": "這就是那種觀念。",
+        "english": "That is the mindset.",
+        "context": "教育制度與學習經驗",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "C’est la mentalité.",
+        "zh_TW": "這就是那種觀念。",
+        "en": "That is the mindset.",
+        "source_id": "education_and_learning_expressions_001",
+        "context_zh_TW": "教育制度與學習經驗",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_expressions_001",
+              "french": "C’est la mentalité.",
+              "chinese": "這就是那種觀念。",
+              "english": "That is the mindset.",
+              "context": "教育制度與學習經驗",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_expressions_002",
+        "french": "C’est une question de mentalité.",
+        "chinese": "這是觀念問題。",
+        "english": "It is a question of mindset.",
+        "context": "教育制度與學習經驗",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "C’est une question de mentalité.",
+        "zh_TW": "這是觀念問題。",
+        "en": "It is a question of mindset.",
+        "source_id": "education_and_learning_expressions_002",
+        "context_zh_TW": "教育制度與學習經驗",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_expressions_002",
+              "french": "C’est une question de mentalité.",
+              "chinese": "這是觀念問題。",
+              "english": "It is a question of mindset.",
+              "context": "教育制度與學習經驗",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_expressions_003",
+        "french": "Je pense que c’est surtout la pression sociale.",
+        "chinese": "我覺得主要是社會壓力。",
+        "english": "I think it is mainly social pressure.",
+        "context": "教育制度與學習經驗",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Je pense que c’est surtout la pression sociale.",
+        "zh_TW": "我覺得主要是社會壓力。",
+        "en": "I think it is mainly social pressure.",
+        "source_id": "education_and_learning_expressions_003",
+        "context_zh_TW": "教育制度與學習經驗",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_expressions_003",
+              "french": "Je pense que c’est surtout la pression sociale.",
+              "chinese": "我覺得主要是社會壓力。",
+              "english": "I think it is mainly social pressure.",
+              "context": "教育制度與學習經驗",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_expressions_004",
+        "french": "Il n’est pas trop tard pour changer cette mentalité.",
+        "chinese": "改變這種觀念還不算太晚。",
+        "english": "It is not too late to change this mindset.",
+        "context": "教育制度與學習經驗",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Il n’est pas trop tard pour changer cette mentalité.",
+        "zh_TW": "改變這種觀念還不算太晚。",
+        "en": "It is not too late to change this mindset.",
+        "source_id": "education_and_learning_expressions_004",
+        "context_zh_TW": "教育制度與學習經驗",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_expressions_004",
+              "french": "Il n’est pas trop tard pour changer cette mentalité.",
+              "chinese": "改變這種觀念還不算太晚。",
+              "english": "It is not too late to change this mindset.",
+              "context": "教育制度與學習經驗",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_expressions_005",
+        "french": "Je ne me souviens plus très bien, mais on étudie beaucoup de textes anciens et on essaie de comprendre ce que les auteurs voulaient dire.",
+        "chinese": "我記不太清楚了，但我們學很多古文並試著理解作者想表達什麼。",
+        "english": "I do not remember very well, but we study many old texts and try to understand what the authors meant.",
+        "context": "教育制度與學習經驗",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Je ne me souviens plus très bien, mais on étudie beaucoup de textes anciens et on essaie de comprendre ce que les auteurs voulaient dire.",
+        "zh_TW": "我記不太清楚了，但我們學很多古文並試著理解作者想表達什麼。",
+        "en": "I do not remember very well, but we study many old texts and try to understand what the authors meant.",
+        "source_id": "education_and_learning_expressions_005",
+        "context_zh_TW": "教育制度與學習經驗",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_expressions_005",
+              "french": "Je ne me souviens plus très bien, mais on étudie beaucoup de textes anciens et on essaie de comprendre ce que les auteurs voulaient dire.",
+              "chinese": "我記不太清楚了，但我們學很多古文並試著理解作者想表達什麼。",
+              "english": "I do not remember very well, but we study many old texts and try to understand what the authors meant.",
+              "context": "教育制度與學習經驗",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_expressions_006",
+        "french": "Je dois apprendre ces verbes par cœur.",
+        "chinese": "我必須背熟這些動詞。",
+        "english": "I must memorize these verbs.",
+        "context": "教育制度與學習經驗",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Je dois apprendre ces verbes par cœur.",
+        "zh_TW": "我必須背熟這些動詞。",
+        "en": "I must memorize these verbs.",
+        "source_id": "education_and_learning_expressions_006",
+        "context_zh_TW": "教育制度與學習經驗",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_expressions_006",
+              "french": "Je dois apprendre ces verbes par cœur.",
+              "chinese": "我必須背熟這些動詞。",
+              "english": "I must memorize these verbs.",
+              "context": "教育制度與學習經驗",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_expressions_007",
+        "french": "Je dois apprendre les conjugaisons du futur simple par cœur.",
+        "chinese": "我必須背熟簡單將來式的變位。",
+        "english": "I must memorize the simple future conjugations.",
+        "context": "教育制度與學習經驗",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Je dois apprendre les conjugaisons du futur simple par cœur.",
+        "zh_TW": "我必須背熟簡單將來式的變位。",
+        "en": "I must memorize the simple future conjugations.",
+        "source_id": "education_and_learning_expressions_007",
+        "context_zh_TW": "教育制度與學習經驗",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_expressions_007",
+              "french": "Je dois apprendre les conjugaisons du futur simple par cœur.",
+              "chinese": "我必須背熟簡單將來式的變位。",
+              "english": "I must memorize the simple future conjugations.",
+              "context": "教育制度與學習經驗",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "education_and_learning_expressions_008",
+        "french": "Ce qui est difficile pour moi, c’est la conjugaison française.",
+        "chinese": "對我來說困難的是法文變位。",
+        "english": "What is difficult for me is French conjugation.",
+        "context": "教育制度與學習經驗",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Ce qui est difficile pour moi, c’est la conjugaison française.",
+        "zh_TW": "對我來說困難的是法文變位。",
+        "en": "What is difficult for me is French conjugation.",
+        "source_id": "education_and_learning_expressions_008",
+        "context_zh_TW": "教育制度與學習經驗",
+        "sources": [
+          {
+            "file": "french_unit_education_and_learning.json",
+            "level": "A2",
+            "source_unit_id": "education_and_learning",
+            "record": {
+              "id": "education_and_learning_expressions_008",
+              "french": "Ce qui est difficile pour moi, c’est la conjugaison française.",
+              "chinese": "對我來說困難的是法文變位。",
+              "english": "What is difficult for me is French conjugation.",
+              "context": "教育制度與學習經驗",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      }
+    ],
+    "corrections": [],
+    "learning_notes": [
+      {
+        "file": "french_unit_education_and_learning.json",
+        "level": "A2",
+        "source_unit_id": "education_and_learning",
+        "record": {
+          "id": "education_and_learning_learning_notes_001",
+          "title": "教育制度與課程",
+          "content_zh": "早期對話摘要：法國小學學習多種時態，初中接觸虛擬式、條件式、簡單過去式；約十三至十四歲接觸經典文學，高中重視文本分析及論述。這是課堂概述，不是經核實的全國課綱。",
+          "examples": [
+            "Rousseau",
+            "Balzac",
+            "Maupassant",
+            "Flaubert",
+            "Zola",
+            "Hugo",
+            "Molière"
+          ],
+          "source_type": "teacher"
+        }
+      },
+      {
+        "file": "french_unit_education_and_learning.json",
+        "level": "A2",
+        "source_unit_id": "education_and_learning",
+        "record": {
+          "id": "education_and_learning_learning_notes_002",
+          "title": "各國教育比較",
+          "content_zh": "課堂討論印度語法與文學分開、台灣通常合併，韓國教育壓力及社會期待；均為課堂描述，不宜概括所有學校。",
+          "examples": [],
+          "source_type": "teacher"
+        }
+      },
+      {
+        "file": "french_unit_education_and_learning.json",
+        "level": "A2",
+        "source_unit_id": "education_and_learning",
+        "record": {
+          "id": "education_and_learning_learning_notes_003",
+          "title": "學習環境",
+          "content_zh": "老師分享約十五年前在 Sorbonne 的擁擠、衛生設備不足、潮濕牆壁與教育預算問題；學生課業量與不良學習條件應區分。",
+          "examples": [],
+          "source_type": "teacher"
+        }
+      },
+      {
+        "file": "french_unit_education_and_learning.json",
+        "level": "A2",
+        "source_unit_id": "education_and_learning",
+        "record": {
+          "id": "education_and_learning_learning_notes_004",
+          "title": "法國年級對照修正",
+          "content_zh": "sixième 約11–12歲，cinquième 12–13歲，quatrième 13–14歲，troisième 14–15歲，seconde 15–16歲，première 16–17歲，terminale 17–18歲。依典型年齡對照，quatrième 約台灣國二而非國三；實際依入學年齡而異。",
+          "examples": [],
+          "source_type": "assistant"
+        }
+      },
+      {
+        "file": "french_unit_education_and_learning.json",
+        "level": "A2",
+        "source_unit_id": "education_and_learning",
+        "record": {
+          "id": "education_and_learning_learning_notes_005",
+          "title": "外語課程",
+          "content_zh": "課堂提及法國學校通常學兩門外語，英語及西班牙語、德語或義大利語等。",
+          "examples": [],
+          "source_type": "teacher"
+        }
+      }
+    ]
+  },
+  "activity": {
+    "title_zh": "教育制度與學習經驗",
+    "grammar": {}
+  },
+  "import_metadata": {
+    "source_file": "french_unit_education_and_learning.json",
+    "source_unit_id": "education_and_learning",
+    "description_zh": "依本對話可見內容及早期對話摘要整理：教育制度與學習經驗",
+    "reading_status": "No reading passage supplied; no new text or exercises generated.",
+    "original_source": "sources/french_unit_education_and_learning.json"
+  }
+}

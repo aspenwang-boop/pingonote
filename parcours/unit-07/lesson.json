@@ -1,0 +1,952 @@
+{
+  "unit": {
+    "id": "unit_07",
+    "title_fr": "De L’Internationale à la séparation des pouvoirs",
+    "title_zh_TW": "從《國際歌》到權力分立",
+    "level": "A2–B1",
+    "topics_zh_TW": [
+      "巴黎公社與工人運動",
+      "台灣與法國政治思想",
+      "描述歷史與制度"
+    ],
+    "vocabulary": [
+      {
+        "id": "U07-V001",
+        "fr": "L’Internationale",
+        "zh_TW": "《國際歌》",
+        "en": "The Internationale",
+        "pos": "nom propre",
+        "example_fr": "L’Internationale est une chanson révolutionnaire.",
+        "example_zh_TW": "《國際歌》是一首革命歌曲。"
+      },
+      {
+        "id": "U07-V002",
+        "fr": "une chorale",
+        "zh_TW": "合唱團",
+        "en": "a choir",
+        "pos": "nom féminin",
+        "example_fr": "Une chorale interprète cette chanson.",
+        "example_zh_TW": "一個合唱團演唱這首歌。"
+      },
+      {
+        "id": "U07-V003",
+        "fr": "un mouvement ouvrier",
+        "zh_TW": "工人運動",
+        "en": "a workers’ movement",
+        "pos": "groupe nominal",
+        "example_fr": "Une chorale d’un mouvement ouvrier transforme ce poème en chanson.",
+        "example_zh_TW": "一個工人運動的合唱團將這首詩改編成歌曲。"
+      },
+      {
+        "id": "U07-V004",
+        "fr": "un mouvement populaire",
+        "zh_TW": "民眾運動",
+        "en": "a popular movement",
+        "pos": "groupe nominal",
+        "example_fr": "Une chorale d’un mouvement populaire transforme ce poème en chanson.",
+        "example_zh_TW": "一個民眾運動的合唱團將這首詩改編成歌曲。"
+      },
+      {
+        "id": "U07-V005",
+        "fr": "un poème",
+        "zh_TW": "詩",
+        "en": "a poem",
+        "pos": "nom masculin",
+        "example_fr": "L’Internationale est un poème écrit par Eugène Pottier en 1871.",
+        "example_zh_TW": "《國際歌》是一首由 Eugène Pottier 於 1871 年創作的詩。"
+      },
+      {
+        "id": "U07-V006",
+        "fr": "une chanson",
+        "zh_TW": "歌曲",
+        "en": "a song",
+        "pos": "nom féminin",
+        "example_fr": "On transforme un poème en chanson.",
+        "example_zh_TW": "人們把一首詩改編成歌曲。"
+      },
+      {
+        "id": "U07-V007",
+        "fr": "une mélodie",
+        "zh_TW": "旋律",
+        "en": "a melody",
+        "pos": "nom féminin",
+        "example_fr": "De Geyter écrit la mélodie pour accompagner ce poème.",
+        "example_zh_TW": "De Geyter 為這首詩創作旋律。"
+      },
+      {
+        "id": "U07-V008",
+        "fr": "écrire une mélodie",
+        "zh_TW": "創作旋律",
+        "en": "to compose a melody",
+        "pos": "locution verbale",
+        "example_fr": "Ils écrivent une mélodie.",
+        "example_zh_TW": "他們創作一段旋律。"
+      },
+      {
+        "id": "U07-V009",
+        "fr": "accompagner",
+        "zh_TW": "伴隨；搭配",
+        "en": "to accompany",
+        "pos": "verbe",
+        "example_fr": "De Geyter écrit la mélodie pour accompagner ce poème.",
+        "example_zh_TW": "De Geyter 為這首詩譜寫伴奏旋律。"
+      },
+      {
+        "id": "U07-V010",
+        "fr": "transformer A en B",
+        "zh_TW": "把 A 變成 B",
+        "en": "to turn A into B",
+        "pos": "locution verbale",
+        "example_fr": "Elle a transformé sa passion en métier.",
+        "example_zh_TW": "她把自己的熱情變成職業。"
+      },
+      {
+        "id": "U07-V011",
+        "fr": "plutôt",
+        "zh_TW": "更準確地說；倒不如說",
+        "en": "or rather",
+        "pos": "adverbe",
+        "example_fr": "Ils ont composé la mélodie, ou plutôt, c’est Degeyter qui l’a composée.",
+        "example_zh_TW": "他們創作了旋律，更準確地說，是 Degeyter 創作的。"
+      },
+      {
+        "id": "U07-V012",
+        "fr": "entrer dans le détail",
+        "zh_TW": "深入討論細節",
+        "en": "to go into detail",
+        "pos": "locution verbale",
+        "example_fr": "Nous n’entrons pas dans le détail.",
+        "example_zh_TW": "我們不深入討論細節。"
+      },
+      {
+        "id": "U07-V013",
+        "fr": "le genre humain",
+        "zh_TW": "全人類",
+        "en": "humankind; the human race",
+        "pos": "groupe nominal",
+        "example_fr": "Le genre humain.",
+        "example_zh_TW": "全人類。"
+      },
+      {
+        "id": "U07-V014",
+        "fr": "le genre",
+        "zh_TW": "種類",
+        "en": "kind; type",
+        "pos": "nom masculin",
+        "example_fr": "Quel genre de musique écoutes-tu ?",
+        "example_zh_TW": "你聽哪種類型的音樂？"
+      },
+      {
+        "id": "U07-V015",
+        "fr": "humain",
+        "zh_TW": "人類的",
+        "en": "human",
+        "pos": "adjectif",
+        "example_fr": "C’est un besoin humain.",
+        "example_zh_TW": "這是人類的需求。"
+      },
+      {
+        "id": "U07-V016",
+        "fr": "l’humanité",
+        "zh_TW": "人類",
+        "en": "humanity",
+        "pos": "nom féminin",
+        "example_fr": "C’est important pour toute l’humanité.",
+        "example_zh_TW": "這對全人類都很重要。"
+      },
+      {
+        "id": "U07-V017",
+        "fr": "international / internationale",
+        "zh_TW": "國際性的",
+        "en": "international",
+        "pos": "adjectif",
+        "example_fr": "Ce mouvement est international et cette chorale est internationale.",
+        "example_zh_TW": "這個運動是國際性的，這個合唱團也是國際性的。"
+      },
+      {
+        "id": "U07-V018",
+        "fr": "un hymne",
+        "zh_TW": "頌歌；國歌",
+        "en": "an anthem",
+        "pos": "nom masculin",
+        "example_fr": "L’Internationale est un hymne.",
+        "example_zh_TW": "《國際歌》是一首頌歌。"
+      },
+      {
+        "id": "U07-V019",
+        "fr": "un ouvrier",
+        "zh_TW": "工人",
+        "en": "a worker",
+        "pos": "nom masculin",
+        "example_fr": "Mon grand-père était ouvrier.",
+        "example_zh_TW": "我的祖父以前是工人。"
+      },
+      {
+        "id": "U07-V020",
+        "fr": "la classe ouvrière",
+        "zh_TW": "工人階級",
+        "en": "the working class",
+        "pos": "groupe nominal",
+        "example_fr": "Cette chanson est liée à l’histoire de la classe ouvrière.",
+        "example_zh_TW": "這首歌與工人階級的歷史有關。"
+      },
+      {
+        "id": "U07-V021",
+        "fr": "la solidarité",
+        "zh_TW": "團結",
+        "en": "solidarity",
+        "pos": "nom féminin",
+        "example_fr": "Elle symbolise la solidarité entre les travailleurs du monde entier.",
+        "example_zh_TW": "它象徵世界各地勞工之間的團結。"
+      },
+      {
+        "id": "U07-V022",
+        "fr": "la lutte",
+        "zh_TW": "鬥爭",
+        "en": "struggle",
+        "pos": "nom féminin",
+        "example_fr": "Ils parlent de la lutte pour de meilleures conditions de travail.",
+        "example_zh_TW": "他們談到爭取更好勞動條件的鬥爭。"
+      },
+      {
+        "id": "U07-V023",
+        "fr": "la révolution",
+        "zh_TW": "革命",
+        "en": "revolution",
+        "pos": "nom féminin",
+        "example_fr": "L’Internationale est une chanson révolutionnaire.",
+        "example_zh_TW": "《國際歌》是一首革命歌曲。"
+      },
+      {
+        "id": "U07-V024",
+        "fr": "les paroles",
+        "zh_TW": "歌詞",
+        "en": "lyrics",
+        "pos": "nom féminin pluriel",
+        "example_fr": "Eugène Pottier a écrit les paroles.",
+        "example_zh_TW": "Eugène Pottier 創作了歌詞。"
+      },
+      {
+        "id": "U07-V025",
+        "fr": "composer",
+        "zh_TW": "作曲",
+        "en": "to compose",
+        "pos": "verbe",
+        "example_fr": "En 1888, Pierre De Geyter compose une mélodie.",
+        "example_zh_TW": "1888 年，Pierre De Geyter 創作了一段旋律。"
+      },
+      {
+        "id": "U07-V026",
+        "fr": "s’inspirer de",
+        "zh_TW": "受到……啟發；借鑑",
+        "en": "to draw inspiration from",
+        "pos": "verbe pronominal",
+        "example_fr": "Ce mouvement s’est même inspiré d’un modèle étranger.",
+        "example_zh_TW": "這個運動甚至借鑑了外國模式。"
+      },
+      {
+        "id": "U07-V027",
+        "fr": "un système politique",
+        "zh_TW": "政治制度",
+        "en": "a political system",
+        "pos": "groupe nominal",
+        "example_fr": "À Taïwan, notre système politique repose sur une Constitution à cinq pouvoirs.",
+        "example_zh_TW": "在台灣，我們的政治制度建立在五權憲法之上。"
+      },
+      {
+        "id": "U07-V028",
+        "fr": "l’organisation du gouvernement",
+        "zh_TW": "政府架構",
+        "en": "government organization",
+        "pos": "groupe nominal",
+        "example_fr": "Nous comparons l’organisation du gouvernement à Taïwan et en France.",
+        "example_zh_TW": "我們比較台灣與法國的政府架構。"
+      },
+      {
+        "id": "U07-V029",
+        "fr": "un modèle",
+        "zh_TW": "模式；典範",
+        "en": "a model",
+        "pos": "nom masculin",
+        "example_fr": "Cette organisation s’est même inspirée d’un modèle étranger.",
+        "example_zh_TW": "這個組織甚至借鑑了外國模式。"
+      },
+      {
+        "id": "U07-V030",
+        "fr": "la séparation des pouvoirs",
+        "zh_TW": "權力分立",
+        "en": "separation of powers",
+        "pos": "groupe nominal",
+        "example_fr": "Montesquieu a réfléchi à la séparation des pouvoirs.",
+        "example_zh_TW": "孟德斯鳩曾思考權力分立。"
+      },
+      {
+        "id": "U07-V031",
+        "fr": "une Constitution",
+        "zh_TW": "憲法",
+        "en": "a constitution",
+        "pos": "nom féminin",
+        "example_fr": "Notre système politique repose sur une Constitution à cinq pouvoirs.",
+        "example_zh_TW": "我們的政治制度建立在五權憲法之上。"
+      },
+      {
+        "id": "U07-V032",
+        "fr": "un philosophe",
+        "zh_TW": "哲學家",
+        "en": "a philosopher",
+        "pos": "nom masculin",
+        "example_fr": "Montesquieu est un philosophe français.",
+        "example_zh_TW": "孟德斯鳩是法國哲學家。"
+      },
+      {
+        "id": "U07-V033",
+        "fr": "une institution",
+        "zh_TW": "制度；機構",
+        "en": "an institution",
+        "pos": "nom féminin",
+        "example_fr": "Cette réforme tient compte des institutions du pays.",
+        "example_zh_TW": "這項改革考量了該國的制度。"
+      },
+      {
+        "id": "U07-V034",
+        "fr": "notamment",
+        "zh_TW": "尤其；特別是",
+        "en": "notably; in particular",
+        "pos": "adverbe",
+        "example_fr": "Le cours porte notamment sur les mouvements ouvriers.",
+        "example_zh_TW": "這堂課尤其著重工人運動。"
+      },
+      {
+        "id": "U07-V035",
+        "fr": "reposer sur",
+        "zh_TW": "建立在……之上",
+        "en": "to be based on",
+        "pos": "locution verbale",
+        "example_fr": "Notre système politique repose sur une Constitution à cinq pouvoirs.",
+        "example_zh_TW": "我們的政治制度建立在五權憲法之上。"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "U07-G01",
+        "name": "C’est… que 強調句",
+        "explanation_zh_TW": "用 C’est… que 將時間等資訊放到句首，特別凸顯該成分。一般敘述則可把時間放在句尾。 句型為 C’est + 被強調成分 + que/qu’ + 其餘子句。",
+        "examples": [
+          {
+            "fr": "C’est en 1888 que Pierre Degeyter compose la mélodie de L’Internationale.",
+            "zh_TW": "正是在 1888 年，Pierre Degeyter 為《國際歌》譜曲。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "C’est"
+              },
+              {
+                "kind": "structure",
+                "text": "en 1888"
+              },
+              {
+                "kind": "structure",
+                "text": "que"
+              }
+            ]
+          },
+          {
+            "fr": "Pierre Degeyter compose la mélodie de L’Internationale en 1888.",
+            "zh_TW": "Pierre Degeyter 於 1888 年為《國際歌》譜曲。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "en 1888"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "要強調時間，用 que 或 qu’。qui 在 C’est… qui 中引出被強調的主詞。"
+      },
+      {
+        "id": "U07-G02",
+        "name": "transformer A en B",
+        "explanation_zh_TW": "transformer 的直接受詞是被改變的 A，en 後面是改變後的結果 B。 句型為 transformer + A + en + B。",
+        "examples": [
+          {
+            "fr": "On transforme un poème en chanson.",
+            "zh_TW": "人們把一首詩改編成歌曲。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "transforme"
+              },
+              {
+                "kind": "structure",
+                "text": "en chanson"
+              }
+            ]
+          },
+          {
+            "fr": "Elle a transformé sa passion en métier.",
+            "zh_TW": "她把熱情變成職業。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "a "
+              },
+              {
+                "kind": "form",
+                "text": "transformé"
+              },
+              {
+                "kind": "structure",
+                "text": "en métier"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "表達變化的結果用 en，例如 transformer un poème en chanson。"
+      },
+      {
+        "id": "U07-G03",
+        "name": "pour + infinitif 表目的",
+        "explanation_zh_TW": "介系詞 pour 後接動詞原形，表示「為了……」。 句型為 pour + infinitif；pour + infinitif + et + infinitif。",
+        "examples": [
+          {
+            "fr": "De Geyter écrit la mélodie pour accompagner ce poème et le transformer en chanson.",
+            "zh_TW": "Degeyter 譜曲，為了給這首詩配上旋律並把它改編成歌曲。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "pour accompagner"
+              },
+              {
+                "kind": "structure",
+                "text": "et le transformer"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "同一主詞表達目的時，pour 後面接動詞原形，例如 pour accompagner。"
+      },
+      {
+        "id": "U07-G04",
+        "name": "直接受詞代名詞 le",
+        "explanation_zh_TW": "le 可以代替前面提過的陽性單數直接受詞；本例指 ce poème。 句型為 le + infinitif（在不定詞前）；le + verbe conjugué（在變位動詞前）。",
+        "examples": [
+          {
+            "fr": "Pour accompagner ce poème et le transformer en chanson.",
+            "zh_TW": "為了給這首詩配上旋律，並把它改編成歌曲。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "ce poème"
+              },
+              {
+                "kind": "structure",
+                "text": "le"
+              },
+              {
+                "kind": "structure",
+                "text": "transformer"
+              }
+            ]
+          },
+          {
+            "fr": "J’aime ce poème et je le relis souvent.",
+            "zh_TW": "我喜歡這首詩，也常重讀它。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "ce poème"
+              },
+              {
+                "kind": "structure",
+                "text": "le"
+              },
+              {
+                "kind": "form",
+                "text": "relis"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "le 作受詞代名詞時放在它所屬的動詞前，例如 le transformer。"
+      },
+      {
+        "id": "U07-G05",
+        "name": "s’inspirer de 的搭配與複合過去式",
+        "explanation_zh_TW": "s’inspirer de 表示受到某思想或制度啟發。複合過去式使用 être；此代名動詞在例句中過去分詞依主詞配合。 句型為 s’inspirer de + nom；s’est inspiré / s’est inspirée de。",
+        "examples": [
+          {
+            "fr": "Ce mouvement s’est même inspiré d’un modèle étranger.",
+            "zh_TW": "這個運動甚至借鑑了外國模式。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "s’est"
+              },
+              {
+                "kind": "form",
+                "text": "inspiré"
+              },
+              {
+                "kind": "structure",
+                "text": "d’un modèle"
+              }
+            ]
+          },
+          {
+            "fr": "Cette organisation s’est même inspirée d’un modèle étranger.",
+            "zh_TW": "這個組織甚至借鑑了外國模式。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "s’est"
+              },
+              {
+                "kind": "form",
+                "text": "inspirée"
+              },
+              {
+                "kind": "structure",
+                "text": "d’un modèle"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "s’inspirer 後面用 de，遇到 le 要縮合成 du。這裡的陰性主詞搭配 inspirée。"
+      },
+      {
+        "id": "U07-G06",
+        "name": "否定 ne… pas 與省音",
+        "explanation_zh_TW": "否定句以 ne… pas 包住變位動詞；ne 遇母音或啞音 h 開頭的動詞要寫 n’。 句型為 ne/n’ + verbe conjugué + pas。",
+        "examples": [
+          {
+            "fr": "Nous n’entrons pas dans le détail.",
+            "zh_TW": "我們不深入討論細節。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "n’"
+              },
+              {
+                "kind": "form",
+                "text": "entrons"
+              },
+              {
+                "kind": "structure",
+                "text": "pas"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "entrons 以母音開頭，寫作 Nous n’entrons pas，而非 Nous ne entrons pas。"
+      },
+      {
+        "id": "U07-G07",
+        "name": "形容詞陰陽性 international / internationale",
+        "explanation_zh_TW": "international 是陽性形式，internationale 是陰性形式；歌曲名稱使用 L’Internationale。 句型為 masculin: international；féminin: internationale。",
+        "examples": [
+          {
+            "fr": "L’Internationale est une chanson révolutionnaire.",
+            "zh_TW": "《國際歌》是一首革命歌曲。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "Internationale"
+              }
+            ]
+          },
+          {
+            "fr": "Ce mouvement est international et cette chorale est internationale.",
+            "zh_TW": "這個運動是國際性的，這個合唱團也是國際性的。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "international"
+              },
+              {
+                "kind": "form",
+                "text": "internationale"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "修飾陽性單數 mouvement 用 international，修飾陰性單數 chorale 用 internationale。"
+      },
+      {
+        "id": "U07-G08",
+        "name": "reposer sur 表示建立在……之上",
+        "explanation_zh_TW": "reposer sur 可用於描述制度所依據的基礎。 句型為 reposer sur + nom。",
+        "examples": [
+          {
+            "fr": "À Taïwan, notre système politique repose sur une Constitution à cinq pouvoirs.",
+            "zh_TW": "在台灣，我們的政治制度建立在五權憲法之上。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "repose"
+              },
+              {
+                "kind": "structure",
+                "text": "sur"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "表達「建立在……之上」用 reposer sur，例如 repose sur une Constitution。"
+      }
+    ],
+    "expressions": [
+      {
+        "id": "U07-E01",
+        "fr": "Nous n’entrons pas dans le détail.",
+        "zh_TW": "我們不深入討論細節。",
+        "context_zh_TW": "老師結束細節說明"
+      },
+      {
+        "id": "U07-E02",
+        "fr": "C’est en 1888 que Pierre Degeyter compose la mélodie de L’Internationale.",
+        "zh_TW": "正是在 1888 年，Pierre Degeyter 為《國際歌》譜曲。",
+        "context_zh_TW": "強調時間"
+      },
+      {
+        "id": "U07-E03",
+        "fr": "Ils ont composé la mélodie, ou plutôt, c’est Degeyter qui l’a composée.",
+        "zh_TW": "他們創作了旋律，更準確地說，是 Degeyter 創作的。",
+        "context_zh_TW": "口語自我修正"
+      },
+      {
+        "id": "U07-E04",
+        "fr": "On transforme un poème en chanson.",
+        "zh_TW": "把一首詩改編成歌曲。",
+        "context_zh_TW": "說明創作過程"
+      },
+      {
+        "id": "U07-E05",
+        "fr": "C’est important pour toute l’humanité.",
+        "zh_TW": "這對全人類都很重要。",
+        "context_zh_TW": "討論普世價值"
+      },
+      {
+        "id": "U07-E06",
+        "fr": "Ce mouvement s’est même inspiré d’un modèle étranger.",
+        "zh_TW": "這個運動甚至借鑑了外國模式。",
+        "context_zh_TW": "描述運動所借鑑的模式"
+      },
+      {
+        "id": "U07-E07",
+        "fr": "Cette réforme est inspirée d’un modèle étranger.",
+        "zh_TW": "這項改革受到外國模式啟發。",
+        "context_zh_TW": "描述制度設計的靈感"
+      },
+      {
+        "id": "U07-E08",
+        "fr": "L’organisation de cette association s’est inspirée du modèle français.",
+        "zh_TW": "這個協會的組織架構借鑑了法國模式。",
+        "context_zh_TW": "描述組織架構"
+      },
+      {
+        "id": "U07-E09",
+        "fr": "À Taïwan, notre système politique repose sur une Constitution à cinq pouvoirs.",
+        "zh_TW": "在台灣，我們的政治制度建立在五權憲法之上。",
+        "context_zh_TW": "政治制度課堂討論"
+      },
+      {
+        "id": "U07-E10",
+        "fr": "Ce chapitre traite notamment de la séparation des pouvoirs.",
+        "zh_TW": "這一章尤其探討權力分立。",
+        "context_zh_TW": "指出討論重點"
+      }
+    ]
+  },
+  "activity": {
+    "title_zh": "從《國際歌》到權力分立",
+    "reading": {
+      "title": "Une chanson et des idées politiques",
+      "title_en": "A Song and Some Political Ideas",
+      "pairs": [
+        [
+          "En cours de français, nous parlons de la Commune de Paris et de L’Internationale.",
+          "In French class, we talk about the Paris Commune and The Internationale."
+        ],
+        [
+          "Eugène Pottier écrit le poème en 1871.",
+          "Eugène Pottier writes the poem in 1871."
+        ],
+        [
+          "C’est en 1888 que Pierre Degeyter compose la mélodie.",
+          "It is in 1888 that Pierre Degeyter composes the melody."
+        ],
+        [
+          "Il écrit cette mélodie pour accompagner le poème",
+          "He writes this melody to accompany the poem"
+        ],
+        [
+          "et le transformer en chanson.",
+          "and turn it into a song."
+        ],
+        [
+          "Pour beaucoup de travailleurs, cette chanson symbolise la solidarité.",
+          "For many workers, this song symbolizes solidarity."
+        ],
+        [
+          "Ensuite, nous comparons deux idées sur la séparation des pouvoirs.",
+          "Next, we compare two ideas about the separation of powers."
+        ],
+        [
+          "À Taïwan, la Constitution prévoit cinq pouvoirs.",
+          "In Taiwan, the Constitution provides for five branches of government."
+        ],
+        [
+          "Nous comparons cette organisation avec l’idée de séparation des pouvoirs chez Montesquieu.",
+          "We compare this arrangement with Montesquieu’s idea of the separation of powers."
+        ]
+      ],
+      "zh": "在法文課上，我們談到巴黎公社與《國際歌》。Eugène Pottier 在 1871 年寫下詩詞。正是在 1888 年，Pierre Degeyter 為它譜曲。他寫下旋律，為詩配樂並把它改編成歌曲。對許多勞工來說，這首歌象徵團結。接著，我們比較兩種權力分立的構想。台灣的憲法設有五權。我們把這種制度安排與孟德斯鳩的權力分立思想放在一起比較。"
+    },
+    "grammar": {
+      "U07-G01": [
+        "C’est en 1888 ___ Pierre Degeyter compose la mélodie.",
+        [
+          "qui",
+          "que",
+          "dont"
+        ],
+        1
+      ],
+      "U07-G02": [
+        "On transforme un poème ___ chanson.",
+        [
+          "de",
+          "à",
+          "en"
+        ],
+        2
+      ],
+      "U07-G03": [
+        "Il écrit une mélodie pour ___ le poème.",
+        [
+          "accompagner",
+          "accompagne",
+          "accompagné"
+        ],
+        0
+      ],
+      "U07-G04": [
+        "On veut transformer ce poème. → On veut ___ transformer.",
+        [
+          "la",
+          "le",
+          "lui"
+        ],
+        1
+      ],
+      "U07-G05": [
+        "Cette organisation s’est ___ du modèle français.",
+        [
+          "inspiré",
+          "inspirer",
+          "inspirée"
+        ],
+        2
+      ],
+      "U07-G06": [
+        "哪一句符合省音規則？",
+        [
+          "Nous n’entrons pas dans le détail.",
+          "Nous ne entrons pas dans le détail.",
+          "Nous entrons n’pas dans le détail."
+        ],
+        0
+      ],
+      "U07-G07": [
+        "C’est une chorale ___.",
+        [
+          "international",
+          "internationale",
+          "internationaux"
+        ],
+        1
+      ],
+      "U07-G08": [
+        "Le système repose ___ une Constitution.",
+        [
+          "de",
+          "avec",
+          "sur"
+        ],
+        2
+      ]
+    },
+    "context": "你準備用法文介紹《國際歌》的由來，再用一句話描述台灣的五權制度。",
+    "quiz": [
+      [
+        "哪個詞是「合唱團」？",
+        [
+          "une chorale",
+          "une mélodie",
+          "un poème"
+        ],
+        0
+      ],
+      [
+        "依短文，Pierre Degeyter 在哪一年譜曲？",
+        [
+          "1871",
+          "1888",
+          "1898"
+        ],
+        1
+      ],
+      [
+        "On utilise cette mélodie pour ___ le poème en chanson.",
+        [
+          "transformé",
+          "transforme",
+          "transformer"
+        ],
+        2
+      ],
+      [
+        "Nous voulons transformer le poème. → Nous voulons ___ transformer.",
+        [
+          "le",
+          "la",
+          "lui"
+        ],
+        0
+      ],
+      [
+        "哪句能表達「這個制度建立在憲法之上」？",
+        [
+          "Ce système transforme une Constitution.",
+          "Ce système repose sur une Constitution.",
+          "Ce système entre dans une Constitution."
+        ],
+        1
+      ]
+    ],
+    "practice": "用 4–6 句法文介紹一首歌或一篇詩。用 C’est… que 強調一個時間，用 pour + 動詞原形說明目的，再用 le 避免重複前面提到的陽性名詞。最後可用 reposer sur 描述一種制度的基礎。",
+    "notes": [
+      {
+        "title": "《國際歌》的時間線",
+        "text": "1871 年，Eugène Pottier 寫下詩詞。法國國家圖書館記載 Pierre Degeyter 於 1888 年譜曲。課堂逐字稿出現的「1898」與館藏資料不符，可能是口誤或轉錄差異。",
+        "examples": [
+          {
+            "fr": "En 1888, Pierre De Geyter compose une mélodie.",
+            "zh": "1888 年，Pierre De Geyter 創作旋律。"
+          }
+        ],
+        "sources": [
+          [
+            "法國國家圖書館《國際歌》曲目資料",
+            "https://catalogue.bnf.fr/ark%3A/12148/cb13927446n"
+          ]
+        ]
+      },
+      {
+        "title": "le genre humain 的聽寫",
+        "text": "使用者輸入「Le genr’hu main」是聽音拼寫，依《國際歌》上下文可辨識為「le genre humain」（全人類）；不列入已確認的個人文法錯誤。",
+        "examples": [
+          {
+            "fr": "Le genre humain",
+            "zh": "全人類"
+          }
+        ]
+      },
+      {
+        "title": "老師口語自我修正",
+        "text": "老師先說 Ils écrivent une mélodie，接著以 plutôt 改成 De Geyter écrit la mélodie；plutôt 在此表示「更準確地說」，不是比較喜好。",
+        "examples": [
+          {
+            "fr": "Ils écrivent une mélodie, plutôt De Geyter écrit la mélodie.",
+            "zh": "他們創作旋律，更準確地說，是 De Geyter 作曲。"
+          }
+        ]
+      },
+      {
+        "title": "老師逐字稿的否定句",
+        "text": "逐字稿寫作「Nous ne entrons pas dans le détail」。entrons 以母音開頭，標準寫法是 n’entrons。",
+        "examples": [
+          {
+            "fr": "Nous n’entrons pas dans le détail.",
+            "zh": "我們不深入討論細節。"
+          }
+        ]
+      },
+      {
+        "title": "《國際歌》的歷史脈絡",
+        "text": "《國際歌》與巴黎公社、工人運動、社會主義及共產主義的歷史有關；歌詞創作與 1871 年巴黎公社遭鎮壓的背景相關。",
+        "examples": [
+          {
+            "fr": "Elle symbolise la solidarité entre les travailleurs du monde entier.",
+            "zh": "它象徵世界各地勞工之間的團結。"
+          }
+        ],
+        "sources": [
+          [
+            "法國國家圖書館《國際歌》曲目資料",
+            "https://catalogue.bnf.fr/ark%3A/12148/cb13927446n"
+          ],
+          [
+            "巴黎檔案館的巴黎公社資料",
+            "https://archives.paris.fr/offre-pedagogique/ressources-pedagogiques/la-commune-de-paris/la-revolution-communale"
+          ]
+        ]
+      },
+      {
+        "title": "台灣政府制度與法國思想的關係",
+        "text": "孫中山的五權構想結合西方的行政、立法、司法分立，以及中國傳統的考試與監察制度。課堂上可以將五權架構和孟德斯鳩的權力分立思想並列比較。",
+        "examples": [
+          {
+            "fr": "On peut comparer le système à cinq pouvoirs avec l’idée de séparation des pouvoirs chez Montesquieu.",
+            "zh": "可以把五權架構與孟德斯鳩的權力分立思想並列比較。"
+          }
+        ],
+        "sources": [
+          [
+            "監察院〈我國監察制度沿革〉",
+            "https://www.cy.gov.tw/cp.aspx?n=77"
+          ],
+          [
+            "總統府〈憲法本文〉",
+            "https://www.president.gov.tw/Page/94"
+          ]
+        ]
+      },
+      {
+        "title": "巴黎公社與蒙馬特背景",
+        "text": "先前本對話討論過 1871 年巴黎公社、蒙馬特居民反對軍隊取回大砲，以及聖心堂在歷史記憶中的爭議；目前沒有足夠逐字法文材料可還原成單字或句型。",
+        "examples": [],
+        "sources": [
+          [
+            "巴黎檔案館的巴黎公社資料",
+            "https://archives.paris.fr/offre-pedagogique/ressources-pedagogiques/la-commune-de-paris/la-revolution-communale"
+          ],
+          [
+            "巴黎市政府的巴黎公社地標資料",
+            "https://www.paris.fr/pages/les-150-ans-de-la-commune-de-paris-les-lieux-emblematiques-2-5-16972"
+          ]
+        ]
+      },
+      {
+        "title": "1940 年巴黎「不設防城市」與民眾撤離的區別",
+        "text": "本對話曾區分 1940 年巴黎民眾大規模撤離（L’Exode）與政府／軍方宣布巴黎為不設防城市（ville ouverte）。民眾撤離主要是避難，不應說成民眾自行決定不設防。",
+        "examples": [],
+        "sources": [
+          [
+            "巴黎博物館 1940 年巴黎民眾撤離展",
+            "https://parismusees.paris.fr/fr/exposition/1940-les-parisiens-dans-l-exode"
+          ],
+          [
+            "巴黎檔案館的巴黎占領時期資料",
+            "https://archives.paris.fr/offre-pedagogique/ressources-pedagogiques/paris-en-guerre-paris-occupe-paris-libere-1939-1945/paris-occupe-1940-1944"
+          ]
+        ]
+      },
+      {
+        "title": "教材來源",
+        "text": "這個單元整理自未標日期的課堂筆記。原始資料用三組編號區分主題，本筆記本將它們合為 UNIT 07。",
+        "examples": []
+      }
+    ]
+  }
+}

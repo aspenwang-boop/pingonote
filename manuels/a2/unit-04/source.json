@@ -1,0 +1,1066 @@
+{
+  "schema_version": "1.0.0",
+  "unit_id": "04",
+  "title_fr": "Tous pareils, tous différents",
+  "level": "A2",
+  "learning_objectives": [
+    "描述外貌",
+    "稱讚別人",
+    "描述性格"
+  ],
+  "grammar": [
+    {
+      "id": "u04-g01",
+      "title_fr": "La comparaison : l’équivalence",
+      "title_en": "Comparing equality",
+      "title_zh_tw": "同等比較",
+      "explanation_zh_tw": "表達兩個人或事物在程度、數量或動作方面相同。",
+      "rules": [
+        {
+          "pattern": "aussi + adjectif/adverbe + que",
+          "explanation_zh_tw": "形容詞或副詞用 aussi。"
+        },
+        {
+          "pattern": "verbe + autant que",
+          "explanation_zh_tw": "動作使用 autant。"
+        },
+        {
+          "pattern": "autant de + nom + que",
+          "explanation_zh_tw": "數量用 autant de。"
+        },
+        {
+          "pattern": "le/la/les même(s) + nom + que",
+          "explanation_zh_tw": "表示相同的事物。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Elle est aussi grande que moi.",
+          "en": "She is as tall as I am.",
+          "zh_tw": "她跟我一樣高。"
+        },
+        {
+          "fr": "Il travaille autant que sa sœur.",
+          "en": "He works as much as his sister.",
+          "zh_tw": "他的工作量和姊姊一樣。"
+        },
+        {
+          "fr": "J’ai autant de livres que toi.",
+          "en": "I have as many books as you.",
+          "zh_tw": "我的書和你一樣多。"
+        },
+        {
+          "fr": "Nous avons les mêmes goûts.",
+          "en": "We have the same tastes.",
+          "zh_tw": "我們的喜好相同。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Elle est autant grande que moi.",
+          "correct": "Elle est aussi grande que moi.",
+          "why_zh_tw": "形容詞用 aussi。"
+        },
+        {
+          "incorrect": "Je fais aussi de sport que toi.",
+          "correct": "Je fais autant de sport que toi.",
+          "why_zh_tw": "名詞前用 autant de。"
+        }
+      ],
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u04-g02",
+      "title_fr": "Les adjectifs indéfinis",
+      "title_en": "Indefinite adjectives",
+      "title_zh_tw": "不定形容詞",
+      "explanation_zh_tw": "each/every/all 的概念：chaque 強調每一個；tout 依名詞性數變化。",
+      "rules": [
+        {
+          "pattern": "chaque + nom singulier",
+          "explanation_zh_tw": "每一個，後接單數名詞。"
+        },
+        {
+          "pattern": "tout le / toute la + nom singulier",
+          "explanation_zh_tw": "整個、全部。"
+        },
+        {
+          "pattern": "tous les / toutes les + nom pluriel",
+          "explanation_zh_tw": "所有、每個；常搭配時間表示頻率。"
+        },
+        {
+          "pattern": "tout le monde + verbe singulier",
+          "explanation_zh_tw": "所有人，文法上為單數。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Chaque personne est différente.",
+          "en": "Every person is different.",
+          "zh_tw": "每個人都不同。"
+        },
+        {
+          "fr": "Elle travaille toute la journée.",
+          "en": "She works all day.",
+          "zh_tw": "她工作一整天。"
+        },
+        {
+          "fr": "Je vois mes amis tous les samedis.",
+          "en": "I see my friends every Saturday.",
+          "zh_tw": "我每週六見朋友。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Chaque personnes sont différentes.",
+          "correct": "Chaque personne est différente.",
+          "why_zh_tw": "chaque 後面用單數。"
+        },
+        {
+          "incorrect": "Tout les jours.",
+          "correct": "Tous les jours.",
+          "why_zh_tw": "jours 是陽性複數。"
+        }
+      ],
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u04-g03",
+      "title_fr": "Les pronoms possessifs",
+      "title_en": "Possessive pronouns",
+      "title_zh_tw": "所有代名詞",
+      "explanation_zh_tw": "代換已知的名詞，表示某人擁有的事物。代名詞的性數由被代換的名詞決定。",
+      "rules": [
+        {
+          "pattern": "le mien / la mienne / les miens / les miennes",
+          "explanation_zh_tw": "我的（陽單、陰單、陽複、陰複）。"
+        },
+        {
+          "pattern": "le tien, le sien ; la tienne, la sienne",
+          "explanation_zh_tw": "你的、他／她的；依名詞性數變化。"
+        },
+        {
+          "pattern": "le nôtre / le vôtre / le leur",
+          "explanation_zh_tw": "我們的、你們的、他們的；陰性 la，複數 les nôtres/vôtres/leurs。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Ton sac est noir, le mien est bleu.",
+          "en": "Your bag is black; mine is blue.",
+          "zh_tw": "你的包是黑色，我的是藍色。"
+        },
+        {
+          "fr": "Cette photo est la sienne.",
+          "en": "This photo is his/hers.",
+          "zh_tw": "這張照片是他／她的。"
+        },
+        {
+          "fr": "Vos idées sont différentes des nôtres.",
+          "en": "Your ideas are different from ours.",
+          "zh_tw": "你們的想法和我們不同。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "C’est mon.",
+          "correct": "C’est le mien.",
+          "why_zh_tw": "單獨代換名詞需用所有代名詞。"
+        }
+      ],
+      "conjugations": {
+        "je": [
+          "le mien",
+          "la mienne",
+          "les miens",
+          "les miennes"
+        ],
+        "tu": [
+          "le tien",
+          "la tienne",
+          "les tiens",
+          "les tiennes"
+        ],
+        "il/elle": [
+          "le sien",
+          "la sienne",
+          "les siens",
+          "les siennes"
+        ],
+        "nous": [
+          "le nôtre",
+          "la nôtre",
+          "les nôtres",
+          "les nôtres"
+        ],
+        "vous": [
+          "le vôtre",
+          "la vôtre",
+          "les vôtres",
+          "les vôtres"
+        ],
+        "ils/elles": [
+          "le leur",
+          "la leur",
+          "les leurs",
+          "les leurs"
+        ]
+      },
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "readings": [
+    {
+      "id": "u04-a",
+      "document_label": "A",
+      "title_fr": "Les mannequins atypiques",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "« Qui a dit qu’un corps parfait, c’est un corps qui fait une taille 34-36 ? Les créateurs ? Mais selon quels diktats ? », sourit Caroline Ida Ours, mannequin de 61 ans, qui pose et défile avec ses longs cheveux gris. « Je fais du 44. Chaque corps est unique et c’est ça qui le rend beau. »",
+          "en": "“Who said a perfect body is a size 34–36? Designers? But according to whose rules?” smiles Caroline Ida Ours, a 61-year-old model who poses and walks the runway with her long grey hair. “I’m a size 44. Every body is unique, and that is what makes it beautiful.”",
+          "zh_tw": "每個身體都獨一無二；chaque + 單數名詞。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "David Venkatapen, 46 ans, pense aussi qu’il n’y a pas deux corps pareils. « On a tous un corps différent des autres. » Mannequin depuis huit ans, il se qualifie de « gros ». « Je n’ai pas de problème avec le mot. Chacun utilise le mot qu’il veut : gros, costaud, corpulent, taille plus, etc. La visibilité, c’est bien. Je pense aux autres mecs gros, plus jeunes ou plus âgés, qui ne se sentent pas bien dans leur peau. Voir quelqu’un qui vous ressemble ou qui a un physique différent des canons de beauté, ça peut donner confiance », déclare-t-il.",
+          "en": "David Venkatapen, 46, also thinks no two bodies are alike. “We all have a body that is different from others.” A model for eight years, he describes himself as “fat”. “I have no problem with the word. Everyone uses whichever word they want: fat, hefty, large-bodied, plus-size, etc. Visibility is good. I think of other fat guys, younger or older, who don’t feel comfortable in their own skin. Seeing someone who looks like you or whose appearance differs from beauty standards can give you confidence,” he says.",
+          "zh_tw": "pareil 表相同；se sentir bien dans sa peau 指對自己感到自在。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Jérémie Antoine, 26 ans, mesure 1,55 m et veut devenir « le premier mannequin noir de petite taille ». « Pour un homme, dans le monde de la mode, il faut être grand, musclé, sec. Je ne remplis aucun de ces critères », constate le jeune homme. « Mais c’est nous qui portons les vêtements. »",
+          "en": "Jérémie Antoine, 26, is 1.55 metres tall and wants to become “the first short Black model”. “For a man in the fashion world, you have to be tall, muscular and lean. I meet none of these criteria,” the young man observes. “But we are the ones who wear the clothes.”",
+          "zh_tw": "remplir un critère 是符合條件；ne… aucun 表沒有任何。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "chaque",
+        "tout"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u04-b",
+      "document_label": "B",
+      "title_fr": "Faites des compliments !",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Juliette Dumas explique comment des mots gentils dans la vie quotidienne peuvent faire du bien aux autres.",
+          "en": "Juliette Dumas explains how kind words in everyday life can make others feel good.",
+          "zh_tw": "廣播談到日常稱讚對他人的正面影響。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "compliment"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u04-c",
+      "document_label": "C",
+      "title_fr": "Le sosie de Napoléon",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Quelle histoire ! Ce n’est pas tous les jours qu’on a rendez-vous avec Napoléon, même si c’est avec un sosie. Mais quand on se trouve devant Franck Samson, sa doublure officielle pendant dix ans, on est un peu surpris. Il ne ressemble plus autant qu’avant à l’empereur. Franck Samson, 54 ans, est barbu et dégarni du chef. « Je n’ai plus du tout la tête de l’emploi ».",
+          "en": "What a story! It’s not every day that you have an appointment with Napoleon, even if it is with a lookalike. But when you come face to face with Franck Samson, his official double for ten years, you are a little surprised. He no longer resembles the emperor as much as he used to. Franck Samson, 54, has a beard and a balding head. “I no longer look the part at all.”",
+          "zh_tw": "avoir la tête de l’emploi 是長相符合角色；autant qu’avant 是像以前一樣多。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Au départ, il était taillé pour le rôle. Il est aussi grand que l’empereur, à 2 cm près, il a la même physionomie, le même visage rond que Bonaparte et la même fossette au menton. « Mais il ne suffit pas d’être petit pour être Napoléon. Il faut coller au personnage. » Pour parfaire le rôle, Franck Samson a appris à monter à cheval et s’est exercé à mimer les gestes et les tics de l’empereur. « Il avait un rictus et tirait sa manche tout le temps. »",
+          "en": "At first, he was made for the role. He is as tall as the emperor, give or take two centimetres, and has the same facial features, the same round face as Bonaparte and the same dimple in his chin. “But being short is not enough to be Napoleon. You have to fit the character.” To perfect the role, Franck Samson learned to ride a horse and practised mimicking the emperor’s gestures and tics. “He had a facial tic and kept pulling at his sleeve.”",
+          "zh_tw": "aussi + 形容詞 + que；le même + 名詞 + que；s’exercer à 練習。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "aussi / autant"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u04-d",
+      "document_label": "D",
+      "title_fr": "Les qualités de vos défauts",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Personne n’est parfait, tout le monde le sait. Nous avons tous des qualités et des défauts, mais nous les voyons souvent de manière binaire : c’est bien ou c’est mal. En réalité, presque tous les traits de caractère peuvent être utiles dans certaines situations. Chaque « défaut » ou point faible peut être vu comme une « qualité » ou un point fort. Voici quelques exemples.",
+          "en": "Nobody is perfect; everyone knows that. We all have strengths and weaknesses, but we often see them in binary terms: they are good or bad. In reality, almost all personality traits can be useful in certain situations. Each “flaw” or weakness can be seen as a “quality” or strength. Here are some examples.",
+          "zh_tw": "每個缺點在不同情境可能是優點；tout le monde、tous、chaque 的用法。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Vous êtes du genre extraverti ? Vous vous trouvez bavard(e), bruyant(e), parfois sans gêne ? Mais non, vous êtes une personne très sociable, chaleureuse et spontanée dans toutes les situations. Aucun doute, vous êtes doué(e) pour la communication.",
+          "en": "Are you the outgoing type? Do you find yourself talkative, noisy and sometimes uninhibited? Not at all: you are a very sociable, warm and spontaneous person in every situation. No doubt about it, you are good at communicating.",
+          "zh_tw": "être doué pour 是擅長；être du genre 是屬於某類型。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Vous êtes d’un naturel timide ? Vous n’aimez pas engager la conversation et vous avez des difficultés à parler en public ? Et alors ? Vous êtes quelqu’un de discret et réfléchi. Vous ne dérangez jamais les autres. On peut compter sur votre prudence et votre tact.",
+          "en": "Are you naturally shy? Do you dislike starting conversations and find it hard to speak in public? So what? You are discreet and thoughtful. You never bother others. People can count on your caution and tact.",
+          "zh_tw": "avoir des difficultés à 是做某事有困難；compter sur 是依靠。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Vous êtes un peu maniaque ? Le désordre vous énerve ? Vous ne supportez pas le bazar ? Vous êtes donc ordonné(e) et rigoureux(-se). Vous trouvez vite toutes les choses que vous cherchez et ça vous fait gagner un temps fou.",
+          "en": "Are you a little obsessive about order? Does mess annoy you? Can’t stand clutter? Then you are organised and meticulous. You quickly find everything you are looking for, which saves you a tremendous amount of time.",
+          "zh_tw": "ne pas supporter 是受不了；gagner un temps fou 是省下大量時間。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Vous voyez, chaque faiblesse est aussi une force. Le savoir rend plus tolérant(e) avec les autres et soi-même.",
+          "en": "You see, every weakness is also a strength. Knowing this makes you more tolerant of others and yourself.",
+          "zh_tw": "rend + 形容詞 表使……變得。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "tout",
+        "chaque"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u04-e",
+      "document_label": "E",
+      "title_fr": "Les défauts de vos qualités",
+      "type": "video_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Une qualité peut devenir un défaut quand elle est poussée à l’excès, comme une détermination trop forte.",
+          "en": "A strength can become a weakness when taken to extremes, such as excessive determination.",
+          "zh_tw": "優點若過度發展，也可能變成缺點，例如過度堅持。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "adjectifs de caractère"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u04-f",
+      "document_label": "F",
+      "title_fr": "Jean de La Fontaine, roi des animaux",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "La fable, une œuvre « éducative ». Écrivain du XVIIe siècle, Jean de La Fontaine est célèbre pour ses fables. La fable est une petite histoire qui contient une morale dans le but d’instruire les lecteurs. La Fontaine met en scène des animaux qui représentent les humains à l’époque de Louis XIV.",
+          "en": "The fable, an “educational” work. A 17th-century writer, Jean de La Fontaine is famous for his fables. A fable is a short story containing a moral intended to teach readers. La Fontaine features animals that represent humans in the time of Louis XIV.",
+          "zh_tw": "寓言用動物象徵人；dans le but de 表目的。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Des animaux très humains. Chaque animal symbolise des traits de caractère, par exemple le renard est intelligent et menteur. Le chien est fidèle à son maître, alors que le loup est indépendant mais souvent un peu stupide face au renard. L’agneau est doux et honnête. Au contraire, le lion est autoritaire et cruel. Le caractère du rat change selon les situations : en groupe, il est superficiel mais, quand il est seul, il se montre curieux et réfléchi. Enfin la grenouille, envieuse et prétentieuse, voudrait être plus grosse que le bœuf.",
+          "en": "Very human animals. Each animal symbolises personality traits: for example, the fox is clever and deceitful. The dog is faithful to its master, whereas the wolf is independent but often rather foolish compared with the fox. The lamb is gentle and honest. In contrast, the lion is bossy and cruel. The rat’s character changes depending on the situation: in a group it is superficial, but when alone it proves curious and thoughtful. Finally, the envious and pretentious frog would like to be bigger than the ox.",
+          "zh_tw": "各種動物對應的性格形容詞；alors que 表對比。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "La Fontaine joue avec les contraires entre les personnages de ses récits : la fourmi toujours inquiète et travailleuse face à la cigale optimiste et paresseuse par exemple. Dans toute son œuvre, La Fontaine se montre pessimiste : il ne semble pas croire en la bonté humaine. Il conseille plutôt à ses lecteurs de vivre de manière modeste sans désirer l’impossible.",
+          "en": "La Fontaine plays with contrasts between the characters in his stories: for example, the ever-worried, hardworking ant versus the optimistic, lazy cicada. Throughout his work, La Fontaine appears pessimistic: he does not seem to believe in human goodness. Instead, he advises his readers to live modestly without wanting the impossible.",
+          "zh_tw": "se montrer + 形容詞 表顯得；conseiller à quelqu’un de + 原形動詞。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "caractère"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u04-g",
+      "document_label": "G",
+      "title_fr": "L’anthropomorphisme",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "L’anthropomorphisme consiste à attribuer aux animaux des caractéristiques humaines.",
+          "en": "Anthropomorphism consists of attributing human characteristics to animals.",
+          "zh_tw": "擬人化是將人類特徵賦予動物。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "description"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u04-h",
+      "document_label": "H",
+      "title_fr": "Quelles photos pour vos profils ?",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "À propos de la photo de profil, la première question à se poser est si la vôtre est adaptée au public visé sur le réseau : on ne met pas la même photo sur Facebook et sur Linkedin.",
+          "en": "Regarding profile pictures, the first question to ask yourself is whether yours suits the intended audience on the network: you do not use the same picture on Facebook and LinkedIn.",
+          "zh_tw": "la vôtre 取代 votre photo；être adapté à 是適合。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Sur les comptes professionnels. Pour un réseau social professionnel, une photo réussie peut être originale mais pas trop bizarre. Évitez la photo avec votre famille ou vos amis, c’est votre tête que l’employeur veut voir, pas les leurs. Souriez, mais pas trop. Il faut paraître sûr de soi et professionnel. Un de mes amis cherchait un emploi de vendeur depuis plusieurs mois. Je lui ai parlé de l’importance de la photo de profil et il a changé la sienne pour avoir l’air plus sérieux. Il a trouvé un emploi dans la semaine...",
+          "en": "On professional accounts. For a professional social network, a good photo may be original but not too unusual. Avoid pictures with family or friends: employers want to see your face, not theirs. Smile, but not too much. You need to look confident and professional. A friend of mine had been looking for a sales job for several months. I told him about the importance of a profile picture, and he changed his to look more serious. He found a job within the week...",
+          "zh_tw": "les leurs 和 la sienne 為所有代名詞；avoir l’air 表看起來。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Sur les réseaux personnels et les sites de rencontres. Là, il s’agit d’attirer la sympathie, de capter l’attention et de sortir du lot. La photo de profil permet d’en dire plus sur votre personnalité. N’hésitez pas à vous mettre en scène pour renseigner les autres sur vos passions. Nous avons tous envie de rencontrer des gens qui ont des intérêts semblables aux nôtres, vous ne croyez pas ?",
+          "en": "On personal networks and dating sites. Here, the aim is to win people over, catch their attention and stand out from the crowd. A profile picture can say more about your personality. Don’t hesitate to stage yourself in a way that tells others about your passions. We all want to meet people with interests similar to ours, don’t you think?",
+          "zh_tw": "sortir du lot 是脫穎而出；aux nôtres 取代 à nos intérêts。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Changez souvent votre photo de profil. Pour actualiser votre profil, ayez toujours une série de photos d’avance. Voici les miennes ! À votre avis, sur quels réseaux vais-je les utiliser ?",
+          "en": "Change your profile picture often. To update your profile, always have a series of photos ready in advance. Here are mine! In your opinion, on which networks am I going to use them?",
+          "zh_tw": "les miennes 指 mes photos；d’avance 是預先。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "pronoms possessifs"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u04-i",
+      "document_label": "I",
+      "title_fr": "La photo de classe",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Le reportage s’intéresse aux photos de classe, aux souvenirs scolaires et à la place de cette tradition.",
+          "en": "The report looks at class photographs, school memories and the role of this tradition.",
+          "zh_tw": "報導討論班級合照、校園回憶與這項傳統。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "possessifs"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u04-at1",
+      "document_label": "AT1",
+      "title_fr": "Participer à un café artistique",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Élisabeth Vigée Le Brun, Jeanne Julie Louise Le Brun se regardant dans un miroir, 1787. Élisabeth Vigée Le Brun (1755-1842) est une grande peintre française. Elle excelle dans l’art du portrait, genre très à la mode à son époque. Son portrait de la reine Marie-Antoinette fait partie de ses œuvres les plus célèbres. Ce tableau représente sa fille, Julie Le Brun, à l’âge de sept ans. L’enfant semble se regarder dans le miroir mais, en réalité, elle regarde sa mère qui la peint. La petite fille est représentée de profil et de face : il y a donc un tableau dans le tableau.",
+          "en": "Élisabeth Vigée Le Brun, Jeanne Julie Louise Le Brun Looking at Herself in a Mirror, 1787. Élisabeth Vigée Le Brun (1755–1842) was a great French painter. She excelled in portraiture, a very fashionable genre in her time. Her portrait of Queen Marie Antoinette is among her best-known works. This painting depicts her daughter Julie Le Brun at the age of seven. The child seems to be looking at herself in the mirror, but in reality she is looking at her mother, who is painting her. The little girl is depicted in profile and from the front: there is therefore a painting within the painting.",
+          "zh_tw": "exceller dans 是精通；de profil 表側面，de face 表正面。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "René Magritte, La Reproduction interdite, 1937. René Magritte (1898-1967) est un célèbre peintre belge. Il appartient au mouvement surréaliste. Ce tableau représente un homme brun de dos. Il regarde un miroir qui ne reflète pas son visage mais son dos. En bas à droite du tableau, le livre d’Edgar Allan Poe posé sur la cheminée est correctement reflété dans le miroir. Cette œuvre illustre la difficulté de chaque personne à faire correspondre ses images mentales avec la réalité. Le peintre veut montrer que la peinture n’est pas un miroir de la vie, ni une simple représentation de l’objet réel, mais l’action de l’artiste sur cet objet.",
+          "en": "René Magritte, Not to Be Reproduced, 1937. René Magritte (1898–1967) was a famous Belgian painter. He belonged to the Surrealist movement. This painting depicts a dark-haired man seen from behind. He looks at a mirror that reflects not his face but his back. At the bottom right, Edgar Allan Poe’s book on the mantelpiece is correctly reflected in the mirror. This work illustrates the difficulty every person has in matching their mental images with reality. The painter wants to show that painting is neither a mirror of life nor a simple representation of the real object, but the artist’s action upon it.",
+          "zh_tw": "de dos 是背面；faire correspondre A avec B 是使 A 與 B 相符。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Sabine Weiss, Autoportrait, 1954. Sabine Weiss (1924-2021) est une photographe suisse et française qui a travaillé comme reporter. Elle a voyagé dans le monde entier et elle a toujours mis l’humain au centre de son travail. Sur cette photo en noir et blanc, on voit l’artiste avec son appareil photo. Elle regarde l’appareil qui la prend en photo et on se demande si c’est son regard ou l’appareil qu’elle veut montrer. Sabine Weiss a fait réaliser cet autoportrait par son mari, le peintre Hugh Weiss, pour accompagner un article paru dans la revue américaine Camera, en avril 1953, à l’occasion d’une exposition de ses photographies à l’Art Institute of Chicago. C’est le moment où elle commence à être reconnue aux États-Unis, qu’elle comprend l’importance et la valeur de son travail artistique.",
+          "en": "Sabine Weiss, Self-Portrait, 1954. Sabine Weiss (1924–2021) was a Swiss and French photographer who worked as a reporter. She travelled all over the world and always placed human beings at the centre of her work. In this black-and-white photo we see the artist with her camera. She looks at the camera that is photographing her, and we wonder whether it is her gaze or the camera that she wants to show. Sabine Weiss had her husband, painter Hugh Weiss, make this self-portrait to accompany an article published in the American magazine Camera in April 1953, on the occasion of an exhibition of her photographs at the Art Institute of Chicago. This was when she began to be recognised in the United States and understood the importance and value of her artistic work.",
+          "zh_tw": "faire réaliser 表請人完成；à l’occasion de 表值此機會。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "description physique"
+      ],
+      "translation_status": "full_text_translated"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "u04-v001",
+      "category": "L’apparence physique",
+      "fr": "le visage",
+      "en": "face",
+      "zh_tw": "臉",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u04-v002",
+      "category": "L’apparence physique",
+      "fr": "la tête",
+      "en": "head",
+      "zh_tw": "頭",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u04-v003",
+      "category": "L’apparence physique",
+      "fr": "les cheveux",
+      "en": "hair",
+      "zh_tw": "頭髮",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u04-v004",
+      "category": "L’apparence physique",
+      "fr": "la barbe",
+      "en": "beard",
+      "zh_tw": "鬍子",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u04-v005",
+      "category": "L’apparence physique",
+      "fr": "la moustache",
+      "en": "moustache",
+      "zh_tw": "小鬍子",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u04-v006",
+      "category": "L’apparence physique",
+      "fr": "le front",
+      "en": "forehead",
+      "zh_tw": "額頭",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u04-v007",
+      "category": "L’apparence physique",
+      "fr": "le nez",
+      "en": "nose",
+      "zh_tw": "鼻子",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u04-v008",
+      "category": "L’apparence physique",
+      "fr": "la bouche",
+      "en": "mouth",
+      "zh_tw": "嘴巴",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u04-v009",
+      "category": "L’apparence physique",
+      "fr": "le menton",
+      "en": "chin",
+      "zh_tw": "下巴",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u04-v010",
+      "category": "L’apparence physique",
+      "fr": "les yeux",
+      "en": "eyes",
+      "zh_tw": "眼睛",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u04-v011",
+      "category": "L’apparence physique",
+      "fr": "la joue",
+      "en": "cheek",
+      "zh_tw": "臉頰",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u04-v012",
+      "category": "L’apparence physique",
+      "fr": "le corps",
+      "en": "body",
+      "zh_tw": "身體",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u04-v013",
+      "category": "L’apparence physique",
+      "fr": "la taille",
+      "en": "height, size",
+      "zh_tw": "身高、尺寸",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u04-v014",
+      "category": "L’apparence physique",
+      "fr": "la silhouette",
+      "en": "figure",
+      "zh_tw": "體態",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u04-v015",
+      "category": "L’apparence physique",
+      "fr": "le sosie",
+      "en": "lookalike",
+      "zh_tw": "長相相似的人",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u04-v016",
+      "category": "L’apparence physique",
+      "fr": "la ressemblance",
+      "en": "resemblance",
+      "zh_tw": "相似",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u04-v017",
+      "category": "L’apparence physique",
+      "fr": "ressembler",
+      "en": "to resemble",
+      "zh_tw": "長得像",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u04-v018",
+      "category": "L’apparence physique",
+      "fr": "mince",
+      "en": "slim",
+      "zh_tw": "纖瘦的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u04-v019",
+      "category": "L’apparence physique",
+      "fr": "costaud",
+      "en": "sturdy",
+      "zh_tw": "壯碩的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u04-v020",
+      "category": "L’apparence physique",
+      "fr": "bouclé",
+      "en": "curly",
+      "zh_tw": "捲曲的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u04-v021",
+      "category": "L’apparence physique",
+      "fr": "raide",
+      "en": "straight",
+      "zh_tw": "直的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u04-v022",
+      "category": "L’apparence physique",
+      "fr": "chauve",
+      "en": "bald",
+      "zh_tw": "禿頭的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u04-v023",
+      "category": "L’apparence physique",
+      "fr": "le mannequin",
+      "en": "model",
+      "zh_tw": "模特兒",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u04-v024",
+      "category": "L’apparence physique",
+      "fr": "défiler",
+      "en": "to walk the runway",
+      "zh_tw": "走秀",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u04-v025",
+      "category": "L’apparence physique",
+      "fr": "la mode",
+      "en": "fashion",
+      "zh_tw": "時尚",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u04-v026",
+      "category": "Les traits de caractère",
+      "fr": "la qualité",
+      "en": "strength, good quality",
+      "zh_tw": "優點",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u04-v027",
+      "category": "Les traits de caractère",
+      "fr": "le défaut",
+      "en": "flaw",
+      "zh_tw": "缺點",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u04-v028",
+      "category": "Les traits de caractère",
+      "fr": "discret, discrète",
+      "en": "discreet",
+      "zh_tw": "低調的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u04-v029",
+      "category": "Les traits de caractère",
+      "fr": "doux, douce",
+      "en": "gentle",
+      "zh_tw": "溫柔的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u04-v030",
+      "category": "Les traits de caractère",
+      "fr": "honnête",
+      "en": "honest",
+      "zh_tw": "誠實的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u04-v031",
+      "category": "Les traits de caractère",
+      "fr": "attentionné",
+      "en": "thoughtful",
+      "zh_tw": "體貼的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u04-v032",
+      "category": "Les traits de caractère",
+      "fr": "spontané",
+      "en": "spontaneous",
+      "zh_tw": "自然率真的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u04-v033",
+      "category": "Les traits de caractère",
+      "fr": "généreux, généreuse",
+      "en": "generous",
+      "zh_tw": "慷慨的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u04-v034",
+      "category": "Les traits de caractère",
+      "fr": "patient",
+      "en": "patient",
+      "zh_tw": "有耐心的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u04-v035",
+      "category": "Les traits de caractère",
+      "fr": "sociable",
+      "en": "sociable",
+      "zh_tw": "善交際的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u04-v036",
+      "category": "Les traits de caractère",
+      "fr": "optimiste",
+      "en": "optimistic",
+      "zh_tw": "樂觀的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u04-v037",
+      "category": "Les traits de caractère",
+      "fr": "prétentieux, prétentieuse",
+      "en": "pretentious",
+      "zh_tw": "自命不凡的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u04-v038",
+      "category": "Les traits de caractère",
+      "fr": "peureux, peureuse",
+      "en": "fearful",
+      "zh_tw": "膽小的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u04-v039",
+      "category": "Les traits de caractère",
+      "fr": "pessimiste",
+      "en": "pessimistic",
+      "zh_tw": "悲觀的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u04-v040",
+      "category": "Les traits de caractère",
+      "fr": "menteur, menteuse",
+      "en": "liar, dishonest",
+      "zh_tw": "說謊者、愛說謊的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u04-v041",
+      "category": "Les traits de caractère",
+      "fr": "maniaque",
+      "en": "obsessively meticulous",
+      "zh_tw": "過度講究細節的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u04-v042",
+      "category": "Les traits de caractère",
+      "fr": "inquiet, inquiète",
+      "en": "worried",
+      "zh_tw": "擔心的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u04-v043",
+      "category": "Les traits de caractère",
+      "fr": "envieux, envieuse",
+      "en": "envious",
+      "zh_tw": "嫉妒的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u04-v044",
+      "category": "Les traits de caractère",
+      "fr": "autoritaire",
+      "en": "bossy, authoritarian",
+      "zh_tw": "專橫的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u04-v045",
+      "category": "Les traits de caractère",
+      "fr": "timide",
+      "en": "shy",
+      "zh_tw": "害羞的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u04-v046",
+      "category": "Les traits de caractère",
+      "fr": "déterminé",
+      "en": "determined",
+      "zh_tw": "堅定的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u04-v047",
+      "category": "Les traits de caractère",
+      "fr": "la confiance",
+      "en": "confidence",
+      "zh_tw": "信心",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "u04-e001",
+      "fr": "avoir bonne mine",
+      "en": "to look well",
+      "zh_tw": "氣色好",
+      "example": {
+        "fr": "Tu as bonne mine aujourd’hui.",
+        "en": "You look well today.",
+        "zh_tw": "你今天氣色很好。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u04-e002",
+      "fr": "être bien dans sa peau",
+      "en": "to feel comfortable in one’s own skin",
+      "zh_tw": "對自己自在",
+      "example": {
+        "fr": "Elle est bien dans sa peau.",
+        "en": "She feels comfortable in her own skin.",
+        "zh_tw": "她對自己感到自在。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u04-e003",
+      "fr": "ressembler à",
+      "en": "to look like",
+      "zh_tw": "長得像",
+      "example": {
+        "fr": "Il ressemble à son père.",
+        "en": "He looks like his father.",
+        "zh_tw": "他長得像爸爸。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u04-e004",
+      "fr": "faire un compliment",
+      "en": "to give a compliment",
+      "zh_tw": "稱讚",
+      "example": {
+        "fr": "Elle m’a fait un compliment.",
+        "en": "She gave me a compliment.",
+        "zh_tw": "她稱讚了我。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u04-e005",
+      "fr": "avoir confiance en soi",
+      "en": "to have self-confidence",
+      "zh_tw": "有自信",
+      "example": {
+        "fr": "Il a confiance en lui.",
+        "en": "He is confident in himself.",
+        "zh_tw": "他對自己有信心。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u04-e006",
+      "fr": "être d’un naturel timide",
+      "en": "to be naturally shy",
+      "zh_tw": "生性害羞",
+      "example": {
+        "fr": "Je suis d’un naturel timide.",
+        "en": "I am naturally shy.",
+        "zh_tw": "我生性害羞。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u04-e007",
+      "fr": "avoir les mêmes goûts",
+      "en": "to have the same tastes",
+      "zh_tw": "喜好相同",
+      "example": {
+        "fr": "On a les mêmes goûts.",
+        "en": "We have the same tastes.",
+        "zh_tw": "我們喜好相同。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u04-e008",
+      "fr": "à propos de",
+      "en": "regarding",
+      "zh_tw": "關於",
+      "example": {
+        "fr": "À propos de ta photo, elle est superbe.",
+        "en": "About your photo, it’s wonderful.",
+        "zh_tw": "說到你的照片，真的很漂亮。"
+      },
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "communication": [
+    {
+      "id": "u04-c01",
+      "function_fr": "Faire le portrait physique de quelqu’un",
+      "function_zh_tw": "描述外貌",
+      "patterns": [
+        {
+          "fr": "Elle a les cheveux longs et bouclés.",
+          "en": "She has long curly hair.",
+          "zh_tw": "她有長捲髮。"
+        },
+        {
+          "fr": "Il ressemble à son frère.",
+          "en": "He looks like his brother.",
+          "zh_tw": "他長得像哥哥。"
+        }
+      ]
+    },
+    {
+      "id": "u04-c02",
+      "function_fr": "Faire un compliment",
+      "function_zh_tw": "稱讚",
+      "patterns": [
+        {
+          "fr": "Tu as bonne mine !",
+          "en": "You look well!",
+          "zh_tw": "你氣色很好！"
+        },
+        {
+          "fr": "Cette couleur te va très bien.",
+          "en": "That colour really suits you.",
+          "zh_tw": "這個顏色很適合你。"
+        }
+      ]
+    },
+    {
+      "id": "u04-c03",
+      "function_fr": "Parler du caractère de quelqu’un",
+      "function_zh_tw": "描述個性",
+      "patterns": [
+        {
+          "fr": "Elle est très attentionnée.",
+          "en": "She is very thoughtful.",
+          "zh_tw": "她非常體貼。"
+        },
+        {
+          "fr": "Il est aussi patient que moi.",
+          "en": "He is as patient as I am.",
+          "zh_tw": "他和我一樣有耐心。"
+        }
+      ]
+    }
+  ]
+}

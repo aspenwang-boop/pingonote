@@ -1,0 +1,5873 @@
+{
+  "unit": {
+    "id": "unit_19",
+    "title_fr": "Les vêtements, les coupes et les motifs",
+    "title_zh_TW": "服裝、剪裁與圖案設計",
+    "level": "A2–B1",
+    "topics_zh_TW": [
+      "vêtements",
+      "motifs",
+      "coupes",
+      "matières",
+      "shopping"
+    ],
+    "source_unit_id": "clothing_cuts_and_patterns",
+    "vocabulary": [
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_001",
+        "french": "un tee-shirt",
+        "chinese": "T恤",
+        "english": "T-shirt",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "tee-shirts",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un tee-shirt",
+        "zh_TW": "T恤",
+        "en": "T-shirt",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_001",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_001",
+              "french": "un tee-shirt",
+              "chinese": "T恤",
+              "english": "T-shirt",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "tee-shirts",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_002",
+        "french": "une chemise",
+        "chinese": "襯衫",
+        "english": "shirt",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "chemises",
+        "conjugation": null,
+        "example_fr": "Une chemise à rayures.",
+        "example_zh": "一件條紋襯衫。",
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "une chemise",
+        "zh_TW": "襯衫",
+        "en": "shirt",
+        "pos": "nom féminin",
+        "example_zh_TW": "一件條紋襯衫。",
+        "source_id": "clothing_cuts_and_patterns_vocabulary_002",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_002",
+              "french": "une chemise",
+              "chinese": "襯衫",
+              "english": "shirt",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "chemises",
+              "conjugation": null,
+              "example_fr": "Une chemise à rayures.",
+              "example_zh": "一件條紋襯衫。",
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_003",
+        "french": "un chemisier",
+        "chinese": "女式襯衫",
+        "english": "blouse",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "chemisiers",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un chemisier",
+        "zh_TW": "女式襯衫",
+        "en": "blouse",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_003",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_003",
+              "french": "un chemisier",
+              "chinese": "女式襯衫",
+              "english": "blouse",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "chemisiers",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_005",
+        "french": "un pull",
+        "chinese": "毛衣",
+        "english": "sweater",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "pulls",
+        "conjugation": null,
+        "example_fr": "Un pull à col roulé.",
+        "example_zh": "高領毛衣。",
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un pull",
+        "zh_TW": "毛衣",
+        "en": "sweater",
+        "pos": "nom masculin",
+        "example_zh_TW": "高領毛衣。",
+        "source_id": "clothing_cuts_and_patterns_vocabulary_005",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_005",
+              "french": "un pull",
+              "chinese": "毛衣",
+              "english": "sweater",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "pulls",
+              "conjugation": null,
+              "example_fr": "Un pull à col roulé.",
+              "example_zh": "高領毛衣。",
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_006",
+        "french": "un cardigan",
+        "chinese": "開襟針織衫",
+        "english": "cardigan",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "cardigans",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un cardigan",
+        "zh_TW": "開襟針織衫",
+        "en": "cardigan",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_006",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_006",
+              "french": "un cardigan",
+              "chinese": "開襟針織衫",
+              "english": "cardigan",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "cardigans",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_007",
+        "french": "un gilet",
+        "chinese": "背心或開襟衫",
+        "english": "vest/cardigan",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "gilets",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un gilet",
+        "zh_TW": "背心或開襟衫",
+        "en": "vest/cardigan",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_007",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_007",
+              "french": "un gilet",
+              "chinese": "背心或開襟衫",
+              "english": "vest/cardigan",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "gilets",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_008",
+        "french": "un sweat",
+        "chinese": "運動休閒上衣",
+        "english": "sweatshirt",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "sweats",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un sweat",
+        "zh_TW": "運動休閒上衣",
+        "en": "sweatshirt",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_008",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_008",
+              "french": "un sweat",
+              "chinese": "運動休閒上衣",
+              "english": "sweatshirt",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "sweats",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_009",
+        "french": "un sweat à capuche",
+        "chinese": "帽T",
+        "english": "hoodie",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un sweat à capuche",
+        "zh_TW": "帽T",
+        "en": "hoodie",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_009",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_009",
+              "french": "un sweat à capuche",
+              "chinese": "帽T",
+              "english": "hoodie",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_010",
+        "french": "un crop top",
+        "chinese": "短版上衣",
+        "english": "crop top",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un crop top",
+        "zh_TW": "短版上衣",
+        "en": "crop top",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_010",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_010",
+              "french": "un crop top",
+              "chinese": "短版上衣",
+              "english": "crop top",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_011",
+        "french": "un haut",
+        "chinese": "上衣",
+        "english": "top",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "hauts",
+        "conjugation": null,
+        "example_fr": "Un haut sans manches.",
+        "example_zh": "無袖上衣。",
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un haut",
+        "zh_TW": "上衣",
+        "en": "top",
+        "pos": "nom masculin",
+        "example_zh_TW": "無袖上衣。",
+        "source_id": "clothing_cuts_and_patterns_vocabulary_011",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_011",
+              "french": "un haut",
+              "chinese": "上衣",
+              "english": "top",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "hauts",
+              "conjugation": null,
+              "example_fr": "Un haut sans manches.",
+              "example_zh": "無袖上衣。",
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_012",
+        "french": "une blouse",
+        "chinese": "罩衫",
+        "english": "blouse",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "blouses",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "une blouse",
+        "zh_TW": "罩衫",
+        "en": "blouse",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_012",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_012",
+              "french": "une blouse",
+              "chinese": "罩衫",
+              "english": "blouse",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "blouses",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_013",
+        "french": "un polo",
+        "chinese": "POLO衫",
+        "english": "polo shirt",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "polos",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un polo",
+        "zh_TW": "POLO衫",
+        "en": "polo shirt",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_013",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_013",
+              "french": "un polo",
+              "chinese": "POLO衫",
+              "english": "polo shirt",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "polos",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_014",
+        "french": "un pantalon",
+        "chinese": "長褲",
+        "english": "trousers",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "pantalons",
+        "conjugation": null,
+        "example_fr": "Un pantalon taille haute.",
+        "example_zh": "一件高腰褲。",
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un pantalon",
+        "zh_TW": "長褲",
+        "en": "trousers",
+        "pos": "nom masculin",
+        "example_zh_TW": "一件高腰褲。",
+        "source_id": "clothing_cuts_and_patterns_vocabulary_014",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_014",
+              "french": "un pantalon",
+              "chinese": "長褲",
+              "english": "trousers",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "pantalons",
+              "conjugation": null,
+              "example_fr": "Un pantalon taille haute.",
+              "example_zh": "一件高腰褲。",
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_015",
+        "french": "un jean",
+        "chinese": "牛仔褲",
+        "english": "jeans",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "jeans",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un jean",
+        "zh_TW": "牛仔褲",
+        "en": "jeans",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_015",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_015",
+              "french": "un jean",
+              "chinese": "牛仔褲",
+              "english": "jeans",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "jeans",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_016",
+        "french": "un short",
+        "chinese": "短褲",
+        "english": "shorts",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "shorts",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un short",
+        "zh_TW": "短褲",
+        "en": "shorts",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_016",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_016",
+              "french": "un short",
+              "chinese": "短褲",
+              "english": "shorts",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "shorts",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_017",
+        "french": "une jupe",
+        "chinese": "裙子",
+        "english": "skirt",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "jupes",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "une jupe",
+        "zh_TW": "裙子",
+        "en": "skirt",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_017",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_017",
+              "french": "une jupe",
+              "chinese": "裙子",
+              "english": "skirt",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "jupes",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_018",
+        "french": "une minijupe",
+        "chinese": "迷你裙",
+        "english": "miniskirt",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "minijupes",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "une minijupe",
+        "zh_TW": "迷你裙",
+        "en": "miniskirt",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_018",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_018",
+              "french": "une minijupe",
+              "chinese": "迷你裙",
+              "english": "miniskirt",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "minijupes",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_019",
+        "french": "une jupe plissée",
+        "chinese": "百褶裙",
+        "english": "pleated skirt",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "une jupe plissée",
+        "zh_TW": "百褶裙",
+        "en": "pleated skirt",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_019",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_019",
+              "french": "une jupe plissée",
+              "chinese": "百褶裙",
+              "english": "pleated skirt",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_020",
+        "french": "un legging",
+        "chinese": "緊身褲",
+        "english": "leggings",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "leggings",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un legging",
+        "zh_TW": "緊身褲",
+        "en": "leggings",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_020",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_020",
+              "french": "un legging",
+              "chinese": "緊身褲",
+              "english": "leggings",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "leggings",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_021",
+        "french": "une robe",
+        "chinese": "洋裝",
+        "english": "dress",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "robes",
+        "conjugation": null,
+        "example_fr": "Une robe à pois.",
+        "example_zh": "一件圓點洋裝。",
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "une robe",
+        "zh_TW": "洋裝",
+        "en": "dress",
+        "pos": "nom féminin",
+        "example_zh_TW": "一件圓點洋裝。",
+        "source_id": "clothing_cuts_and_patterns_vocabulary_021",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_021",
+              "french": "une robe",
+              "chinese": "洋裝",
+              "english": "dress",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "robes",
+              "conjugation": null,
+              "example_fr": "Une robe à pois.",
+              "example_zh": "一件圓點洋裝。",
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_022",
+        "french": "une robe longue",
+        "chinese": "長洋裝",
+        "english": "maxi dress",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "une robe longue",
+        "zh_TW": "長洋裝",
+        "en": "maxi dress",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_022",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_022",
+              "french": "une robe longue",
+              "chinese": "長洋裝",
+              "english": "maxi dress",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_023",
+        "french": "une combinaison",
+        "chinese": "連身褲",
+        "english": "jumpsuit",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "combinaisons",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "une combinaison",
+        "zh_TW": "連身褲",
+        "en": "jumpsuit",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_023",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_023",
+              "french": "une combinaison",
+              "chinese": "連身褲",
+              "english": "jumpsuit",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "combinaisons",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_024",
+        "french": "une salopette",
+        "chinese": "吊帶褲",
+        "english": "overalls",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "salopettes",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "une salopette",
+        "zh_TW": "吊帶褲",
+        "en": "overalls",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_024",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_024",
+              "french": "une salopette",
+              "chinese": "吊帶褲",
+              "english": "overalls",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "salopettes",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_025",
+        "french": "une veste",
+        "chinese": "外套",
+        "english": "jacket",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "vestes",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "une veste",
+        "zh_TW": "外套",
+        "en": "jacket",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_025",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_025",
+              "french": "une veste",
+              "chinese": "外套",
+              "english": "jacket",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "vestes",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_026",
+        "french": "un blazer",
+        "chinese": "西裝外套",
+        "english": "blazer",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "blazers",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un blazer",
+        "zh_TW": "西裝外套",
+        "en": "blazer",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_026",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_026",
+              "french": "un blazer",
+              "chinese": "西裝外套",
+              "english": "blazer",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "blazers",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_027",
+        "french": "un manteau",
+        "chinese": "大衣",
+        "english": "coat",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un manteau",
+        "zh_TW": "大衣",
+        "en": "coat",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_027",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_027",
+              "french": "un manteau",
+              "chinese": "大衣",
+              "english": "coat",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_028",
+        "french": "un trench",
+        "chinese": "風衣",
+        "english": "trench coat",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "trenchs",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un trench",
+        "zh_TW": "風衣",
+        "en": "trench coat",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_028",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_028",
+              "french": "un trench",
+              "chinese": "風衣",
+              "english": "trench coat",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "trenchs",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_029",
+        "french": "une doudoune",
+        "chinese": "羽絨或鋪棉外套",
+        "english": "puffer jacket",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "doudounes",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "une doudoune",
+        "zh_TW": "羽絨或鋪棉外套",
+        "en": "puffer jacket",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_029",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_029",
+              "french": "une doudoune",
+              "chinese": "羽絨或鋪棉外套",
+              "english": "puffer jacket",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "doudounes",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_030",
+        "french": "un imperméable",
+        "chinese": "防雨外套",
+        "english": "raincoat",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "imperméables",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un imperméable",
+        "zh_TW": "防雨外套",
+        "en": "raincoat",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_030",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_030",
+              "french": "un imperméable",
+              "chinese": "防雨外套",
+              "english": "raincoat",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "imperméables",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_031",
+        "french": "un blouson",
+        "chinese": "短外套",
+        "english": "short jacket",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "blousons",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un blouson",
+        "zh_TW": "短外套",
+        "en": "short jacket",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_031",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_031",
+              "french": "un blouson",
+              "chinese": "短外套",
+              "english": "short jacket",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "blousons",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_032",
+        "french": "un costume",
+        "chinese": "男式西裝",
+        "english": "suit",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "costumes",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un costume",
+        "zh_TW": "男式西裝",
+        "en": "suit",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_032",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_032",
+              "french": "un costume",
+              "chinese": "男式西裝",
+              "english": "suit",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "costumes",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_033",
+        "french": "un tailleur",
+        "chinese": "女式套裝",
+        "english": "tailored suit",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "tailleurs",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un tailleur",
+        "zh_TW": "女式套裝",
+        "en": "tailored suit",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_033",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_033",
+              "french": "un tailleur",
+              "chinese": "女式套裝",
+              "english": "tailored suit",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "tailleurs",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_034",
+        "french": "un soutien-gorge",
+        "chinese": "胸罩",
+        "english": "bra",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "soutiens-gorge",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un soutien-gorge",
+        "zh_TW": "胸罩",
+        "en": "bra",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_034",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_034",
+              "french": "un soutien-gorge",
+              "chinese": "胸罩",
+              "english": "bra",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "soutiens-gorge",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_035",
+        "french": "une culotte",
+        "chinese": "女式內褲",
+        "english": "briefs",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "culottes",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "une culotte",
+        "zh_TW": "女式內褲",
+        "en": "briefs",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_035",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_035",
+              "french": "une culotte",
+              "chinese": "女式內褲",
+              "english": "briefs",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "culottes",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_036",
+        "french": "un boxer",
+        "chinese": "四角內褲",
+        "english": "boxer briefs",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "boxers",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un boxer",
+        "zh_TW": "四角內褲",
+        "en": "boxer briefs",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_036",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_036",
+              "french": "un boxer",
+              "chinese": "四角內褲",
+              "english": "boxer briefs",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "boxers",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_037",
+        "french": "un slip",
+        "chinese": "三角內褲",
+        "english": "briefs",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "slips",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un slip",
+        "zh_TW": "三角內褲",
+        "en": "briefs",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_037",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_037",
+              "french": "un slip",
+              "chinese": "三角內褲",
+              "english": "briefs",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "slips",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_038",
+        "french": "un pyjama",
+        "chinese": "睡衣",
+        "english": "pyjamas",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "pyjamas",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un pyjama",
+        "zh_TW": "睡衣",
+        "en": "pyjamas",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_038",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_038",
+              "french": "un pyjama",
+              "chinese": "睡衣",
+              "english": "pyjamas",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "pyjamas",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_039",
+        "french": "une chemise de nuit",
+        "chinese": "睡裙",
+        "english": "nightdress",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "une chemise de nuit",
+        "zh_TW": "睡裙",
+        "en": "nightdress",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_039",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_039",
+              "french": "une chemise de nuit",
+              "chinese": "睡裙",
+              "english": "nightdress",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_040",
+        "french": "un peignoir",
+        "chinese": "浴袍",
+        "english": "bathrobe",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "peignoirs",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un peignoir",
+        "zh_TW": "浴袍",
+        "en": "bathrobe",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_040",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_040",
+              "french": "un peignoir",
+              "chinese": "浴袍",
+              "english": "bathrobe",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "peignoirs",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_041",
+        "french": "un survêtement",
+        "chinese": "運動套裝",
+        "english": "tracksuit",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "survêtements",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un survêtement",
+        "zh_TW": "運動套裝",
+        "en": "tracksuit",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_041",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_041",
+              "french": "un survêtement",
+              "chinese": "運動套裝",
+              "english": "tracksuit",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "survêtements",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_042",
+        "french": "une brassière de sport",
+        "chinese": "運動內衣",
+        "english": "sports bra",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "une brassière de sport",
+        "zh_TW": "運動內衣",
+        "en": "sports bra",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_042",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_042",
+              "french": "une brassière de sport",
+              "chinese": "運動內衣",
+              "english": "sports bra",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_043",
+        "french": "un maillot de bain",
+        "chinese": "泳裝",
+        "english": "swimsuit",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un maillot de bain",
+        "zh_TW": "泳裝",
+        "en": "swimsuit",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_043",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_043",
+              "french": "un maillot de bain",
+              "chinese": "泳裝",
+              "english": "swimsuit",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_044",
+        "french": "un bikini",
+        "chinese": "比基尼",
+        "english": "bikini",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "bikinis",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un bikini",
+        "zh_TW": "比基尼",
+        "en": "bikini",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_044",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_044",
+              "french": "un bikini",
+              "chinese": "比基尼",
+              "english": "bikini",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "bikinis",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_045",
+        "french": "une chaussette",
+        "chinese": "襪子",
+        "english": "sock",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "chaussettes",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "une chaussette",
+        "zh_TW": "襪子",
+        "en": "sock",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_045",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_045",
+              "french": "une chaussette",
+              "chinese": "襪子",
+              "english": "sock",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "chaussettes",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_046",
+        "french": "un collant",
+        "chinese": "褲襪",
+        "english": "tights",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "collants",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un collant",
+        "zh_TW": "褲襪",
+        "en": "tights",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_046",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_046",
+              "french": "un collant",
+              "chinese": "褲襪",
+              "english": "tights",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "collants",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_047",
+        "french": "une chaussure",
+        "chinese": "鞋子",
+        "english": "shoe",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "chaussures",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "une chaussure",
+        "zh_TW": "鞋子",
+        "en": "shoe",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_047",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_047",
+              "french": "une chaussure",
+              "chinese": "鞋子",
+              "english": "shoe",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "chaussures",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_048",
+        "french": "des baskets",
+        "chinese": "運動鞋",
+        "english": "sneakers",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "baskets",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "des baskets",
+        "zh_TW": "運動鞋",
+        "en": "sneakers",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_048",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_048",
+              "french": "des baskets",
+              "chinese": "運動鞋",
+              "english": "sneakers",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "baskets",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_049",
+        "french": "des bottes",
+        "chinese": "長靴",
+        "english": "boots",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "bottes",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "des bottes",
+        "zh_TW": "長靴",
+        "en": "boots",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_049",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_049",
+              "french": "des bottes",
+              "chinese": "長靴",
+              "english": "boots",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "bottes",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_050",
+        "french": "des bottines",
+        "chinese": "短靴",
+        "english": "ankle boots",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "bottines",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "des bottines",
+        "zh_TW": "短靴",
+        "en": "ankle boots",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_050",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_050",
+              "french": "des bottines",
+              "chinese": "短靴",
+              "english": "ankle boots",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "bottines",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_051",
+        "french": "des mocassins",
+        "chinese": "樂福鞋",
+        "english": "loafers",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "mocassins",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "des mocassins",
+        "zh_TW": "樂福鞋",
+        "en": "loafers",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_051",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_051",
+              "french": "des mocassins",
+              "chinese": "樂福鞋",
+              "english": "loafers",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "mocassins",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_052",
+        "french": "des ballerines",
+        "chinese": "芭蕾平底鞋",
+        "english": "ballet flats",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "ballerines",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "des ballerines",
+        "zh_TW": "芭蕾平底鞋",
+        "en": "ballet flats",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_052",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_052",
+              "french": "des ballerines",
+              "chinese": "芭蕾平底鞋",
+              "english": "ballet flats",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "ballerines",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_053",
+        "french": "des sandales",
+        "chinese": "涼鞋",
+        "english": "sandals",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "sandales",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "des sandales",
+        "zh_TW": "涼鞋",
+        "en": "sandals",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_053",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_053",
+              "french": "des sandales",
+              "chinese": "涼鞋",
+              "english": "sandals",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "sandales",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_054",
+        "french": "des escarpins",
+        "chinese": "女式包頭高跟鞋",
+        "english": "pumps",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "escarpins",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "des escarpins",
+        "zh_TW": "女式包頭高跟鞋",
+        "en": "pumps",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_054",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_054",
+              "french": "des escarpins",
+              "chinese": "女式包頭高跟鞋",
+              "english": "pumps",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "escarpins",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_055",
+        "french": "une ceinture",
+        "chinese": "腰帶",
+        "english": "belt",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "ceintures",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "une ceinture",
+        "zh_TW": "腰帶",
+        "en": "belt",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_055",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_055",
+              "french": "une ceinture",
+              "chinese": "腰帶",
+              "english": "belt",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "ceintures",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_056",
+        "french": "une écharpe",
+        "chinese": "圍巾",
+        "english": "scarf",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "écharpes",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "une écharpe",
+        "zh_TW": "圍巾",
+        "en": "scarf",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_056",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_056",
+              "french": "une écharpe",
+              "chinese": "圍巾",
+              "english": "scarf",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "écharpes",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_057",
+        "french": "un foulard",
+        "chinese": "絲巾、薄巾",
+        "english": "light scarf",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "foulards",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un foulard",
+        "zh_TW": "絲巾、薄巾",
+        "en": "light scarf",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_057",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_057",
+              "french": "un foulard",
+              "chinese": "絲巾、薄巾",
+              "english": "light scarf",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "foulards",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_058",
+        "french": "un sac à main",
+        "chinese": "手提包",
+        "english": "handbag",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "sacs à main",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un sac à main",
+        "zh_TW": "手提包",
+        "en": "handbag",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_058",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_058",
+              "french": "un sac à main",
+              "chinese": "手提包",
+              "english": "handbag",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "sacs à main",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_059",
+        "french": "un bonnet",
+        "chinese": "毛帽",
+        "english": "beanie",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "bonnets",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un bonnet",
+        "zh_TW": "毛帽",
+        "en": "beanie",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_059",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_059",
+              "french": "un bonnet",
+              "chinese": "毛帽",
+              "english": "beanie",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "bonnets",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_060",
+        "french": "une casquette",
+        "chinese": "鴨舌帽",
+        "english": "cap",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "casquettes",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "une casquette",
+        "zh_TW": "鴨舌帽",
+        "en": "cap",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_060",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_060",
+              "french": "une casquette",
+              "chinese": "鴨舌帽",
+              "english": "cap",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "casquettes",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_061",
+        "french": "un chapeau",
+        "chinese": "帽子",
+        "english": "hat",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "chapeaux",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un chapeau",
+        "zh_TW": "帽子",
+        "en": "hat",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_061",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_061",
+              "french": "un chapeau",
+              "chinese": "帽子",
+              "english": "hat",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "chapeaux",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_062",
+        "french": "des gants",
+        "chinese": "手套",
+        "english": "gloves",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "gants",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "des gants",
+        "zh_TW": "手套",
+        "en": "gloves",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_062",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_062",
+              "french": "des gants",
+              "chinese": "手套",
+              "english": "gloves",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "gants",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_063",
+        "french": "un motif",
+        "chinese": "圖案",
+        "english": "pattern",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "motifs",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un motif",
+        "zh_TW": "圖案",
+        "en": "pattern",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_063",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_063",
+              "french": "un motif",
+              "chinese": "圖案",
+              "english": "pattern",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "motifs",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_064",
+        "french": "une rayure",
+        "chinese": "條紋",
+        "english": "stripe",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "rayures",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "une rayure",
+        "zh_TW": "條紋",
+        "en": "stripe",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_064",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_064",
+              "french": "une rayure",
+              "chinese": "條紋",
+              "english": "stripe",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "rayures",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_065",
+        "french": "à rayures",
+        "chinese": "條紋的",
+        "english": "striped",
+        "part_of_speech": "搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": "Une chemise à rayures.",
+        "example_zh": "一件條紋襯衫。",
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "à rayures",
+        "zh_TW": "條紋的",
+        "en": "striped",
+        "pos": "搭配",
+        "example_zh_TW": "一件條紋襯衫。",
+        "source_id": "clothing_cuts_and_patterns_vocabulary_065",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_065",
+              "french": "à rayures",
+              "chinese": "條紋的",
+              "english": "striped",
+              "part_of_speech": "搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": "Une chemise à rayures.",
+              "example_zh": "一件條紋襯衫。",
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_066",
+        "french": "à rayures verticales",
+        "chinese": "直條紋",
+        "english": "vertically striped",
+        "part_of_speech": "搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "à rayures verticales",
+        "zh_TW": "直條紋",
+        "en": "vertically striped",
+        "pos": "搭配",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_066",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_066",
+              "french": "à rayures verticales",
+              "chinese": "直條紋",
+              "english": "vertically striped",
+              "part_of_speech": "搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_067",
+        "french": "à rayures horizontales",
+        "chinese": "橫條紋",
+        "english": "horizontally striped",
+        "part_of_speech": "搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "à rayures horizontales",
+        "zh_TW": "橫條紋",
+        "en": "horizontally striped",
+        "pos": "搭配",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_067",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_067",
+              "french": "à rayures horizontales",
+              "chinese": "橫條紋",
+              "english": "horizontally striped",
+              "part_of_speech": "搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_068",
+        "french": "à pois",
+        "chinese": "圓點",
+        "english": "polka-dot",
+        "part_of_speech": "搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": "Une robe à pois.",
+        "example_zh": "一件圓點洋裝。",
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "à pois",
+        "zh_TW": "圓點",
+        "en": "polka-dot",
+        "pos": "搭配",
+        "example_zh_TW": "一件圓點洋裝。",
+        "source_id": "clothing_cuts_and_patterns_vocabulary_068",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_068",
+              "french": "à pois",
+              "chinese": "圓點",
+              "english": "polka-dot",
+              "part_of_speech": "搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": "Une robe à pois.",
+              "example_zh": "一件圓點洋裝。",
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_069",
+        "french": "à carreaux",
+        "chinese": "格紋",
+        "english": "checked",
+        "part_of_speech": "搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "à carreaux",
+        "zh_TW": "格紋",
+        "en": "checked",
+        "pos": "搭配",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_069",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_069",
+              "french": "à carreaux",
+              "chinese": "格紋",
+              "english": "checked",
+              "part_of_speech": "搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_070",
+        "french": "à fleurs",
+        "chinese": "花卉圖案",
+        "english": "floral",
+        "part_of_speech": "搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "à fleurs",
+        "zh_TW": "花卉圖案",
+        "en": "floral",
+        "pos": "搭配",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_070",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_070",
+              "french": "à fleurs",
+              "chinese": "花卉圖案",
+              "english": "floral",
+              "part_of_speech": "搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_071",
+        "french": "à motif léopard",
+        "chinese": "豹紋",
+        "english": "leopard print",
+        "part_of_speech": "搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "à motif léopard",
+        "zh_TW": "豹紋",
+        "en": "leopard print",
+        "pos": "搭配",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_071",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_071",
+              "french": "à motif léopard",
+              "chinese": "豹紋",
+              "english": "leopard print",
+              "part_of_speech": "搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_072",
+        "french": "à motif zèbre",
+        "chinese": "斑馬紋",
+        "english": "zebra print",
+        "part_of_speech": "搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "à motif zèbre",
+        "zh_TW": "斑馬紋",
+        "en": "zebra print",
+        "pos": "搭配",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_072",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_072",
+              "french": "à motif zèbre",
+              "chinese": "斑馬紋",
+              "english": "zebra print",
+              "part_of_speech": "搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_073",
+        "french": "à motif vichy",
+        "chinese": "維希格紋",
+        "english": "gingham",
+        "part_of_speech": "搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "à motif vichy",
+        "zh_TW": "維希格紋",
+        "en": "gingham",
+        "pos": "搭配",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_073",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_073",
+              "french": "à motif vichy",
+              "chinese": "維希格紋",
+              "english": "gingham",
+              "part_of_speech": "搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_074",
+        "french": "à motif pied-de-poule",
+        "chinese": "千鳥格",
+        "english": "houndstooth",
+        "part_of_speech": "搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "à motif pied-de-poule",
+        "zh_TW": "千鳥格",
+        "en": "houndstooth",
+        "pos": "搭配",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_074",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_074",
+              "french": "à motif pied-de-poule",
+              "chinese": "千鳥格",
+              "english": "houndstooth",
+              "part_of_speech": "搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_075",
+        "french": "à motif cachemire",
+        "chinese": "佩斯利花紋",
+        "english": "paisley",
+        "part_of_speech": "搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "à motif cachemire",
+        "zh_TW": "佩斯利花紋",
+        "en": "paisley",
+        "pos": "搭配",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_075",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_075",
+              "french": "à motif cachemire",
+              "chinese": "佩斯利花紋",
+              "english": "paisley",
+              "part_of_speech": "搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_076",
+        "french": "à chevrons",
+        "chinese": "人字紋",
+        "english": "herringbone",
+        "part_of_speech": "搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "à chevrons",
+        "zh_TW": "人字紋",
+        "en": "herringbone",
+        "pos": "搭配",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_076",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_076",
+              "french": "à chevrons",
+              "chinese": "人字紋",
+              "english": "herringbone",
+              "part_of_speech": "搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_077",
+        "french": "uni",
+        "chinese": "素色",
+        "english": "plain",
+        "part_of_speech": "形容詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "陰性 unie",
+        "source_type": "assistant",
+        "fr": "uni",
+        "zh_TW": "素色",
+        "en": "plain",
+        "pos": "形容詞",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_077",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_077",
+              "french": "uni",
+              "chinese": "素色",
+              "english": "plain",
+              "part_of_speech": "形容詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "陰性 unie",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_078",
+        "french": "imprimé",
+        "chinese": "印花的",
+        "english": "printed",
+        "part_of_speech": "形容詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "陰性 imprimée",
+        "source_type": "assistant",
+        "fr": "imprimé",
+        "zh_TW": "印花的",
+        "en": "printed",
+        "pos": "形容詞",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_078",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_078",
+              "french": "imprimé",
+              "chinese": "印花的",
+              "english": "printed",
+              "part_of_speech": "形容詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "陰性 imprimée",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_079",
+        "french": "brodé",
+        "chinese": "刺繡的",
+        "english": "embroidered",
+        "part_of_speech": "形容詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": "陰性 brodée",
+        "source_type": "assistant",
+        "fr": "brodé",
+        "zh_TW": "刺繡的",
+        "en": "embroidered",
+        "pos": "形容詞",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_079",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_079",
+              "french": "brodé",
+              "chinese": "刺繡的",
+              "english": "embroidered",
+              "part_of_speech": "形容詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": "陰性 brodée",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_080",
+        "french": "une coupe",
+        "chinese": "剪裁",
+        "english": "cut",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "coupes",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "une coupe",
+        "zh_TW": "剪裁",
+        "en": "cut",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_080",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_080",
+              "french": "une coupe",
+              "chinese": "剪裁",
+              "english": "cut",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "coupes",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_081",
+        "french": "ajusté",
+        "chinese": "合身",
+        "english": "fitted",
+        "part_of_speech": "形容詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "ajusté",
+        "zh_TW": "合身",
+        "en": "fitted",
+        "pos": "形容詞",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_081",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_081",
+              "french": "ajusté",
+              "chinese": "合身",
+              "english": "fitted",
+              "part_of_speech": "形容詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_082",
+        "french": "cintré",
+        "chinese": "收腰",
+        "english": "waisted",
+        "part_of_speech": "形容詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "cintré",
+        "zh_TW": "收腰",
+        "en": "waisted",
+        "pos": "形容詞",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_082",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_082",
+              "french": "cintré",
+              "chinese": "收腰",
+              "english": "waisted",
+              "part_of_speech": "形容詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_083",
+        "french": "ample",
+        "chinese": "寬鬆",
+        "english": "loose",
+        "part_of_speech": "形容詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": "Je préfère les coupes amples.",
+        "example_zh": "我比較喜歡寬鬆版型。",
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "ample",
+        "zh_TW": "寬鬆",
+        "en": "loose",
+        "pos": "形容詞",
+        "example_zh_TW": "我比較喜歡寬鬆版型。",
+        "source_id": "clothing_cuts_and_patterns_vocabulary_083",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_083",
+              "french": "ample",
+              "chinese": "寬鬆",
+              "english": "loose",
+              "part_of_speech": "形容詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": "Je préfère les coupes amples.",
+              "example_zh": "我比較喜歡寬鬆版型。",
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_084",
+        "french": "oversize",
+        "chinese": "刻意寬大",
+        "english": "oversized",
+        "part_of_speech": "形容詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "oversize",
+        "zh_TW": "刻意寬大",
+        "en": "oversized",
+        "pos": "形容詞",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_084",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_084",
+              "french": "oversize",
+              "chinese": "刻意寬大",
+              "english": "oversized",
+              "part_of_speech": "形容詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_085",
+        "french": "droit",
+        "chinese": "直筒",
+        "english": "straight",
+        "part_of_speech": "形容詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "droit",
+        "zh_TW": "直筒",
+        "en": "straight",
+        "pos": "形容詞",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_085",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_085",
+              "french": "droit",
+              "chinese": "直筒",
+              "english": "straight",
+              "part_of_speech": "形容詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_086",
+        "french": "évasé",
+        "chinese": "外擴",
+        "english": "flared",
+        "part_of_speech": "形容詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "évasé",
+        "zh_TW": "外擴",
+        "en": "flared",
+        "pos": "形容詞",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_086",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_086",
+              "french": "évasé",
+              "chinese": "外擴",
+              "english": "flared",
+              "part_of_speech": "形容詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_087",
+        "french": "taille haute",
+        "chinese": "高腰",
+        "english": "high-waisted",
+        "part_of_speech": "搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": "Un pantalon taille haute.",
+        "example_zh": "一件高腰褲。",
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "taille haute",
+        "zh_TW": "高腰",
+        "en": "high-waisted",
+        "pos": "搭配",
+        "example_zh_TW": "一件高腰褲。",
+        "source_id": "clothing_cuts_and_patterns_vocabulary_087",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_087",
+              "french": "taille haute",
+              "chinese": "高腰",
+              "english": "high-waisted",
+              "part_of_speech": "搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": "Un pantalon taille haute.",
+              "example_zh": "一件高腰褲。",
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_088",
+        "french": "taille basse",
+        "chinese": "低腰",
+        "english": "low-rise",
+        "part_of_speech": "搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "taille basse",
+        "zh_TW": "低腰",
+        "en": "low-rise",
+        "pos": "搭配",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_088",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_088",
+              "french": "taille basse",
+              "chinese": "低腰",
+              "english": "low-rise",
+              "part_of_speech": "搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_089",
+        "french": "un col rond",
+        "chinese": "圓領",
+        "english": "crew neck",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un col rond",
+        "zh_TW": "圓領",
+        "en": "crew neck",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_089",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_089",
+              "french": "un col rond",
+              "chinese": "圓領",
+              "english": "crew neck",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_090",
+        "french": "un col en V",
+        "chinese": "V領",
+        "english": "V-neck",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un col en V",
+        "zh_TW": "V領",
+        "en": "V-neck",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_090",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_090",
+              "french": "un col en V",
+              "chinese": "V領",
+              "english": "V-neck",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_091",
+        "french": "un col roulé",
+        "chinese": "高翻領",
+        "english": "turtleneck",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un col roulé",
+        "zh_TW": "高翻領",
+        "en": "turtleneck",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_091",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_091",
+              "french": "un col roulé",
+              "chinese": "高翻領",
+              "english": "turtleneck",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_092",
+        "french": "un col carré",
+        "chinese": "方領",
+        "english": "square neckline",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un col carré",
+        "zh_TW": "方領",
+        "en": "square neckline",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_092",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_092",
+              "french": "un col carré",
+              "chinese": "方領",
+              "english": "square neckline",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_093",
+        "french": "une manche",
+        "chinese": "袖子",
+        "english": "sleeve",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "manches",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "une manche",
+        "zh_TW": "袖子",
+        "en": "sleeve",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_093",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_093",
+              "french": "une manche",
+              "chinese": "袖子",
+              "english": "sleeve",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "manches",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_094",
+        "french": "à manches longues",
+        "chinese": "長袖",
+        "english": "long-sleeved",
+        "part_of_speech": "搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "à manches longues",
+        "zh_TW": "長袖",
+        "en": "long-sleeved",
+        "pos": "搭配",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_094",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_094",
+              "french": "à manches longues",
+              "chinese": "長袖",
+              "english": "long-sleeved",
+              "part_of_speech": "搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_095",
+        "french": "à manches courtes",
+        "chinese": "短袖",
+        "english": "short-sleeved",
+        "part_of_speech": "搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "à manches courtes",
+        "zh_TW": "短袖",
+        "en": "short-sleeved",
+        "pos": "搭配",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_095",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_095",
+              "french": "à manches courtes",
+              "chinese": "短袖",
+              "english": "short-sleeved",
+              "part_of_speech": "搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_096",
+        "french": "sans manches",
+        "chinese": "無袖",
+        "english": "sleeveless",
+        "part_of_speech": "搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": "Un haut sans manches.",
+        "example_zh": "無袖上衣。",
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "sans manches",
+        "zh_TW": "無袖",
+        "en": "sleeveless",
+        "pos": "搭配",
+        "example_zh_TW": "無袖上衣。",
+        "source_id": "clothing_cuts_and_patterns_vocabulary_096",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_096",
+              "french": "sans manches",
+              "chinese": "無袖",
+              "english": "sleeveless",
+              "part_of_speech": "搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": "Un haut sans manches.",
+              "example_zh": "無袖上衣。",
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_097",
+        "french": "à manches bouffantes",
+        "chinese": "泡泡袖",
+        "english": "puff-sleeved",
+        "part_of_speech": "搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "à manches bouffantes",
+        "zh_TW": "泡泡袖",
+        "en": "puff-sleeved",
+        "pos": "搭配",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_097",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_097",
+              "french": "à manches bouffantes",
+              "chinese": "泡泡袖",
+              "english": "puff-sleeved",
+              "part_of_speech": "搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_098",
+        "french": "un volant",
+        "chinese": "荷葉邊",
+        "english": "ruffle",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "volants",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un volant",
+        "zh_TW": "荷葉邊",
+        "en": "ruffle",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_098",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_098",
+              "french": "un volant",
+              "chinese": "荷葉邊",
+              "english": "ruffle",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "volants",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_099",
+        "french": "la dentelle",
+        "chinese": "蕾絲",
+        "english": "lace",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "la dentelle",
+        "zh_TW": "蕾絲",
+        "en": "lace",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_099",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_099",
+              "french": "la dentelle",
+              "chinese": "蕾絲",
+              "english": "lace",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_100",
+        "french": "un bouton",
+        "chinese": "鈕扣",
+        "english": "button",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "boutons",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "un bouton",
+        "zh_TW": "鈕扣",
+        "en": "button",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_100",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_100",
+              "french": "un bouton",
+              "chinese": "鈕扣",
+              "english": "button",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "boutons",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_101",
+        "french": "une fermeture éclair",
+        "chinese": "拉鍊",
+        "english": "zipper",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "une fermeture éclair",
+        "zh_TW": "拉鍊",
+        "en": "zipper",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_101",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_101",
+              "french": "une fermeture éclair",
+              "chinese": "拉鍊",
+              "english": "zipper",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_102",
+        "french": "une poche",
+        "chinese": "口袋",
+        "english": "pocket",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "poches",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "une poche",
+        "zh_TW": "口袋",
+        "en": "pocket",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_102",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_102",
+              "french": "une poche",
+              "chinese": "口袋",
+              "english": "pocket",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "poches",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_103",
+        "french": "le coton",
+        "chinese": "棉",
+        "english": "cotton",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "le coton",
+        "zh_TW": "棉",
+        "en": "cotton",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_103",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_103",
+              "french": "le coton",
+              "chinese": "棉",
+              "english": "cotton",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_104",
+        "french": "le lin",
+        "chinese": "亞麻",
+        "english": "linen",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "le lin",
+        "zh_TW": "亞麻",
+        "en": "linen",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_104",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_104",
+              "french": "le lin",
+              "chinese": "亞麻",
+              "english": "linen",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_105",
+        "french": "la soie",
+        "chinese": "絲",
+        "english": "silk",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "la soie",
+        "zh_TW": "絲",
+        "en": "silk",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_105",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_105",
+              "french": "la soie",
+              "chinese": "絲",
+              "english": "silk",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_106",
+        "french": "la laine",
+        "chinese": "羊毛",
+        "english": "wool",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "la laine",
+        "zh_TW": "羊毛",
+        "en": "wool",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_106",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_106",
+              "french": "la laine",
+              "chinese": "羊毛",
+              "english": "wool",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_107",
+        "french": "le cuir",
+        "chinese": "皮革",
+        "english": "leather",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "le cuir",
+        "zh_TW": "皮革",
+        "en": "leather",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_107",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_107",
+              "french": "le cuir",
+              "chinese": "皮革",
+              "english": "leather",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_108",
+        "french": "le velours",
+        "chinese": "絨布",
+        "english": "velvet",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "le velours",
+        "zh_TW": "絨布",
+        "en": "velvet",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_108",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_108",
+              "french": "le velours",
+              "chinese": "絨布",
+              "english": "velvet",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_109",
+        "french": "le denim",
+        "chinese": "丹寧布",
+        "english": "denim",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "le denim",
+        "zh_TW": "丹寧布",
+        "en": "denim",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_109",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_109",
+              "french": "le denim",
+              "chinese": "丹寧布",
+              "english": "denim",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_110",
+        "french": "le cachemire",
+        "chinese": "喀什米爾羊絨",
+        "english": "cashmere",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "le cachemire",
+        "zh_TW": "喀什米爾羊絨",
+        "en": "cashmere",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_110",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_110",
+              "french": "le cachemire",
+              "chinese": "喀什米爾羊絨",
+              "english": "cashmere",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_111",
+        "french": "le satin",
+        "chinese": "緞面布",
+        "english": "satin",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "le satin",
+        "zh_TW": "緞面布",
+        "en": "satin",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_111",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_111",
+              "french": "le satin",
+              "chinese": "緞面布",
+              "english": "satin",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_112",
+        "french": "le polyester",
+        "chinese": "聚酯纖維",
+        "english": "polyester",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "le polyester",
+        "zh_TW": "聚酯纖維",
+        "en": "polyester",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_112",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_112",
+              "french": "le polyester",
+              "chinese": "聚酯纖維",
+              "english": "polyester",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_113",
+        "french": "décontracté",
+        "chinese": "休閒的",
+        "english": "casual",
+        "part_of_speech": "形容詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "décontracté",
+        "zh_TW": "休閒的",
+        "en": "casual",
+        "pos": "形容詞",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_113",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_113",
+              "french": "décontracté",
+              "chinese": "休閒的",
+              "english": "casual",
+              "part_of_speech": "形容詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_114",
+        "french": "élégant",
+        "chinese": "優雅的",
+        "english": "elegant",
+        "part_of_speech": "形容詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "élégant",
+        "zh_TW": "優雅的",
+        "en": "elegant",
+        "pos": "形容詞",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_114",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_114",
+              "french": "élégant",
+              "chinese": "優雅的",
+              "english": "elegant",
+              "part_of_speech": "形容詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_115",
+        "french": "chic",
+        "chinese": "時髦雅緻的",
+        "english": "chic",
+        "part_of_speech": "形容詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "chic",
+        "zh_TW": "時髦雅緻的",
+        "en": "chic",
+        "pos": "形容詞",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_115",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_115",
+              "french": "chic",
+              "chinese": "時髦雅緻的",
+              "english": "chic",
+              "part_of_speech": "形容詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_116",
+        "french": "sportif",
+        "chinese": "運動風的",
+        "english": "sporty",
+        "part_of_speech": "形容詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "sportif",
+        "zh_TW": "運動風的",
+        "en": "sporty",
+        "pos": "形容詞",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_116",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_116",
+              "french": "sportif",
+              "chinese": "運動風的",
+              "english": "sporty",
+              "part_of_speech": "形容詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_117",
+        "french": "une tenue",
+        "chinese": "一套穿搭",
+        "english": "outfit",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "tenues",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "une tenue",
+        "zh_TW": "一套穿搭",
+        "en": "outfit",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_117",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_117",
+              "french": "une tenue",
+              "chinese": "一套穿搭",
+              "english": "outfit",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "tenues",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_118",
+        "french": "une taille",
+        "chinese": "尺寸",
+        "english": "size",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "tailles",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "une taille",
+        "zh_TW": "尺寸",
+        "en": "size",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_118",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_118",
+              "french": "une taille",
+              "chinese": "尺寸",
+              "english": "size",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "tailles",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_119",
+        "french": "serré",
+        "chinese": "緊的",
+        "english": "tight",
+        "part_of_speech": "形容詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": "C’est trop serré.",
+        "example_zh": "太緊了。",
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "serré",
+        "zh_TW": "緊的",
+        "en": "tight",
+        "pos": "形容詞",
+        "example_zh_TW": "太緊了。",
+        "source_id": "clothing_cuts_and_patterns_vocabulary_119",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_119",
+              "french": "serré",
+              "chinese": "緊的",
+              "english": "tight",
+              "part_of_speech": "形容詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": "C’est trop serré.",
+              "example_zh": "太緊了。",
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_120",
+        "french": "large",
+        "chinese": "寬大的",
+        "english": "wide/loose",
+        "part_of_speech": "形容詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": "C’est trop large.",
+        "example_zh": "太寬鬆了。",
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "large",
+        "zh_TW": "寬大的",
+        "en": "wide/loose",
+        "pos": "形容詞",
+        "example_zh_TW": "太寬鬆了。",
+        "source_id": "clothing_cuts_and_patterns_vocabulary_120",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_120",
+              "french": "large",
+              "chinese": "寬大的",
+              "english": "wide/loose",
+              "part_of_speech": "形容詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": "C’est trop large.",
+              "example_zh": "太寬鬆了。",
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_121",
+        "french": "porter",
+        "chinese": "穿著",
+        "english": "wear",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "porter",
+        "zh_TW": "穿著",
+        "en": "wear",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_121",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_121",
+              "french": "porter",
+              "chinese": "穿著",
+              "english": "wear",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_122",
+        "french": "mettre",
+        "chinese": "穿上",
+        "english": "put on",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "mettre",
+        "zh_TW": "穿上",
+        "en": "put on",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_122",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_122",
+              "french": "mettre",
+              "chinese": "穿上",
+              "english": "put on",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_123",
+        "french": "s’habiller",
+        "chinese": "穿衣服",
+        "english": "get dressed",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "s’habiller",
+        "zh_TW": "穿衣服",
+        "en": "get dressed",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "clothing_cuts_and_patterns_vocabulary_123",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_123",
+              "french": "s’habiller",
+              "chinese": "穿衣服",
+              "english": "get dressed",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_vocabulary_124",
+        "french": "essayer",
+        "chinese": "試穿",
+        "english": "try on",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": "Je peux l’essayer ?",
+        "example_zh": "我可以試穿嗎？",
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "essayer",
+        "zh_TW": "試穿",
+        "en": "try on",
+        "pos": "動詞",
+        "example_zh_TW": "我可以試穿嗎？",
+        "source_id": "clothing_cuts_and_patterns_vocabulary_124",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_vocabulary_124",
+              "french": "essayer",
+              "chinese": "試穿",
+              "english": "try on",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": "Je peux l’essayer ?",
+              "example_zh": "我可以試穿嗎？",
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      }
+    ],
+    "vocabulary_refs": [
+      {
+        "unit_id": "unit_09",
+        "entry_id": "U09-V045",
+        "source": {
+          "file": "french_unit_clothing_cuts_and_patterns.json",
+          "level": "A2–B1",
+          "source_unit_id": "clothing_cuts_and_patterns",
+          "record": {
+            "id": "clothing_cuts_and_patterns_vocabulary_004",
+            "french": "un débardeur",
+            "chinese": "背心",
+            "english": "tank top",
+            "part_of_speech": "名詞",
+            "gender": "m",
+            "plural": "débardeurs",
+            "conjugation": null,
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": "assistant"
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "clothing_cuts_and_patterns_grammar_001",
+        "title_fr": "Décrire un vêtement",
+        "title_zh": "描述服裝的介系詞",
+        "level": "A2–B1",
+        "explanation_zh": "à 描述圖案或特徵；en 描述材質；avec 表有某細節；sans 表沒有。",
+        "formation": "nom + à/en/avec/sans + complément",
+        "usage": "",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "Une chemise à rayures.",
+            "zh_TW": "條紋襯衫。",
+            "en": "A striped shirt.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "à"
+              }
+            ]
+          },
+          {
+            "fr": "Une robe en soie.",
+            "zh_TW": "絲質洋裝。",
+            "en": "A silk dress.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "en"
+              }
+            ]
+          },
+          {
+            "fr": "Une robe avec une ceinture.",
+            "zh_TW": "有腰帶的洋裝。",
+            "en": "A dress with a belt.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "avec"
+              }
+            ]
+          },
+          {
+            "fr": "Un haut sans manches.",
+            "zh_TW": "無袖上衣。",
+            "en": "A sleeveless top.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "sans"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": "assistant",
+        "name": "Décrire un vêtement",
+        "source_id": "clothing_cuts_and_patterns_grammar_001",
+        "explanation_zh_TW": "à 描述圖案或特徵；en 描述材質；avec 表有某細節；sans 表沒有。",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_grammar_001",
+              "title_fr": "Décrire un vêtement",
+              "title_zh": "描述服裝的介系詞",
+              "level": "A2–B1",
+              "explanation_zh": "à 描述圖案或特徵；en 描述材質；avec 表有某細節；sans 表沒有。",
+              "formation": "nom + à/en/avec/sans + complément",
+              "usage": [],
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "Une chemise à rayures.",
+                  "chinese": "條紋襯衫。"
+                },
+                {
+                  "french": "Une robe en soie.",
+                  "chinese": "絲質洋裝。"
+                },
+                {
+                  "french": "Une robe avec une ceinture.",
+                  "chinese": "有腰帶的洋裝。"
+                },
+                {
+                  "french": "Un haut sans manches.",
+                  "chinese": "無袖上衣。"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_grammar_002",
+        "title_fr": "L’accord et la place des adjectifs",
+        "title_zh": "服裝形容詞配合與位置",
+        "level": "A2–B1",
+        "explanation_zh": "形容詞與衣物名詞性數配合。顏色與多數版型形容詞通常放名詞後；grand、petit 等常放前。",
+        "formation": "nom + adjectif accordé",
+        "usage": "",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "Une robe noire.",
+            "zh_TW": "黑色洋裝。",
+            "en": "A black dress.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "noire"
+              }
+            ]
+          },
+          {
+            "fr": "Un pantalon noir.",
+            "zh_TW": "黑色長褲。",
+            "en": "Black trousers.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "noir"
+              }
+            ]
+          },
+          {
+            "fr": "Une jupe plissée.",
+            "zh_TW": "百褶裙。",
+            "en": "A pleated skirt.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "plissée"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": "assistant",
+        "name": "L’accord et la place des adjectifs",
+        "source_id": "clothing_cuts_and_patterns_grammar_002",
+        "explanation_zh_TW": "形容詞與衣物名詞性數配合。顏色與多數版型形容詞通常放名詞後；grand、petit 等常放前。",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_grammar_002",
+              "title_fr": "L’accord et la place des adjectifs",
+              "title_zh": "服裝形容詞配合與位置",
+              "level": "A2–B1",
+              "explanation_zh": "形容詞與衣物名詞性數配合。顏色與多數版型形容詞通常放名詞後；grand、petit 等常放前。",
+              "formation": "nom + adjectif accordé",
+              "usage": [],
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "Une robe noire.",
+                  "chinese": "黑色洋裝。"
+                },
+                {
+                  "french": "Un pantalon noir.",
+                  "chinese": "黑色長褲。"
+                },
+                {
+                  "french": "Une jupe plissée.",
+                  "chinese": "百褶裙。"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_grammar_003",
+        "title_fr": "Porter, mettre, s’habiller, essayer",
+        "title_zh": "穿著、穿上、穿衣與試穿",
+        "level": "A2–B1",
+        "explanation_zh": "porter 描述穿著狀態；mettre 描述穿上的動作；s’habiller 指穿衣服；essayer 指試穿。",
+        "formation": "porter/mettre/essayer + vêtement ; s’habiller",
+        "usage": "",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "Je porte une robe.",
+            "zh_TW": "我穿著洋裝。",
+            "en": "I am wearing a dress.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "porte"
+              }
+            ]
+          },
+          {
+            "fr": "Je mets mon manteau.",
+            "zh_TW": "我穿上大衣。",
+            "en": "I am putting on my coat.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "mets"
+              }
+            ]
+          },
+          {
+            "fr": "Je m’habille.",
+            "zh_TW": "我在穿衣服。",
+            "en": "I am getting dressed.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "m’"
+              },
+              {
+                "kind": "form",
+                "text": "habille"
+              }
+            ]
+          },
+          {
+            "fr": "Je peux l’essayer ?",
+            "zh_TW": "我可以試穿嗎？",
+            "en": "Can I try it on?",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "l’"
+              },
+              {
+                "kind": "form",
+                "text": "essayer"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": "assistant",
+        "name": "Porter, mettre, s’habiller, essayer",
+        "source_id": "clothing_cuts_and_patterns_grammar_003",
+        "explanation_zh_TW": "porter 描述穿著狀態；mettre 描述穿上的動作；s’habiller 指穿衣服；essayer 指試穿。",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_grammar_003",
+              "title_fr": "Porter, mettre, s’habiller, essayer",
+              "title_zh": "穿著、穿上、穿衣與試穿",
+              "level": "A2–B1",
+              "explanation_zh": "porter 描述穿著狀態；mettre 描述穿上的動作；s’habiller 指穿衣服；essayer 指試穿。",
+              "formation": "porter/mettre/essayer + vêtement ; s’habiller",
+              "usage": [],
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "Je porte une robe.",
+                  "chinese": "我穿著洋裝。"
+                },
+                {
+                  "french": "Je mets mon manteau.",
+                  "chinese": "我穿上大衣。"
+                },
+                {
+                  "french": "Je m’habille.",
+                  "chinese": "我在穿衣服。"
+                },
+                {
+                  "french": "Je peux l’essayer ?",
+                  "chinese": "我可以試穿嗎？"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      }
+    ],
+    "expressions": [
+      {
+        "id": "clothing_cuts_and_patterns_expressions_001",
+        "french": "Une chemise à rayures.",
+        "chinese": "一件條紋襯衫。",
+        "english": "A striped shirt.",
+        "context": "服裝、剪裁與圖案設計",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Une chemise à rayures.",
+        "zh_TW": "一件條紋襯衫。",
+        "en": "A striped shirt.",
+        "source_id": "clothing_cuts_and_patterns_expressions_001",
+        "context_zh_TW": "服裝、剪裁與圖案設計",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_expressions_001",
+              "french": "Une chemise à rayures.",
+              "chinese": "一件條紋襯衫。",
+              "english": "A striped shirt.",
+              "context": "服裝、剪裁與圖案設計",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_expressions_002",
+        "french": "Une robe à pois.",
+        "chinese": "一件圓點洋裝。",
+        "english": "A polka-dot dress.",
+        "context": "服裝、剪裁與圖案設計",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Une robe à pois.",
+        "zh_TW": "一件圓點洋裝。",
+        "en": "A polka-dot dress.",
+        "source_id": "clothing_cuts_and_patterns_expressions_002",
+        "context_zh_TW": "服裝、剪裁與圖案設計",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_expressions_002",
+              "french": "Une robe à pois.",
+              "chinese": "一件圓點洋裝。",
+              "english": "A polka-dot dress.",
+              "context": "服裝、剪裁與圖案設計",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_expressions_003",
+        "french": "Un pantalon taille haute.",
+        "chinese": "一件高腰褲。",
+        "english": "High-waisted trousers.",
+        "context": "服裝、剪裁與圖案設計",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Un pantalon taille haute.",
+        "zh_TW": "一件高腰褲。",
+        "en": "High-waisted trousers.",
+        "source_id": "clothing_cuts_and_patterns_expressions_003",
+        "context_zh_TW": "服裝、剪裁與圖案設計",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_expressions_003",
+              "french": "Un pantalon taille haute.",
+              "chinese": "一件高腰褲。",
+              "english": "High-waisted trousers.",
+              "context": "服裝、剪裁與圖案設計",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_expressions_004",
+        "french": "Une robe en lin.",
+        "chinese": "亞麻洋裝。",
+        "english": "A linen dress.",
+        "context": "服裝、剪裁與圖案設計",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Une robe en lin.",
+        "zh_TW": "亞麻洋裝。",
+        "en": "A linen dress.",
+        "source_id": "clothing_cuts_and_patterns_expressions_004",
+        "context_zh_TW": "服裝、剪裁與圖案設計",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_expressions_004",
+              "french": "Une robe en lin.",
+              "chinese": "亞麻洋裝。",
+              "english": "A linen dress.",
+              "context": "服裝、剪裁與圖案設計",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_expressions_005",
+        "french": "Un pull à col roulé.",
+        "chinese": "高領毛衣。",
+        "english": "A turtleneck sweater.",
+        "context": "服裝、剪裁與圖案設計",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Un pull à col roulé.",
+        "zh_TW": "高領毛衣。",
+        "en": "A turtleneck sweater.",
+        "source_id": "clothing_cuts_and_patterns_expressions_005",
+        "context_zh_TW": "服裝、剪裁與圖案設計",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_expressions_005",
+              "french": "Un pull à col roulé.",
+              "chinese": "高領毛衣。",
+              "english": "A turtleneck sweater.",
+              "context": "服裝、剪裁與圖案設計",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_expressions_006",
+        "french": "Un haut sans manches.",
+        "chinese": "無袖上衣。",
+        "english": "A sleeveless top.",
+        "context": "服裝、剪裁與圖案設計",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Un haut sans manches.",
+        "zh_TW": "無袖上衣。",
+        "en": "A sleeveless top.",
+        "source_id": "clothing_cuts_and_patterns_expressions_006",
+        "context_zh_TW": "服裝、剪裁與圖案設計",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_expressions_006",
+              "french": "Un haut sans manches.",
+              "chinese": "無袖上衣。",
+              "english": "A sleeveless top.",
+              "context": "服裝、剪裁與圖案設計",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_expressions_007",
+        "french": "Je préfère les coupes amples.",
+        "chinese": "我比較喜歡寬鬆版型。",
+        "english": "I prefer loose fits.",
+        "context": "服裝、剪裁與圖案設計",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Je préfère les coupes amples.",
+        "zh_TW": "我比較喜歡寬鬆版型。",
+        "en": "I prefer loose fits.",
+        "source_id": "clothing_cuts_and_patterns_expressions_007",
+        "context_zh_TW": "服裝、剪裁與圖案設計",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_expressions_007",
+              "french": "Je préfère les coupes amples.",
+              "chinese": "我比較喜歡寬鬆版型。",
+              "english": "I prefer loose fits.",
+              "context": "服裝、剪裁與圖案設計",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_expressions_008",
+        "french": "Cette robe me va bien.",
+        "chinese": "這件洋裝很適合我。",
+        "english": "This dress suits me.",
+        "context": "服裝、剪裁與圖案設計",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Cette robe me va bien.",
+        "zh_TW": "這件洋裝很適合我。",
+        "en": "This dress suits me.",
+        "source_id": "clothing_cuts_and_patterns_expressions_008",
+        "context_zh_TW": "服裝、剪裁與圖案設計",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_expressions_008",
+              "french": "Cette robe me va bien.",
+              "chinese": "這件洋裝很適合我。",
+              "english": "This dress suits me.",
+              "context": "服裝、剪裁與圖案設計",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_expressions_009",
+        "french": "C’est trop serré.",
+        "chinese": "太緊了。",
+        "english": "It’s too tight.",
+        "context": "服裝、剪裁與圖案設計",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "C’est trop serré.",
+        "zh_TW": "太緊了。",
+        "en": "It’s too tight.",
+        "source_id": "clothing_cuts_and_patterns_expressions_009",
+        "context_zh_TW": "服裝、剪裁與圖案設計",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_expressions_009",
+              "french": "C’est trop serré.",
+              "chinese": "太緊了。",
+              "english": "It’s too tight.",
+              "context": "服裝、剪裁與圖案設計",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_expressions_010",
+        "french": "C’est trop large.",
+        "chinese": "太寬鬆了。",
+        "english": "It’s too loose.",
+        "context": "服裝、剪裁與圖案設計",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "C’est trop large.",
+        "zh_TW": "太寬鬆了。",
+        "en": "It’s too loose.",
+        "source_id": "clothing_cuts_and_patterns_expressions_010",
+        "context_zh_TW": "服裝、剪裁與圖案設計",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_expressions_010",
+              "french": "C’est trop large.",
+              "chinese": "太寬鬆了。",
+              "english": "It’s too loose.",
+              "context": "服裝、剪裁與圖案設計",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "clothing_cuts_and_patterns_expressions_011",
+        "french": "Je peux l’essayer ?",
+        "chinese": "我可以試穿嗎？",
+        "english": "Can I try it on?",
+        "context": "服裝、剪裁與圖案設計",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Je peux l’essayer ?",
+        "zh_TW": "我可以試穿嗎？",
+        "en": "Can I try it on?",
+        "source_id": "clothing_cuts_and_patterns_expressions_011",
+        "context_zh_TW": "服裝、剪裁與圖案設計",
+        "sources": [
+          {
+            "file": "french_unit_clothing_cuts_and_patterns.json",
+            "level": "A2–B1",
+            "source_unit_id": "clothing_cuts_and_patterns",
+            "record": {
+              "id": "clothing_cuts_and_patterns_expressions_011",
+              "french": "Je peux l’essayer ?",
+              "chinese": "我可以試穿嗎？",
+              "english": "Can I try it on?",
+              "context": "服裝、剪裁與圖案設計",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      }
+    ],
+    "corrections": [],
+    "learning_notes": [
+      {
+        "file": "french_unit_clothing_cuts_and_patterns.json",
+        "level": "A2–B1",
+        "source_unit_id": "clothing_cuts_and_patterns",
+        "record": {
+          "id": "clothing_cuts_and_patterns_learning_notes_001",
+          "title": "Chemise / chemisier",
+          "content_zh": "chemise 是襯衫通稱；chemisier 通常指女式襯衫。",
+          "examples": [],
+          "source_type": "assistant"
+        }
+      },
+      {
+        "file": "french_unit_clothing_cuts_and_patterns.json",
+        "level": "A2–B1",
+        "source_unit_id": "clothing_cuts_and_patterns",
+        "record": {
+          "id": "clothing_cuts_and_patterns_learning_notes_002",
+          "title": "Pull / sweat",
+          "content_zh": "pull 通常是針織毛衣；sweat 通常是休閒棉質運動上衣。",
+          "examples": [],
+          "source_type": "assistant"
+        }
+      },
+      {
+        "file": "french_unit_clothing_cuts_and_patterns.json",
+        "level": "A2–B1",
+        "source_unit_id": "clothing_cuts_and_patterns",
+        "record": {
+          "id": "clothing_cuts_and_patterns_learning_notes_003",
+          "title": "Veste / manteau",
+          "content_zh": "veste 通常較短；manteau 通常較長且用於保暖。",
+          "examples": [],
+          "source_type": "assistant"
+        }
+      },
+      {
+        "file": "french_unit_clothing_cuts_and_patterns.json",
+        "level": "A2–B1",
+        "source_unit_id": "clothing_cuts_and_patterns",
+        "record": {
+          "id": "clothing_cuts_and_patterns_learning_notes_004",
+          "title": "Bottes / bottines",
+          "content_zh": "bottes 通常靴筒較高；bottines 通常到腳踝附近。",
+          "examples": [],
+          "source_type": "assistant"
+        }
+      },
+      {
+        "file": "french_unit_clothing_cuts_and_patterns.json",
+        "level": "A2–B1",
+        "source_unit_id": "clothing_cuts_and_patterns",
+        "record": {
+          "id": "clothing_cuts_and_patterns_learning_notes_005",
+          "title": "Écharpe / foulard",
+          "content_zh": "écharpe 常為保暖長圍巾；foulard 常較薄，亦可作頭巾。",
+          "examples": [],
+          "source_type": "assistant"
+        }
+      },
+      {
+        "file": "french_unit_clothing_cuts_and_patterns.json",
+        "level": "A2–B1",
+        "source_unit_id": "clothing_cuts_and_patterns",
+        "record": {
+          "id": "clothing_cuts_and_patterns_learning_notes_006",
+          "title": "Motif / imprimé",
+          "content_zh": "motif 是圖案；imprimé 可指印花圖案或印花的布料。",
+          "examples": [],
+          "source_type": "assistant"
+        }
+      },
+      {
+        "file": "french_unit_clothing_cuts_and_patterns.json",
+        "level": "A2–B1",
+        "source_unit_id": "clothing_cuts_and_patterns",
+        "record": {
+          "id": "clothing_cuts_and_patterns_learning_notes_007",
+          "title": "Coupe / taille",
+          "content_zh": "coupe 是剪裁版型；taille 是尺寸，也可指腰部。",
+          "examples": [],
+          "source_type": "assistant"
+        }
+      },
+      {
+        "file": "french_unit_clothing_cuts_and_patterns.json",
+        "level": "A2–B1",
+        "source_unit_id": "clothing_cuts_and_patterns",
+        "record": {
+          "id": "clothing_cuts_and_patterns_learning_notes_008",
+          "title": "Ample / oversize",
+          "content_zh": "ample 指寬鬆；oversize 強調刻意放大的版型。",
+          "examples": [],
+          "source_type": "assistant"
+        }
+      }
+    ]
+  },
+  "activity": {
+    "title_zh": "服裝、剪裁與圖案設計",
+    "grammar": {}
+  },
+  "import_metadata": {
+    "source_file": "french_unit_clothing_cuts_and_patterns.json",
+    "source_unit_id": "clothing_cuts_and_patterns",
+    "description_zh": "服裝、剪裁與圖案設計；額外指定延伸教材，非課堂原始內容。",
+    "reading_status": "No reading passage supplied; no new text or exercises generated.",
+    "original_source": "sources/french_unit_clothing_cuts_and_patterns.json"
+  }
+}

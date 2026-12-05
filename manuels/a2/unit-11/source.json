@@ -1,0 +1,1048 @@
+{
+  "schema_version": "1.0.0",
+  "unit_id": "11",
+  "title_fr": "De jolis parcours",
+  "level": "A2",
+  "learning_objectives": [
+    "談論學習經歷",
+    "表達感謝",
+    "撰寫正式訊息",
+    "談論職涯計畫",
+    "表達顯而易見的事"
+  ],
+  "grammar": [
+    {
+      "id": "u11-g01",
+      "title_fr": "La mise en relief",
+      "title_en": "Emphasis",
+      "title_zh_tw": "強調句",
+      "explanation_zh_tw": "用 c’est…qui / c’est…que 或 ce qui/ce que…c’est 強調重要資訊。",
+      "rules": [
+        {
+          "pattern": "c’est + sujet + qui + verbe",
+          "explanation_zh_tw": "強調主詞。"
+        },
+        {
+          "pattern": "c’est + complément + que + sujet + verbe",
+          "explanation_zh_tw": "強調受詞、時間、地點等成分。"
+        },
+        {
+          "pattern": "ce qui + verbe, c’est…",
+          "explanation_zh_tw": "先提出主詞性概念，再強調資訊。"
+        },
+        {
+          "pattern": "ce que + sujet + verbe, c’est…",
+          "explanation_zh_tw": "先提出受詞性概念，再強調資訊。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "C’est mon professeur qui m’a encouragée.",
+          "en": "It was my teacher who encouraged me.",
+          "zh_tw": "是我的老師鼓勵我。"
+        },
+        {
+          "fr": "C’est à Paris que j’ai fait mes études.",
+          "en": "It was in Paris that I studied.",
+          "zh_tw": "我是在巴黎讀書的。"
+        },
+        {
+          "fr": "Ce que j’aime, c’est travailler en équipe.",
+          "en": "What I like is working in a team.",
+          "zh_tw": "我喜歡的是團隊合作。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "C’est mon professeur que m’a aidée.",
+          "correct": "C’est mon professeur qui m’a aidée.",
+          "why_zh_tw": "強調主詞時用 qui。"
+        }
+      ],
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u11-g02",
+      "title_fr": "Le discours rapporté au présent",
+      "title_en": "Reported speech in the present",
+      "title_zh_tw": "現在式間接引語",
+      "explanation_zh_tw": "將別人的話轉述為間接引語，並依照語境調整人稱及所有格。",
+      "rules": [
+        {
+          "pattern": "dire / expliquer / répondre que + proposition",
+          "explanation_zh_tw": "轉述陳述句。"
+        },
+        {
+          "pattern": "demander si + proposition",
+          "explanation_zh_tw": "轉述是非問句。"
+        },
+        {
+          "pattern": "demander où / quand / pourquoi / comment + proposition",
+          "explanation_zh_tw": "轉述特殊問句。"
+        },
+        {
+          "pattern": "demander de + infinitif",
+          "explanation_zh_tw": "轉述命令或請求。"
+        },
+        {
+          "pattern": "verbe introducteur au présent",
+          "explanation_zh_tw": "原句時態通常保持，但人稱需依語境調整。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Il dit : « Je travaille ici. » → Il dit qu’il travaille ici.",
+          "en": "He says, “I work here.” → He says he works here.",
+          "zh_tw": "他說自己在這裡工作。"
+        },
+        {
+          "fr": "Elle demande si je suis disponible.",
+          "en": "She asks if I am available.",
+          "zh_tw": "她問我有沒有空。"
+        },
+        {
+          "fr": "Il me demande de lui envoyer mon CV.",
+          "en": "He asks me to send him my CV.",
+          "zh_tw": "他請我把履歷傳給他。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Elle demande est-ce que je suis libre.",
+          "correct": "Elle demande si je suis libre.",
+          "why_zh_tw": "間接是非問句以 si 引出。"
+        }
+      ],
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u11-g03",
+      "title_fr": "Le pronom COI y",
+      "title_en": "The indirect object pronoun y",
+      "title_zh_tw": "間接受詞代名詞 y",
+      "explanation_zh_tw": "y 也可替代 à + 事物、計畫、概念，不只代換地點。",
+      "rules": [
+        {
+          "pattern": "penser à / s’intéresser à / renoncer à + chose → y",
+          "explanation_zh_tw": "代換 à + 事物或抽象概念。"
+        },
+        {
+          "pattern": "répondre à + chose → y",
+          "explanation_zh_tw": "代換訊息、問題等事物。"
+        },
+        {
+          "pattern": "à + personne",
+          "explanation_zh_tw": "視動詞使用 lui/leur 或 à + 重讀代名詞，不一般用 y。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Tu penses à ton avenir ? Oui, j’y pense.",
+          "en": "Are you thinking about your future? Yes, I am.",
+          "zh_tw": "你有在想自己的未來嗎？有。"
+        },
+        {
+          "fr": "Je réponds à ce message. J’y réponds.",
+          "en": "I reply to this message. I reply to it.",
+          "zh_tw": "我回覆這則訊息。"
+        },
+        {
+          "fr": "Elle pense à son ami. Elle pense à lui.",
+          "en": "She thinks about her friend. She thinks about him.",
+          "zh_tw": "她想念她的朋友。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Je pense à mon ami. J’y pense. (personne)",
+          "correct": "Je pense à lui.",
+          "why_zh_tw": "penser à + 人通常使用重讀代名詞。"
+        }
+      ],
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "readings": [
+    {
+      "id": "u11-a",
+      "document_label": "A",
+      "title_fr": "Les anciens élèves racontent",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Deniz raconte son parcours au lycée français d’Istanbul, puis ses études supérieures en informatique à Lille.",
+          "en": "Deniz describes his time at the French lycée in Istanbul, followed by higher education in computer science in Lille.",
+          "zh_tw": "Deniz 敘述在伊斯坦堡法國高中及里爾資訊相關學業。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "parcours scolaire"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u11-b",
+      "document_label": "B",
+      "title_fr": "Lettre à ce prof qui a changé ma vie",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Aline Afanoukoé est une journaliste, animatrice de radio et télévision, et comédienne française. Dans Lettre à ce prof qui a changé ma vie, elle remercie sa professeure de français.",
+          "en": "Aline Afanoukoé is a French journalist, radio and television presenter and actress. In Letter to the Teacher Who Changed My Life, she thanks her French teacher.",
+          "zh_tw": "remercier quelqu’un 感謝某人。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Chère Madame Lévy, Intégrer le collège Georges-Pompidou et vous avoir comme professeure a été une véritable révélation ! Car vous n’avez pas seulement été mon extraordinaire prof de français motivante, captivante, optimiste et bienveillante, c’est vous qui m’avez fait découvrir le théâtre ! Vous m’avez ouvert la porte de cet univers merveilleux et infini (…).",
+          "en": "Dear Ms Lévy, Joining Georges-Pompidou secondary school and having you as my teacher was a real revelation! For you were not only my extraordinary, motivating, captivating, optimistic and caring French teacher: it was you who introduced me to theatre! You opened the door to this wonderful, infinite world for me (…).",
+          "zh_tw": "c’est vous qui 強調主詞；faire découvrir 讓某人認識。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Madame Lévy, je vous remercie pour tout ce que vous m’avez apporté, merci pour votre rigueur et cette façon parfois trop sévère de me noter ! Merci pour vos appréciations, vos commentaires, ce sont eux qui m’ont permis d’avancer.",
+          "en": "Ms Lévy, thank you for everything you have given me, thank you for your rigour and your sometimes overly strict way of grading me! Thank you for your assessments and comments; they are what enabled me to progress.",
+          "zh_tw": "remercier pour；ce sont eux qui 強調評語。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Merci pour votre enseignement, merci pour ces livres et pistes de lecture qui m’ont guidée (…). C’est grâce à tout ce bagage que je me suis forgé une solide base de réflexion. (…) Chère Madame Lévy, je ne vous oublierai jamais. (…) ",
+          "en": "Thank you for your teaching, thank you for these books and suggested readings that guided me (…). It is thanks to all this knowledge and experience that I built a solid foundation for reflection. (…) Dear Ms Lévy, I will never forget you. (…) ",
+          "zh_tw": "c’est grâce à… que 強調原因；bagage 在此指累積的知識。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "On a tous un professeur qui nous a marqués. Votre importance dans la vie d’un élève, votre courage et votre dévouement ne sauraient être remis en question. Je pense à vous tous et je vous dis MERCI. Aline Afanoukoé.",
+          "en": "We all have a teacher who left a mark on us. Your importance in a pupil’s life, your courage and your dedication cannot be called into question. I am thinking of all of you and I say THANK YOU. Aline Afanoukoé.",
+          "zh_tw": "marquer 深深影響；remettre en question 質疑。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "mise en relief",
+        "remerciements"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u11-c",
+      "document_label": "C",
+      "title_fr": "Le parcours de Lenna Jouot",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Le document présente un CV original de Lenna Jouot et permet de repérer les informations relatives à ses études et ses expériences.",
+          "en": "The document presents Lenna Jouot’s unusual CV and allows readers to identify her education and experience.",
+          "zh_tw": "介紹 Lenna Jouot 的創意履歷與學經歷。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "CV"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u11-d",
+      "document_label": "D",
+      "title_fr": "Faire son CV",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Le podcast Trouveur d’emploi aborde les difficultés des jeunes, des séniors et des recruteurs face aux CV, ainsi que l’utilité de ce document.",
+          "en": "The job-search podcast discusses CV-related difficulties for young people, older workers and recruiters, as well as the purpose of CVs.",
+          "zh_tw": "求職 Podcast 探討不同族群面對履歷的困難與履歷用途。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "discours rapporté"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u11-e",
+      "document_label": "E",
+      "title_fr": "Premier contact professionnel",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Merci pour votre réponse. Je me demande aussi comment écrire le premier message, pour entrer en contact avec un employeur ou une employeuse. Vous avez des exemples ?",
+          "en": "Thank you for your reply. I am also wondering how to write the first message to get in touch with an employer. Do you have any examples?",
+          "zh_tw": "entrer en contact avec 與……取得聯繫。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Bonjour, je voudrais savoir ce que je dois indiquer sur mon profil professionnel. Merci d’avance.",
+          "en": "Hello, I would like to know what I should put on my professional profile. Thank you in advance.",
+          "zh_tw": "je voudrais savoir 是禮貌詢問；merci d’avance 先謝謝您。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Vous pouvez écrire : « Bonjour Madame, / Bonjour Monsieur, j’ai regardé les offres d’emplois de votre entreprise et je suis très intéressé(e) par le poste de [votre choix]. Acceptez-vous de m’ajouter à vos contacts ? Bien cordialement, [votre nom]. »",
+          "en": "You can write: “Dear Madam / Dear Sir, I have looked at the job openings at your company and I am very interested in the position of [your choice]. Would you agree to add me to your contacts? Kind regards, [your name].”",
+          "zh_tw": "être intéressé par；accepter de + 原形動詞。方括號保留範本的占位用途。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Ou bien : « Madame, / Monsieur, j’ai lu votre annonce pour le poste de [votre choix] dans votre société et je voudrais vous envoyer mon CV. Pouvez-vous m’accepter dans votre réseau ? Bien à vous, [votre nom]. »",
+          "en": "Or: “Dear Madam / Sir, I read your advertisement for the position of [your choice] in your company and would like to send you my CV. Could you accept me into your network? Best regards, [your name].”",
+          "zh_tw": "正式求職聯繫用語；bien à vous 為結尾。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Votre profil doit avoir un titre (votre ou vos professions), présenter vos expériences et vos compétences. Si vous mettez une photo, elle doit être neutre.",
+          "en": "Your profile should have a title (your profession or professions) and present your experience and skills. If you include a photo, it should be neutral.",
+          "zh_tw": "professions、expériences、compétences 為職涯常用詞。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "message formel"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u11-f",
+      "document_label": "F",
+      "title_fr": "Coworking sur l’île de la Martinique",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Un espace de coworking au cœur de la Marina du Marin. Situé dans un important port de plaisance de la Caraïbe, Blue Working offre un environnement inspirant pour le travail collaboratif. Cet espace de coworking vous permet de travailler de manière productive, créative et conviviale, selon vos envies et besoins.",
+          "en": "A coworking space in the heart of Marina du Marin. Located in an important Caribbean marina, Blue Working offers an inspiring environment for collaborative work. This coworking space allows you to work productively, creatively and in a friendly atmosphere, according to your wishes and needs.",
+          "zh_tw": "de manière + 形容詞 表方式；selon 按照。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Les espaces de travail partagés favorisent la collaboration et les échanges entre coworkers. À Blue Working, vos journées sont à la fois productives et équilibrées : de nombreux restaurants et bars, une salle de sport, des sentiers de randonnées et des plages magnifiques sont à quelques minutes seulement.",
+          "en": "Shared workspaces encourage collaboration and exchanges between coworkers. At Blue Working, your days are both productive and balanced: numerous restaurants and bars, a gym, hiking trails and magnificent beaches are only a few minutes away.",
+          "zh_tw": "favoriser 促進；à la fois… et… 同時。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Ses membres sont des entrepreneurs, des experts, des formateurs et bien d’autres acteurs. C’est un réseau où on partage les connaissances et les expériences. La Marina du Marin accueille des milliers de voyageurs internationaux chaque année. Notre communauté vous permet donc d’élargir votre réseau professionnel.",
+          "en": "Its members are entrepreneurs, experts, trainers and many other participants. It is a network where people share knowledge and experiences. Marina du Marin welcomes thousands of international travellers each year. Our community therefore allows you to expand your professional network.",
+          "zh_tw": "élargir son réseau professionnel 拓展職業人脈。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "coworking"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u11-g",
+      "document_label": "G",
+      "title_fr": "Le Salon Partagé",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Le document présente un espace partagé où des professionnels indépendants peuvent proposer leurs services.",
+          "en": "The document presents a shared space where independent professionals can offer their services.",
+          "zh_tw": "介紹讓獨立工作者提供服務的共享空間。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "travail"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u11-h",
+      "document_label": "H",
+      "title_fr": "Nouveau métier, nouvelle vie",
+      "type": "video_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Plusieurs personnes changent de métier. Roland et Benjamin suivent une formation avant d’ouvrir leur boucherie ; le reportage présente aussi d’autres reconversions.",
+          "en": "Several people change careers. Roland and Benjamin train before opening their butcher’s shop; the report also presents other career changes.",
+          "zh_tw": "影片介紹職涯轉換，包括接受訓練後開肉舖的 Roland 與 Benjamin。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "reconversion"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u11-i",
+      "document_label": "I",
+      "title_fr": "Êtes-vous prêt(e) à changer de métier ?",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Vous pensez à changer d’orientation professionnelle ? Vous y pensez vraiment ? Faites le point.",
+          "en": "Are you thinking about changing your career direction? Are you really considering it? Take stock.",
+          "zh_tw": "y 取代 à changer d’orientation professionnelle；faire le point 是盤點現況。只保留測驗引導短文，不加入題目。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "COI y"
+      ],
+      "translation_status": "intro_only_quiz_excluded"
+    },
+    {
+      "id": "u11-extra-10",
+      "title_fr": "Les critères indispensables pour les salariés",
+      "type": "infographic",
+      "segments": [
+        {
+          "fr": "Bonnes relations avec son manager et ses collègues : 95 %. Reconnaissance du travail accompli : 91 %. Équilibre vie privée / vie professionnelle : 81 %. Horaires de travail flexibles : 79 %. Travailler dans une entreprise socialement responsable : 74,5 %. Temps de transport réduit : 52 %. Possibilité de télétravailler : 49 %.",
+          "en": "Good relationships with one’s manager and colleagues: 95%. Recognition of work accomplished: 91%. Work-life balance: 81%. Flexible working hours: 79%. Working at a socially responsible company: 74.5%. Shorter commuting time: 52%. Possibility of remote working: 49%.",
+          "zh_tw": "教材的 2018 年調查圖表；認識職涯相關詞彙，不是當前調查。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "content_origin": "source_transcription",
+      "translation_status": "full_text_translated",
+      "key_grammar": [],
+      "document_label": ""
+    },
+    {
+      "id": "u11-extra-11",
+      "title_fr": "Cher Monsieur Roux",
+      "type": "supplemental_reading",
+      "segments": [
+        {
+          "fr": "Cher Monsieur Roux, Au collège, vous avoir comme professeur a été un grand bonheur. Vous m’avez donné la motivation et le courage de continuer jusqu’au bout. Je vous remercie pour tout ce que vous m’avez apporté. Bien à vous, Léo Redoux.",
+          "en": "Dear Mr Roux, Having you as a teacher in middle school was a great joy. You gave me the motivation and courage to keep going until the end. Thank you for everything you have given me. Best wishes, Léo Redoux.",
+          "zh_tw": "jusqu’au bout 堅持到底；remercier quelqu’un pour 感謝某人某事。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "content_origin": "source_transcription",
+      "translation_status": "full_text_translated",
+      "key_grammar": [],
+      "document_label": ""
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "u11-v001",
+      "category": "Les études",
+      "fr": "l’école primaire",
+      "en": "primary school",
+      "zh_tw": "小學",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u11-v002",
+      "category": "Les études",
+      "fr": "le collège",
+      "en": "lower secondary school",
+      "zh_tw": "國中",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u11-v003",
+      "category": "Les études",
+      "fr": "le lycée",
+      "en": "upper secondary school",
+      "zh_tw": "高中",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u11-v004",
+      "category": "Les études",
+      "fr": "l’université",
+      "en": "university",
+      "zh_tw": "大學",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u11-v005",
+      "category": "Les études",
+      "fr": "la scolarité",
+      "en": "schooling",
+      "zh_tw": "學業歷程",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u11-v006",
+      "category": "Les études",
+      "fr": "les études supérieures",
+      "en": "higher education",
+      "zh_tw": "高等教育",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u11-v007",
+      "category": "Les études",
+      "fr": "la formation",
+      "en": "training, education",
+      "zh_tw": "訓練、教育",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u11-v008",
+      "category": "Les études",
+      "fr": "le diplôme",
+      "en": "degree, diploma",
+      "zh_tw": "文憑",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u11-v009",
+      "category": "Les études",
+      "fr": "le baccalauréat",
+      "en": "secondary-school leaving qualification",
+      "zh_tw": "高中畢業會考",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u11-v010",
+      "category": "Les études",
+      "fr": "la licence",
+      "en": "bachelor’s degree",
+      "zh_tw": "學士",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u11-v011",
+      "category": "Les études",
+      "fr": "le master",
+      "en": "master’s degree",
+      "zh_tw": "碩士",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u11-v012",
+      "category": "Les études",
+      "fr": "le doctorat",
+      "en": "doctorate",
+      "zh_tw": "博士",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u11-v013",
+      "category": "Les études",
+      "fr": "l’examen",
+      "en": "exam",
+      "zh_tw": "考試",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u11-v014",
+      "category": "Les études",
+      "fr": "la note",
+      "en": "grade",
+      "zh_tw": "成績",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u11-v015",
+      "category": "Les études",
+      "fr": "l’évaluation",
+      "en": "assessment",
+      "zh_tw": "評量",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u11-v016",
+      "category": "Les études",
+      "fr": "la réussite",
+      "en": "success",
+      "zh_tw": "成功",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u11-v017",
+      "category": "Les études",
+      "fr": "l’échec",
+      "en": "failure",
+      "zh_tw": "失敗",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u11-v018",
+      "category": "Les études",
+      "fr": "réussir",
+      "en": "to pass, succeed",
+      "zh_tw": "通過、成功",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u11-v019",
+      "category": "Les études",
+      "fr": "rater",
+      "en": "to fail, miss",
+      "zh_tw": "沒通過、錯過",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u11-v020",
+      "category": "Les études",
+      "fr": "redoubler",
+      "en": "to repeat a year",
+      "zh_tw": "留級",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u11-v021",
+      "category": "Les études",
+      "fr": "l’année de césure",
+      "en": "gap year",
+      "zh_tw": "間隔年",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u11-v022",
+      "category": "Les études",
+      "fr": "le stage",
+      "en": "internship",
+      "zh_tw": "實習",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u11-v023",
+      "category": "Le monde du travail",
+      "fr": "le travail",
+      "en": "work",
+      "zh_tw": "工作",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u11-v024",
+      "category": "Le monde du travail",
+      "fr": "le métier",
+      "en": "occupation",
+      "zh_tw": "職業",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u11-v025",
+      "category": "Le monde du travail",
+      "fr": "la profession",
+      "en": "profession",
+      "zh_tw": "職業",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u11-v026",
+      "category": "Le monde du travail",
+      "fr": "le secteur",
+      "en": "sector",
+      "zh_tw": "產業",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u11-v027",
+      "category": "Le monde du travail",
+      "fr": "l’entreprise",
+      "en": "company",
+      "zh_tw": "企業",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u11-v028",
+      "category": "Le monde du travail",
+      "fr": "le poste",
+      "en": "position",
+      "zh_tw": "職位",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u11-v029",
+      "category": "Le monde du travail",
+      "fr": "le salarié, la salariée",
+      "en": "employee",
+      "zh_tw": "受雇者",
+      "part_of_speech": "noun",
+      "gender": "masculine/feminine"
+    },
+    {
+      "id": "u11-v030",
+      "category": "Le monde du travail",
+      "fr": "l’employeur",
+      "en": "employer",
+      "zh_tw": "雇主",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u11-v031",
+      "category": "Le monde du travail",
+      "fr": "le recruteur, la recruteuse",
+      "en": "recruiter",
+      "zh_tw": "招募人員",
+      "part_of_speech": "noun",
+      "gender": "masculine/feminine"
+    },
+    {
+      "id": "u11-v032",
+      "category": "Le monde du travail",
+      "fr": "le candidat, la candidate",
+      "en": "candidate",
+      "zh_tw": "應徵者",
+      "part_of_speech": "noun",
+      "gender": "masculine/feminine"
+    },
+    {
+      "id": "u11-v033",
+      "category": "Le monde du travail",
+      "fr": "le CV",
+      "en": "CV, résumé",
+      "zh_tw": "履歷",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u11-v034",
+      "category": "Le monde du travail",
+      "fr": "la lettre de motivation",
+      "en": "cover letter",
+      "zh_tw": "求職信",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u11-v035",
+      "category": "Le monde du travail",
+      "fr": "l’entretien d’embauche",
+      "en": "job interview",
+      "zh_tw": "求職面試",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u11-v036",
+      "category": "Le monde du travail",
+      "fr": "l’offre d’emploi",
+      "en": "job listing",
+      "zh_tw": "職缺",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u11-v037",
+      "category": "Le monde du travail",
+      "fr": "la compétence",
+      "en": "skill",
+      "zh_tw": "能力",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u11-v038",
+      "category": "Le monde du travail",
+      "fr": "l’expérience professionnelle",
+      "en": "work experience",
+      "zh_tw": "工作經驗",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u11-v039",
+      "category": "Le monde du travail",
+      "fr": "le salaire",
+      "en": "salary",
+      "zh_tw": "薪資",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u11-v040",
+      "category": "Le monde du travail",
+      "fr": "le contrat",
+      "en": "contract",
+      "zh_tw": "合約",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u11-v041",
+      "category": "Le monde du travail",
+      "fr": "le chômage",
+      "en": "unemployment",
+      "zh_tw": "失業",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u11-v042",
+      "category": "Le monde du travail",
+      "fr": "la reconversion",
+      "en": "career change",
+      "zh_tw": "轉職",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u11-v043",
+      "category": "Le monde du travail",
+      "fr": "postuler",
+      "en": "to apply",
+      "zh_tw": "申請職缺",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u11-v044",
+      "category": "Le monde du travail",
+      "fr": "recruter",
+      "en": "to recruit",
+      "zh_tw": "招募",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u11-v045",
+      "category": "Le monde du travail",
+      "fr": "embaucher",
+      "en": "to hire",
+      "zh_tw": "聘用",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u11-v046",
+      "category": "Le monde du travail",
+      "fr": "indépendant",
+      "en": "self-employed, independent",
+      "zh_tw": "獨立工作、自雇的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u11-v047",
+      "category": "Le monde du travail",
+      "fr": "le coworking",
+      "en": "coworking",
+      "zh_tw": "共享工作空間",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "u11-e001",
+      "fr": "faire ses études",
+      "en": "to study",
+      "zh_tw": "求學",
+      "example": {
+        "fr": "J’ai fait mes études à Lille.",
+        "en": "I studied in Lille.",
+        "zh_tw": "我在里爾讀書。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u11-e002",
+      "fr": "passer un examen",
+      "en": "to take an exam",
+      "zh_tw": "參加考試",
+      "example": {
+        "fr": "Je passe un examen demain.",
+        "en": "I’m taking an exam tomorrow.",
+        "zh_tw": "我明天要考試。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u11-e003",
+      "fr": "obtenir un diplôme",
+      "en": "to obtain a degree",
+      "zh_tw": "取得文憑",
+      "example": {
+        "fr": "Elle a obtenu son diplôme.",
+        "en": "She obtained her degree.",
+        "zh_tw": "她取得文憑了。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u11-e004",
+      "fr": "chercher un emploi",
+      "en": "to look for a job",
+      "zh_tw": "找工作",
+      "example": {
+        "fr": "Je cherche un emploi à Paris.",
+        "en": "I’m looking for a job in Paris.",
+        "zh_tw": "我在巴黎找工作。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u11-e005",
+      "fr": "postuler à une offre",
+      "en": "to apply for a vacancy",
+      "zh_tw": "申請職缺",
+      "example": {
+        "fr": "J’ai postulé à cette offre.",
+        "en": "I applied for this vacancy.",
+        "zh_tw": "我申請了這個職缺。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u11-e006",
+      "fr": "changer de métier",
+      "en": "to change careers",
+      "zh_tw": "轉職",
+      "example": {
+        "fr": "Il envisage de changer de métier.",
+        "en": "He is considering a career change.",
+        "zh_tw": "他考慮轉職。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u11-e007",
+      "fr": "renoncer à",
+      "en": "to give up",
+      "zh_tw": "放棄",
+      "example": {
+        "fr": "J’y ai renoncé.",
+        "en": "I gave up on it.",
+        "zh_tw": "我放棄那件事了。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u11-e008",
+      "fr": "faire le point",
+      "en": "to take stock",
+      "zh_tw": "釐清現況",
+      "example": {
+        "fr": "Je voudrais faire le point sur ma carrière.",
+        "en": "I’d like to take stock of my career.",
+        "zh_tw": "我想釐清自己的職涯現況。"
+      },
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "communication": [
+    {
+      "id": "u11-c01",
+      "function_fr": "Parler de sa formation",
+      "function_zh_tw": "談論學業",
+      "patterns": [
+        {
+          "fr": "J’ai obtenu un diplôme en…",
+          "en": "I earned a degree in…",
+          "zh_tw": "我取得了……的文憑。"
+        },
+        {
+          "fr": "J’ai suivi une formation en…",
+          "en": "I completed training in…",
+          "zh_tw": "我接受過……訓練。"
+        }
+      ]
+    },
+    {
+      "id": "u11-c02",
+      "function_fr": "Remercier",
+      "function_zh_tw": "表達感謝",
+      "patterns": [
+        {
+          "fr": "Je vous remercie pour tout.",
+          "en": "Thank you for everything.",
+          "zh_tw": "謝謝您所做的一切。"
+        },
+        {
+          "fr": "Merci de votre aide.",
+          "en": "Thank you for your help.",
+          "zh_tw": "感謝您的幫助。"
+        }
+      ]
+    },
+    {
+      "id": "u11-c03",
+      "function_fr": "Écrire un message formel",
+      "function_zh_tw": "正式訊息",
+      "patterns": [
+        {
+          "fr": "Madame, Monsieur,",
+          "en": "Dear Sir or Madam,",
+          "zh_tw": "敬啟者："
+        },
+        {
+          "fr": "Je me permets de vous contacter.",
+          "en": "I am writing to you.",
+          "zh_tw": "冒昧聯絡您。"
+        },
+        {
+          "fr": "Cordialement,",
+          "en": "Kind regards,",
+          "zh_tw": "敬祝順心。"
+        }
+      ]
+    },
+    {
+      "id": "u11-c04",
+      "function_fr": "Parler de ses projets professionnels",
+      "function_zh_tw": "談論職涯計畫",
+      "patterns": [
+        {
+          "fr": "J’aimerais travailler dans ce secteur.",
+          "en": "I would like to work in this sector.",
+          "zh_tw": "我希望在這個產業工作。"
+        },
+        {
+          "fr": "Je pense à changer de métier.",
+          "en": "I’m thinking about changing careers.",
+          "zh_tw": "我考慮轉職。"
+        }
+      ]
+    },
+    {
+      "id": "u11-c05",
+      "function_fr": "Exprimer une évidence",
+      "function_zh_tw": "表達顯而易見",
+      "patterns": [
+        {
+          "fr": "C’est évident !",
+          "en": "It’s obvious!",
+          "zh_tw": "這很明顯！"
+        },
+        {
+          "fr": "C’est certain.",
+          "en": "That’s certain.",
+          "zh_tw": "這是確定的。"
+        }
+      ]
+    }
+  ]
+}

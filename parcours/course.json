@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0.0",
+  "language_level": "A2",
+  "interface_language": "zh-TW",
+  "source_note": "依對話中的六單元課程綱要整理；詞彙、文法說明及例句為新編教學補充資料，非課本逐字內容。",
+  "content_scope": [
+    "vocabulary",
+    "grammar",
+    "expressions"
+  ]
+}

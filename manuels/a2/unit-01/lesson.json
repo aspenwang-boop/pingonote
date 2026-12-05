@@ -1,0 +1,3906 @@
+{
+  "schema_version": "1.0.0",
+  "unit_id": "01",
+  "title_fr": "Nouvelles vies",
+  "level": "A2",
+  "learning_objectives": [
+    "描述人生經歷",
+    "表達打算",
+    "表達喜好",
+    "邀約、接受與拒絕"
+  ],
+  "grammar": [
+    {
+      "id": "u01-g01",
+      "title_fr": "Le passé composé",
+      "title_en": "The compound past",
+      "title_zh_tw": "複合過去式",
+      "explanation_zh_tw": "用於敘述過去已發生的事件或完成的動作，例如昨天做了什麼、人生經歷。英文依語境可用 simple past 或 present perfect，不必逐字對應。",
+      "rules": [
+        {
+          "pattern": "sujet + avoir/être (présent) + participe passé",
+          "explanation_zh_tw": "大多數動詞用 avoir；部分移動、狀態改變動詞及所有代名動詞用 être。"
+        },
+        {
+          "pattern": "avoir + participe passé",
+          "explanation_zh_tw": "通常不與主詞做性數配合。先行直接受詞的配合規則留到 Unit 10。"
+        },
+        {
+          "pattern": "être + participe passé",
+          "explanation_zh_tw": "一般與主詞性數配合：allé, allée, allés, allées。代名動詞有例外（Unit 10 延伸）。"
+        },
+        {
+          "pattern": "-er → -é; 常見 -ir → -i; 部分 -re/-dre/-oir → -u",
+          "explanation_zh_tw": "此為常見模式，不代表所有動詞皆規則。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "J’ai travaillé hier.",
+          "en": "I worked yesterday.",
+          "zh_tw": "我昨天工作了。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "ai"
+            },
+            {
+              "kind": "form",
+              "text": "travaillé"
+            }
+          ]
+        },
+        {
+          "fr": "Elle est rentrée à Lyon.",
+          "en": "She returned to Lyon.",
+          "zh_tw": "她回到里昂了。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "est"
+            },
+            {
+              "kind": "form",
+              "text": "rentrée"
+            }
+          ]
+        },
+        {
+          "fr": "Nous avons fini nos études.",
+          "en": "We finished our studies.",
+          "zh_tw": "我們完成學業了。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "avons"
+            },
+            {
+              "kind": "form",
+              "text": "fini"
+            }
+          ]
+        },
+        {
+          "fr": "Elles se sont installées à Paris.",
+          "en": "They settled in Paris.",
+          "zh_tw": "她們在巴黎定居了。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "se"
+            },
+            {
+              "kind": "structure",
+              "text": "sont"
+            },
+            {
+              "kind": "form",
+              "text": "installées"
+            }
+          ]
+        },
+        {
+          "fr": "J’ai sorti mon téléphone.",
+          "en": "I took out my phone.",
+          "zh_tw": "我拿出了手機。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "ai"
+            },
+            {
+              "kind": "form",
+              "text": "sorti"
+            }
+          ]
+        },
+        {
+          "fr": "Je suis sortie avec mes amis.",
+          "en": "I went out with my friends.",
+          "zh_tw": "我和朋友出門了（女性說話者）。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "suis"
+            },
+            {
+              "kind": "form",
+              "text": "sortie"
+            }
+          ]
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Elle a arrivée.",
+          "correct": "Elle est arrivée.",
+          "why_zh_tw": "arriver 用 être，女性主詞加 e。"
+        },
+        {
+          "incorrect": "J’ai allé.",
+          "correct": "Je suis allé(e).",
+          "why_zh_tw": "aller 用 être。"
+        },
+        {
+          "incorrect": "Elle a mangée.",
+          "correct": "Elle a mangé.",
+          "why_zh_tw": "此處 avoir 的過去分詞不與主詞配合。"
+        }
+      ],
+      "auxiliary_conjugations": {
+        "avoir": [
+          "ai",
+          "as",
+          "a",
+          "avons",
+          "avez",
+          "ont"
+        ],
+        "être": [
+          "suis",
+          "es",
+          "est",
+          "sommes",
+          "êtes",
+          "sont"
+        ],
+        "subjects": [
+          "je",
+          "tu",
+          "il/elle/on",
+          "nous",
+          "vous",
+          "ils/elles"
+        ]
+      },
+      "etre_verbs": [
+        "aller",
+        "arriver",
+        "descendre",
+        "devenir",
+        "entrer",
+        "monter",
+        "mourir",
+        "naître",
+        "partir",
+        "passer",
+        "rentrer",
+        "rester",
+        "retourner",
+        "revenir",
+        "sortir",
+        "tomber",
+        "venir"
+      ],
+      "past_participles": {
+        "jouer": "joué",
+        "raconter": "raconté",
+        "choisir": "choisi",
+        "grandir": "grandi",
+        "sortir": "sorti",
+        "lire": "lu",
+        "perdre": "perdu",
+        "vouloir": "voulu",
+        "avoir": "eu",
+        "devoir": "dû",
+        "dire": "dit",
+        "écrire": "écrit",
+        "être": "été",
+        "faire": "fait",
+        "mettre": "mis",
+        "mourir": "mort",
+        "naître": "né",
+        "ouvrir": "ouvert",
+        "prendre": "pris",
+        "recevoir": "reçu",
+        "obtenir": "obtenu",
+        "tenir": "tenu",
+        "venir": "venu",
+        "devenir": "devenu",
+        "vivre": "vécu"
+      },
+      "supplement_zh_tw": "sortir、monter、descendre、passer、rentrer、retourner 等及其用法可能因是否帶直接受詞而改用 avoir；不要把所有移動動詞都當成 être。例句與錯誤示範為自編。"
+    },
+    {
+      "id": "u01-g02",
+      "title_fr": "La phrase négative",
+      "title_en": "Negation",
+      "title_zh_tw": "否定句",
+      "explanation_zh_tw": "否定句不只 ne…pas。依要否定的人、事、時間或狀態選擇不同形式。",
+      "rules": [
+        {
+          "pattern": "ne…pas",
+          "meaning_en": "not",
+          "meaning_zh_tw": "不"
+        },
+        {
+          "pattern": "ne…rien",
+          "meaning_en": "nothing / not anything",
+          "meaning_zh_tw": "沒有任何事物"
+        },
+        {
+          "pattern": "ne…personne",
+          "meaning_en": "nobody / not anyone",
+          "meaning_zh_tw": "沒有人"
+        },
+        {
+          "pattern": "ne…jamais",
+          "meaning_en": "never",
+          "meaning_zh_tw": "從不"
+        },
+        {
+          "pattern": "ne…plus",
+          "meaning_en": "no longer / not anymore",
+          "meaning_zh_tw": "不再"
+        },
+        {
+          "pattern": "ne + verbe + négation",
+          "explanation_zh_tw": "現在式通常夾住變位動詞；複合過去式的 pas、plus、rien、jamais 夾住助動詞。personne 作直接受詞時放在過去分詞後。"
+        },
+        {
+          "pattern": "Personne ne + verbe",
+          "explanation_zh_tw": "personne 作主詞時放句首。"
+        },
+        {
+          "pattern": "un/une/des/du/de la/de l’ → de/d’",
+          "explanation_zh_tw": "一般否定句中的不定冠詞與部分冠詞通常變 de/d’；être 後及對比等情況有例外（補充）。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Je ne fais rien ce soir.",
+          "en": "I’m not doing anything tonight.",
+          "zh_tw": "我今晚什麼都不做。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "ne"
+            },
+            {
+              "kind": "structure",
+              "text": "rien"
+            }
+          ]
+        },
+        {
+          "fr": "Je n’ai rien acheté.",
+          "en": "I didn’t buy anything.",
+          "zh_tw": "我什麼都沒買。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "n’"
+            },
+            {
+              "kind": "structure",
+              "text": "rien"
+            }
+          ]
+        },
+        {
+          "fr": "Je n’ai rencontré personne.",
+          "en": "I didn’t meet anyone.",
+          "zh_tw": "我沒有遇到任何人。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "n’"
+            },
+            {
+              "kind": "structure",
+              "text": "personne"
+            }
+          ]
+        },
+        {
+          "fr": "Personne n’est venu.",
+          "en": "Nobody came.",
+          "zh_tw": "沒有人來。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Personne"
+            },
+            {
+              "kind": "structure",
+              "text": "n’"
+            }
+          ]
+        },
+        {
+          "fr": "Je ne bois plus de café.",
+          "en": "I no longer drink coffee.",
+          "zh_tw": "我不再喝咖啡了。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "ne"
+            },
+            {
+              "kind": "structure",
+              "text": "plus"
+            }
+          ]
+        },
+        {
+          "fr": "Je ne suis jamais allée à Lille.",
+          "en": "I have never been to Lille.",
+          "zh_tw": "我從沒去過里爾（女性說話者）。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "ne"
+            },
+            {
+              "kind": "structure",
+              "text": "jamais"
+            }
+          ]
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Je n’ai personne rencontré.",
+          "correct": "Je n’ai rencontré personne.",
+          "why_zh_tw": "personne 作直接受詞時放過去分詞後。"
+        },
+        {
+          "incorrect": "Je ne fais pas rien.",
+          "correct": "Je ne fais rien.",
+          "why_zh_tw": "一般單一否定不需額外加入 pas。"
+        },
+        {
+          "incorrect": "Je ne bois plus du café.",
+          "correct": "Je ne bois plus de café.",
+          "why_zh_tw": "此處否定後部分冠詞變 de。"
+        }
+      ],
+      "affirmative_negative_pairs": [
+        {
+          "affirmative": "quelque chose",
+          "negative": "ne…rien"
+        },
+        {
+          "affirmative": "quelqu’un / tout le monde",
+          "negative": "ne…personne"
+        },
+        {
+          "affirmative": "souvent / toujours / déjà",
+          "negative": "ne…jamais"
+        },
+        {
+          "affirmative": "encore / toujours (continuer)",
+          "negative": "ne…plus"
+        }
+      ],
+      "supplement_zh_tw": "口語常省略 ne，例如 C’est pas mon truc；正式書寫仍保留。"
+    },
+    {
+      "id": "u01-g03",
+      "title_fr": "Les indicateurs de temps",
+      "title_en": "Time expressions",
+      "title_zh_tw": "時間指標",
+      "explanation_zh_tw": "辨別時間距離、持續長度與持續至今的起點。",
+      "rules": [
+        {
+          "pattern": "il y a + durée",
+          "meaning_en": "ago",
+          "explanation_zh_tw": "距今多久以前發生的事件。"
+        },
+        {
+          "pattern": "pendant + durée",
+          "meaning_en": "for / during",
+          "explanation_zh_tw": "動作或狀態持續的時間，不本身表示是否仍在持續。"
+        },
+        {
+          "pattern": "depuis + durée / date",
+          "meaning_en": "for / since",
+          "explanation_zh_tw": "從某個時間開始且在參照時間仍持續；本課主要為持續至今。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "J’ai déménagé il y a deux ans.",
+          "en": "I moved two years ago.",
+          "zh_tw": "我兩年前搬家了。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "il y a"
+            }
+          ]
+        },
+        {
+          "fr": "J’ai habité à Lyon pendant deux ans.",
+          "en": "I lived in Lyon for two years.",
+          "zh_tw": "我曾在里昂住兩年。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "pendant"
+            }
+          ]
+        },
+        {
+          "fr": "J’habite à Paris depuis deux ans.",
+          "en": "I have been living in Paris for two years.",
+          "zh_tw": "我在巴黎住兩年了，目前仍住在這裡。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "depuis"
+            }
+          ]
+        },
+        {
+          "fr": "Je travaille ici depuis lundi.",
+          "en": "I have been working here since Monday.",
+          "zh_tw": "我從星期一開始在這裡工作。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "depuis"
+            }
+          ]
+        },
+        {
+          "fr": "Je vais travailler pendant trois heures.",
+          "en": "I’m going to work for three hours.",
+          "zh_tw": "我將工作三小時。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "pendant"
+            }
+          ]
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "J’habite ici il y a deux ans.",
+          "correct": "J’habite ici depuis deux ans.",
+          "why_zh_tw": "住在此處持續到現在。"
+        },
+        {
+          "incorrect": "J’ai déménagé depuis deux ans.",
+          "correct": "J’ai déménagé il y a deux ans.",
+          "why_zh_tw": "搬家事件發生在兩年前。"
+        }
+      ],
+      "supplement_zh_tw": "dans deux jours = in two days（兩天後）；en deux jours = in two days（花兩天完成）。這兩個對比為自編延伸，不是本頁正式文法。"
+    }
+  ],
+  "readings": [
+    {
+      "id": "u01-a",
+      "document_label": "A",
+      "title_fr": "Gaël Faye, artiste multi-talents",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "La journaliste : Bonjour Gaël Faye ! Gaël Faye : Bonjour !",
+          "en": "Journalist: Hello, Gaël Faye! Gaël Faye: Hello!",
+          "zh_tw": "記者與 Gaël Faye 打招呼。"
+        },
+        {
+          "fr": "La journaliste : Vous êtes écrivain, musicien, compositeur et interprète… et scénariste. Gaël Faye : Oui.",
+          "en": "Journalist: You are a writer, musician, composer and performer… and a screenwriter. Gaël Faye: Yes.",
+          "zh_tw": "他兼具作家、音樂家、作曲家、表演者及編劇身分。"
+        },
+        {
+          "fr": "La journaliste : Vous êtes né au Burundi d’une mère rwandaise et d’un père français. Vous avez grandi là-bas puis vous êtes venu en France en 1995. Vous avez fait vos études à Versailles. Vous êtes devenu trader à Londres. Gaël Faye : Non, pas vraiment trader. J’ai…",
+          "en": "Journalist: You were born in Burundi to a Rwandan mother and a French father. You grew up there and then came to France in 1995. You studied in Versailles. You became a trader in London. Gaël Faye: No, not exactly a trader. I…",
+          "zh_tw": "記者介紹他的出生背景、成長、留學與職涯；他糾正 trader 的描述。"
+        },
+        {
+          "fr": "La journaliste : On va en reparler. Finalement, vous avez changé de vie, vous vous êtes tourné vers la musique. Et, après votre premier album Pili pili sur un croissant au beurre, une éditrice vous a contacté pour vous proposer d’écrire un livre, ce que vous avez fait. Donc c’était Petit pays, ça c’était en 2016, et c’est votre seul livre à ce jour.",
+          "en": "Journalist: We’ll come back to that. Eventually, you changed your life and turned to music. After your first album, Pili pili sur un croissant au beurre, a publisher contacted you to suggest writing a book, which you did. That was Petit pays, in 2016, and it is your only book to date.",
+          "zh_tw": "他轉向音樂，後來在出版人邀請下寫了《Petit pays》。這是訪談當時的資訊。"
+        },
+        {
+          "fr": "C’est un roman inspiré par votre enfance au Burundi. Un million d’exemplaires dans le monde, beaucoup de prix, le Goncourt des lycéens par exemple. Et il vient d’être adapté en film qui est sorti en août et que vous avez coécrit.",
+          "en": "It is a novel inspired by your childhood in Burundi. A million copies worldwide, many awards, such as the Prix Goncourt des lycéens. It has just been adapted into a film that came out in August and that you co-wrote.",
+          "zh_tw": "小說取材自童年，獲獎且改編成電影。"
+        },
+        {
+          "fr": "Entre-temps, vous avez écrit deux autres albums de musique, et puis vous avez un livre, un album pour la jeunesse, qui sort aux Arènes, et bientôt un nouveau disque.",
+          "en": "In the meantime, you wrote two more music albums, and you have a book, an illustrated book for young readers, coming out with Les Arènes, and a new record coming soon.",
+          "zh_tw": "其間也創作其他專輯與兒童／青少年讀物。"
+        }
+      ],
+      "grammar_notes": [
+        "vous êtes né / venu / devenu：être + 過去分詞。",
+        "vous avez grandi / fait / écrit：avoir + 過去分詞。",
+        "venir de + infinitif：剛剛做某事（補充）。"
+      ],
+      "key_expressions": [
+        "faire ses études",
+        "se tourner vers",
+        "à ce jour",
+        "entre-temps"
+      ],
+      "translation_status": "prior_transcription_not_rechecked",
+      "key_grammar": [],
+      "pairs": [
+        [
+          "La journaliste : Bonjour Gaël Faye ! Gaël Faye : Bonjour !",
+          "Journalist: Hello, Gaël Faye! Gaël Faye: Hello!"
+        ],
+        [
+          "La journaliste : Vous êtes écrivain, musicien, compositeur et interprète… et scénariste. Gaël Faye : Oui.",
+          "Journalist: You are a writer, musician, composer and performer… and a screenwriter. Gaël Faye: Yes."
+        ],
+        [
+          "La journaliste : Vous êtes né au Burundi d’une mère rwandaise et d’un père français. Vous avez grandi là-bas puis vous êtes venu en France en 1995. Vous avez fait vos études à Versailles. Vous êtes devenu trader à Londres. Gaël Faye : Non, pas vraiment trader. J’ai…",
+          "Journalist: You were born in Burundi to a Rwandan mother and a French father. You grew up there and then came to France in 1995. You studied in Versailles. You became a trader in London. Gaël Faye: No, not exactly a trader. I…"
+        ],
+        [
+          "La journaliste : On va en reparler. Finalement, vous avez changé de vie, vous vous êtes tourné vers la musique. Et, après votre premier album Pili pili sur un croissant au beurre, une éditrice vous a contacté pour vous proposer d’écrire un livre, ce que vous avez fait. Donc c’était Petit pays, ça c’était en 2016, et c’est votre seul livre à ce jour.",
+          "Journalist: We’ll come back to that. Eventually, you changed your life and turned to music. After your first album, Pili pili sur un croissant au beurre, a publisher contacted you to suggest writing a book, which you did. That was Petit pays, in 2016, and it is your only book to date."
+        ],
+        [
+          "C’est un roman inspiré par votre enfance au Burundi. Un million d’exemplaires dans le monde, beaucoup de prix, le Goncourt des lycéens par exemple. Et il vient d’être adapté en film qui est sorti en août et que vous avez coécrit.",
+          "It is a novel inspired by your childhood in Burundi. A million copies worldwide, many awards, such as the Prix Goncourt des lycéens. It has just been adapted into a film that came out in August and that you co-wrote."
+        ],
+        [
+          "Entre-temps, vous avez écrit deux autres albums de musique, et puis vous avez un livre, un album pour la jeunesse, qui sort aux Arènes, et bientôt un nouveau disque.",
+          "In the meantime, you wrote two more music albums, and you have a book, an illustrated book for young readers, coming out with Les Arènes, and a new record coming soon."
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "La journaliste",
+          "Gaël Faye"
+        ],
+        "en": [
+          "Journalist",
+          "Gaël Faye"
+        ]
+      },
+      "focus_pairs": [
+        [
+          [
+            "La journaliste : Bonjour Gaël Faye ! ",
+            "Journalist: Hello, Gaël Faye! "
+          ],
+          [
+            "Gaël Faye : Bonjour !",
+            "Gaël Faye: Hello!"
+          ]
+        ],
+        [
+          [
+            "La journaliste : Vous êtes écrivain, musicien, compositeur et interprète… et scénariste. ",
+            "Journalist: You are a writer, musician, composer and performer… and a screenwriter. "
+          ],
+          [
+            "Gaël Faye : Oui.",
+            "Gaël Faye: Yes."
+          ]
+        ],
+        [
+          [
+            "La journaliste : Vous êtes né au Burundi d’une mère rwandaise et d’un père français. ",
+            "Journalist: You were born in Burundi to a Rwandan mother and a French father. "
+          ],
+          [
+            "Vous avez grandi là-bas puis vous êtes venu en France en 1995. ",
+            "You grew up there and then came to France in 1995. "
+          ],
+          [
+            "Vous avez fait vos études à Versailles. ",
+            "You studied in Versailles. "
+          ],
+          [
+            "Vous êtes devenu trader à Londres. ",
+            "You became a trader in London. "
+          ],
+          [
+            "Gaël Faye : Non, pas vraiment trader. ",
+            "Gaël Faye: No, not exactly a trader. "
+          ],
+          [
+            "J’ai…",
+            "I…"
+          ]
+        ],
+        [
+          [
+            "La journaliste : On va en reparler. ",
+            "Journalist: We’ll come back to that. "
+          ],
+          [
+            "Finalement, vous avez changé de vie, vous vous êtes tourné vers la musique. ",
+            "Eventually, you changed your life and turned to music. "
+          ],
+          [
+            "Et, après votre premier album Pili pili sur un croissant au beurre, une éditrice vous a contacté pour vous proposer d’écrire un livre, ce que vous avez fait. ",
+            "After your first album, Pili pili sur un croissant au beurre, a publisher contacted you to suggest writing a book, which you did. "
+          ],
+          [
+            "Donc c’était Petit pays, ça c’était en 2016, et c’est votre seul livre à ce jour.",
+            "That was Petit pays, in 2016, and it is your only book to date."
+          ]
+        ],
+        [
+          [
+            "C’est un roman inspiré par votre enfance au Burundi. ",
+            "It is a novel inspired by your childhood in Burundi. "
+          ],
+          [
+            "Un million d’exemplaires dans le monde, beaucoup de prix, le Goncourt des lycéens par exemple. ",
+            "A million copies worldwide, many awards, such as the Prix Goncourt des lycéens. "
+          ],
+          [
+            "Et il vient d’être adapté en film qui est sorti en août et que vous avez coécrit.",
+            "It has just been adapted into a film that came out in August and that you co-wrote."
+          ]
+        ],
+        [
+          [
+            "Entre-temps, vous avez écrit deux autres albums de musique, et puis vous avez un livre, un album pour la jeunesse, qui sort aux Arènes, et bientôt un nouveau disque.",
+            "In the meantime, you wrote two more music albums, and you have a book, an illustrated book for young readers, coming out with Les Arènes, and a new record coming soon."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "u01-b",
+      "document_label": "B",
+      "title_fr": "Une histoire d’amour comme au cinéma",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Leïla Bekhti, l’actrice de la comédie française culte Tout ce qui brille, a raconté dans un long entretien avec le magazine Paris Match sa rencontre avec son mari, Tahar Rahim.",
+          "en": "Leïla Bekhti, the actress from the cult French comedy Tout ce qui brille, described how she met her husband, Tahar Rahim, in a long interview with Paris Match.",
+          "zh_tw": "女演員在訪談中回憶與丈夫相遇的經過。"
+        },
+        {
+          "fr": "Leur coup de foudre. Les deux acteurs ont fait connaissance en 2008 sur le tournage du film de Jacques Audiard Un Prophète. Immédiatement, il y a eu une connexion entre eux, mais ils ont choisi de rester professionnels et de prendre leur temps. Ils ont rejoué ensemble dans la série Netflix The Eddy.",
+          "en": "Their love at first sight. The two actors met in 2008 on the set of Jacques Audiard’s film Un Prophète. There was an immediate connection between them, but they chose to remain professional and take their time. They worked together again in the Netflix series The Eddy.",
+          "zh_tw": "兩人在電影拍攝現場相識，互有好感，但選擇慢慢來。"
+        },
+        {
+          "fr": "Leur vie de famille. Ils se sont mariés deux ans après leur rencontre. Et, encore une fois, ils ont pris leur temps avant d’agrandir la famille. Leur premier enfant Souleymane est né en 2017. Ils ont ensuite accueilli une petite fille en 2020. Ils ont eu leur troisième enfant en 2021, mais ils n’ont pas voulu dire son prénom aux médias.",
+          "en": "Their family life. They married two years after meeting. Once again, they took their time before expanding their family. Their first child, Souleymane, was born in 2017. They then welcomed a baby girl in 2020. They had their third child in 2021 but did not want to reveal the child’s first name to the media.",
+          "zh_tw": "他們相識兩年後結婚；文章記載截至2021年的家庭情況。"
+        },
+        {
+          "fr": "À propos de Leïla Bekhti, Tahar Rahim a déclaré dans une interview avec le magazine Elle : « Je l’aime comme un fou. C’est ma femme, mon amour, ma meilleure amie. » C’est un couple de stars uni et très discret.",
+          "en": "Speaking about Leïla Bekhti in an interview with Elle, Tahar Rahim said: “I love her madly. She is my wife, my love, my best friend.” They are a close and very private celebrity couple.",
+          "zh_tw": "丈夫表達愛意；文章形容兩人親密而低調。"
+        }
+      ],
+      "grammar_notes": [
+        "ont fait connaissance：avoir + fait。",
+        "se sont mariés：代名動詞用 être。",
+        "n’ont pas voulu：否定夾住助動詞。"
+      ],
+      "key_expressions": [
+        "avoir un coup de foudre",
+        "prendre son temps",
+        "faire connaissance",
+        "à propos de",
+        "comme un fou"
+      ],
+      "translation_status": "full_text_translated",
+      "key_grammar": [],
+      "pairs": [
+        [
+          "Leïla Bekhti, l’actrice de la comédie française culte Tout ce qui brille, a raconté dans un long entretien avec le magazine Paris Match sa rencontre avec son mari, Tahar Rahim.",
+          "Leïla Bekhti, the actress from the cult French comedy Tout ce qui brille, described how she met her husband, Tahar Rahim, in a long interview with Paris Match."
+        ],
+        [
+          "Leur coup de foudre. Les deux acteurs ont fait connaissance en 2008 sur le tournage du film de Jacques Audiard Un Prophète. Immédiatement, il y a eu une connexion entre eux, mais ils ont choisi de rester professionnels et de prendre leur temps. Ils ont rejoué ensemble dans la série Netflix The Eddy.",
+          "Their love at first sight. The two actors met in 2008 on the set of Jacques Audiard’s film Un Prophète. There was an immediate connection between them, but they chose to remain professional and take their time. They worked together again in the Netflix series The Eddy."
+        ],
+        [
+          "Leur vie de famille. Ils se sont mariés deux ans après leur rencontre. Et, encore une fois, ils ont pris leur temps avant d’agrandir la famille. Leur premier enfant Souleymane est né en 2017. Ils ont ensuite accueilli une petite fille en 2020. Ils ont eu leur troisième enfant en 2021, mais ils n’ont pas voulu dire son prénom aux médias.",
+          "Their family life. They married two years after meeting. Once again, they took their time before expanding their family. Their first child, Souleymane, was born in 2017. They then welcomed a baby girl in 2020. They had their third child in 2021 but did not want to reveal the child’s first name to the media."
+        ],
+        [
+          "À propos de Leïla Bekhti, Tahar Rahim a déclaré dans une interview avec le magazine Elle : « Je l’aime comme un fou. C’est ma femme, mon amour, ma meilleure amie. » C’est un couple de stars uni et très discret.",
+          "Speaking about Leïla Bekhti in an interview with Elle, Tahar Rahim said: “I love her madly. She is my wife, my love, my best friend.” They are a close and very private celebrity couple."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Leïla Bekhti, l’actrice de la comédie française culte Tout ce qui brille, a raconté dans un long entretien avec le magazine Paris Match sa rencontre avec son mari, Tahar Rahim.",
+            "Leïla Bekhti, the actress from the cult French comedy Tout ce qui brille, described how she met her husband, Tahar Rahim, in a long interview with Paris Match."
+          ]
+        ],
+        [
+          [
+            "Leur coup de foudre. ",
+            "Their love at first sight. "
+          ],
+          [
+            "Les deux acteurs ont fait connaissance en 2008 sur le tournage du film de Jacques Audiard Un Prophète. ",
+            "The two actors met in 2008 on the set of Jacques Audiard’s film Un Prophète. "
+          ],
+          [
+            "Immédiatement, il y a eu une connexion entre eux, mais ils ont choisi de rester professionnels et de prendre leur temps. ",
+            "There was an immediate connection between them, but they chose to remain professional and take their time. "
+          ],
+          [
+            "Ils ont rejoué ensemble dans la série Netflix The Eddy.",
+            "They worked together again in the Netflix series The Eddy."
+          ]
+        ],
+        [
+          [
+            "Leur vie de famille. ",
+            "Their family life. "
+          ],
+          [
+            "Ils se sont mariés deux ans après leur rencontre. ",
+            "They married two years after meeting. "
+          ],
+          [
+            "Et, encore une fois, ils ont pris leur temps avant d’agrandir la famille. ",
+            "Once again, they took their time before expanding their family. "
+          ],
+          [
+            "Leur premier enfant Souleymane est né en 2017. ",
+            "Their first child, Souleymane, was born in 2017. "
+          ],
+          [
+            "Ils ont ensuite accueilli une petite fille en 2020. ",
+            "They then welcomed a baby girl in 2020. "
+          ],
+          [
+            "Ils ont eu leur troisième enfant en 2021, mais ils n’ont pas voulu dire son prénom aux médias.",
+            "They had their third child in 2021 but did not want to reveal the child’s first name to the media."
+          ]
+        ],
+        [
+          [
+            "À propos de Leïla Bekhti, Tahar Rahim a déclaré dans une interview avec le magazine Elle : « Je l’aime comme un fou. ",
+            "Speaking about Leïla Bekhti in an interview with Elle, Tahar Rahim said: “I love her madly. "
+          ],
+          [
+            "C’est ma femme, mon amour, ma meilleure amie. » ",
+            "She is my wife, my love, my best friend.” "
+          ],
+          [
+            "C’est un couple de stars uni et très discret.",
+            "They are a close and very private celebrity couple."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "u01-c",
+      "document_label": "C",
+      "title_fr": "Ma vie en France",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Le présentateur : Bonjour, bienvenue dans notre podcast Ma vie en France. Aujourd’hui nous sommes avec Giulia. Elle est italienne et elle va nous raconter son parcours. Bonjour Giulia ! Vous venez de Rome, c’est ça ? Giulia : Oui, j’ai grandi dans un petit village près de Rome.",
+          "en": "Host: Hello, welcome to our podcast My Life in France. Today we are with Giulia. She is Italian and is going to tell us about her journey. Hello, Giulia! You come from Rome, right? Giulia: Yes, I grew up in a small village near Rome.",
+          "zh_tw": "主持人邀請義大利女生分享人生經歷。"
+        },
+        {
+          "fr": "Le présentateur : Quand avez-vous décidé de venir vivre en France ? Giulia : J’ai fait un séjour Erasmus à Bordeaux en 2019 et je suis tombée amoureuse de la France. Ensuite, je suis rentrée à Rome pour finir mes études. Un an plus tard, quand j’ai obtenu mon diplôme, j’ai décidé de revenir en France et je me suis installée à Lyon.",
+          "en": "Host: When did you decide to come and live in France? Giulia: I went on an Erasmus exchange in Bordeaux in 2019 and fell in love with France. Then I returned to Rome to finish my studies. A year later, when I got my degree, I decided to return to France and settled in Lyon.",
+          "zh_tw": "她交換後愛上法國，畢業後回法國定居。"
+        },
+        {
+          "fr": "Le présentateur : Vous aimez votre nouvelle vie à Lyon ? Giulia : Oui, j’adore cette ville et je me suis fait de nouveaux amis.",
+          "en": "Host: Do you like your new life in Lyon? Giulia: Yes, I love this city and I have made new friends.",
+          "zh_tw": "喜歡里昂的新生活，也交了新朋友。"
+        },
+        {
+          "fr": "Le présentateur : Vous vivez seule ? Giulia : En fait, quand je suis arrivée, j’ai rencontré un Français, nous avons vécu ensemble pendant un an, mais nous nous sommes séparés et j’ai déménagé. Maintenant, je suis célibataire et j’habite seule.",
+          "en": "Host: Do you live alone? Giulia: Actually, when I arrived, I met a French man. We lived together for a year, but we split up and I moved out. Now I’m single and live alone.",
+          "zh_tw": "她曾與伴侶同住一年，後來分手搬家。"
+        },
+        {
+          "fr": "Le présentateur : Et comment ça s’est passé au niveau professionnel ? Giulia : Je fais un stage dans une entreprise française mais il se termine bientôt, alors je compte chercher du travail dans une entreprise internationale.",
+          "en": "Host: And how did things go career-wise? Giulia: I’m doing an internship at a French company, but it’s ending soon, so I plan to look for work at an international company.",
+          "zh_tw": "她正在實習，計畫找國際企業的工作。"
+        },
+        {
+          "fr": "Le présentateur : Et vous avez l’intention de rester en France ? Giulia : Oui, j’ai pensé rentrer en Italie après ma séparation, mais c’est décidé : je reste en France !",
+          "en": "Host: And do you intend to stay in France? Giulia: Yes, I considered going back to Italy after my breakup, but I’ve made up my mind: I’m staying in France!",
+          "zh_tw": "她原本考慮回義大利，最後決定留下。"
+        }
+      ],
+      "grammar_notes": [
+        "pendant un an：持續一年。",
+        "je suis tombée / rentrée / arrivée / installée：女性主詞的配合。",
+        "je me suis fait de nouveaux amis：fait 不加 e，因為此處 se 不是直接受詞（延伸）。"
+      ],
+      "key_expressions": [
+        "faire un séjour Erasmus",
+        "obtenir un diplôme",
+        "se faire des amis",
+        "compter + infinitif",
+        "avoir l’intention de"
+      ],
+      "translation_status": "prior_transcription_not_rechecked",
+      "key_grammar": [],
+      "pairs": [
+        [
+          "Le présentateur : Bonjour, bienvenue dans notre podcast Ma vie en France. Aujourd’hui nous sommes avec Giulia. Elle est italienne et elle va nous raconter son parcours. Bonjour Giulia ! Vous venez de Rome, c’est ça ? Giulia : Oui, j’ai grandi dans un petit village près de Rome.",
+          "Host: Hello, welcome to our podcast My Life in France. Today we are with Giulia. She is Italian and is going to tell us about her journey. Hello, Giulia! You come from Rome, right? Giulia: Yes, I grew up in a small village near Rome."
+        ],
+        [
+          "Le présentateur : Quand avez-vous décidé de venir vivre en France ? Giulia : J’ai fait un séjour Erasmus à Bordeaux en 2019 et je suis tombée amoureuse de la France. Ensuite, je suis rentrée à Rome pour finir mes études. Un an plus tard, quand j’ai obtenu mon diplôme, j’ai décidé de revenir en France et je me suis installée à Lyon.",
+          "Host: When did you decide to come and live in France? Giulia: I went on an Erasmus exchange in Bordeaux in 2019 and fell in love with France. Then I returned to Rome to finish my studies. A year later, when I got my degree, I decided to return to France and settled in Lyon."
+        ],
+        [
+          "Le présentateur : Vous aimez votre nouvelle vie à Lyon ? Giulia : Oui, j’adore cette ville et je me suis fait de nouveaux amis.",
+          "Host: Do you like your new life in Lyon? Giulia: Yes, I love this city and I have made new friends."
+        ],
+        [
+          "Le présentateur : Vous vivez seule ? Giulia : En fait, quand je suis arrivée, j’ai rencontré un Français, nous avons vécu ensemble pendant un an, mais nous nous sommes séparés et j’ai déménagé. Maintenant, je suis célibataire et j’habite seule.",
+          "Host: Do you live alone? Giulia: Actually, when I arrived, I met a French man. We lived together for a year, but we split up and I moved out. Now I’m single and live alone."
+        ],
+        [
+          "Le présentateur : Et comment ça s’est passé au niveau professionnel ? Giulia : Je fais un stage dans une entreprise française mais il se termine bientôt, alors je compte chercher du travail dans une entreprise internationale.",
+          "Host: And how did things go career-wise? Giulia: I’m doing an internship at a French company, but it’s ending soon, so I plan to look for work at an international company."
+        ],
+        [
+          "Le présentateur : Et vous avez l’intention de rester en France ? Giulia : Oui, j’ai pensé rentrer en Italie après ma séparation, mais c’est décidé : je reste en France !",
+          "Host: And do you intend to stay in France? Giulia: Yes, I considered going back to Italy after my breakup, but I’ve made up my mind: I’m staying in France!"
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Le présentateur",
+          "Giulia"
+        ],
+        "en": [
+          "Host",
+          "Giulia"
+        ]
+      },
+      "focus_pairs": [
+        [
+          [
+            "Le présentateur : Bonjour, bienvenue dans notre podcast Ma vie en France. ",
+            "Host: Hello, welcome to our podcast My Life in France. "
+          ],
+          [
+            "Aujourd’hui nous sommes avec Giulia. ",
+            "Today we are with Giulia. "
+          ],
+          [
+            "Elle est italienne et elle va nous raconter son parcours. ",
+            "She is Italian and is going to tell us about her journey. "
+          ],
+          [
+            "Bonjour Giulia ! ",
+            "Hello, Giulia! "
+          ],
+          [
+            "Vous venez de Rome, c’est ça ? ",
+            "You come from Rome, right? "
+          ],
+          [
+            "Giulia : Oui, j’ai grandi dans un petit village près de Rome.",
+            "Giulia: Yes, I grew up in a small village near Rome."
+          ]
+        ],
+        [
+          [
+            "Le présentateur : Quand avez-vous décidé de venir vivre en France ? ",
+            "Host: When did you decide to come and live in France? "
+          ],
+          [
+            "Giulia : J’ai fait un séjour Erasmus à Bordeaux en 2019 et je suis tombée amoureuse de la France. ",
+            "Giulia: I went on an Erasmus exchange in Bordeaux in 2019 and fell in love with France. "
+          ],
+          [
+            "Ensuite, je suis rentrée à Rome pour finir mes études. ",
+            "Then I returned to Rome to finish my studies. "
+          ],
+          [
+            "Un an plus tard, quand j’ai obtenu mon diplôme, j’ai décidé de revenir en France et je me suis installée à Lyon.",
+            "A year later, when I got my degree, I decided to return to France and settled in Lyon."
+          ]
+        ],
+        [
+          [
+            "Le présentateur : Vous aimez votre nouvelle vie à Lyon ? ",
+            "Host: Do you like your new life in Lyon? "
+          ],
+          [
+            "Giulia : Oui, j’adore cette ville et je me suis fait de nouveaux amis.",
+            "Giulia: Yes, I love this city and I have made new friends."
+          ]
+        ],
+        [
+          [
+            "Le présentateur : Vous vivez seule ? ",
+            "Host: Do you live alone? "
+          ],
+          [
+            "Giulia : En fait, quand je suis arrivée, j’ai rencontré un Français, ",
+            "Giulia: Actually, when I arrived, I met a French man. "
+          ],
+          [
+            "nous avons vécu ensemble pendant un an, mais nous nous sommes séparés et j’ai déménagé. ",
+            "We lived together for a year, but we split up and I moved out. "
+          ],
+          [
+            "Maintenant, je suis célibataire et j’habite seule.",
+            "Now I’m single and live alone."
+          ]
+        ],
+        [
+          [
+            "Le présentateur : Et comment ça s’est passé au niveau professionnel ? ",
+            "Host: And how did things go career-wise? "
+          ],
+          [
+            "Giulia : Je fais un stage dans une entreprise française mais il se termine bientôt, alors je compte chercher du travail dans une entreprise internationale.",
+            "Giulia: I’m doing an internship at a French company, but it’s ending soon, so I plan to look for work at an international company."
+          ]
+        ],
+        [
+          [
+            "Le présentateur : Et vous avez l’intention de rester en France ? ",
+            "Host: And do you intend to stay in France? "
+          ],
+          [
+            "Giulia : Oui, j’ai pensé rentrer en Italie après ma séparation, mais c’est décidé : je reste en France !",
+            "Giulia: Yes, I considered going back to Italy after my breakup, but I’ve made up my mind: I’m staying in France!"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "u01-d",
+      "document_label": "D",
+      "title_fr": "Vacances en famille",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Ça y est, c’est les vacances ! Tout est prêt, vous n’avez rien oublié ? C’est l’occasion de faire des sorties et, pourquoi pas, du sport ensemble. Mais faire du sport en famille, ce n’est jamais simple : il faut trouver une activité pour tout le monde. Voici quelques idées d’activités sportives à pratiquer en famille cet été.",
+          "en": "Here we are, it’s the holidays! Everything is ready; you haven’t forgotten anything, have you? It’s a chance to go out and, why not, do sports together. But doing sports as a family is never easy: you have to find an activity for everyone. Here are some ideas for sports to enjoy as a family this summer.",
+          "zh_tw": "假期適合全家一起出遊，文章介紹各種家庭運動。"
+        },
+        {
+          "fr": "Le canoë-kayak. C’est l’activité familiale idéale quand il fait beau. Entre loisir nautique et véritable sport, vous pouvez faire une balade de plusieurs heures sur une rivière ou un fleuve, voir des paysages superbes et profiter de l’eau fraîche.",
+          "en": "Canoeing and kayaking. It is the ideal family activity when the weather is nice. Somewhere between a water-based leisure activity and a real sport, you can go on a trip lasting several hours on a river, see magnificent scenery and enjoy the cool water.",
+          "zh_tw": "介紹划獨木舟及沿途的美景。"
+        },
+        {
+          "fr": "Le stand-up paddle. C’est la star des sports d’eau en famille. Ce sport simple et accessible est très agréable pour s’amuser tous ensemble. Il faut juste tenir debout sur une planche et pagayer !",
+          "en": "Stand-up paddleboarding. It is the star of family water sports. This simple and accessible sport is great fun for everyone together. You just have to stand on a board and paddle!",
+          "zh_tw": "立式划槳簡單且適合家庭。"
+        },
+        {
+          "fr": "Le vélo. Si votre famille n’aime pas trop les sports aquatiques, il y a l’option vélo ! En plus d’offrir un moment en plein air au milieu de beaux paysages, le vélo est un bon moyen de rester en bonne santé.",
+          "en": "Cycling. If your family is not very keen on water sports, cycling is an option! Besides offering time outdoors among beautiful landscapes, cycling is a good way to stay healthy.",
+          "zh_tw": "不喜歡水上運動可選騎腳踏車。"
+        },
+        {
+          "fr": "La via ferrata. C’est l’aventure familiale parfaite ! Entre randonnée et escalade, cette activité sportive permet de découvrir d’une autre manière la montagne et la nature. Du matériel de sécurité est présent sur tout le parcours et permet aux plus petits de monter sans problème.",
+          "en": "Via ferrata. It is the perfect family adventure! Somewhere between hiking and climbing, this sport lets you discover the mountains and nature in a different way. Safety equipment is provided along the entire route and allows the younger children to climb without difficulty.",
+          "zh_tw": "鐵索攀登結合健行及攀岩。"
+        }
+      ],
+      "grammar_notes": [
+        "n’avez rien oublié：rien 放在 avoir 後。",
+        "ce n’est jamais simple：從不簡單。",
+        "permettre de + infinitif / permettre à quelqu’un de + infinitif。"
+      ],
+      "key_expressions": [
+        "ça y est",
+        "c’est l’occasion de",
+        "profiter de",
+        "en plein air",
+        "rester en bonne santé"
+      ],
+      "translation_status": "full_text_translated",
+      "key_grammar": [],
+      "pairs": [
+        [
+          "Ça y est, c’est les vacances ! Tout est prêt, vous n’avez rien oublié ? C’est l’occasion de faire des sorties et, pourquoi pas, du sport ensemble. Mais faire du sport en famille, ce n’est jamais simple : il faut trouver une activité pour tout le monde. Voici quelques idées d’activités sportives à pratiquer en famille cet été.",
+          "Here we are, it’s the holidays! Everything is ready; you haven’t forgotten anything, have you? It’s a chance to go out and, why not, do sports together. But doing sports as a family is never easy: you have to find an activity for everyone. Here are some ideas for sports to enjoy as a family this summer."
+        ],
+        [
+          "Le canoë-kayak. C’est l’activité familiale idéale quand il fait beau. Entre loisir nautique et véritable sport, vous pouvez faire une balade de plusieurs heures sur une rivière ou un fleuve, voir des paysages superbes et profiter de l’eau fraîche.",
+          "Canoeing and kayaking. It is the ideal family activity when the weather is nice. Somewhere between a water-based leisure activity and a real sport, you can go on a trip lasting several hours on a river, see magnificent scenery and enjoy the cool water."
+        ],
+        [
+          "Le stand-up paddle. C’est la star des sports d’eau en famille. Ce sport simple et accessible est très agréable pour s’amuser tous ensemble. Il faut juste tenir debout sur une planche et pagayer !",
+          "Stand-up paddleboarding. It is the star of family water sports. This simple and accessible sport is great fun for everyone together. You just have to stand on a board and paddle!"
+        ],
+        [
+          "Le vélo. Si votre famille n’aime pas trop les sports aquatiques, il y a l’option vélo ! En plus d’offrir un moment en plein air au milieu de beaux paysages, le vélo est un bon moyen de rester en bonne santé.",
+          "Cycling. If your family is not very keen on water sports, cycling is an option! Besides offering time outdoors among beautiful landscapes, cycling is a good way to stay healthy."
+        ],
+        [
+          "La via ferrata. C’est l’aventure familiale parfaite ! Entre randonnée et escalade, cette activité sportive permet de découvrir d’une autre manière la montagne et la nature. Du matériel de sécurité est présent sur tout le parcours et permet aux plus petits de monter sans problème.",
+          "Via ferrata. It is the perfect family adventure! Somewhere between hiking and climbing, this sport lets you discover the mountains and nature in a different way. Safety equipment is provided along the entire route and allows the younger children to climb without difficulty."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Ça y est, c’est les vacances ! ",
+            "Here we are, it’s the holidays! "
+          ],
+          [
+            "Tout est prêt, ",
+            "Everything is ready; "
+          ],
+          [
+            "vous n’avez rien oublié ? ",
+            "you haven’t forgotten anything, have you? "
+          ],
+          [
+            "C’est l’occasion de faire des sorties et, pourquoi pas, du sport ensemble. ",
+            "It’s a chance to go out and, why not, do sports together. "
+          ],
+          [
+            "Mais faire du sport en famille, ce n’est jamais simple : il faut trouver une activité pour tout le monde. ",
+            "But doing sports as a family is never easy: you have to find an activity for everyone. "
+          ],
+          [
+            "Voici quelques idées d’activités sportives à pratiquer en famille cet été.",
+            "Here are some ideas for sports to enjoy as a family this summer."
+          ]
+        ],
+        [
+          [
+            "Le canoë-kayak. ",
+            "Canoeing and kayaking. "
+          ],
+          [
+            "C’est l’activité familiale idéale quand il fait beau. ",
+            "It is the ideal family activity when the weather is nice. "
+          ],
+          [
+            "Entre loisir nautique et véritable sport, vous pouvez faire une balade de plusieurs heures sur une rivière ou un fleuve, voir des paysages superbes et profiter de l’eau fraîche.",
+            "Somewhere between a water-based leisure activity and a real sport, you can go on a trip lasting several hours on a river, see magnificent scenery and enjoy the cool water."
+          ]
+        ],
+        [
+          [
+            "Le stand-up paddle. ",
+            "Stand-up paddleboarding. "
+          ],
+          [
+            "C’est la star des sports d’eau en famille. ",
+            "It is the star of family water sports. "
+          ],
+          [
+            "Ce sport simple et accessible est très agréable pour s’amuser tous ensemble. ",
+            "This simple and accessible sport is great fun for everyone together. "
+          ],
+          [
+            "Il faut juste tenir debout sur une planche et pagayer !",
+            "You just have to stand on a board and paddle!"
+          ]
+        ],
+        [
+          [
+            "Le vélo. ",
+            "Cycling. "
+          ],
+          [
+            "Si votre famille n’aime pas trop les sports aquatiques, ",
+            "If your family is not very keen on water sports, "
+          ],
+          [
+            "il y a l’option vélo ! ",
+            "cycling is an option! "
+          ],
+          [
+            "En plus d’offrir un moment en plein air au milieu de beaux paysages, le vélo est un bon moyen de rester en bonne santé.",
+            "Besides offering time outdoors among beautiful landscapes, cycling is a good way to stay healthy."
+          ]
+        ],
+        [
+          [
+            "La via ferrata. ",
+            "Via ferrata. "
+          ],
+          [
+            "C’est l’aventure familiale parfaite ! ",
+            "It is the perfect family adventure! "
+          ],
+          [
+            "Entre randonnée et escalade, cette activité sportive permet de découvrir d’une autre manière la montagne et la nature. ",
+            "Somewhere between hiking and climbing, this sport lets you discover the mountains and nature in a different way. "
+          ],
+          [
+            "Du matériel de sécurité est présent sur tout le parcours et permet aux plus petits de monter sans problème.",
+            "Safety equipment is provided along the entire route and allows the younger children to climb without difficulty."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "u01-e",
+      "document_label": "E",
+      "title_fr": "Nos activités du week-end",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Lucie : Salut Christophe, ça va ? Tu as passé un bon week-end ? Christophe : Salut Lucie ! Oui, ça va, je n’ai rien fait de spécial, je suis resté à la maison en famille.",
+          "en": "Lucie: Hi Christophe, how are you? Did you have a good weekend? Christophe: Hi Lucie! Yes, I’m fine. I didn’t do anything special; I stayed home with my family.",
+          "zh_tw": "週末問候，Christophe 待在家裡。"
+        },
+        {
+          "fr": "Lucie : Et qu’est-ce que vous avez fait ? Christophe : J’ai fait du bricolage et du jardinage, les enfants ont joué aux jeux vidéo et Élodie a fait de la peinture. Elle a commencé un nouveau tableau.",
+          "en": "Lucie: And what did you do? Christophe: I did some DIY and gardening, the children played video games and Élodie did some painting. She started a new painting.",
+          "zh_tw": "分享各自的居家活動。"
+        },
+        {
+          "fr": "Lucie : Ah, super ! Et samedi soir, vous êtes sortis ? Christophe : Non, on a regardé un match de foot. Et toi ? Lucie : Alors, samedi on a accompagné les enfants à leur compétition de judo. Et le soir nous sommes allés au festival Jazz à Vienne.",
+          "en": "Lucie: Oh, great! And did you go out on Saturday evening? Christophe: No, we watched a football match. What about you? Lucie: Well, on Saturday we took the children to their judo competition. In the evening we went to the Jazz à Vienne festival.",
+          "zh_tw": "Christophe 看球賽；Lucie 家人去柔道比賽及爵士音樂節。"
+        },
+        {
+          "fr": "Christophe : Ah, je ne suis jamais allé à ce festival. Vous avez aimé ? Lucie : Oui, moi j’ai adoré le concert, mais mes enfants ne sont pas fans de jazz. Et dimanche, nous sommes allés à l’accrobranche. Nous nous sommes bien amusés !",
+          "en": "Christophe: Oh, I’ve never been to that festival. Did you like it? Lucie: Yes, I loved the concert, but my children aren’t jazz fans. On Sunday we went to a treetop adventure park. We had a great time!",
+          "zh_tw": "她喜歡音樂會，孩子則不愛爵士；隔天去樹上冒險活動。"
+        },
+        {
+          "fr": "Christophe : Ah, moi aussi j’aime bien sortir, mais pas mes enfants, c’est pas du tout leur truc. Ils ne veulent rien faire le week-end. Ils ne voient personne et ils ne veulent plus jouer à des jeux de société, ni aller au ciné en famille. Leur passion, c’est les jeux vidéo. Lucie : Ah oui, c’est normal, ce sont des ados maintenant.",
+          "en": "Christophe: Oh, I like going out too, but my children don’t; it’s not their thing at all. They don’t want to do anything at weekends. They don’t see anyone and no longer want to play board games or go to the cinema with the family. Their passion is video games. Lucie: Oh yes, that’s normal; they’re teenagers now.",
+          "zh_tw": "孩子不想出門，只對電玩有興趣。"
+        }
+      ],
+      "grammar_notes": [
+        "ne…rien / personne / jamais / plus：本課否定句的四種用法。",
+        "jouer à + 遊戲/運動；faire de + 活動。",
+        "ciné、foot、ados 是口語縮寫。"
+      ],
+      "key_expressions": [
+        "passer un bon week-end",
+        "ne rien faire de spécial",
+        "être fan de",
+        "ce n’est pas mon truc",
+        "bien s’amuser"
+      ],
+      "translation_status": "prior_transcription_not_rechecked",
+      "key_grammar": [],
+      "pairs": [
+        [
+          "Lucie : Salut Christophe, ça va ? Tu as passé un bon week-end ? Christophe : Salut Lucie ! Oui, ça va, je n’ai rien fait de spécial, je suis resté à la maison en famille.",
+          "Lucie: Hi Christophe, how are you? Did you have a good weekend? Christophe: Hi Lucie! Yes, I’m fine. I didn’t do anything special; I stayed home with my family."
+        ],
+        [
+          "Lucie : Et qu’est-ce que vous avez fait ? Christophe : J’ai fait du bricolage et du jardinage, les enfants ont joué aux jeux vidéo et Élodie a fait de la peinture. Elle a commencé un nouveau tableau.",
+          "Lucie: And what did you do? Christophe: I did some DIY and gardening, the children played video games and Élodie did some painting. She started a new painting."
+        ],
+        [
+          "Lucie : Ah, super ! Et samedi soir, vous êtes sortis ? Christophe : Non, on a regardé un match de foot. Et toi ? Lucie : Alors, samedi on a accompagné les enfants à leur compétition de judo. Et le soir nous sommes allés au festival Jazz à Vienne.",
+          "Lucie: Oh, great! And did you go out on Saturday evening? Christophe: No, we watched a football match. What about you? Lucie: Well, on Saturday we took the children to their judo competition. In the evening we went to the Jazz à Vienne festival."
+        ],
+        [
+          "Christophe : Ah, je ne suis jamais allé à ce festival. Vous avez aimé ? Lucie : Oui, moi j’ai adoré le concert, mais mes enfants ne sont pas fans de jazz. Et dimanche, nous sommes allés à l’accrobranche. Nous nous sommes bien amusés !",
+          "Christophe: Oh, I’ve never been to that festival. Did you like it? Lucie: Yes, I loved the concert, but my children aren’t jazz fans. On Sunday we went to a treetop adventure park. We had a great time!"
+        ],
+        [
+          "Christophe : Ah, moi aussi j’aime bien sortir, mais pas mes enfants, c’est pas du tout leur truc. Ils ne veulent rien faire le week-end. Ils ne voient personne et ils ne veulent plus jouer à des jeux de société, ni aller au ciné en famille. Leur passion, c’est les jeux vidéo. Lucie : Ah oui, c’est normal, ce sont des ados maintenant.",
+          "Christophe: Oh, I like going out too, but my children don’t; it’s not their thing at all. They don’t want to do anything at weekends. They don’t see anyone and no longer want to play board games or go to the cinema with the family. Their passion is video games. Lucie: Oh yes, that’s normal; they’re teenagers now."
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Lucie",
+          "Christophe"
+        ],
+        "en": [
+          "Lucie",
+          "Christophe"
+        ]
+      },
+      "focus_pairs": [
+        [
+          [
+            "Lucie : Salut Christophe, ça va ? ",
+            "Lucie: Hi Christophe, how are you? "
+          ],
+          [
+            "Tu as passé un bon week-end ? ",
+            "Did you have a good weekend? "
+          ],
+          [
+            "Christophe : Salut Lucie ! ",
+            "Christophe: Hi Lucie! "
+          ],
+          [
+            "Oui, ça va, ",
+            "Yes, I’m fine. "
+          ],
+          [
+            "je n’ai rien fait de spécial, ",
+            "I didn’t do anything special; "
+          ],
+          [
+            "je suis resté à la maison en famille.",
+            "I stayed home with my family."
+          ]
+        ],
+        [
+          [
+            "Lucie : Et qu’est-ce que vous avez fait ? ",
+            "Lucie: And what did you do? "
+          ],
+          [
+            "Christophe : J’ai fait du bricolage et du jardinage, les enfants ont joué aux jeux vidéo et Élodie a fait de la peinture. ",
+            "Christophe: I did some DIY and gardening, the children played video games and Élodie did some painting. "
+          ],
+          [
+            "Elle a commencé un nouveau tableau.",
+            "She started a new painting."
+          ]
+        ],
+        [
+          [
+            "Lucie : Ah, super ! ",
+            "Lucie: Oh, great! "
+          ],
+          [
+            "Et samedi soir, vous êtes sortis ? ",
+            "And did you go out on Saturday evening? "
+          ],
+          [
+            "Christophe : Non, on a regardé un match de foot. ",
+            "Christophe: No, we watched a football match. "
+          ],
+          [
+            "Et toi ? ",
+            "What about you? "
+          ],
+          [
+            "Lucie : Alors, samedi on a accompagné les enfants à leur compétition de judo. ",
+            "Lucie: Well, on Saturday we took the children to their judo competition. "
+          ],
+          [
+            "Et le soir nous sommes allés au festival Jazz à Vienne.",
+            "In the evening we went to the Jazz à Vienne festival."
+          ]
+        ],
+        [
+          [
+            "Christophe : Ah, je ne suis jamais allé à ce festival. ",
+            "Christophe: Oh, I’ve never been to that festival. "
+          ],
+          [
+            "Vous avez aimé ? ",
+            "Did you like it? "
+          ],
+          [
+            "Lucie : Oui, moi j’ai adoré le concert, mais mes enfants ne sont pas fans de jazz. ",
+            "Lucie: Yes, I loved the concert, but my children aren’t jazz fans. "
+          ],
+          [
+            "Et dimanche, nous sommes allés à l’accrobranche. ",
+            "On Sunday we went to a treetop adventure park. "
+          ],
+          [
+            "Nous nous sommes bien amusés !",
+            "We had a great time!"
+          ]
+        ],
+        [
+          [
+            "Christophe : Ah, moi aussi j’aime bien sortir, mais pas mes enfants, ",
+            "Christophe: Oh, I like going out too, but my children don’t; "
+          ],
+          [
+            "c’est pas du tout leur truc. ",
+            "it’s not their thing at all. "
+          ],
+          [
+            "Ils ne veulent rien faire le week-end. ",
+            "They don’t want to do anything at weekends. "
+          ],
+          [
+            "Ils ne voient personne et ils ne veulent plus jouer à des jeux de société, ni aller au ciné en famille. ",
+            "They don’t see anyone and no longer want to play board games or go to the cinema with the family. "
+          ],
+          [
+            "Leur passion, c’est les jeux vidéo. ",
+            "Their passion is video games. "
+          ],
+          [
+            "Lucie : Ah oui, c’est normal, ",
+            "Lucie: Oh yes, that’s normal; "
+          ],
+          [
+            "ce sont des ados maintenant.",
+            "they’re teenagers now."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "u01-f",
+      "document_label": "F",
+      "title_fr": "Les Journées du patrimoine",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Nos bons plans en Île-de-France. Chaque année, les Journées du Patrimoine sont le bon plan de la rentrée culturelle : la découverte des plus beaux trésors de France. Cette année, à Paris et en Île-de-France, de nombreux musées, monuments, théâtres, châteaux et autres lieux culturels ouvrent leurs portes gratuitement et proposent de belles animations, visites guidées et expositions. En famille, entre amis, en couple ou en solitaire, cet évènement culturel est incontournable. Tout le monde y trouve son bonheur !",
+          "en": "Our top tips in Île-de-France. Every year, Heritage Days are a great opportunity at the start of the cultural season to discover France’s finest treasures. This year, in Paris and Île-de-France, many museums, monuments, theatres, castles and other cultural venues open their doors for free and offer wonderful activities, guided tours and exhibitions. With family, friends, as a couple or alone, this cultural event is not to be missed. There is something for everyone!",
+          "zh_tw": "介紹文化遺產日，各種場館免費開放。"
+        },
+        {
+          "fr": "Le Cirque d’hiver Bouglione. Pour la 38e édition des Journées du Patrimoine, les amateurs de spectacles se donnent rendez-vous au Cirque d’hiver Bouglione. C’est le plus ancien cirque en activité du monde. Au programme : une visite guidée inédite pour découvrir les coulisses du cirque !",
+          "en": "Cirque d’hiver Bouglione. For the 38th Heritage Days, show lovers meet at the Cirque d’hiver Bouglione. It is the oldest operating circus in the world. On the programme: a new guided tour to discover what goes on behind the scenes!",
+          "zh_tw": "馬戲團提供後台導覽；為教材當年的介紹。"
+        },
+        {
+          "fr": "Le Panthéon. Le Panthéon participe aux Journées du Patrimoine 2021 et ouvre ses portes. En plus de la visite gratuite de ce monument destiné aux Grands Hommes, une projection en plein air vous attend sur les façades du Panthéon.",
+          "en": "The Panthéon. The Panthéon is taking part in the 2021 Heritage Days and is opening its doors. In addition to a free visit to this monument dedicated to great historical figures, an outdoor projection awaits you on its façades.",
+          "zh_tw": "先賢祠免費參觀及戶外投影。"
+        },
+        {
+          "fr": "Le château de Fontainebleau. Le château de Fontainebleau participe bien aux Journées du Patrimoine. Cette année, en plus de la visite des grands appartements du Château, on peut apprendre le jeu de paume et rencontrer les artisans qui s’occupent du lieu !",
+          "en": "The Château de Fontainebleau. The Château de Fontainebleau is indeed taking part in Heritage Days. This year, besides visiting the grand apartments of the château, visitors can learn the game of jeu de paume and meet the craftspeople who look after the site!",
+          "zh_tw": "楓丹白露宮提供參觀與傳統球類活動。"
+        }
+      ],
+      "grammar_notes": [
+        "en plus de + nom：除了……之外。",
+        "le plus ancien：最高級，Unit 07 正式教學。",
+        "y：代替地點，Unit 02 正式教學。"
+      ],
+      "key_expressions": [
+        "un bon plan",
+        "ouvrir ses portes",
+        "une visite guidée",
+        "au programme",
+        "se donner rendez-vous"
+      ],
+      "translation_status": "full_text_translated",
+      "key_grammar": [],
+      "pairs": [
+        [
+          "Nos bons plans en Île-de-France. Chaque année, les Journées du Patrimoine sont le bon plan de la rentrée culturelle : la découverte des plus beaux trésors de France. Cette année, à Paris et en Île-de-France, de nombreux musées, monuments, théâtres, châteaux et autres lieux culturels ouvrent leurs portes gratuitement et proposent de belles animations, visites guidées et expositions. En famille, entre amis, en couple ou en solitaire, cet évènement culturel est incontournable. Tout le monde y trouve son bonheur !",
+          "Our top tips in Île-de-France. Every year, Heritage Days are a great opportunity at the start of the cultural season to discover France’s finest treasures. This year, in Paris and Île-de-France, many museums, monuments, theatres, castles and other cultural venues open their doors for free and offer wonderful activities, guided tours and exhibitions. With family, friends, as a couple or alone, this cultural event is not to be missed. There is something for everyone!"
+        ],
+        [
+          "Le Cirque d’hiver Bouglione. Pour la 38e édition des Journées du Patrimoine, les amateurs de spectacles se donnent rendez-vous au Cirque d’hiver Bouglione. C’est le plus ancien cirque en activité du monde. Au programme : une visite guidée inédite pour découvrir les coulisses du cirque !",
+          "Cirque d’hiver Bouglione. For the 38th Heritage Days, show lovers meet at the Cirque d’hiver Bouglione. It is the oldest operating circus in the world. On the programme: a new guided tour to discover what goes on behind the scenes!"
+        ],
+        [
+          "Le Panthéon. Le Panthéon participe aux Journées du Patrimoine 2021 et ouvre ses portes. En plus de la visite gratuite de ce monument destiné aux Grands Hommes, une projection en plein air vous attend sur les façades du Panthéon.",
+          "The Panthéon. The Panthéon is taking part in the 2021 Heritage Days and is opening its doors. In addition to a free visit to this monument dedicated to great historical figures, an outdoor projection awaits you on its façades."
+        ],
+        [
+          "Le château de Fontainebleau. Le château de Fontainebleau participe bien aux Journées du Patrimoine. Cette année, en plus de la visite des grands appartements du Château, on peut apprendre le jeu de paume et rencontrer les artisans qui s’occupent du lieu !",
+          "The Château de Fontainebleau. The Château de Fontainebleau is indeed taking part in Heritage Days. This year, besides visiting the grand apartments of the château, visitors can learn the game of jeu de paume and meet the craftspeople who look after the site!"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Nos bons plans en Île-de-France. ",
+            "Our top tips in Île-de-France. "
+          ],
+          [
+            "Chaque année, les Journées du Patrimoine sont le bon plan de la rentrée culturelle : la découverte des plus beaux trésors de France. ",
+            "Every year, Heritage Days are a great opportunity at the start of the cultural season to discover France’s finest treasures. "
+          ],
+          [
+            "Cette année, à Paris et en Île-de-France, de nombreux musées, monuments, théâtres, châteaux et autres lieux culturels ouvrent leurs portes gratuitement et proposent de belles animations, visites guidées et expositions. ",
+            "This year, in Paris and Île-de-France, many museums, monuments, theatres, castles and other cultural venues open their doors for free and offer wonderful activities, guided tours and exhibitions. "
+          ],
+          [
+            "En famille, entre amis, en couple ou en solitaire, cet évènement culturel est incontournable. ",
+            "With family, friends, as a couple or alone, this cultural event is not to be missed. "
+          ],
+          [
+            "Tout le monde y trouve son bonheur !",
+            "There is something for everyone!"
+          ]
+        ],
+        [
+          [
+            "Le Cirque d’hiver Bouglione. ",
+            "Cirque d’hiver Bouglione. "
+          ],
+          [
+            "Pour la 38e édition des Journées du Patrimoine, les amateurs de spectacles se donnent rendez-vous au Cirque d’hiver Bouglione. ",
+            "For the 38th Heritage Days, show lovers meet at the Cirque d’hiver Bouglione. "
+          ],
+          [
+            "C’est le plus ancien cirque en activité du monde. ",
+            "It is the oldest operating circus in the world. "
+          ],
+          [
+            "Au programme : une visite guidée inédite pour découvrir les coulisses du cirque !",
+            "On the programme: a new guided tour to discover what goes on behind the scenes!"
+          ]
+        ],
+        [
+          [
+            "Le Panthéon. ",
+            "The Panthéon. "
+          ],
+          [
+            "Le Panthéon participe aux Journées du Patrimoine 2021 et ouvre ses portes. ",
+            "The Panthéon is taking part in the 2021 Heritage Days and is opening its doors. "
+          ],
+          [
+            "En plus de la visite gratuite de ce monument destiné aux Grands Hommes, une projection en plein air vous attend sur les façades du Panthéon.",
+            "In addition to a free visit to this monument dedicated to great historical figures, an outdoor projection awaits you on its façades."
+          ]
+        ],
+        [
+          [
+            "Le château de Fontainebleau. ",
+            "The Château de Fontainebleau. "
+          ],
+          [
+            "Le château de Fontainebleau participe bien aux Journées du Patrimoine. ",
+            "The Château de Fontainebleau is indeed taking part in Heritage Days. "
+          ],
+          [
+            "Cette année, en plus de la visite des grands appartements du Château, on peut apprendre le jeu de paume et rencontrer les artisans qui s’occupent du lieu !",
+            "This year, besides visiting the grand apartments of the château, visitors can learn the game of jeu de paume and meet the craftspeople who look after the site!"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "u01-g",
+      "document_label": "G",
+      "title_fr": "Les Jeux de la Francophonie",
+      "type": "video_transcript",
+      "segments": [
+        {
+          "fr": "Le jeune homme : Vous êtes un artiste ou un groupe et vous voulez vous démarquer sur la scène internationale. La jeune femme : Alors venez participer aux IXe Jeux de la Francophonie RDC Kinshasa. Les Jeux de la Francophonie...",
+          "en": "Young man: You are an artist or a group and you want to stand out on the international stage. Young woman: Then come and take part in the ninth Francophonie Games in Kinshasa, Democratic Republic of the Congo. The Francophonie Games…",
+          "zh_tw": "邀請藝術家參與法語圈運動與文化賽事。"
+        },
+        {
+          "fr": "Le jeune homme : C’est quoi au juste ? C’est un événement international unique alliant les arts et les sports. La jeune femme : Au programme, 11 concours culturels : chansons, contes et conteurs, danse de création...",
+          "en": "Young man: What exactly is it? It is a unique international event combining arts and sports. Young woman: On the programme are 11 cultural competitions: songs, tales and storytellers, creative dance…",
+          "zh_tw": "介紹藝術及運動結合的活動。"
+        },
+        {
+          "fr": "Le jeune homme : ... littérature, photographie, peinture... La jeune femme : ... sculpture, installations, jonglerie avec ballon... Le jeune homme : ... hip-hop, marionnettes géantes, création numérique.",
+          "en": "Young man: …literature, photography, painting… Young woman: …sculpture, installations, ball juggling… Young man: …hip-hop, giant puppets, digital creation.",
+          "zh_tw": "列舉文化競賽類別。"
+        },
+        {
+          "fr": "La jeune femme : C’est un véritable tremplin pour les jeunes artistes francophones. Comment poser votre candidature ? Le jeune homme : C’est facile ! La jeune femme : Consultez notre site : www.jeux.francophonie.org.",
+          "en": "Young woman: It is a real springboard for young French-speaking artists. How do you apply? Young man: It’s easy! Young woman: Visit our website: www.jeux.francophonie.org.",
+          "zh_tw": "活動提供年輕藝術家曝光機會，並介紹報名方式。"
+        }
+      ],
+      "grammar_notes": [
+        "vouloir + infinitif：想要做某事。",
+        "venez / consultez：命令式，Unit 12 正式教學。"
+      ],
+      "key_expressions": [
+        "se démarquer",
+        "participer à",
+        "au juste",
+        "poser sa candidature"
+      ],
+      "translation_status": "prior_transcription_not_rechecked",
+      "key_grammar": [],
+      "pairs": [
+        [
+          "Le jeune homme : Vous êtes un artiste ou un groupe et vous voulez vous démarquer sur la scène internationale. La jeune femme : Alors venez participer aux IXe Jeux de la Francophonie RDC Kinshasa. Les Jeux de la Francophonie...",
+          "Young man: You are an artist or a group and you want to stand out on the international stage. Young woman: Then come and take part in the ninth Francophonie Games in Kinshasa, Democratic Republic of the Congo. The Francophonie Games…"
+        ],
+        [
+          "Le jeune homme : C’est quoi au juste ? C’est un événement international unique alliant les arts et les sports. La jeune femme : Au programme, 11 concours culturels : chansons, contes et conteurs, danse de création...",
+          "Young man: What exactly is it? It is a unique international event combining arts and sports. Young woman: On the programme are 11 cultural competitions: songs, tales and storytellers, creative dance…"
+        ],
+        [
+          "Le jeune homme : ... littérature, photographie, peinture... La jeune femme : ... sculpture, installations, jonglerie avec ballon... Le jeune homme : ... hip-hop, marionnettes géantes, création numérique.",
+          "Young man: …literature, photography, painting… Young woman: …sculpture, installations, ball juggling… Young man: …hip-hop, giant puppets, digital creation."
+        ],
+        [
+          "La jeune femme : C’est un véritable tremplin pour les jeunes artistes francophones. Comment poser votre candidature ? Le jeune homme : C’est facile ! La jeune femme : Consultez notre site : www.jeux.francophonie.org.",
+          "Young woman: It is a real springboard for young French-speaking artists. How do you apply? Young man: It’s easy! Young woman: Visit our website: www.jeux.francophonie.org."
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Le jeune homme",
+          "La jeune femme"
+        ],
+        "en": [
+          "Young man",
+          "Young woman"
+        ]
+      },
+      "focus_pairs": [
+        [
+          [
+            "Le jeune homme : Vous êtes un artiste ou un groupe et vous voulez vous démarquer sur la scène internationale. ",
+            "Young man: You are an artist or a group and you want to stand out on the international stage. "
+          ],
+          [
+            "La jeune femme : Alors venez participer aux IXe Jeux de la Francophonie RDC Kinshasa. ",
+            "Young woman: Then come and take part in the ninth Francophonie Games in Kinshasa, Democratic Republic of the Congo. "
+          ],
+          [
+            "Les Jeux de la Francophonie...",
+            "The Francophonie Games…"
+          ]
+        ],
+        [
+          [
+            "Le jeune homme : C’est quoi au juste ? ",
+            "Young man: What exactly is it? "
+          ],
+          [
+            "C’est un événement international unique alliant les arts et les sports. ",
+            "It is a unique international event combining arts and sports. "
+          ],
+          [
+            "La jeune femme : Au programme, 11 concours culturels : chansons, contes et conteurs, danse de création...",
+            "Young woman: On the programme are 11 cultural competitions: songs, tales and storytellers, creative dance…"
+          ]
+        ],
+        [
+          [
+            "Le jeune homme : ... littérature, photographie, peinture... ",
+            "Young man: …literature, photography, painting… "
+          ],
+          [
+            "La jeune femme : ... sculpture, installations, jonglerie avec ballon... ",
+            "Young woman: …sculpture, installations, ball juggling… "
+          ],
+          [
+            "Le jeune homme : ... hip-hop, marionnettes géantes, création numérique.",
+            "Young man: …hip-hop, giant puppets, digital creation."
+          ]
+        ],
+        [
+          [
+            "La jeune femme : C’est un véritable tremplin pour les jeunes artistes francophones. ",
+            "Young woman: It is a real springboard for young French-speaking artists. "
+          ],
+          [
+            "Comment poser votre candidature ? ",
+            "How do you apply? "
+          ],
+          [
+            "Le jeune homme : C’est facile ! ",
+            "Young man: It’s easy! "
+          ],
+          [
+            "La jeune femme : Consultez notre site : www.jeux.francophonie.org.",
+            "Young woman: Visit our website: www.jeux.francophonie.org."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "u01-h",
+      "document_label": "H",
+      "title_fr": "J’ai participé aux Jeux de la Francophonie",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "La parole à Pascale Stöcklin (Suisse) : médaille d’or en athlétisme féminin (saut à la perche) en 2017, aux VIIIe Jeux de la Francophonie, à Abidjan, en Côte d’Ivoire.",
+          "en": "Meet Pascale Stöcklin (Switzerland): gold medallist in women’s athletics (pole vault) in 2017 at the eighth Francophonie Games in Abidjan, Côte d’Ivoire.",
+          "zh_tw": "瑞士女子撐竿跳金牌得主訪談。"
+        },
+        {
+          "fr": "Présentez-vous. J’ai 22 ans et j’habite dans une jolie ville qui s’appelle Bâle au nord de la Suisse. Ces dernières années, le saut à la perche est devenu indispensable pour moi dans ma vie. J’ai fait ma première compétition il y a onze ans.",
+          "en": "Introduce yourself. I am 22 and I live in a lovely city called Basel in northern Switzerland. In recent years, pole vaulting has become an essential part of my life. I took part in my first competition eleven years ago.",
+          "zh_tw": "自我介紹及運動經歷（訪談當時）。"
+        },
+        {
+          "fr": "Que représentent les Jeux de la Francophonie, selon vous ? Pour moi, les jeux représentent la collectivité. Tout le monde parle la même langue, même si nous venons tous de pays différents.",
+          "en": "What do the Francophonie Games represent to you? For me, the games represent togetherness. Everyone speaks the same language, even though we all come from different countries.",
+          "zh_tw": "活動象徵跨國交流與團體精神。"
+        },
+        {
+          "fr": "Pourquoi vous avez décidé de participer aux Jeux de la Francophonie ? J’ai décidé de participer aux Jeux de la Francophonie pour faire des expériences nouvelles, dans un autre pays, avec une autre culture.",
+          "en": "Why did you decide to take part in the Francophonie Games? I decided to take part to have new experiences, in another country, with another culture.",
+          "zh_tw": "希望體驗其他國家與文化。"
+        },
+        {
+          "fr": "Avez-vous échangé avec des personnes venues d’autres États et gouvernements ? Oui, pendant deux semaines j’ai fait la connaissance de beaucoup d’athlètes de divers pays. Ils sont tous très ouverts.",
+          "en": "Did you interact with people from other states and governments? Yes, over two weeks I got to know many athletes from different countries. They are all very open.",
+          "zh_tw": "兩週內認識許多運動員。"
+        },
+        {
+          "fr": "Quels conseils donnez-vous aux prochains participants aux Jeux ? Entraînez-vous bien, restez ouverts et faites des expériences uniques. Un mot à la jeunesse francophone ? Si on ne rêve pas, on n’avance pas.",
+          "en": "What advice would you give future participants in the Games? Train well, stay open-minded and have unique experiences. A message for French-speaking young people? If we do not dream, we do not move forward.",
+          "zh_tw": "鼓勵參與者好好訓練並保持開放。"
+        }
+      ],
+      "grammar_notes": [
+        "il y a onze ans：十一年前。",
+        "pendant deux semaines：為期兩週。",
+        "selon vous / pour moi：表達觀點。"
+      ],
+      "key_expressions": [
+        "selon vous",
+        "faire la connaissance de",
+        "participer à",
+        "rester ouvert"
+      ],
+      "translation_status": "full_text_translated",
+      "key_grammar": [],
+      "pairs": [
+        [
+          "La parole à Pascale Stöcklin (Suisse) : médaille d’or en athlétisme féminin (saut à la perche) en 2017, aux VIIIe Jeux de la Francophonie, à Abidjan, en Côte d’Ivoire.",
+          "Meet Pascale Stöcklin (Switzerland): gold medallist in women’s athletics (pole vault) in 2017 at the eighth Francophonie Games in Abidjan, Côte d’Ivoire."
+        ],
+        [
+          "Présentez-vous. J’ai 22 ans et j’habite dans une jolie ville qui s’appelle Bâle au nord de la Suisse. Ces dernières années, le saut à la perche est devenu indispensable pour moi dans ma vie. J’ai fait ma première compétition il y a onze ans.",
+          "Introduce yourself. I am 22 and I live in a lovely city called Basel in northern Switzerland. In recent years, pole vaulting has become an essential part of my life. I took part in my first competition eleven years ago."
+        ],
+        [
+          "Que représentent les Jeux de la Francophonie, selon vous ? Pour moi, les jeux représentent la collectivité. Tout le monde parle la même langue, même si nous venons tous de pays différents.",
+          "What do the Francophonie Games represent to you? For me, the games represent togetherness. Everyone speaks the same language, even though we all come from different countries."
+        ],
+        [
+          "Pourquoi vous avez décidé de participer aux Jeux de la Francophonie ? J’ai décidé de participer aux Jeux de la Francophonie pour faire des expériences nouvelles, dans un autre pays, avec une autre culture.",
+          "Why did you decide to take part in the Francophonie Games? I decided to take part to have new experiences, in another country, with another culture."
+        ],
+        [
+          "Avez-vous échangé avec des personnes venues d’autres États et gouvernements ? Oui, pendant deux semaines j’ai fait la connaissance de beaucoup d’athlètes de divers pays. Ils sont tous très ouverts.",
+          "Did you interact with people from other states and governments? Yes, over two weeks I got to know many athletes from different countries. They are all very open."
+        ],
+        [
+          "Quels conseils donnez-vous aux prochains participants aux Jeux ? Entraînez-vous bien, restez ouverts et faites des expériences uniques. Un mot à la jeunesse francophone ? Si on ne rêve pas, on n’avance pas.",
+          "What advice would you give future participants in the Games? Train well, stay open-minded and have unique experiences. A message for French-speaking young people? If we do not dream, we do not move forward."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "La parole à Pascale Stöcklin (Suisse) : médaille d’or en athlétisme féminin (saut à la perche) en 2017, aux VIIIe Jeux de la Francophonie, à Abidjan, en Côte d’Ivoire.",
+            "Meet Pascale Stöcklin (Switzerland): gold medallist in women’s athletics (pole vault) in 2017 at the eighth Francophonie Games in Abidjan, Côte d’Ivoire."
+          ]
+        ],
+        [
+          [
+            "Présentez-vous. ",
+            "Introduce yourself. "
+          ],
+          [
+            "J’ai 22 ans et j’habite dans une jolie ville qui s’appelle Bâle au nord de la Suisse. ",
+            "I am 22 and I live in a lovely city called Basel in northern Switzerland. "
+          ],
+          [
+            "Ces dernières années, le saut à la perche est devenu indispensable pour moi dans ma vie. ",
+            "In recent years, pole vaulting has become an essential part of my life. "
+          ],
+          [
+            "J’ai fait ma première compétition il y a onze ans.",
+            "I took part in my first competition eleven years ago."
+          ]
+        ],
+        [
+          [
+            "Que représentent les Jeux de la Francophonie, selon vous ? ",
+            "What do the Francophonie Games represent to you? "
+          ],
+          [
+            "Pour moi, les jeux représentent la collectivité. ",
+            "For me, the games represent togetherness. "
+          ],
+          [
+            "Tout le monde parle la même langue, même si nous venons tous de pays différents.",
+            "Everyone speaks the same language, even though we all come from different countries."
+          ]
+        ],
+        [
+          [
+            "Pourquoi vous avez décidé de participer aux Jeux de la Francophonie ? ",
+            "Why did you decide to take part in the Francophonie Games? "
+          ],
+          [
+            "J’ai décidé de participer aux Jeux de la Francophonie pour faire des expériences nouvelles, dans un autre pays, avec une autre culture.",
+            "I decided to take part to have new experiences, in another country, with another culture."
+          ]
+        ],
+        [
+          [
+            "Avez-vous échangé avec des personnes venues d’autres États et gouvernements ? ",
+            "Did you interact with people from other states and governments? "
+          ],
+          [
+            "Oui, pendant deux semaines j’ai fait la connaissance de beaucoup d’athlètes de divers pays. ",
+            "Yes, over two weeks I got to know many athletes from different countries. "
+          ],
+          [
+            "Ils sont tous très ouverts.",
+            "They are all very open."
+          ]
+        ],
+        [
+          [
+            "Quels conseils donnez-vous aux prochains participants aux Jeux ? ",
+            "What advice would you give future participants in the Games? "
+          ],
+          [
+            "Entraînez-vous bien, restez ouverts et faites des expériences uniques. ",
+            "Train well, stay open-minded and have unique experiences. "
+          ],
+          [
+            "Un mot à la jeunesse francophone ? ",
+            "A message for French-speaking young people? "
+          ],
+          [
+            "Si on ne rêve pas, ",
+            "If we do not dream, "
+          ],
+          [
+            "on n’avance pas.",
+            "we do not move forward."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "u01-i",
+      "document_label": "I",
+      "title_fr": "Envie de sortir ?",
+      "type": "reading_dialogue",
+      "segments": [
+        {
+          "fr": "Julie : T’as vu, les places pour les Francofolies sont en vente depuis hier. Ça te dit ? Sarah : Ah oui, avec plaisir ! Tu veux y aller quand ?",
+          "en": "Julie: Did you see? Tickets for the Francofolies have been on sale since yesterday. Are you up for it? Sarah: Oh yes, I’d love to! When do you want to go?",
+          "zh_tw": "邀請朋友去音樂節；門票從昨天開始販售。"
+        },
+        {
+          "fr": "Julie : Tu es libre le 9 juillet ? Il y a plein de concerts sympas. Sarah : Je suis désolée, ce n’est pas possible, j’ai un rendez-vous de travail. Mais le 10 juillet la programmation est cool aussi. Ça te va ?",
+          "en": "Julie: Are you free on July 9? There are lots of great concerts. Sarah: I’m sorry, I can’t; I have a work appointment. But the line-up on July 10 is cool too. Does that work for you?",
+          "zh_tw": "原日期不行，提出替代方案。"
+        },
+        {
+          "fr": "Julie : OK, ça me va ! On se retrouve chez moi ce soir pour réserver nos places ? À 19 h, c’est bon pour toi ? Sarah : Je m’excuse, mais je ne peux pas. Je sors du travail à 19 h 30. À 20 h, c’est possible ? Julie : D’accord, ça marche. À ce soir !",
+          "en": "Julie: OK, that works for me! Shall we meet at my place tonight to book our tickets? Is 7 p.m. good for you? Sarah: I’m sorry, but I can’t. I get off work at 7:30. Is 8 p.m. possible? Julie: All right, that works. See you tonight!",
+          "zh_tw": "協調時間並確認今晚見面。"
+        }
+      ],
+      "grammar_notes": [
+        "depuis hier：從昨天持續至今。",
+        "T’as vu = Tu as vu（口語縮約）。",
+        "Ça te dit ? / Ça te va ?：前者問意願，後者問是否合適。"
+      ],
+      "key_expressions": [
+        "être en vente",
+        "ça te dit",
+        "ça me va",
+        "ça marche",
+        "plein de",
+        "se retrouver"
+      ],
+      "translation_status": "full_text_translated",
+      "key_grammar": [],
+      "pairs": [
+        [
+          "Julie : T’as vu, les places pour les Francofolies sont en vente depuis hier. Ça te dit ? Sarah : Ah oui, avec plaisir ! Tu veux y aller quand ?",
+          "Julie: Did you see? Tickets for the Francofolies have been on sale since yesterday. Are you up for it? Sarah: Oh yes, I’d love to! When do you want to go?"
+        ],
+        [
+          "Julie : Tu es libre le 9 juillet ? Il y a plein de concerts sympas. Sarah : Je suis désolée, ce n’est pas possible, j’ai un rendez-vous de travail. Mais le 10 juillet la programmation est cool aussi. Ça te va ?",
+          "Julie: Are you free on July 9? There are lots of great concerts. Sarah: I’m sorry, I can’t; I have a work appointment. But the line-up on July 10 is cool too. Does that work for you?"
+        ],
+        [
+          "Julie : OK, ça me va ! On se retrouve chez moi ce soir pour réserver nos places ? À 19 h, c’est bon pour toi ? Sarah : Je m’excuse, mais je ne peux pas. Je sors du travail à 19 h 30. À 20 h, c’est possible ? Julie : D’accord, ça marche. À ce soir !",
+          "Julie: OK, that works for me! Shall we meet at my place tonight to book our tickets? Is 7 p.m. good for you? Sarah: I’m sorry, but I can’t. I get off work at 7:30. Is 8 p.m. possible? Julie: All right, that works. See you tonight!"
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Julie",
+          "Sarah"
+        ],
+        "en": [
+          "Julie",
+          "Sarah"
+        ]
+      },
+      "focus_pairs": [
+        [
+          [
+            "Julie : T’as vu, ",
+            "Julie: Did you see? "
+          ],
+          [
+            "les places pour les Francofolies sont en vente depuis hier. ",
+            "Tickets for the Francofolies have been on sale since yesterday. "
+          ],
+          [
+            "Ça te dit ? ",
+            "Are you up for it? "
+          ],
+          [
+            "Sarah : Ah oui, avec plaisir ! ",
+            "Sarah: Oh yes, I’d love to! "
+          ],
+          [
+            "Tu veux y aller quand ?",
+            "When do you want to go?"
+          ]
+        ],
+        [
+          [
+            "Julie : Tu es libre le 9 juillet ? ",
+            "Julie: Are you free on July 9? "
+          ],
+          [
+            "Il y a plein de concerts sympas. ",
+            "There are lots of great concerts. "
+          ],
+          [
+            "Sarah : Je suis désolée, ce n’est pas possible, ",
+            "Sarah: I’m sorry, I can’t; "
+          ],
+          [
+            "j’ai un rendez-vous de travail. ",
+            "I have a work appointment. "
+          ],
+          [
+            "Mais le 10 juillet la programmation est cool aussi. ",
+            "But the line-up on July 10 is cool too. "
+          ],
+          [
+            "Ça te va ?",
+            "Does that work for you?"
+          ]
+        ],
+        [
+          [
+            "Julie : OK, ça me va ! ",
+            "Julie: OK, that works for me! "
+          ],
+          [
+            "On se retrouve chez moi ce soir pour réserver nos places ? ",
+            "Shall we meet at my place tonight to book our tickets? "
+          ],
+          [
+            "À 19 h, c’est bon pour toi ? ",
+            "Is 7 p.m. good for you? "
+          ],
+          [
+            "Sarah : Je m’excuse, mais je ne peux pas. ",
+            "Sarah: I’m sorry, but I can’t. "
+          ],
+          [
+            "Je sors du travail à 19 h 30. ",
+            "I get off work at 7:30. "
+          ],
+          [
+            "À 20 h, c’est possible ? ",
+            "Is 8 p.m. possible? "
+          ],
+          [
+            "Julie : D’accord, ça marche. ",
+            "Julie: All right, that works. "
+          ],
+          [
+            "À ce soir !",
+            "See you tonight!"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "u01-s1",
+      "document_label": "S1",
+      "title_fr": "Message de Louise",
+      "type": "supplemental_reading",
+      "segments": [
+        {
+          "fr": "Salut Julie ! Avec ma cousine, nous avons participé aux Journées du patrimoine à Toulouse. Nous avons visité des monuments et une exposition de peinture. Nous avons eu la chance de rencontrer beaucoup d’artistes. Nous nous sommes bien amusées. Bisous ! Louise",
+          "en": "Hi Julie! My cousin and I took part in Heritage Days in Toulouse. We visited monuments and a painting exhibition. We were lucky enough to meet lots of artists. We had a great time. Love, Louise",
+          "zh_tw": "路易絲寫訊息分享和表妹參與文化遺產日的經驗。"
+        }
+      ],
+      "grammar_notes": [
+        "nous avons participé / visité / eu：avoir。",
+        "nous nous sommes bien amusées：兩位女性，過去分詞加 -es。"
+      ],
+      "key_expressions": [
+        "avoir la chance de",
+        "participer à",
+        "bien s’amuser"
+      ],
+      "translation_status": "full_text_translated",
+      "key_grammar": [],
+      "pairs": [
+        [
+          "Salut Julie ! Avec ma cousine, nous avons participé aux Journées du patrimoine à Toulouse. Nous avons visité des monuments et une exposition de peinture. Nous avons eu la chance de rencontrer beaucoup d’artistes. Nous nous sommes bien amusées. Bisous ! Louise",
+          "Hi Julie! My cousin and I took part in Heritage Days in Toulouse. We visited monuments and a painting exhibition. We were lucky enough to meet lots of artists. We had a great time. Love, Louise"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Salut Julie ! ",
+            "Hi Julie! "
+          ],
+          [
+            "Avec ma cousine, nous avons participé aux Journées du patrimoine à Toulouse. ",
+            "My cousin and I took part in Heritage Days in Toulouse. "
+          ],
+          [
+            "Nous avons visité des monuments et une exposition de peinture. ",
+            "We visited monuments and a painting exhibition. "
+          ],
+          [
+            "Nous avons eu la chance de rencontrer beaucoup d’artistes. ",
+            "We were lucky enough to meet lots of artists. "
+          ],
+          [
+            "Nous nous sommes bien amusées. ",
+            "We had a great time. "
+          ],
+          [
+            "Bisous ! ",
+            "Love, "
+          ],
+          [
+            "Louise",
+            "Louise"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "u01-s2",
+      "document_label": "S2",
+      "title_fr": "Visite de Lyon en canoë-kayak",
+      "type": "supplemental_reading",
+      "segments": [
+        {
+          "fr": "Nous vous proposons une balade de deux heures en canoë-kayak sur la rivière de la Saône. Les kayaks sont à deux places. C’est une expérience unique pour découvrir les monuments et les paysages de Lyon. C’est l’occasion de prendre l’air et de faire une activité amusante.",
+          "en": "We offer you a two-hour canoe-kayak trip on the Saône River. The kayaks have two seats. It is a unique experience for discovering Lyon’s monuments and landscapes. It is a chance to get some fresh air and enjoy a fun activity.",
+          "zh_tw": "里昂雙人獨木舟活動介紹。"
+        },
+        {
+          "fr": "Date et horaires : jeudi 8 septembre, balade en kayak de 14 h à 16 h. Heure et lieu de rendez-vous : rendez-vous à 13 h 30 à l’arrêt du tram T1. Transports : tram T1 jusqu’à l’arrêt « Confluence ». Tarif : 16,50 € par personne. Inscriptions 3 jours à l’avance.",
+          "en": "Date and times: Thursday, September 8, kayaking from 2 to 4 p.m. Meeting time and place: 1:30 p.m. at the T1 tram stop. Transport: T1 tram to the Confluence stop. Price: €16.50 per person. Registration three days in advance.",
+          "zh_tw": "教材範例的活動時間、交通、價格和預約要求；非即時旅遊資訊。"
+        }
+      ],
+      "grammar_notes": [
+        "de…à…：從……到……。",
+        "par personne：每人。",
+        "à l’avance：提前。"
+      ],
+      "key_expressions": [
+        "prendre l’air",
+        "par personne",
+        "à l’avance",
+        "jusqu’à"
+      ],
+      "translation_status": "full_text_translated",
+      "key_grammar": [],
+      "pairs": [
+        [
+          "Nous vous proposons une balade de deux heures en canoë-kayak sur la rivière de la Saône. Les kayaks sont à deux places. C’est une expérience unique pour découvrir les monuments et les paysages de Lyon. C’est l’occasion de prendre l’air et de faire une activité amusante.",
+          "We offer you a two-hour canoe-kayak trip on the Saône River. The kayaks have two seats. It is a unique experience for discovering Lyon’s monuments and landscapes. It is a chance to get some fresh air and enjoy a fun activity."
+        ],
+        [
+          "Date et horaires : jeudi 8 septembre, balade en kayak de 14 h à 16 h. Heure et lieu de rendez-vous : rendez-vous à 13 h 30 à l’arrêt du tram T1. Transports : tram T1 jusqu’à l’arrêt « Confluence ». Tarif : 16,50 € par personne. Inscriptions 3 jours à l’avance.",
+          "Date and times: Thursday, September 8, kayaking from 2 to 4 p.m. Meeting time and place: 1:30 p.m. at the T1 tram stop. Transport: T1 tram to the Confluence stop. Price: €16.50 per person. Registration three days in advance."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Nous vous proposons une balade de deux heures en canoë-kayak sur la rivière de la Saône. ",
+            "We offer you a two-hour canoe-kayak trip on the Saône River. "
+          ],
+          [
+            "Les kayaks sont à deux places. ",
+            "The kayaks have two seats. "
+          ],
+          [
+            "C’est une expérience unique pour découvrir les monuments et les paysages de Lyon. ",
+            "It is a unique experience for discovering Lyon’s monuments and landscapes. "
+          ],
+          [
+            "C’est l’occasion de prendre l’air et de faire une activité amusante.",
+            "It is a chance to get some fresh air and enjoy a fun activity."
+          ]
+        ],
+        [
+          [
+            "Date et horaires : jeudi 8 septembre, balade en kayak de 14 h à 16 h. ",
+            "Date and times: Thursday, September 8, kayaking from 2 to 4 p.m. "
+          ],
+          [
+            "Heure et lieu de rendez-vous : rendez-vous à 13 h 30 à l’arrêt du tram T1. ",
+            "Meeting time and place: 1:30 p.m. at the T1 tram stop. "
+          ],
+          [
+            "Transports : tram T1 jusqu’à l’arrêt « Confluence ». ",
+            "Transport: T1 tram to the Confluence stop. "
+          ],
+          [
+            "Tarif : 16,50 € par personne. ",
+            "Price: €16.50 per person. "
+          ],
+          [
+            "Inscriptions 3 jours à l’avance.",
+            "Registration three days in advance."
+          ]
+        ]
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "u01-v001",
+      "category": "Parcours de vie",
+      "fr": "déménager",
+      "en": "to move house",
+      "zh_tw": "搬家",
+      "part_of_speech": "verb",
+      "gender": null,
+      "example": {
+        "fr": "J’ai déménagé en mai.",
+        "en": "I moved house in May.",
+        "zh_tw": "我五月搬家了。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-v002",
+      "category": "Parcours de vie",
+      "fr": "grandir",
+      "en": "to grow up",
+      "zh_tw": "長大",
+      "part_of_speech": "verb",
+      "gender": null,
+      "example": {
+        "fr": "J’ai grandi à la campagne.",
+        "en": "I grew up in the countryside.",
+        "zh_tw": "我在鄉下長大。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-v003",
+      "category": "Parcours de vie",
+      "fr": "naître",
+      "en": "to be born",
+      "zh_tw": "出生",
+      "part_of_speech": "verb",
+      "gender": null,
+      "example": {
+        "fr": "Elle est née à Lyon.",
+        "en": "She was born in Lyon.",
+        "zh_tw": "她出生於里昂。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-v004",
+      "category": "Parcours de vie",
+      "fr": "rencontrer",
+      "en": "to meet",
+      "zh_tw": "遇見",
+      "part_of_speech": "verb",
+      "gender": null,
+      "example": null
+    },
+    {
+      "id": "u01-v005",
+      "category": "Parcours de vie",
+      "fr": "se rencontrer",
+      "en": "to meet each other",
+      "zh_tw": "相遇",
+      "part_of_speech": "verb",
+      "gender": null,
+      "example": null
+    },
+    {
+      "id": "u01-v006",
+      "category": "Parcours de vie",
+      "fr": "se marier",
+      "en": "to get married",
+      "zh_tw": "結婚",
+      "part_of_speech": "verb",
+      "gender": null,
+      "example": null
+    },
+    {
+      "id": "u01-v007",
+      "category": "Parcours de vie",
+      "fr": "se séparer",
+      "en": "to split up",
+      "zh_tw": "分開、分手",
+      "part_of_speech": "verb",
+      "gender": null,
+      "example": null
+    },
+    {
+      "id": "u01-v008",
+      "category": "Parcours de vie",
+      "fr": "s’installer",
+      "en": "to settle in",
+      "zh_tw": "定居、安頓",
+      "part_of_speech": "verb",
+      "gender": null,
+      "example": {
+        "fr": "Je vais m’installer à Paris.",
+        "en": "I’m going to settle in Paris.",
+        "zh_tw": "我打算在巴黎定居。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-v009",
+      "category": "Parcours de vie",
+      "fr": "le/la célibataire",
+      "en": "single person",
+      "zh_tw": "單身者",
+      "part_of_speech": "noun_mf",
+      "gender": "variable",
+      "example": null
+    },
+    {
+      "id": "u01-v010",
+      "category": "Parcours de vie",
+      "fr": "le conjoint / la conjointe",
+      "en": "partner, spouse",
+      "zh_tw": "伴侶、配偶",
+      "part_of_speech": "noun_mf",
+      "gender": "variable",
+      "example": null
+    },
+    {
+      "id": "u01-v011",
+      "category": "Parcours de vie",
+      "fr": "le couple",
+      "en": "couple",
+      "zh_tw": "情侶、夫妻",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v012",
+      "category": "Parcours de vie",
+      "fr": "l’enfant",
+      "en": "child",
+      "zh_tw": "小孩",
+      "part_of_speech": "noun_mf",
+      "gender": "variable",
+      "example": null
+    },
+    {
+      "id": "u01-v013",
+      "category": "Parcours de vie",
+      "fr": "la femme",
+      "en": "woman, wife",
+      "zh_tw": "女性、妻子",
+      "part_of_speech": "noun_f",
+      "gender": "f",
+      "example": null
+    },
+    {
+      "id": "u01-v014",
+      "category": "Parcours de vie",
+      "fr": "le mari",
+      "en": "husband",
+      "zh_tw": "丈夫",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v015",
+      "category": "Parcours de vie",
+      "fr": "le meilleur ami / la meilleure amie",
+      "en": "best friend",
+      "zh_tw": "最好的朋友",
+      "part_of_speech": "noun_mf",
+      "gender": "variable",
+      "example": null
+    },
+    {
+      "id": "u01-v016",
+      "category": "Parcours de vie",
+      "fr": "la rencontre",
+      "en": "meeting, encounter",
+      "zh_tw": "相遇",
+      "part_of_speech": "noun_f",
+      "gender": "f",
+      "example": {
+        "fr": "Notre rencontre a changé ma vie.",
+        "en": "Meeting each other changed my life.",
+        "zh_tw": "我們的相遇改變了我的人生。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-v017",
+      "category": "Parcours de vie",
+      "fr": "la vie de famille",
+      "en": "family life",
+      "zh_tw": "家庭生活",
+      "part_of_speech": "noun_f",
+      "gender": "f",
+      "example": null
+    },
+    {
+      "id": "u01-v018",
+      "category": "Parcours de vie",
+      "fr": "chercher du travail",
+      "en": "to look for work",
+      "zh_tw": "找工作",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example": null
+    },
+    {
+      "id": "u01-v019",
+      "category": "Parcours de vie",
+      "fr": "devenir",
+      "en": "to become",
+      "zh_tw": "成為",
+      "part_of_speech": "verb",
+      "gender": null,
+      "example": null
+    },
+    {
+      "id": "u01-v020",
+      "category": "Parcours de vie",
+      "fr": "faire ses études",
+      "en": "to study",
+      "zh_tw": "求學",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example": null
+    },
+    {
+      "id": "u01-v021",
+      "category": "Parcours de vie",
+      "fr": "finir ses études",
+      "en": "to finish one’s studies",
+      "zh_tw": "完成學業",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example": null
+    },
+    {
+      "id": "u01-v022",
+      "category": "Parcours de vie",
+      "fr": "faire un séjour Erasmus",
+      "en": "to go on an Erasmus exchange",
+      "zh_tw": "參加 Erasmus 交換",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example": null
+    },
+    {
+      "id": "u01-v023",
+      "category": "Parcours de vie",
+      "fr": "partir en Erasmus",
+      "en": "to go on an Erasmus exchange",
+      "zh_tw": "出發去交換",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example": null
+    },
+    {
+      "id": "u01-v024",
+      "category": "Parcours de vie",
+      "fr": "faire un stage",
+      "en": "to do an internship",
+      "zh_tw": "實習",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example": null
+    },
+    {
+      "id": "u01-v025",
+      "category": "Parcours de vie",
+      "fr": "obtenir un diplôme",
+      "en": "to obtain a degree",
+      "zh_tw": "取得文憑",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example": null
+    },
+    {
+      "id": "u01-v026",
+      "category": "Parcours de vie",
+      "fr": "travailler dans une entreprise",
+      "en": "to work at a company",
+      "zh_tw": "在企業工作",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example": null
+    },
+    {
+      "id": "u01-v027",
+      "category": "Parcours de vie",
+      "fr": "l’acteur / l’actrice",
+      "en": "actor / actress",
+      "zh_tw": "演員",
+      "part_of_speech": "noun_mf",
+      "gender": "variable",
+      "example": null
+    },
+    {
+      "id": "u01-v028",
+      "category": "Parcours de vie",
+      "fr": "le chanteur / la chanteuse",
+      "en": "singer",
+      "zh_tw": "歌手",
+      "part_of_speech": "noun_mf",
+      "gender": "variable",
+      "example": null
+    },
+    {
+      "id": "u01-v029",
+      "category": "Parcours de vie",
+      "fr": "le compositeur / la compositrice",
+      "en": "composer",
+      "zh_tw": "作曲家",
+      "part_of_speech": "noun_mf",
+      "gender": "variable",
+      "example": null
+    },
+    {
+      "id": "u01-v030",
+      "category": "Parcours de vie",
+      "fr": "l’écrivain / l’écrivaine",
+      "en": "writer",
+      "zh_tw": "作家",
+      "part_of_speech": "noun_mf",
+      "gender": "variable",
+      "example": null
+    },
+    {
+      "id": "u01-v031",
+      "category": "Parcours de vie",
+      "fr": "l’interprète",
+      "en": "performer, interpreter",
+      "zh_tw": "表演者；口譯員",
+      "part_of_speech": "noun_mf",
+      "gender": "variable",
+      "example": null
+    },
+    {
+      "id": "u01-v032",
+      "category": "Parcours de vie",
+      "fr": "le musicien / la musicienne",
+      "en": "musician",
+      "zh_tw": "音樂家",
+      "part_of_speech": "noun_mf",
+      "gender": "variable",
+      "example": null
+    },
+    {
+      "id": "u01-v033",
+      "category": "Parcours de vie",
+      "fr": "le/la scénariste",
+      "en": "screenwriter",
+      "zh_tw": "編劇",
+      "part_of_speech": "noun_mf",
+      "gender": "variable",
+      "example": null
+    },
+    {
+      "id": "u01-v034",
+      "category": "Les loisirs",
+      "fr": "le château",
+      "en": "castle",
+      "zh_tw": "城堡",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": {
+        "fr": "Nous avons visité un château.",
+        "en": "We visited a castle.",
+        "zh_tw": "我們參觀了一座城堡。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-v035",
+      "category": "Les loisirs",
+      "fr": "le cinéma",
+      "en": "cinema",
+      "zh_tw": "電影院、電影",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v036",
+      "category": "Les loisirs",
+      "fr": "le cirque",
+      "en": "circus",
+      "zh_tw": "馬戲團",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v037",
+      "category": "Les loisirs",
+      "fr": "le monument",
+      "en": "monument",
+      "zh_tw": "古蹟、紀念建築",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v038",
+      "category": "Les loisirs",
+      "fr": "le musée",
+      "en": "museum",
+      "zh_tw": "博物館",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v039",
+      "category": "Les loisirs",
+      "fr": "le théâtre",
+      "en": "theatre",
+      "zh_tw": "劇院",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v040",
+      "category": "Les loisirs",
+      "fr": "le concert",
+      "en": "concert",
+      "zh_tw": "音樂會",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v041",
+      "category": "Les loisirs",
+      "fr": "le festival",
+      "en": "festival",
+      "zh_tw": "節慶、藝術節",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v042",
+      "category": "Les loisirs",
+      "fr": "la balade / la promenade",
+      "en": "walk, outing",
+      "zh_tw": "散步、漫遊",
+      "part_of_speech": "noun_f",
+      "gender": "f",
+      "example": null
+    },
+    {
+      "id": "u01-v043",
+      "category": "Les loisirs",
+      "fr": "la visite guidée",
+      "en": "guided tour",
+      "zh_tw": "導覽",
+      "part_of_speech": "noun_f",
+      "gender": "f",
+      "example": null
+    },
+    {
+      "id": "u01-v044",
+      "category": "Les loisirs",
+      "fr": "l’exposition",
+      "en": "exhibition",
+      "zh_tw": "展覽",
+      "part_of_speech": "noun_f",
+      "gender": "f",
+      "example": {
+        "fr": "Il y a une exposition gratuite.",
+        "en": "There is a free exhibition.",
+        "zh_tw": "有一個免費展覽。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-v045",
+      "category": "Les loisirs",
+      "fr": "la pièce de théâtre",
+      "en": "play",
+      "zh_tw": "戲劇",
+      "part_of_speech": "noun_f",
+      "gender": "f",
+      "example": null
+    },
+    {
+      "id": "u01-v046",
+      "category": "Les loisirs",
+      "fr": "le spectacle",
+      "en": "show",
+      "zh_tw": "表演",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v047",
+      "category": "Les loisirs",
+      "fr": "l’accrobranche",
+      "en": "treetop adventure course",
+      "zh_tw": "樹上冒險活動",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v048",
+      "category": "Les loisirs",
+      "fr": "le canoë-kayak",
+      "en": "canoeing and kayaking",
+      "zh_tw": "獨木舟運動",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v049",
+      "category": "Les loisirs",
+      "fr": "l’escalade",
+      "en": "climbing",
+      "zh_tw": "攀岩",
+      "part_of_speech": "noun_f",
+      "gender": "f",
+      "example": null
+    },
+    {
+      "id": "u01-v050",
+      "category": "Les loisirs",
+      "fr": "le foot(ball)",
+      "en": "football, soccer",
+      "zh_tw": "足球",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v051",
+      "category": "Les loisirs",
+      "fr": "le jardinage",
+      "en": "gardening",
+      "zh_tw": "園藝",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v052",
+      "category": "Les loisirs",
+      "fr": "le stand-up paddle",
+      "en": "stand-up paddleboarding",
+      "zh_tw": "立式划槳",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v053",
+      "category": "Les loisirs",
+      "fr": "la randonnée",
+      "en": "hiking",
+      "zh_tw": "健行",
+      "part_of_speech": "noun_f",
+      "gender": "f",
+      "example": {
+        "fr": "J’aime faire de la randonnée.",
+        "en": "I like hiking.",
+        "zh_tw": "我喜歡健行。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-v054",
+      "category": "Les loisirs",
+      "fr": "les sports aquatiques / nautiques",
+      "en": "water sports",
+      "zh_tw": "水上運動",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v055",
+      "category": "Les loisirs",
+      "fr": "le vélo",
+      "en": "cycling, bicycle",
+      "zh_tw": "單車、騎單車",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v056",
+      "category": "Les loisirs",
+      "fr": "la via ferrata",
+      "en": "via ferrata",
+      "zh_tw": "鐵索攀登",
+      "part_of_speech": "noun_f",
+      "gender": "f",
+      "example": null
+    },
+    {
+      "id": "u01-v057",
+      "category": "Les loisirs",
+      "fr": "le bricolage",
+      "en": "DIY",
+      "zh_tw": "居家修繕、手作",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v058",
+      "category": "Les loisirs",
+      "fr": "les jeux de société",
+      "en": "board games",
+      "zh_tw": "桌遊",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v059",
+      "category": "Les loisirs",
+      "fr": "les jeux vidéo",
+      "en": "video games",
+      "zh_tw": "電玩",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v060",
+      "category": "Les loisirs",
+      "fr": "le judo",
+      "en": "judo",
+      "zh_tw": "柔道",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v061",
+      "category": "Les loisirs",
+      "fr": "la peinture",
+      "en": "painting",
+      "zh_tw": "繪畫",
+      "part_of_speech": "noun_f",
+      "gender": "f",
+      "example": null
+    },
+    {
+      "id": "u01-v062",
+      "category": "Les loisirs",
+      "fr": "bricoler",
+      "en": "to do DIY",
+      "zh_tw": "做手作、修繕",
+      "part_of_speech": "verb",
+      "gender": null,
+      "example": null
+    },
+    {
+      "id": "u01-v063",
+      "category": "Les loisirs",
+      "fr": "jardiner",
+      "en": "to garden",
+      "zh_tw": "做園藝",
+      "part_of_speech": "verb",
+      "gender": null,
+      "example": null
+    },
+    {
+      "id": "u01-v064",
+      "category": "Les loisirs",
+      "fr": "peindre",
+      "en": "to paint",
+      "zh_tw": "畫畫",
+      "part_of_speech": "verb",
+      "gender": null,
+      "example": {
+        "fr": "Elle aime peindre.",
+        "en": "She likes painting.",
+        "zh_tw": "她喜歡畫畫。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-v065",
+      "category": "Les loisirs",
+      "fr": "le tableau",
+      "en": "painting",
+      "zh_tw": "畫作",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v066",
+      "category": "Les loisirs",
+      "fr": "la compétition",
+      "en": "competition",
+      "zh_tw": "比賽",
+      "part_of_speech": "noun_f",
+      "gender": "f",
+      "example": null
+    },
+    {
+      "id": "u01-v067",
+      "category": "Les loisirs",
+      "fr": "amateur / amatrice",
+      "en": "amateur, enthusiast",
+      "zh_tw": "業餘愛好者",
+      "part_of_speech": "noun_mf",
+      "gender": "variable",
+      "example": null
+    },
+    {
+      "id": "u01-v068",
+      "category": "Les loisirs",
+      "fr": "professionnel / professionnelle",
+      "en": "professional",
+      "zh_tw": "專業人士",
+      "part_of_speech": "noun_mf",
+      "gender": "variable",
+      "example": null
+    },
+    {
+      "id": "u01-v069",
+      "category": "Les loisirs",
+      "fr": "la série",
+      "en": "TV series",
+      "zh_tw": "影集",
+      "part_of_speech": "noun_f",
+      "gender": "f",
+      "example": null
+    },
+    {
+      "id": "u01-v070",
+      "category": "Les loisirs",
+      "fr": "le match",
+      "en": "match, game",
+      "zh_tw": "球賽",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v071",
+      "category": "Documents – mots utiles",
+      "fr": "le paysage",
+      "en": "landscape",
+      "zh_tw": "風景",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v072",
+      "category": "Documents – mots utiles",
+      "fr": "la rivière",
+      "en": "river",
+      "zh_tw": "河流",
+      "part_of_speech": "noun_f",
+      "gender": "f",
+      "example": null
+    },
+    {
+      "id": "u01-v073",
+      "category": "Documents – mots utiles",
+      "fr": "le fleuve",
+      "en": "river flowing into the sea",
+      "zh_tw": "流入海洋的河流",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v074",
+      "category": "Documents – mots utiles",
+      "fr": "la planche",
+      "en": "board",
+      "zh_tw": "板子",
+      "part_of_speech": "noun_f",
+      "gender": "f",
+      "example": null
+    },
+    {
+      "id": "u01-v075",
+      "category": "Documents – mots utiles",
+      "fr": "pagayer",
+      "en": "to paddle",
+      "zh_tw": "划槳",
+      "part_of_speech": "verb",
+      "gender": null,
+      "example": null
+    },
+    {
+      "id": "u01-v076",
+      "category": "Documents – mots utiles",
+      "fr": "le parcours",
+      "en": "route, journey",
+      "zh_tw": "路線、人生經歷",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v077",
+      "category": "Documents – mots utiles",
+      "fr": "le matériel",
+      "en": "equipment",
+      "zh_tw": "設備",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v078",
+      "category": "Documents – mots utiles",
+      "fr": "la sécurité",
+      "en": "safety",
+      "zh_tw": "安全",
+      "part_of_speech": "noun_f",
+      "gender": "f",
+      "example": null
+    },
+    {
+      "id": "u01-v079",
+      "category": "Documents – mots utiles",
+      "fr": "accessible",
+      "en": "accessible",
+      "zh_tw": "容易參與的",
+      "part_of_speech": "adjective",
+      "gender": null,
+      "example": null
+    },
+    {
+      "id": "u01-v080",
+      "category": "Documents – mots utiles",
+      "fr": "le patrimoine",
+      "en": "heritage",
+      "zh_tw": "文化遺產",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v081",
+      "category": "Documents – mots utiles",
+      "fr": "la rentrée",
+      "en": "start of the new season or school year",
+      "zh_tw": "開學、復工或新季度開始",
+      "part_of_speech": "noun_f",
+      "gender": "f",
+      "example": null
+    },
+    {
+      "id": "u01-v082",
+      "category": "Documents – mots utiles",
+      "fr": "les coulisses",
+      "en": "behind the scenes",
+      "zh_tw": "後台",
+      "part_of_speech": "noun_f",
+      "gender": "f",
+      "example": null
+    },
+    {
+      "id": "u01-v083",
+      "category": "Documents – mots utiles",
+      "fr": "inédit / inédite",
+      "en": "new, never seen before",
+      "zh_tw": "前所未有的、新推出的",
+      "part_of_speech": "adjective",
+      "gender": null,
+      "example": null
+    },
+    {
+      "id": "u01-v084",
+      "category": "Documents – mots utiles",
+      "fr": "incontournable",
+      "en": "not to be missed",
+      "zh_tw": "不可錯過的",
+      "part_of_speech": "adjective",
+      "gender": null,
+      "example": null
+    },
+    {
+      "id": "u01-v085",
+      "category": "Documents – mots utiles",
+      "fr": "la façade",
+      "en": "façade",
+      "zh_tw": "建築外牆",
+      "part_of_speech": "noun_f",
+      "gender": "f",
+      "example": null
+    },
+    {
+      "id": "u01-v086",
+      "category": "Documents – mots utiles",
+      "fr": "l’artisan / l’artisane",
+      "en": "craftsperson",
+      "zh_tw": "工匠",
+      "part_of_speech": "noun_mf",
+      "gender": "variable",
+      "example": null
+    },
+    {
+      "id": "u01-v087",
+      "category": "Documents – mots utiles",
+      "fr": "le trésor",
+      "en": "treasure",
+      "zh_tw": "珍寶",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v088",
+      "category": "Documents – mots utiles",
+      "fr": "la projection",
+      "en": "screening, projection",
+      "zh_tw": "放映、投影",
+      "part_of_speech": "noun_f",
+      "gender": "f",
+      "example": null
+    },
+    {
+      "id": "u01-v089",
+      "category": "Documents – mots utiles",
+      "fr": "le tournage",
+      "en": "film shoot",
+      "zh_tw": "電影拍攝",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v090",
+      "category": "Documents – mots utiles",
+      "fr": "l’entretien",
+      "en": "interview",
+      "zh_tw": "訪談",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v091",
+      "category": "Documents – mots utiles",
+      "fr": "uni / unie",
+      "en": "close-knit, united",
+      "zh_tw": "團結、親密的",
+      "part_of_speech": "adjective",
+      "gender": null,
+      "example": null
+    },
+    {
+      "id": "u01-v092",
+      "category": "Documents – mots utiles",
+      "fr": "discret / discrète",
+      "en": "discreet, private",
+      "zh_tw": "低調的",
+      "part_of_speech": "adjective",
+      "gender": null,
+      "example": null
+    },
+    {
+      "id": "u01-v093",
+      "category": "Documents – mots utiles",
+      "fr": "le prénom",
+      "en": "first name",
+      "zh_tw": "名字",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v094",
+      "category": "Documents – mots utiles",
+      "fr": "l’athlète",
+      "en": "athlete",
+      "zh_tw": "運動員",
+      "part_of_speech": "noun_mf",
+      "gender": "variable",
+      "example": null
+    },
+    {
+      "id": "u01-v095",
+      "category": "Documents – mots utiles",
+      "fr": "le saut à la perche",
+      "en": "pole vault",
+      "zh_tw": "撐竿跳",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v096",
+      "category": "Documents – mots utiles",
+      "fr": "la médaille d’or",
+      "en": "gold medal",
+      "zh_tw": "金牌",
+      "part_of_speech": "noun_f",
+      "gender": "f",
+      "example": null
+    },
+    {
+      "id": "u01-v097",
+      "category": "Documents – mots utiles",
+      "fr": "le concours",
+      "en": "competition, contest",
+      "zh_tw": "競賽",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v098",
+      "category": "Documents – mots utiles",
+      "fr": "indispensable",
+      "en": "essential",
+      "zh_tw": "不可或缺的",
+      "part_of_speech": "adjective",
+      "gender": null,
+      "example": null
+    },
+    {
+      "id": "u01-v099",
+      "category": "Documents – mots utiles",
+      "fr": "le tremplin",
+      "en": "springboard",
+      "zh_tw": "跳板、發展契機",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    },
+    {
+      "id": "u01-v100",
+      "category": "Documents – mots utiles",
+      "fr": "la place",
+      "en": "ticket, seat, place",
+      "zh_tw": "票、座位、地方",
+      "part_of_speech": "noun_f",
+      "gender": "f",
+      "example": null
+    },
+    {
+      "id": "u01-v101",
+      "category": "Documents – mots utiles",
+      "fr": "la programmation",
+      "en": "line-up, programme",
+      "zh_tw": "節目安排",
+      "part_of_speech": "noun_f",
+      "gender": "f",
+      "example": null
+    },
+    {
+      "id": "u01-v102",
+      "category": "Documents – mots utiles",
+      "fr": "libre",
+      "en": "free, available",
+      "zh_tw": "有空的、自由的",
+      "part_of_speech": "adjective",
+      "gender": null,
+      "example": null
+    },
+    {
+      "id": "u01-v103",
+      "category": "Documents – mots utiles",
+      "fr": "réserver",
+      "en": "to book",
+      "zh_tw": "預訂",
+      "part_of_speech": "verb",
+      "gender": null,
+      "example": {
+        "fr": "Je voudrais réserver deux places.",
+        "en": "I’d like to book two tickets.",
+        "zh_tw": "我想預訂兩張票。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-v104",
+      "category": "Documents – mots utiles",
+      "fr": "le rendez-vous",
+      "en": "appointment, meeting",
+      "zh_tw": "約會、預約",
+      "part_of_speech": "noun_m",
+      "gender": "m",
+      "example": null
+    }
+  ],
+  "expressions": [
+    {
+      "id": "u01-e001",
+      "fr": "avoir un coup de foudre",
+      "en": "to fall in love at first sight",
+      "zh_tw": "一見鍾情",
+      "example": {
+        "fr": "Ils ont eu un coup de foudre.",
+        "en": "They fell in love at first sight.",
+        "zh_tw": "他們一見鍾情。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e002",
+      "fr": "avoir un enfant",
+      "en": "to have a child",
+      "zh_tw": "生小孩",
+      "example": {
+        "fr": "Ils ont eu un enfant l’année dernière.",
+        "en": "They had a child last year.",
+        "zh_tw": "他們去年有了小孩。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e003",
+      "fr": "être célibataire / en couple",
+      "en": "to be single / in a relationship",
+      "zh_tw": "單身／有伴侶",
+      "example": {
+        "fr": "Elle est en couple depuis juin.",
+        "en": "She has been in a relationship since June.",
+        "zh_tw": "她從六月起就有伴侶。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e004",
+      "fr": "faire connaissance (avec)",
+      "en": "to get to know, meet",
+      "zh_tw": "認識某人",
+      "example": {
+        "fr": "J’ai fait connaissance avec mes voisins.",
+        "en": "I met my neighbours.",
+        "zh_tw": "我認識了鄰居。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e005",
+      "fr": "se faire des amis",
+      "en": "to make friends",
+      "zh_tw": "交朋友",
+      "example": {
+        "fr": "Je me suis fait des amis à l’école.",
+        "en": "I made friends at school.",
+        "zh_tw": "我在學校交了朋友。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e006",
+      "fr": "tomber amoureux/amoureuse de",
+      "en": "to fall in love with",
+      "zh_tw": "愛上",
+      "example": {
+        "fr": "Elle est tombée amoureuse de Lyon.",
+        "en": "She fell in love with Lyon.",
+        "zh_tw": "她愛上了里昂。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e007",
+      "fr": "se séparer de",
+      "en": "to split up with",
+      "zh_tw": "與某人分手",
+      "example": {
+        "fr": "Il s’est séparé de sa copine.",
+        "en": "He split up with his girlfriend.",
+        "zh_tw": "他和女友分手了。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e008",
+      "fr": "obtenir un diplôme",
+      "en": "to obtain a degree",
+      "zh_tw": "取得文憑",
+      "example": {
+        "fr": "J’ai obtenu mon diplôme en juin.",
+        "en": "I got my degree in June.",
+        "zh_tw": "我六月取得文憑。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e009",
+      "fr": "prendre son temps",
+      "en": "to take one’s time",
+      "zh_tw": "慢慢來",
+      "example": {
+        "fr": "Prends ton temps !",
+        "en": "Take your time!",
+        "zh_tw": "慢慢來！"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e010",
+      "fr": "à propos de",
+      "en": "about, regarding",
+      "zh_tw": "關於",
+      "example": {
+        "fr": "Je voudrais te parler à propos de ce projet.",
+        "en": "I’d like to talk to you about this project.",
+        "zh_tw": "我想跟你聊這個專案。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e011",
+      "fr": "compter + infinitif",
+      "en": "to plan to",
+      "zh_tw": "打算",
+      "example": {
+        "fr": "Je compte rester en France.",
+        "en": "I plan to stay in France.",
+        "zh_tw": "我打算留在法國。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e012",
+      "fr": "avoir l’intention de",
+      "en": "to intend to",
+      "zh_tw": "打算",
+      "example": {
+        "fr": "J’ai l’intention de changer de travail.",
+        "en": "I intend to change jobs.",
+        "zh_tw": "我打算換工作。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e013",
+      "fr": "penser + infinitif",
+      "en": "to be thinking of doing",
+      "zh_tw": "考慮、打算",
+      "example": {
+        "fr": "Je pense rentrer demain.",
+        "en": "I’m thinking of going back tomorrow.",
+        "zh_tw": "我考慮明天回去。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e014",
+      "fr": "c’est décidé",
+      "en": "I’ve made up my mind",
+      "zh_tw": "就這麼決定了",
+      "example": {
+        "fr": "C’est décidé, je pars demain.",
+        "en": "It’s decided, I’m leaving tomorrow.",
+        "zh_tw": "就這麼決定了，我明天出發。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e015",
+      "fr": "ça y est",
+      "en": "that’s it, here we are",
+      "zh_tw": "終於好了、成了",
+      "example": {
+        "fr": "Ça y est, j’ai fini !",
+        "en": "That’s it, I’m done!",
+        "zh_tw": "好了，我完成了！"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e016",
+      "fr": "c’est l’occasion de",
+      "en": "it’s a chance to",
+      "zh_tw": "正是……的機會",
+      "example": {
+        "fr": "C’est l’occasion de découvrir la ville.",
+        "en": "It’s a chance to discover the city.",
+        "zh_tw": "這正是探索城市的機會。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e017",
+      "fr": "profiter de",
+      "en": "to enjoy, make the most of",
+      "zh_tw": "享受、善用",
+      "example": {
+        "fr": "On profite du soleil.",
+        "en": "We’re enjoying the sunshine.",
+        "zh_tw": "我們享受陽光。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e018",
+      "fr": "en plein air",
+      "en": "outdoors",
+      "zh_tw": "在戶外",
+      "example": {
+        "fr": "J’aime manger en plein air.",
+        "en": "I like eating outdoors.",
+        "zh_tw": "我喜歡在戶外用餐。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e019",
+      "fr": "rester en bonne santé",
+      "en": "to stay healthy",
+      "zh_tw": "保持健康",
+      "example": {
+        "fr": "Je fais du sport pour rester en bonne santé.",
+        "en": "I exercise to stay healthy.",
+        "zh_tw": "我運動以保持健康。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e020",
+      "fr": "être fan de",
+      "en": "to be a fan of",
+      "zh_tw": "是……的粉絲",
+      "example": {
+        "fr": "Je suis fan de jazz.",
+        "en": "I’m a jazz fan.",
+        "zh_tw": "我喜歡爵士樂。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e021",
+      "fr": "ne pas être du tout son truc",
+      "en": "to not be one’s thing at all",
+      "zh_tw": "完全不是自己的菜",
+      "example": {
+        "fr": "Le foot, ce n’est pas du tout mon truc.",
+        "en": "Football is not my thing at all.",
+        "zh_tw": "足球完全不是我的菜。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e022",
+      "fr": "aimer bien",
+      "en": "to quite like",
+      "zh_tw": "滿喜歡",
+      "example": {
+        "fr": "J’aime bien sortir avec mes amis.",
+        "en": "I quite like going out with my friends.",
+        "zh_tw": "我滿喜歡和朋友出門。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e023",
+      "fr": "ne pas aimer trop",
+      "en": "to not like very much",
+      "zh_tw": "不太喜歡",
+      "example": {
+        "fr": "Je n’aime pas trop le froid.",
+        "en": "I don’t really like the cold.",
+        "zh_tw": "我不太喜歡冷天。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e024",
+      "fr": "bien s’amuser",
+      "en": "to have a good time",
+      "zh_tw": "玩得開心",
+      "example": {
+        "fr": "On s’est bien amusés hier.",
+        "en": "We had a great time yesterday.",
+        "zh_tw": "我們昨天玩得很開心。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e025",
+      "fr": "faire une balade",
+      "en": "to go for a walk",
+      "zh_tw": "散步",
+      "example": {
+        "fr": "On fait une balade au parc ?",
+        "en": "Shall we go for a walk in the park?",
+        "zh_tw": "要不要去公園散步？"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e026",
+      "fr": "faire du vélo",
+      "en": "to cycle",
+      "zh_tw": "騎單車",
+      "example": {
+        "fr": "Je fais du vélo le dimanche.",
+        "en": "I cycle on Sundays.",
+        "zh_tw": "我星期日騎單車。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e027",
+      "fr": "faire de la peinture",
+      "en": "to paint",
+      "zh_tw": "畫畫",
+      "example": {
+        "fr": "Elle fait de la peinture le soir.",
+        "en": "She paints in the evening.",
+        "zh_tw": "她晚上畫畫。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e028",
+      "fr": "jouer au foot",
+      "en": "to play football",
+      "zh_tw": "踢足球",
+      "example": {
+        "fr": "Ils jouent au foot après les cours.",
+        "en": "They play football after class.",
+        "zh_tw": "他們下課後踢足球。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e029",
+      "fr": "jouer aux jeux vidéo",
+      "en": "to play video games",
+      "zh_tw": "玩電玩",
+      "example": {
+        "fr": "Il joue aux jeux vidéo le week-end.",
+        "en": "He plays video games on weekends.",
+        "zh_tw": "他週末打電玩。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e030",
+      "fr": "un bon plan",
+      "en": "a great tip, good deal",
+      "zh_tw": "好去處、划算方案",
+      "example": {
+        "fr": "Ce musée gratuit est un bon plan.",
+        "en": "This free museum is a great tip.",
+        "zh_tw": "這個免費博物館是個好去處。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e031",
+      "fr": "ouvrir ses portes",
+      "en": "to open its doors",
+      "zh_tw": "對外開放",
+      "example": {
+        "fr": "Le musée ouvre ses portes à dix heures.",
+        "en": "The museum opens its doors at ten.",
+        "zh_tw": "博物館十點開放。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e032",
+      "fr": "au programme",
+      "en": "on the programme",
+      "zh_tw": "活動安排有……",
+      "example": {
+        "fr": "Au programme : une visite guidée.",
+        "en": "On the programme: a guided tour.",
+        "zh_tw": "活動安排有導覽。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e033",
+      "fr": "se donner rendez-vous",
+      "en": "to arrange to meet",
+      "zh_tw": "約定見面",
+      "example": {
+        "fr": "On se donne rendez-vous devant le musée.",
+        "en": "Let’s meet in front of the museum.",
+        "zh_tw": "我們約在博物館前見面。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e034",
+      "fr": "participer à",
+      "en": "to take part in",
+      "zh_tw": "參加",
+      "example": {
+        "fr": "Je participe à un concours.",
+        "en": "I’m taking part in a competition.",
+        "zh_tw": "我參加一場比賽。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e035",
+      "fr": "selon vous",
+      "en": "in your opinion",
+      "zh_tw": "依你看",
+      "example": {
+        "fr": "Selon vous, c’est une bonne idée ?",
+        "en": "In your opinion, is it a good idea?",
+        "zh_tw": "你覺得這是好主意嗎？"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e036",
+      "fr": "faire la connaissance de",
+      "en": "to meet, get to know",
+      "zh_tw": "認識",
+      "example": {
+        "fr": "J’ai fait la connaissance de plusieurs artistes.",
+        "en": "I met several artists.",
+        "zh_tw": "我認識了好幾位藝術家。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e037",
+      "fr": "se démarquer",
+      "en": "to stand out",
+      "zh_tw": "脫穎而出",
+      "example": {
+        "fr": "Elle veut se démarquer par son style.",
+        "en": "She wants to stand out through her style.",
+        "zh_tw": "她想靠自己的風格脫穎而出。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e038",
+      "fr": "être en vente",
+      "en": "to be on sale",
+      "zh_tw": "正在販售",
+      "example": {
+        "fr": "Les billets sont en vente depuis lundi.",
+        "en": "Tickets have been on sale since Monday.",
+        "zh_tw": "門票從星期一開始販售。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e039",
+      "fr": "Ça te dit ?",
+      "en": "Are you up for it?",
+      "zh_tw": "你有興趣嗎？",
+      "example": {
+        "fr": "On va au cinéma ? Ça te dit ?",
+        "en": "Shall we go to the cinema? Are you up for it?",
+        "zh_tw": "要去看電影嗎？有興趣嗎？"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e040",
+      "fr": "Ça te va ?",
+      "en": "Does that work for you?",
+      "zh_tw": "這樣你可以嗎？",
+      "example": {
+        "fr": "On se voit à huit heures, ça te va ?",
+        "en": "Let’s meet at eight. Does that work for you?",
+        "zh_tw": "八點見，你可以嗎？"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e041",
+      "fr": "Ça me va !",
+      "en": "That works for me!",
+      "zh_tw": "我可以！",
+      "example": {
+        "fr": "Samedi, ça me va !",
+        "en": "Saturday works for me!",
+        "zh_tw": "星期六我可以！"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e042",
+      "fr": "Ça marche !",
+      "en": "Sounds good!",
+      "zh_tw": "沒問題、說定了",
+      "example": {
+        "fr": "On se retrouve ici. Ça marche !",
+        "en": "Let’s meet here. Sounds good!",
+        "zh_tw": "我們在這裡見，說定了！"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e043",
+      "fr": "avec plaisir",
+      "en": "with pleasure, I’d love to",
+      "zh_tw": "很樂意",
+      "example": {
+        "fr": "Tu veux venir ? Avec plaisir !",
+        "en": "Do you want to come? I’d love to!",
+        "zh_tw": "你想來嗎？很樂意！"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e044",
+      "fr": "plein de",
+      "en": "lots of",
+      "zh_tw": "很多",
+      "example": {
+        "fr": "Il y a plein de choses à faire.",
+        "en": "There are lots of things to do.",
+        "zh_tw": "有很多事情可以做。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e045",
+      "fr": "se retrouver",
+      "en": "to meet up",
+      "zh_tw": "碰面",
+      "example": {
+        "fr": "On se retrouve après les cours.",
+        "en": "Let’s meet up after class.",
+        "zh_tw": "我們下課後碰面。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e046",
+      "fr": "prendre l’air",
+      "en": "to get some fresh air",
+      "zh_tw": "出去透透氣",
+      "example": {
+        "fr": "Je vais prendre l’air.",
+        "en": "I’m going out for some fresh air.",
+        "zh_tw": "我要出去透透氣。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e047",
+      "fr": "à l’avance",
+      "en": "in advance",
+      "zh_tw": "提前",
+      "example": {
+        "fr": "Il faut réserver à l’avance.",
+        "en": "You need to book in advance.",
+        "zh_tw": "需要提前預訂。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u01-e048",
+      "fr": "par personne",
+      "en": "per person",
+      "zh_tw": "每人",
+      "example": {
+        "fr": "C’est dix euros par personne.",
+        "en": "It’s ten euros per person.",
+        "zh_tw": "每人十歐元。"
+      },
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "communication": [
+    {
+      "id": "u01-c01",
+      "function_fr": "Parler de son parcours",
+      "function_zh_tw": "描述人生經歷",
+      "patterns": [
+        {
+          "fr": "Je suis né(e) à/en/au…",
+          "en": "I was born in…",
+          "zh_tw": "我出生於……"
+        },
+        {
+          "fr": "J’ai grandi à/en/au…",
+          "en": "I grew up in…",
+          "zh_tw": "我在……長大。"
+        },
+        {
+          "fr": "Je suis venu(e) ici en 2020.",
+          "en": "I came here in 2020.",
+          "zh_tw": "我2020年來到這裡。"
+        },
+        {
+          "fr": "J’ai fait mes études à…",
+          "en": "I studied in…",
+          "zh_tw": "我在……求學。"
+        },
+        {
+          "fr": "Je suis devenu(e)…",
+          "en": "I became…",
+          "zh_tw": "我成為了……"
+        }
+      ]
+    },
+    {
+      "id": "u01-c02",
+      "function_fr": "Exprimer son intention",
+      "function_zh_tw": "表達打算",
+      "patterns": [
+        {
+          "fr": "Je compte chercher du travail.",
+          "en": "I plan to look for work.",
+          "zh_tw": "我打算找工作。"
+        },
+        {
+          "fr": "J’ai l’intention de rester en France.",
+          "en": "I intend to stay in France.",
+          "zh_tw": "我打算留在法國。"
+        },
+        {
+          "fr": "Je pense rentrer en Italie.",
+          "en": "I’m thinking of going back to Italy.",
+          "zh_tw": "我考慮回義大利。"
+        },
+        {
+          "fr": "C’est décidé !",
+          "en": "I’ve made up my mind!",
+          "zh_tw": "我決定了！"
+        }
+      ]
+    },
+    {
+      "id": "u01-c03",
+      "function_fr": "Parler de ses goûts",
+      "function_zh_tw": "表達喜好",
+      "patterns": [
+        {
+          "fr": "J’adore ce concert.",
+          "en": "I love this concert.",
+          "zh_tw": "我很喜歡這場音樂會。"
+        },
+        {
+          "fr": "Je suis fan de jazz.",
+          "en": "I’m a jazz fan.",
+          "zh_tw": "我是爵士樂迷。"
+        },
+        {
+          "fr": "J’aime bien sortir.",
+          "en": "I quite like going out.",
+          "zh_tw": "我滿喜歡出門。"
+        },
+        {
+          "fr": "Je n’aime pas trop les sports aquatiques.",
+          "en": "I don’t really like water sports.",
+          "zh_tw": "我不太喜歡水上運動。"
+        },
+        {
+          "fr": "C’est pas du tout mon truc.",
+          "en": "It’s not my thing at all.",
+          "zh_tw": "完全不是我的菜。"
+        },
+        {
+          "fr": "Ma passion, c’est les jeux vidéo.",
+          "en": "My passion is video games.",
+          "zh_tw": "我的熱愛是電玩。"
+        }
+      ]
+    },
+    {
+      "id": "u01-c04",
+      "function_fr": "Proposer, accepter ou refuser une sortie",
+      "function_zh_tw": "邀約、接受與拒絕",
+      "patterns": [
+        {
+          "fr": "Ça te dit ?",
+          "en": "Are you up for it?",
+          "zh_tw": "你有興趣嗎？"
+        },
+        {
+          "fr": "Tu es libre ?",
+          "en": "Are you free?",
+          "zh_tw": "你有空嗎？"
+        },
+        {
+          "fr": "On se retrouve chez moi à 19 h ?",
+          "en": "Shall we meet at my place at 7 p.m.?",
+          "zh_tw": "晚上七點在我家見？"
+        },
+        {
+          "fr": "Ça te va ? / C’est bon pour toi ?",
+          "en": "Does that work for you?",
+          "zh_tw": "這樣你可以嗎？"
+        },
+        {
+          "fr": "Avec plaisir ! / OK ! / D’accord !",
+          "en": "I’d love to! / OK! / All right!",
+          "zh_tw": "很樂意！／好！／沒問題！"
+        },
+        {
+          "fr": "Ça marche ! / Ça me va !",
+          "en": "Sounds good! / That works for me!",
+          "zh_tw": "說定了！／我可以！"
+        },
+        {
+          "fr": "Je suis désolé(e).",
+          "en": "I’m sorry.",
+          "zh_tw": "不好意思。"
+        },
+        {
+          "fr": "Je m’excuse, mais je ne peux pas.",
+          "en": "I’m sorry, but I can’t.",
+          "zh_tw": "不好意思，但我沒辦法。"
+        },
+        {
+          "fr": "Ce n’est pas possible.",
+          "en": "That’s not possible.",
+          "zh_tw": "沒辦法。"
+        }
+      ]
+    },
+    {
+      "id": "u01-c05",
+      "function_fr": "Donner des informations pratiques",
+      "function_zh_tw": "提供實用活動資訊",
+      "patterns": [
+        {
+          "fr": "Nous vous proposons…",
+          "en": "We offer you…",
+          "zh_tw": "我們提供……"
+        },
+        {
+          "fr": "En ce moment, il y a…",
+          "en": "At the moment, there is…",
+          "zh_tw": "目前有……"
+        },
+        {
+          "fr": "Il faut réserver les places.",
+          "en": "You need to book tickets.",
+          "zh_tw": "需要預訂門票。"
+        },
+        {
+          "fr": "Le tarif est de… par personne.",
+          "en": "The price is… per person.",
+          "zh_tw": "價格為每人……"
+        },
+        {
+          "fr": "Inscriptions à l’avance.",
+          "en": "Registration in advance.",
+          "zh_tw": "提前報名。"
+        }
+      ]
+    }
+  ]
+}

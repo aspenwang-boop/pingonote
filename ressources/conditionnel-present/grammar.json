@@ -1,0 +1,367 @@
+{
+  "title_fr": "Conditionnel présent",
+  "title_zh_TW": "現在條件式 · 禮貌請求、假設與可能性",
+  "level": "A2",
+  "grammar": [
+    {
+      "id": "R-CP-G01",
+      "name": "表示假設",
+      "explanation_zh_TW": "想像某個條件成立時，可能出現的結果。",
+      "formation": "futur simple 字根 + -ais, -ais, -ait, -ions, -iez, -aient。parler → je parlerais, tu parlerais, il/elle parlerait, nous parlerions, vous parleriez, ils/elles parleraient。",
+      "usage": "si + imparfait → conditionnel présent。在這個句型裡，si 子句用 imparfait，結果子句用 conditionnel présent。",
+      "comparisons": [
+        "與 futur simple 共用字根，例如 ser-、aur-、ir-、fer-、viendr-、pourr-、voudr-、devr-、saur-。prendre 依 -re 動詞的規則去掉 e，得到 prendr-。"
+      ],
+      "examples": [
+        {
+          "fr": "Si j’avais le temps, je voyagerais.",
+          "zh_TW": "如果我有時間，我就會去旅行。",
+          "en": "If I had time, I would travel.",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Si"
+            },
+            {
+              "kind": "form",
+              "text": "avais"
+            },
+            {
+              "kind": "form",
+              "text": "voyagerais"
+            }
+          ]
+        }
+      ],
+      "reference": {
+        "path": "units/unit-01/script.js",
+        "key": "conditionnel"
+      }
+    },
+    {
+      "id": "U10-G07",
+      "name": "禮貌請求與願望",
+      "explanation_zh_TW": "用委婉的語氣提出請求，或表達自己想要的事。",
+      "formation": "je voudrais + infinitif；vous pourriez + infinitif",
+      "usage": "詢問資訊、討論是否推薦電影。",
+      "examples": [
+        {
+          "fr": "Je voudrais un café.",
+          "zh_TW": "我想要一杯咖啡。",
+          "en": "I would like a coffee.",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "voudrais"
+            }
+          ]
+        },
+        {
+          "fr": "Je voudrais en savoir plus.",
+          "zh_TW": "我想進一步了解。",
+          "en": "I'd like to know more.",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "voudrais"
+            }
+          ]
+        },
+        {
+          "fr": "Est-ce que c’est un film que vous pourriez conseiller ?",
+          "zh_TW": "這是你們會推薦的電影嗎？",
+          "en": "Is this a film you could recommend?",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "pourriez"
+            }
+          ]
+        }
+      ],
+      "common_mistakes": [],
+      "comparisons": [
+        {
+          "item": "Je veux vs Je voudrais",
+          "difference_zh": "Je veux 較直接；Je voudrais 更委婉。"
+        },
+        {
+          "item": "vous pouvez vs vous pourriez",
+          "difference_zh": "前者表實際能力；後者表假設、婉轉可能性。"
+        }
+      ],
+      "sources": [
+        {
+          "file": "french_notes_undated_4units.json",
+          "level": "A2–B1",
+          "record": {
+            "id": "grammar_011",
+            "title": "條件式禮貌表達：voudrais / pourriez",
+            "unit_id": "unit_01",
+            "level": "A2–B1",
+            "explanation_zh": "voudrais（vouloir 的 conditionnel）比 veux 禮貌；pourriez（pouvoir 的 conditionnel）可用於委婉建議或假設。",
+            "formation": "je voudrais + infinitif；vous pourriez + infinitif",
+            "usage": "詢問資訊、討論是否推薦電影。",
+            "examples": [
+              {
+                "fr": "Je voudrais en savoir plus.",
+                "zh": "我想進一步了解。",
+                "en": "I'd like to know more."
+              },
+              {
+                "fr": "Est-ce que c’est un film que vous pourriez conseiller ?",
+                "zh": "這是你們會推薦的電影嗎？",
+                "en": "Is this a film you could recommend?"
+              }
+            ],
+            "common_mistakes": [],
+            "comparisons": [
+              {
+                "item": "Je veux vs Je voudrais",
+                "difference_zh": "Je veux 較直接；Je voudrais 更委婉。"
+              },
+              {
+                "item": "vous pouvez vs vous pourriez",
+                "difference_zh": "前者表實際能力；後者表假設、婉轉可能性。"
+              }
+            ],
+            "source_type": [
+              "teacher",
+              "assistant"
+            ],
+            "related_unit_ids": [
+              "unit_03"
+            ]
+          }
+        }
+      ],
+      "reference": {
+        "path": "parcours/unit-10/lesson.json",
+        "id": "U10-G07"
+      }
+    },
+    {
+      "id": "U17-G028",
+      "name": "表示可能性",
+      "explanation_zh_TW": "談論可能發生的情況。",
+      "formation": "pouvoir au conditionnel présent：je pourrais, il pourrait, ils pourraient。",
+      "usage": "提出假設而非確定預測。",
+      "examples": [
+        {
+          "fr": "Cela pourrait créer beaucoup de problèmes.",
+          "zh_TW": "這可能造成很多問題。",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "pourrait"
+            }
+          ],
+          "en": "That could cause many problems."
+        },
+        {
+          "fr": "Certaines évolutions pourraient être bénéfiques pour les animaux.",
+          "zh_TW": "某些改變可能對動物有益。",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "pourraient"
+            }
+          ],
+          "en": "Some changes could benefit animals."
+        }
+      ],
+      "common_mistakes": [],
+      "comparisons": [
+        "futur simple：sera（將會）；conditionnel：pourrait（可能會）。"
+      ],
+      "sources": [
+        {
+          "file": "french_notes_2026-10-15_units_01-04.json",
+          "level": "B1",
+          "record": {
+            "id": "grammar_028",
+            "title": "Conditionnel présent：pourrait / pourraient",
+            "unit_id": "unit_04",
+            "level": "B1",
+            "explanation_zh": "討論未來可能性時，助理曾用 pourrait / pourraient 表示「可能會」，與確定性較高的 futur simple 有差異。",
+            "formation": "pouvoir au conditionnel présent：je pourrais, il pourrait, ils pourraient。",
+            "usage": "提出假設而非確定預測。",
+            "examples": [
+              {
+                "fr": "Cela pourrait créer beaucoup de problèmes.",
+                "zh": "這可能造成很多問題。"
+              },
+              {
+                "fr": "Certaines évolutions pourraient être bénéfiques pour les animaux.",
+                "zh": "某些改變可能對動物有益。"
+              }
+            ],
+            "common_mistakes": [],
+            "comparisons": [
+              "futur simple：sera（將會）；conditionnel：pourrait（可能會）。"
+            ],
+            "source_type": "assistant"
+          }
+        }
+      ],
+      "reference": {
+        "path": "parcours/unit-17/lesson.json",
+        "id": "U17-G028"
+      }
+    },
+    {
+      "id": "U10-G10",
+      "name": "假設性提問與未來式對照",
+      "explanation_zh_TW": "用條件式詢問假設中的行動，並與未來式的表達作對照。",
+      "formation": "dire：vous direz (futur simple)；vous diriez (conditionnel présent)",
+      "usage": "辨認老師提問中時態的意思。",
+      "examples": [
+        {
+          "fr": "Vous leur direz : « Regarde Amélie » ?",
+          "zh_TW": "你們會跟他們說「去看艾蜜莉」嗎？",
+          "en": "Will you tell them: “Watch Amélie”?",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "direz"
+            }
+          ]
+        },
+        {
+          "fr": "Vous leur diriez : « Regarde Amélie » ?",
+          "zh_TW": "你們會（假設）跟他們說「去看艾蜜莉」嗎？",
+          "en": "Would you tell them: “Watch Amélie”?",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "diriez"
+            }
+          ]
+        }
+      ],
+      "common_mistakes": [],
+      "comparisons": [
+        {
+          "item": "direz vs diriez",
+          "difference_zh": "direz 是未來式；diriez 是條件式，較偏假設／委婉。原音需核對。"
+        }
+      ],
+      "sources": [
+        {
+          "file": "french_notes_undated_4units.json",
+          "level": "A2–B1",
+          "record": {
+            "id": "grammar_020",
+            "title": "現時態與將來式 direz / 條件式 diriez（辨識備註）",
+            "unit_id": "unit_01",
+            "level": "A2–B1",
+            "explanation_zh": "老師逐字稿是 vous leur direz（簡單未來式），但在假設問答中也可用 vous leur diriez（條件式）；不可直接宣稱錄音一定是其中之一。",
+            "formation": "dire：vous direz (futur simple)；vous diriez (conditionnel présent)",
+            "usage": "辨認老師提問中時態的意思。",
+            "examples": [
+              {
+                "fr": "Vous leur direz : « Regarde Amélie » ?",
+                "zh": "你們會跟他們說「去看艾蜜莉」嗎？",
+                "en": "Will you tell them: “Watch Amélie”?"
+              },
+              {
+                "fr": "Vous leur diriez : « Regarde Amélie » ?",
+                "zh": "你們會（假設）跟他們說「去看艾蜜莉」嗎？",
+                "en": "Would you tell them: “Watch Amélie”?"
+              }
+            ],
+            "common_mistakes": [],
+            "comparisons": [
+              {
+                "item": "direz vs diriez",
+                "difference_zh": "direz 是未來式；diriez 是條件式，較偏假設／委婉。原音需核對。"
+              }
+            ],
+            "source_type": [
+              "teacher",
+              "assistant"
+            ]
+          }
+        }
+      ],
+      "reference": {
+        "path": "parcours/unit-10/lesson.json",
+        "id": "U10-G10"
+      }
+    }
+  ],
+  "presentation": "expanded",
+  "formation_table": {
+    "formula_zh": "未來式字根 + 未完成過去式字尾",
+    "formula_fr": "Radical du futur + terminaisons de l’imparfait",
+    "endings": [
+      [
+        "je",
+        "-ais"
+      ],
+      [
+        "tu",
+        "-ais"
+      ],
+      [
+        "il",
+        "-ait"
+      ],
+      [
+        "nous",
+        "-ions"
+      ],
+      [
+        "vous",
+        "-iez"
+      ],
+      [
+        "ils",
+        "-aient"
+      ]
+    ],
+    "verbs": [
+      [
+        "être",
+        "serais",
+        "I would be"
+      ],
+      [
+        "avoir",
+        "aurais",
+        "I would have"
+      ],
+      [
+        "pouvoir",
+        "pourrais",
+        "I could"
+      ],
+      [
+        "savoir",
+        "saurais",
+        "I would know"
+      ],
+      [
+        "vouloir",
+        "voudrais",
+        "I would like"
+      ],
+      [
+        "venir",
+        "viendrais",
+        "I would come"
+      ],
+      [
+        "vendre",
+        "vendrais",
+        "I would sell"
+      ],
+      [
+        "exister",
+        "existerais",
+        "I would exist"
+      ]
+    ]
+  },
+  "grammar_display": "usage"
+}

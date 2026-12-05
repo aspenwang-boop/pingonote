@@ -1,0 +1,1698 @@
+{
+  "schema_version": "1.0",
+  "document_type": "french_learning_unit",
+  "unit_id": "medicinal_plants_and_health_benefits",
+  "title_fr": "Les plantes médicinales et leurs bienfaits",
+  "title_zh": "藥用植物與健康功效",
+  "description_zh": "依課本六種植物文章及當時的 AI 講解整理；療效為教材敘述，非醫療建議。",
+  "level": "A2–B1",
+  "source_conversation": "current_conversation_only",
+  "lesson_date": null,
+  "topics": [
+    "Les tisanes",
+    "Les symptômes",
+    "Les bienfaits",
+    "Le superlatif"
+  ],
+  "tags": [
+    "santé",
+    "plantes",
+    "comparatif",
+    "superlatif",
+    "qui",
+    "prépositions"
+  ],
+  "vocabulary": [
+    {
+      "french": "la tisane",
+      "chinese": "花草茶",
+      "english": "herbal tea",
+      "part_of_speech": "noun",
+      "gender": "f",
+      "plural": "les tisanes",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_001"
+    },
+    {
+      "french": "le thym",
+      "chinese": "百里香",
+      "english": "thyme",
+      "part_of_speech": "noun",
+      "gender": "m",
+      "plural": "les thyms",
+      "conjugation": null,
+      "example_fr": "Le thym est utilisé pour la toux.",
+      "example_zh": "百里香被用於咳嗽。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_002"
+    },
+    {
+      "french": "le romarin",
+      "chinese": "迷迭香",
+      "english": "rosemary",
+      "part_of_speech": "noun",
+      "gender": "m",
+      "plural": "les romarins",
+      "conjugation": null,
+      "example_fr": "C’est le romarin qui soulage le mieux les migraines.",
+      "example_zh": "迷迭香最能緩解偏頭痛。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_003"
+    },
+    {
+      "french": "la lavande",
+      "chinese": "薰衣草",
+      "english": "lavender",
+      "part_of_speech": "noun",
+      "gender": "f",
+      "plural": "les lavandes",
+      "conjugation": null,
+      "example_fr": "La lavande aide à s’endormir.",
+      "example_zh": "薰衣草有助入睡。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_004"
+    },
+    {
+      "french": "l’eucalyptus",
+      "chinese": "尤加利",
+      "english": "eucalyptus",
+      "part_of_speech": "noun",
+      "gender": "m",
+      "plural": "les eucalyptus",
+      "conjugation": null,
+      "example_fr": "C’est la plus efficace des plantes contre les rhumes et les infections grâce à son pouvoir antiseptique. L’eucalyptus est particulièrement efficace contre la fièvre.",
+      "example_zh": "由於具有抗菌防腐能力，它是這些植物中對抗感冒與感染最有效的。尤加利對發燒尤其有效。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_005"
+    },
+    {
+      "french": "le millepertuis",
+      "chinese": "聖約翰草",
+      "english": "St. John's wort",
+      "part_of_speech": "noun",
+      "gender": "m",
+      "plural": "les millepertuis",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_006"
+    },
+    {
+      "french": "l’échinacée",
+      "chinese": "紫錐花",
+      "english": "echinacea",
+      "part_of_speech": "noun",
+      "gender": "f",
+      "plural": "les échinacées",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_007"
+    },
+    {
+      "french": "une plante aromatique",
+      "chinese": "芳香植物",
+      "english": "aromatic herb",
+      "part_of_speech": "noun",
+      "gender": "f",
+      "plural": "des plantes aromatiques",
+      "conjugation": null,
+      "example_fr": "Le thym est une plante aromatique et un formidable remède. Il est le plus souvent utilisé pour les maux de gorge, la toux et le rhume, mais il est aussi efficace pour les problèmes digestifs.",
+      "example_zh": "百里香是一種芳香植物，也是一種極佳的療方。它最常用於喉嚨痛、咳嗽和感冒，但對消化問題也有效。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_008"
+    },
+    {
+      "french": "un remède",
+      "chinese": "療方",
+      "english": "remedy",
+      "part_of_speech": "noun",
+      "gender": "m",
+      "plural": "des remèdes",
+      "conjugation": null,
+      "example_fr": "Le thym est une plante aromatique et un formidable remède. Il est le plus souvent utilisé pour les maux de gorge, la toux et le rhume, mais il est aussi efficace pour les problèmes digestifs.",
+      "example_zh": "百里香是一種芳香植物，也是一種極佳的療方。它最常用於喉嚨痛、咳嗽和感冒，但對消化問題也有效。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_009"
+    },
+    {
+      "french": "le mal de gorge",
+      "chinese": "喉嚨痛",
+      "english": "sore throat",
+      "part_of_speech": "noun",
+      "gender": "m",
+      "plural": "les maux de gorge",
+      "conjugation": null,
+      "example_fr": "Le thym est une plante aromatique et un formidable remède. Il est le plus souvent utilisé pour les maux de gorge, la toux et le rhume, mais il est aussi efficace pour les problèmes digestifs.",
+      "example_zh": "百里香是一種芳香植物，也是一種極佳的療方。它最常用於喉嚨痛、咳嗽和感冒，但對消化問題也有效。",
+      "usage_notes": "les maux 是 le mal 的複數。",
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_010"
+    },
+    {
+      "french": "le mal de tête",
+      "chinese": "頭痛",
+      "english": "headache",
+      "part_of_speech": "noun",
+      "gender": "m",
+      "plural": "les maux de tête",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": "les maux 是 le mal 的複數。",
+      "source_type": "assistant",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_011"
+    },
+    {
+      "french": "la toux",
+      "chinese": "咳嗽",
+      "english": "cough",
+      "part_of_speech": "noun",
+      "gender": "f",
+      "plural": "les toux",
+      "conjugation": null,
+      "example_fr": "Le thym est utilisé pour la toux.",
+      "example_zh": "百里香被用於咳嗽。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_012"
+    },
+    {
+      "french": "le rhume",
+      "chinese": "感冒",
+      "english": "cold",
+      "part_of_speech": "noun",
+      "gender": "m",
+      "plural": "les rhumes",
+      "conjugation": null,
+      "example_fr": "Le thym est une plante aromatique et un formidable remède. Il est le plus souvent utilisé pour les maux de gorge, la toux et le rhume, mais il est aussi efficace pour les problèmes digestifs.",
+      "example_zh": "百里香是一種芳香植物，也是一種極佳的療方。它最常用於喉嚨痛、咳嗽和感冒，但對消化問題也有效。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_013"
+    },
+    {
+      "french": "le problème digestif",
+      "chinese": "消化問題",
+      "english": "digestive problem",
+      "part_of_speech": "noun",
+      "gender": "m",
+      "plural": "les problèmes digestifs",
+      "conjugation": null,
+      "example_fr": "les problèmes digestifs",
+      "example_zh": "消化問題",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_014"
+    },
+    {
+      "french": "la migraine",
+      "chinese": "偏頭痛",
+      "english": "migraine",
+      "part_of_speech": "noun",
+      "gender": "f",
+      "plural": "les migraines",
+      "conjugation": null,
+      "example_fr": "C’est le romarin qui soulage le mieux les migraines.",
+      "example_zh": "迷迭香最能緩解偏頭痛。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_015"
+    },
+    {
+      "french": "le stress",
+      "chinese": "壓力",
+      "english": "stress",
+      "part_of_speech": "noun",
+      "gender": "m",
+      "plural": "les stress",
+      "conjugation": null,
+      "example_fr": "efficace contre le stress",
+      "example_zh": "對抗壓力有效",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_016"
+    },
+    {
+      "french": "l’anxiété",
+      "chinese": "焦慮",
+      "english": "anxiety",
+      "part_of_speech": "noun",
+      "gender": "f",
+      "plural": "les anxiétés",
+      "conjugation": null,
+      "example_fr": "C’est le romarin qui soulage le mieux les migraines. Il donne de l’énergie en cas de stress ou d’anxiété et il est bénéfique pour la concentration et la mémoire. C’est une plante qui donne du tonus.",
+      "example_zh": "迷迭香最能緩解偏頭痛。在有壓力或焦慮時，它能提供活力，並對專注力和記憶力有益。它是一種能提振精神的植物。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_017"
+    },
+    {
+      "french": "l’indigestion",
+      "chinese": "消化不良",
+      "english": "indigestion",
+      "part_of_speech": "noun",
+      "gender": "f",
+      "plural": "les indigestions",
+      "conjugation": null,
+      "example_fr": "Cette plante est antiseptique et aide à s’endormir. Elle soigne également les indigestions, les problèmes de peau et les piqûres d’insectes.",
+      "example_zh": "這種植物具有抗菌防腐特性，有助入睡，也可治療消化不良、皮膚問題和昆蟲叮咬。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_018"
+    },
+    {
+      "french": "le problème de peau",
+      "chinese": "皮膚問題",
+      "english": "skin problem",
+      "part_of_speech": "noun",
+      "gender": "m",
+      "plural": "les problèmes de peau",
+      "conjugation": null,
+      "example_fr": "Cette plante est antiseptique et aide à s’endormir. Elle soigne également les indigestions, les problèmes de peau et les piqûres d’insectes.",
+      "example_zh": "這種植物具有抗菌防腐特性，有助入睡，也可治療消化不良、皮膚問題和昆蟲叮咬。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_019"
+    },
+    {
+      "french": "la piqûre d’insecte",
+      "chinese": "昆蟲叮咬",
+      "english": "insect bite",
+      "part_of_speech": "noun",
+      "gender": "f",
+      "plural": "les piqûres d’insectes",
+      "conjugation": null,
+      "example_fr": "Cette plante est antiseptique et aide à s’endormir. Elle soigne également les indigestions, les problèmes de peau et les piqûres d’insectes.",
+      "example_zh": "這種植物具有抗菌防腐特性，有助入睡，也可治療消化不良、皮膚問題和昆蟲叮咬。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_020"
+    },
+    {
+      "french": "l’infection",
+      "chinese": "感染",
+      "english": "infection",
+      "part_of_speech": "noun",
+      "gender": "f",
+      "plural": "les infections",
+      "conjugation": null,
+      "example_fr": "C’est la plus efficace des plantes contre les rhumes et les infections grâce à son pouvoir antiseptique. L’eucalyptus est particulièrement efficace contre la fièvre.",
+      "example_zh": "由於具有抗菌防腐能力，它是這些植物中對抗感冒與感染最有效的。尤加利對發燒尤其有效。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_021"
+    },
+    {
+      "french": "la fièvre",
+      "chinese": "發燒",
+      "english": "fever",
+      "part_of_speech": "noun",
+      "gender": "f",
+      "plural": "les fièvres",
+      "conjugation": null,
+      "example_fr": "C’est la plus efficace des plantes contre les rhumes et les infections grâce à son pouvoir antiseptique. L’eucalyptus est particulièrement efficace contre la fièvre.",
+      "example_zh": "由於具有抗菌防腐能力，它是這些植物中對抗感冒與感染最有效的。尤加利對發燒尤其有效。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_022"
+    },
+    {
+      "french": "l’insomnie",
+      "chinese": "失眠",
+      "english": "insomnia",
+      "part_of_speech": "noun",
+      "gender": "f",
+      "plural": "les insomnies",
+      "conjugation": null,
+      "example_fr": "C’est peut-être la plante la moins connue de cette liste mais c’est un excellent remède contre les insomnies et l’anxiété.",
+      "example_zh": "這可能是清單中最不知名的植物，但它是對抗失眠和焦慮的極佳療方。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_023"
+    },
+    {
+      "french": "l’allergie",
+      "chinese": "過敏",
+      "english": "allergy",
+      "part_of_speech": "noun",
+      "gender": "f",
+      "plural": "les allergies",
+      "conjugation": null,
+      "example_fr": "C’est une plante intéressante pour ses propriétés antibiotiques, elle est efficace pour aider le système immunitaire. Elle soulage entre autres les allergies ou encore l’asthme.",
+      "example_zh": "這種植物因其抗生素特性而受到關注，有助於免疫系統。它能緩解過敏、氣喘等症狀。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_024"
+    },
+    {
+      "french": "l’asthme",
+      "chinese": "氣喘",
+      "english": "asthma",
+      "part_of_speech": "noun",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "C’est une plante intéressante pour ses propriétés antibiotiques, elle est efficace pour aider le système immunitaire. Elle soulage entre autres les allergies ou encore l’asthme.",
+      "example_zh": "這種植物因其抗生素特性而受到關注，有助於免疫系統。它能緩解過敏、氣喘等症狀。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_025"
+    },
+    {
+      "french": "la douleur",
+      "chinese": "疼痛",
+      "english": "pain",
+      "part_of_speech": "noun",
+      "gender": "f",
+      "plural": "les douleurs",
+      "conjugation": null,
+      "example_fr": "Ce médicament est efficace contre la douleur.",
+      "example_zh": "這種藥對疼痛有效。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_026"
+    },
+    {
+      "french": "une propriété",
+      "chinese": "特性",
+      "english": "property",
+      "part_of_speech": "noun",
+      "gender": "f",
+      "plural": "des propriétés",
+      "conjugation": null,
+      "example_fr": "C’est une plante intéressante pour ses propriétés antibiotiques, elle est efficace pour aider le système immunitaire. Elle soulage entre autres les allergies ou encore l’asthme.",
+      "example_zh": "這種植物因其抗生素特性而受到關注，有助於免疫系統。它能緩解過敏、氣喘等症狀。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_027"
+    },
+    {
+      "french": "le pouvoir",
+      "chinese": "能力、功效",
+      "english": "power",
+      "part_of_speech": "noun",
+      "gender": "m",
+      "plural": "les pouvoirs",
+      "conjugation": null,
+      "example_fr": "C’est la plus efficace des plantes contre les rhumes et les infections grâce à son pouvoir antiseptique. L’eucalyptus est particulièrement efficace contre la fièvre.",
+      "example_zh": "由於具有抗菌防腐能力，它是這些植物中對抗感冒與感染最有效的。尤加利對發燒尤其有效。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_028"
+    },
+    {
+      "french": "le système immunitaire",
+      "chinese": "免疫系統",
+      "english": "immune system",
+      "part_of_speech": "noun",
+      "gender": "m",
+      "plural": "les systèmes immunitaires",
+      "conjugation": null,
+      "example_fr": "C’est une plante intéressante pour ses propriétés antibiotiques, elle est efficace pour aider le système immunitaire. Elle soulage entre autres les allergies ou encore l’asthme.",
+      "example_zh": "這種植物因其抗生素特性而受到關注，有助於免疫系統。它能緩解過敏、氣喘等症狀。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_029"
+    },
+    {
+      "french": "la concentration",
+      "chinese": "專注力",
+      "english": "concentration",
+      "part_of_speech": "noun",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "efficace pour la concentration",
+      "example_zh": "對提升專注力有效",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_030"
+    },
+    {
+      "french": "la mémoire",
+      "chinese": "記憶力",
+      "english": "memory",
+      "part_of_speech": "noun",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "C’est le romarin qui soulage le mieux les migraines. Il donne de l’énergie en cas de stress ou d’anxiété et il est bénéfique pour la concentration et la mémoire. C’est une plante qui donne du tonus.",
+      "example_zh": "迷迭香最能緩解偏頭痛。在有壓力或焦慮時，它能提供活力，並對專注力和記憶力有益。它是一種能提振精神的植物。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_031"
+    },
+    {
+      "french": "l’énergie",
+      "chinese": "活力",
+      "english": "energy",
+      "part_of_speech": "noun",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "C’est le romarin qui soulage le mieux les migraines. Il donne de l’énergie en cas de stress ou d’anxiété et il est bénéfique pour la concentration et la mémoire. C’est une plante qui donne du tonus.",
+      "example_zh": "迷迭香最能緩解偏頭痛。在有壓力或焦慮時，它能提供活力，並對專注力和記憶力有益。它是一種能提振精神的植物。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_032"
+    },
+    {
+      "french": "le tonus",
+      "chinese": "精神、活力",
+      "english": "vitality",
+      "part_of_speech": "noun",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "C’est une plante qui donne du tonus.",
+      "example_zh": "這是一種能提振精神的植物。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_033"
+    },
+    {
+      "french": "la santé",
+      "chinese": "健康",
+      "english": "health",
+      "part_of_speech": "noun",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Le sport est bénéfique pour la santé.",
+      "example_zh": "運動對健康有益。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_034"
+    },
+    {
+      "french": "un médicament",
+      "chinese": "藥物",
+      "english": "medication",
+      "part_of_speech": "noun",
+      "gender": "m",
+      "plural": "des médicaments",
+      "conjugation": null,
+      "example_fr": "Ce médicament est efficace contre la douleur.",
+      "example_zh": "這種藥對疼痛有效。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_035"
+    },
+    {
+      "french": "une liste",
+      "chinese": "清單",
+      "english": "list",
+      "part_of_speech": "noun",
+      "gender": "f",
+      "plural": "des listes",
+      "conjugation": null,
+      "example_fr": "C’est la plante la moins connue de cette liste.",
+      "example_zh": "這是清單中最不知名的植物。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_036"
+    },
+    {
+      "french": "soulager",
+      "chinese": "緩解",
+      "english": "relieve",
+      "part_of_speech": "verb",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_037"
+    },
+    {
+      "french": "soigner",
+      "chinese": "治療、照護",
+      "english": "treat",
+      "part_of_speech": "verb",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_038"
+    },
+    {
+      "french": "aider",
+      "chinese": "幫助",
+      "english": "help",
+      "part_of_speech": "verb",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "C’est une plante intéressante pour ses propriétés antibiotiques, elle est efficace pour aider le système immunitaire. Elle soulage entre autres les allergies ou encore l’asthme.",
+      "example_zh": "這種植物因其抗生素特性而受到關注，有助於免疫系統。它能緩解過敏、氣喘等症狀。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_039"
+    },
+    {
+      "french": "dormir",
+      "chinese": "睡覺",
+      "english": "sleep",
+      "part_of_speech": "verb",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": "dormir 表示睡眠狀態；s’endormir 表示進入睡眠。",
+      "source_type": "assistant",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_040"
+    },
+    {
+      "french": "s’endormir",
+      "chinese": "入睡",
+      "english": "fall asleep",
+      "part_of_speech": "verb",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        "je m’endors",
+        "tu t’endors",
+        "il s’endort"
+      ],
+      "example_fr": "La lavande aide à s’endormir.",
+      "example_zh": "薰衣草有助入睡。",
+      "usage_notes": "dormir 表示睡眠狀態；s’endormir 表示進入睡眠。",
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_041"
+    },
+    {
+      "french": "utiliser",
+      "chinese": "使用",
+      "english": "use",
+      "part_of_speech": "verb",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_042"
+    },
+    {
+      "french": "donner",
+      "chinese": "給予",
+      "english": "give",
+      "part_of_speech": "verb",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_043"
+    },
+    {
+      "french": "se concentrer",
+      "chinese": "專心",
+      "english": "concentrate",
+      "part_of_speech": "verb",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_044"
+    },
+    {
+      "french": "aromatique",
+      "chinese": "芳香的",
+      "english": "aromatic",
+      "part_of_speech": "adjective",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Le thym est une plante aromatique et un formidable remède. Il est le plus souvent utilisé pour les maux de gorge, la toux et le rhume, mais il est aussi efficace pour les problèmes digestifs.",
+      "example_zh": "百里香是一種芳香植物，也是一種極佳的療方。它最常用於喉嚨痛、咳嗽和感冒，但對消化問題也有效。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_045"
+    },
+    {
+      "french": "formidable",
+      "chinese": "極好的",
+      "english": "wonderful",
+      "part_of_speech": "adjective",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Le thym est une plante aromatique et un formidable remède. Il est le plus souvent utilisé pour les maux de gorge, la toux et le rhume, mais il est aussi efficace pour les problèmes digestifs.",
+      "example_zh": "百里香是一種芳香植物，也是一種極佳的療方。它最常用於喉嚨痛、咳嗽和感冒，但對消化問題也有效。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_046"
+    },
+    {
+      "french": "efficace",
+      "chinese": "有效的",
+      "english": "effective",
+      "part_of_speech": "adjective",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "C’est la plus efficace des plantes.",
+      "example_zh": "這是最有效的植物。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_047"
+    },
+    {
+      "french": "bénéfique",
+      "chinese": "有益的",
+      "english": "beneficial",
+      "part_of_speech": "adjective",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Le sport est bénéfique pour la santé.",
+      "example_zh": "運動對健康有益。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_048"
+    },
+    {
+      "french": "digestif / digestive",
+      "chinese": "消化的",
+      "english": "digestive",
+      "part_of_speech": "adjective",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_049"
+    },
+    {
+      "french": "antiseptique",
+      "chinese": "抗菌防腐的",
+      "english": "antiseptic",
+      "part_of_speech": "adjective",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Cette plante est antiseptique et aide à s’endormir. Elle soigne également les indigestions, les problèmes de peau et les piqûres d’insectes.",
+      "example_zh": "這種植物具有抗菌防腐特性，有助入睡，也可治療消化不良、皮膚問題和昆蟲叮咬。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_050"
+    },
+    {
+      "french": "antibiotique",
+      "chinese": "抗生素的",
+      "english": "antibiotic",
+      "part_of_speech": "adjective",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_051"
+    },
+    {
+      "french": "excellent",
+      "chinese": "極好的",
+      "english": "excellent",
+      "part_of_speech": "adjective",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "C’est peut-être la plante la moins connue de cette liste mais c’est un excellent remède contre les insomnies et l’anxiété.",
+      "example_zh": "這可能是清單中最不知名的植物，但它是對抗失眠和焦慮的極佳療方。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_052"
+    },
+    {
+      "french": "connu / connue",
+      "chinese": "知名的",
+      "english": "well-known",
+      "part_of_speech": "adjective",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_053"
+    },
+    {
+      "french": "intéressant",
+      "chinese": "有趣的、值得關注的",
+      "english": "interesting",
+      "part_of_speech": "adjective",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_054"
+    },
+    {
+      "french": "également",
+      "chinese": "也",
+      "english": "also",
+      "part_of_speech": "adverb",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Cette plante est antiseptique et aide à s’endormir. Elle soigne également les indigestions, les problèmes de peau et les piqûres d’insectes.",
+      "example_zh": "這種植物具有抗菌防腐特性，有助入睡，也可治療消化不良、皮膚問題和昆蟲叮咬。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_055"
+    },
+    {
+      "french": "particulièrement",
+      "chinese": "尤其",
+      "english": "particularly",
+      "part_of_speech": "adverb",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "C’est la plus efficace des plantes contre les rhumes et les infections grâce à son pouvoir antiseptique. L’eucalyptus est particulièrement efficace contre la fièvre.",
+      "example_zh": "由於具有抗菌防腐能力，它是這些植物中對抗感冒與感染最有效的。尤加利對發燒尤其有效。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_056"
+    },
+    {
+      "french": "peut-être",
+      "chinese": "也許",
+      "english": "perhaps",
+      "part_of_speech": "adverb",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "C’est peut-être la plante la moins connue de cette liste mais c’est un excellent remède contre les insomnies et l’anxiété.",
+      "example_zh": "這可能是清單中最不知名的植物，但它是對抗失眠和焦慮的極佳療方。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_057"
+    },
+    {
+      "french": "entre autres",
+      "chinese": "其中包括",
+      "english": "among other things",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "J’aime les sports, entre autres le surf et la natation.",
+      "example_zh": "我喜歡運動，包括衝浪和游泳。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_058"
+    },
+    {
+      "french": "en cas de",
+      "chinese": "在……情況下",
+      "english": "in case of",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "En cas de problème, appelez-moi.",
+      "example_zh": "如果有問題，打電話給我。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_059"
+    },
+    {
+      "french": "grâce à",
+      "chinese": "多虧",
+      "english": "thanks to",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "J’ai réussi mon examen grâce à toi.",
+      "example_zh": "多虧你，我通過考試。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_060"
+    },
+    {
+      "french": "à cause de",
+      "chinese": "因為",
+      "english": "because of",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_061"
+    },
+    {
+      "french": "donner du tonus",
+      "chinese": "提振精神",
+      "english": "boost energy",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_062"
+    },
+    {
+      "french": "donner de l’énergie",
+      "chinese": "提供活力",
+      "english": "give energy",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_063"
+    },
+    {
+      "french": "bien",
+      "chinese": "好地",
+      "english": "well",
+      "part_of_speech": "adverb",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_064"
+    },
+    {
+      "french": "mieux",
+      "chinese": "更好地",
+      "english": "better",
+      "part_of_speech": "adverb",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "C’est elle qui parle le mieux français.",
+      "example_zh": "她法文說得最好。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_065"
+    },
+    {
+      "french": "bon",
+      "chinese": "好的",
+      "english": "good",
+      "part_of_speech": "adjective",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_066"
+    },
+    {
+      "french": "meilleur",
+      "chinese": "更好的",
+      "english": "better",
+      "part_of_speech": "adjective",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "C’est le meilleur restaurant de Paris.",
+      "example_zh": "這是巴黎最好的餐廳。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_067"
+    },
+    {
+      "french": "souvent",
+      "chinese": "經常",
+      "english": "often",
+      "part_of_speech": "adverb",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Il est le plus souvent utilisé.",
+      "example_zh": "它最常被使用。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_068"
+    },
+    {
+      "french": "désinfectant / désinfectante",
+      "chinese": "消毒的",
+      "english": "disinfectant",
+      "part_of_speech": "adjective",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_069"
+    },
+    {
+      "french": "une qualité",
+      "chinese": "特性、品質",
+      "english": "quality",
+      "part_of_speech": "noun",
+      "gender": "f",
+      "plural": "des qualités",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_vocabulary_070"
+    }
+  ],
+  "grammar": [
+    {
+      "title_fr": "Le comparatif et le superlatif",
+      "title_zh": "比較級與最高級",
+      "level": "A2",
+      "explanation_zh": "比較級比較程度；相對最高級表示群體中最高或最低程度。形容詞須配合名詞性數，副詞最高級通常用 le。",
+      "formation": "plus / moins + adjectif ou adverbe；le/la/les plus ou moins + adjectif；le plus + adverbe",
+      "usage": "比較級比較程度；相對最高級表示群體中最高或最低程度。形容詞須配合名詞性數，副詞最高級通常用 le。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "C’est la plus efficace des plantes.",
+          "chinese": "這是最有效的植物。",
+          "english": "It is the most effective of the plants."
+        },
+        {
+          "french": "C’est la plante la moins connue de cette liste.",
+          "chinese": "這是清單中最不知名的植物。",
+          "english": "It is the least well-known plant on this list."
+        },
+        {
+          "french": "C’est le restaurant le moins cher.",
+          "chinese": "這是最便宜的餐廳。",
+          "english": "It is the least expensive restaurant."
+        },
+        {
+          "french": "C’est la ville la moins touristique.",
+          "chinese": "這是觀光客最少的城市。",
+          "english": "It is the least touristy city."
+        },
+        {
+          "french": "Il est le plus souvent utilisé.",
+          "chinese": "它最常被使用。",
+          "english": "It is most often used."
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [
+        "先前稱 le moins 為比較級的最高級形式不精確；應稱相對最高級。"
+      ],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ],
+      "id": "medicinal_plants_and_health_benefits_grammar_001"
+    },
+    {
+      "title_fr": "Bon, meilleur / bien, mieux",
+      "title_zh": "不規則比較與最高級",
+      "level": "A2",
+      "explanation_zh": "bon 是形容詞；bien 通常是副詞。meilleur 表示品質較好，mieux 表示做得較好。",
+      "formation": "bon → meilleur → le meilleur；bien → mieux → le mieux",
+      "usage": "bon 是形容詞；bien 通常是副詞。meilleur 表示品質較好，mieux 表示做得較好。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "C’est le meilleur restaurant de Paris.",
+          "chinese": "這是巴黎最好的餐廳。",
+          "english": "It is the best restaurant in Paris."
+        },
+        {
+          "french": "C’est elle qui parle le mieux français.",
+          "chinese": "她法文說得最好。",
+          "english": "She speaks French the best."
+        },
+        {
+          "french": "C’est le romarin qui soulage le mieux les migraines.",
+          "chinese": "迷迭香最能緩解偏頭痛。",
+          "english": "Rosemary best relieves migraines."
+        }
+      ],
+      "comparisons": [
+        "good → better → best；well → better → best"
+      ],
+      "common_mistakes": [],
+      "exceptions": [
+        "meilleur 也可作表語；mieux 也可用於 c’est mieux 等結構，不是只能修飾動詞。"
+      ],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ],
+      "id": "medicinal_plants_and_health_benefits_grammar_002"
+    },
+    {
+      "title_fr": "Le pronom relatif qui",
+      "title_zh": "關係代名詞 qui",
+      "level": "A2",
+      "explanation_zh": "qui 在關係子句中擔任主詞，動詞依先行詞變位。",
+      "formation": "nom + qui + verbe",
+      "usage": "qui 在關係子句中擔任主詞，動詞依先行詞變位。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "C’est une plante qui donne du tonus.",
+          "chinese": "這是一種能提振精神的植物。",
+          "english": "It is a plant that boosts energy."
+        },
+        {
+          "french": "Je connais une personne qui parle cinq langues.",
+          "chinese": "我認識一個會說五種語言的人。",
+          "english": "I know someone who speaks five languages."
+        },
+        {
+          "french": "J’aime les films qui parlent d’histoire.",
+          "chinese": "我喜歡講述歷史的電影。",
+          "english": "I like films about history."
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ],
+      "id": "medicinal_plants_and_health_benefits_grammar_003"
+    },
+    {
+      "title_fr": "C’est… qui…",
+      "title_zh": "主詞強調句",
+      "level": "A2–B1",
+      "explanation_zh": "突出執行動作的人或事物，與一般關係子句不同。",
+      "formation": "C’est + élément mis en relief + qui + verbe",
+      "usage": "突出執行動作的人或事物，與一般關係子句不同。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Le romarin soulage les migraines.",
+          "chinese": "迷迭香緩解偏頭痛。",
+          "english": "Rosemary relieves migraines."
+        },
+        {
+          "french": "C’est le romarin qui soulage les migraines.",
+          "chinese": "就是迷迭香緩解偏頭痛。",
+          "english": "It is rosemary that relieves migraines."
+        },
+        {
+          "french": "C’est moi qui ai fait ça.",
+          "chinese": "是我做的。",
+          "english": "I am the one who did this."
+        },
+        {
+          "french": "C’est elle qui m’a dit ça.",
+          "chinese": "是她告訴我的。",
+          "english": "She is the one who told me."
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ],
+      "id": "medicinal_plants_and_health_benefits_grammar_004"
+    },
+    {
+      "title_fr": "Être utilisé pour",
+      "title_zh": "被動與用途",
+      "level": "A2–B1",
+      "explanation_zh": "être 加過去分詞表示被使用，分詞配合主詞；pour 引出用途。",
+      "formation": "être + utilisé(e)(s) + pour + nom / infinitif",
+      "usage": "être 加過去分詞表示被使用，分詞配合主詞；pour 引出用途。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Le thym est utilisé pour la toux.",
+          "chinese": "百里香被用於咳嗽。",
+          "english": "Thyme is used for coughs."
+        },
+        {
+          "french": "Cette application est utilisée pour apprendre le français.",
+          "chinese": "這個應用程式被用來學法文。",
+          "english": "This app is used to learn French."
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ],
+      "id": "medicinal_plants_and_health_benefits_grammar_005"
+    },
+    {
+      "title_fr": "Aider à + infinitif",
+      "title_zh": "幫助做某事",
+      "level": "A2",
+      "explanation_zh": "aider à 後接動詞原形；也可使用 aider quelqu’un à。",
+      "formation": "aider (quelqu’un) à + infinitif",
+      "usage": "aider à 後接動詞原形；也可使用 aider quelqu’un à。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "La lavande aide à s’endormir.",
+          "chinese": "薰衣草有助入睡。",
+          "english": "Lavender helps you fall asleep."
+        },
+        {
+          "french": "La musique m’aide à me concentrer.",
+          "chinese": "音樂幫助我專心。",
+          "english": "Music helps me concentrate."
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ],
+      "id": "medicinal_plants_and_health_benefits_grammar_006"
+    },
+    {
+      "title_fr": "Dormir et s’endormir",
+      "title_zh": "睡覺與入睡",
+      "level": "A2",
+      "explanation_zh": "dormir 表示睡眠狀態；s’endormir 表示開始睡著，是代名動詞。",
+      "formation": "pronom réfléchi + endormir",
+      "usage": "dormir 表示睡眠狀態；s’endormir 表示開始睡著，是代名動詞。",
+      "conjugation_tables": [
+        {
+          "tense": "présent",
+          "forms": [
+            "je m’endors",
+            "tu t’endors",
+            "il s’endort"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "french": "Je m’endors.",
+          "chinese": "我正在入睡／我睡著（依語境）。",
+          "english": "I am falling asleep."
+        },
+        {
+          "french": "Tu t’endors.",
+          "chinese": "你正在入睡。",
+          "english": "You are falling asleep."
+        },
+        {
+          "french": "Il s’endort.",
+          "chinese": "他正在入睡。",
+          "english": "He is falling asleep."
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [
+        "先前中文「我睡著了」容易誤認為過去式；原句是現在式。"
+      ],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ],
+      "id": "medicinal_plants_and_health_benefits_grammar_007"
+    },
+    {
+      "title_fr": "Pour et contre",
+      "title_zh": "用途與對抗對象",
+      "level": "A2",
+      "explanation_zh": "pour 表示用途或目的；contre 表示對抗的問題。 bénéfique pour 表示有益於。",
+      "formation": "efficace pour / contre + nom；bénéfique pour + nom",
+      "usage": "pour 表示用途或目的；contre 表示對抗的問題。 bénéfique pour 表示有益於。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Le sport est bénéfique pour la santé.",
+          "chinese": "運動對健康有益。",
+          "english": "Exercise is beneficial for health."
+        },
+        {
+          "french": "Ce médicament est efficace contre la douleur.",
+          "chinese": "這種藥對疼痛有效。",
+          "english": "This medication is effective against pain."
+        },
+        {
+          "french": "efficace pour la concentration",
+          "chinese": "對提升專注力有效",
+          "english": "effective for concentration"
+        },
+        {
+          "french": "efficace contre le stress",
+          "chinese": "對抗壓力有效",
+          "english": "effective against stress"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ],
+      "id": "medicinal_plants_and_health_benefits_grammar_008"
+    },
+    {
+      "title_fr": "Grâce à et à cause de",
+      "title_zh": "原因表達",
+      "level": "A2",
+      "explanation_zh": "grâce à 通常帶正面語氣，à cause de 通常帶負面語氣，但並非絕對。",
+      "formation": "grâce à / à cause de + nom ou pronom",
+      "usage": "grâce à 通常帶正面語氣，à cause de 通常帶負面語氣，但並非絕對。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "J’ai réussi mon examen grâce à toi.",
+          "chinese": "多虧你，我通過考試。",
+          "english": "I passed my exam thanks to you."
+        },
+        {
+          "french": "Je suis en retard à cause du métro.",
+          "chinese": "因為地鐵，我遲到了。",
+          "english": "I am late because of the metro."
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ],
+      "id": "medicinal_plants_and_health_benefits_grammar_009"
+    },
+    {
+      "title_fr": "En cas de",
+      "title_zh": "在某種情況下",
+      "level": "A2–B1",
+      "explanation_zh": "後接名詞而非完整句子。",
+      "formation": "en cas de + nom",
+      "usage": "後接名詞而非完整句子。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "En cas de problème, appelez-moi.",
+          "chinese": "如果有問題，打電話給我。",
+          "english": "In case of a problem, call me."
+        },
+        {
+          "french": "En cas d’urgence, appelez le 112.",
+          "chinese": "緊急情況請撥112。",
+          "english": "In an emergency, call 112."
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ],
+      "id": "medicinal_plants_and_health_benefits_grammar_010"
+    },
+    {
+      "title_fr": "L’accord des adjectifs",
+      "title_zh": "形容詞性數配合",
+      "level": "A2",
+      "explanation_zh": "形容詞配合名詞性數；最高級冠詞也配合名詞。",
+      "formation": "le moins connu / la moins connue",
+      "usage": "形容詞配合名詞性數；最高級冠詞也配合名詞。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "la plante la moins connue",
+          "chinese": "最不知名的植物",
+          "english": "the least well-known plant"
+        },
+        {
+          "french": "les problèmes digestifs",
+          "chinese": "消化問題",
+          "english": "digestive problems"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ],
+      "id": "medicinal_plants_and_health_benefits_grammar_011"
+    },
+    {
+      "title_fr": "Entre autres",
+      "title_zh": "列舉部分例子",
+      "level": "A2–B1",
+      "explanation_zh": "表示其中包括，而非完整列舉。",
+      "formation": "entre autres + exemples",
+      "usage": "表示其中包括，而非完整列舉。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "J’aime les sports, entre autres le surf et la natation.",
+          "chinese": "我喜歡運動，包括衝浪和游泳。",
+          "english": "I like sports, including surfing and swimming."
+        },
+        {
+          "french": "À Paris, il y a beaucoup de musées, entre autres le Louvre.",
+          "chinese": "巴黎有很多博物館，例如羅浮宮。",
+          "english": "There are many museums in Paris, including the Louvre."
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ],
+      "id": "medicinal_plants_and_health_benefits_grammar_012"
+    }
+  ],
+  "expressions": [
+    {
+      "french": "C’est une plante qui…",
+      "chinese": "這是一種會……的植物",
+      "english": "It is a plant that…",
+      "context": "描述特性",
+      "pattern": "C’est une plante qui…",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "medicinal_plants_and_health_benefits_expressions_001"
+    },
+    {
+      "french": "C’est… qui…",
+      "chinese": "就是……",
+      "english": "It is… that…",
+      "context": "強調主詞",
+      "pattern": "C’est… qui…",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "medicinal_plants_and_health_benefits_expressions_002"
+    },
+    {
+      "french": "C’est un excellent remède contre…",
+      "chinese": "這是對抗……的極佳療方",
+      "english": "It is an excellent remedy for…",
+      "context": "描述功效",
+      "pattern": "C’est un excellent remède contre…",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "medicinal_plants_and_health_benefits_expressions_003"
+    },
+    {
+      "french": "Ça aide à…",
+      "chinese": "這有助於……",
+      "english": "It helps to…",
+      "context": "描述幫助",
+      "pattern": "Ça aide à…",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "medicinal_plants_and_health_benefits_expressions_004"
+    },
+    {
+      "french": "Ça donne de l’énergie.",
+      "chinese": "這提供活力。",
+      "english": "It gives energy.",
+      "context": "描述活力",
+      "pattern": "Ça donne de l’énergie.",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "medicinal_plants_and_health_benefits_expressions_005"
+    },
+    {
+      "french": "Ça donne du tonus.",
+      "chinese": "這提振精神。",
+      "english": "It boosts energy.",
+      "context": "描述活力",
+      "pattern": "Ça donne du tonus.",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "medicinal_plants_and_health_benefits_expressions_006"
+    },
+    {
+      "french": "être bénéfique pour…",
+      "chinese": "對……有益",
+      "english": "be beneficial for…",
+      "context": "描述益處",
+      "pattern": "être bénéfique pour…",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "medicinal_plants_and_health_benefits_expressions_007"
+    },
+    {
+      "french": "être efficace contre…",
+      "chinese": "對抗……有效",
+      "english": "be effective against…",
+      "context": "描述功效",
+      "pattern": "être efficace contre…",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "medicinal_plants_and_health_benefits_expressions_008"
+    },
+    {
+      "french": "être efficace pour…",
+      "chinese": "對……有效",
+      "english": "be effective for…",
+      "context": "描述用途",
+      "pattern": "être efficace pour…",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "medicinal_plants_and_health_benefits_expressions_009"
+    },
+    {
+      "french": "être utilisé pour…",
+      "chinese": "被用來……",
+      "english": "be used for/to…",
+      "context": "描述用途",
+      "pattern": "être utilisé pour…",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "medicinal_plants_and_health_benefits_expressions_010"
+    },
+    {
+      "french": "en cas de…",
+      "chinese": "在……情況下",
+      "english": "in case of…",
+      "context": "描述情況",
+      "pattern": "en cas de…",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "medicinal_plants_and_health_benefits_expressions_011"
+    },
+    {
+      "french": "grâce à…",
+      "chinese": "多虧……",
+      "english": "thanks to…",
+      "context": "正面原因",
+      "pattern": "grâce à…",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "medicinal_plants_and_health_benefits_expressions_012"
+    },
+    {
+      "french": "à cause de…",
+      "chinese": "因為……",
+      "english": "because of…",
+      "context": "通常負面原因",
+      "pattern": "à cause de…",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "medicinal_plants_and_health_benefits_expressions_013"
+    },
+    {
+      "french": "entre autres…",
+      "chinese": "其中包括……",
+      "english": "among other things…",
+      "context": "部分列舉",
+      "pattern": "entre autres…",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant",
+      "id": "medicinal_plants_and_health_benefits_expressions_014"
+    }
+  ],
+  "corrections": [],
+  "learning_notes": [
+    {
+      "title": "Le thym",
+      "content_zh": "百里香是一種芳香植物，也是一種極佳的療方。它最常用於喉嚨痛、咳嗽和感冒，但對消化問題也有效。",
+      "examples": [
+        {
+          "french": "Le thym est une plante aromatique et un formidable remède. Il est le plus souvent utilisé pour les maux de gorge, la toux et le rhume, mais il est aussi efficace pour les problèmes digestifs.",
+          "chinese": "百里香是一種芳香植物，也是一種極佳的療方。它最常用於喉嚨痛、咳嗽和感冒，但對消化問題也有效。",
+          "english": "Thyme is an aromatic herb and an excellent remedy. It is most often used for sore throats, coughs and colds, but is also effective for digestive problems."
+        }
+      ],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ],
+      "id": "medicinal_plants_and_health_benefits_learning_notes_001"
+    },
+    {
+      "title": "Le romarin",
+      "content_zh": "迷迭香最能緩解偏頭痛。在有壓力或焦慮時，它能提供活力，並對專注力和記憶力有益。它是一種能提振精神的植物。",
+      "examples": [
+        {
+          "french": "C’est le romarin qui soulage le mieux les migraines. Il donne de l’énergie en cas de stress ou d’anxiété et il est bénéfique pour la concentration et la mémoire. C’est une plante qui donne du tonus.",
+          "chinese": "迷迭香最能緩解偏頭痛。在有壓力或焦慮時，它能提供活力，並對專注力和記憶力有益。它是一種能提振精神的植物。",
+          "english": "Rosemary is the herb that best relieves migraines. It gives energy in times of stress or anxiety and is beneficial for concentration and memory. It is a plant that boosts energy."
+        }
+      ],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ],
+      "id": "medicinal_plants_and_health_benefits_learning_notes_002"
+    },
+    {
+      "title": "La lavande",
+      "content_zh": "這種植物具有抗菌防腐特性，有助入睡，也可治療消化不良、皮膚問題和昆蟲叮咬。",
+      "examples": [
+        {
+          "french": "Cette plante est antiseptique et aide à s’endormir. Elle soigne également les indigestions, les problèmes de peau et les piqûres d’insectes.",
+          "chinese": "這種植物具有抗菌防腐特性，有助入睡，也可治療消化不良、皮膚問題和昆蟲叮咬。",
+          "english": "This plant is antiseptic and helps you fall asleep. It also treats indigestion, skin problems and insect bites."
+        }
+      ],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ],
+      "id": "medicinal_plants_and_health_benefits_learning_notes_003"
+    },
+    {
+      "title": "L’eucalyptus",
+      "content_zh": "由於具有抗菌防腐能力，它是這些植物中對抗感冒與感染最有效的。尤加利對發燒尤其有效。",
+      "examples": [
+        {
+          "french": "C’est la plus efficace des plantes contre les rhumes et les infections grâce à son pouvoir antiseptique. L’eucalyptus est particulièrement efficace contre la fièvre.",
+          "chinese": "由於具有抗菌防腐能力，它是這些植物中對抗感冒與感染最有效的。尤加利對發燒尤其有效。",
+          "english": "It is the most effective of the plants against colds and infections thanks to its antiseptic power. Eucalyptus is particularly effective against fever."
+        }
+      ],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ],
+      "id": "medicinal_plants_and_health_benefits_learning_notes_004"
+    },
+    {
+      "title": "Le millepertuis",
+      "content_zh": "這可能是清單中最不知名的植物，但它是對抗失眠和焦慮的極佳療方。",
+      "examples": [
+        {
+          "french": "C’est peut-être la plante la moins connue de cette liste mais c’est un excellent remède contre les insomnies et l’anxiété.",
+          "chinese": "這可能是清單中最不知名的植物，但它是對抗失眠和焦慮的極佳療方。",
+          "english": "It may be the least well-known plant on this list, but it is an excellent remedy for insomnia and anxiety."
+        }
+      ],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ],
+      "id": "medicinal_plants_and_health_benefits_learning_notes_005"
+    },
+    {
+      "title": "L’échinacée",
+      "content_zh": "這種植物因其抗生素特性而受到關注，有助於免疫系統。它能緩解過敏、氣喘等症狀。",
+      "examples": [
+        {
+          "french": "C’est une plante intéressante pour ses propriétés antibiotiques, elle est efficace pour aider le système immunitaire. Elle soulage entre autres les allergies ou encore l’asthme.",
+          "chinese": "這種植物因其抗生素特性而受到關注，有助於免疫系統。它能緩解過敏、氣喘等症狀。",
+          "english": "This plant is interesting for its antibiotic properties and is effective in supporting the immune system. Among other things, it relieves allergies and asthma."
+        }
+      ],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ],
+      "id": "medicinal_plants_and_health_benefits_learning_notes_006"
+    },
+    {
+      "title": "教材與醫療事實",
+      "content_zh": "六種植物功效皆為課本敘述，未經本次醫學查證；聖約翰草可能與藥物交互作用，不應將文章作為醫療建議。",
+      "examples": [],
+      "source_type": "assistant",
+      "id": "medicinal_plants_and_health_benefits_learning_notes_007"
+    },
+    {
+      "title": "課本註釋",
+      "content_zh": "antiseptique 的註釋為 désinfectante；propriétés 的註釋為 qualités。",
+      "examples": [],
+      "source_type": "textbook",
+      "id": "medicinal_plants_and_health_benefits_learning_notes_008"
+    }
+  ],
+  "unverified_content": []
+}

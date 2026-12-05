@@ -1,0 +1,134 @@
+.focus-vocabulary {
+  --focus-card-bg: #f8e5fa;
+  --focus-card-border: #ebb9ef;
+  --focus-accent: #6d4a73;
+}
+
+.focus-grammar {
+  --focus-card-bg: #e8fbaa;
+  --focus-card-border: #cdeb69;
+  --focus-accent: #7d9f18;
+}
+
+.focus-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 17px;
+}
+
+.focus-heading .section-heading {
+  flex: 1;
+  margin: 0;
+}
+
+.focus-filters {
+  display: inline-flex;
+  flex: none;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid #ddd;
+  border-radius: 999px;
+  background: #f0f0f0;
+}
+
+.focus-filters button {
+  min-height: 36px;
+  min-width: 44px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #444;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.focus-filters button[aria-pressed="true"] {
+  background: #292929;
+  color: #fff;
+}
+
+.focus-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
+}
+
+.focus-card[data-focus-marked] > .study-card {
+  background-color: var(--focus-card-bg);
+  border-color: var(--focus-card-border);
+}
+
+.focus-card[data-focus-marked] .mistake { background-color: transparent; }
+
+.focus-star {
+  position: absolute;
+  z-index: 1;
+  inset-block-start: 4px;
+  inset-inline-end: 23px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  inline-size: 44px;
+  block-size: 44px;
+  padding: 0 2px 0 0;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--focus-accent);
+  opacity: 0;
+  pointer-events: none;
+  cursor: pointer;
+  transition: opacity 150ms ease;
+}
+
+.focus-vocabulary .focus-star { inset-block-start: 11px; }
+
+.focus-star svg {
+  inline-size: 12px;
+  block-size: 12px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linejoin: round;
+}
+
+.focus-star[aria-pressed="true"] svg { fill: currentColor; }
+
+@media (hover: hover) {
+  .focus-card:hover:not([data-focus-suppressed]) > .focus-star {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .focus-card[data-focus-suppressed] > .focus-star { transition: none; }
+}
+
+@media (hover: none) {
+  .focus-star {
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
+
+.focus-star:focus-visible {
+  opacity: 1;
+  pointer-events: auto;
+  outline: 2px solid var(--focus-accent);
+  outline-offset: 0;
+}
+
+.focus-grid > [hidden] { display: none; }
+
+.focus-empty {
+  margin: 4px 0 0;
+  color: #595959;
+  font-size: 14px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .focus-star { transition: none; }
+}

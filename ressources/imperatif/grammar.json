@@ -1,0 +1,458 @@
+{
+  "title_fr": "Impératif",
+  "title_zh_TW": "命令式 · 人稱、否定與代名詞",
+  "level": "A2",
+  "grammar": [
+    {
+      "id": "R-IMP-G01",
+      "name": "命令、建議與請求",
+      "explanation_zh_TW": "直接請對方做某件事。使用 tu、nous、vous 的形式，省略主詞。",
+      "examples": [
+        {
+          "fr": "Parle plus lentement, s’il te plaît.",
+          "zh_TW": "請說慢一點。",
+          "en": "Speak more slowly, please.",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "Parle"
+            }
+          ]
+        },
+        {
+          "fr": "Écoutez !",
+          "zh_TW": "請聽！",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "Écoutez"
+            }
+          ],
+          "en": "Listen!"
+        },
+        {
+          "fr": "Regarde !",
+          "zh_TW": "看！",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "Regarde"
+            }
+          ],
+          "en": "Look!"
+        }
+      ],
+      "reference": {
+        "path": "units/unit-01/script.js",
+        "key": "imperatif"
+      }
+    },
+    {
+      "id": "U16-G006",
+      "name": "搭配 y、en 的肯定命令",
+      "explanation_zh_TW": "代名詞接在動詞後，用連字號連接。tu 形式遇到直接相接的 y、en 通常補上 -s；若 en 屬於後面的不定詞，就不補。",
+      "examples": [
+        {
+          "fr": "Sois prudent !",
+          "zh_TW": "小心！",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "Sois"
+            }
+          ],
+          "en": "Be careful!"
+        },
+        {
+          "fr": "Vas-y !",
+          "zh_TW": "去吧！",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "Vas"
+            },
+            {
+              "kind": "structure",
+              "text": "y"
+            }
+          ],
+          "en": "Go ahead!"
+        },
+        {
+          "fr": "Manges-en !",
+          "zh_TW": "吃一些吧！",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "Manges"
+            },
+            {
+              "kind": "structure",
+              "text": "en"
+            }
+          ],
+          "en": "Have some!"
+        },
+        {
+          "fr": "Va en chercher !",
+          "zh_TW": "去拿一些來！",
+          "en": "Go get some!",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "Va"
+            },
+            {
+              "kind": "structure",
+              "text": "en"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "file": "french_notes_2026-10-15_units_01-04.json",
+          "level": "A2-B1",
+          "record": {
+            "id": "grammar_006",
+            "title": "Impératif：不規則與 y/en 例外",
+            "unit_id": "unit_03",
+            "level": "A2-B1",
+            "explanation_zh": "être、avoir、savoir、aller 命令式須特別記憶；一般 -er 動詞 tu 命令式若接 y 或 en，通常加回 s 以利發音。",
+            "formation": "être: sois, soyons, soyez；avoir: aie, ayons, ayez；savoir: sache, sachons, sachez；aller: va, allons, allez；但 vas-y, manges-en。",
+            "usage": "勸告、指示與短句。",
+            "examples": [
+              {
+                "fr": "Sois prudent !",
+                "zh": "小心！"
+              },
+              {
+                "fr": "Vas-y !",
+                "zh": "去吧！"
+              },
+              {
+                "fr": "Manges-en !",
+                "zh": "吃一些吧！"
+              }
+            ],
+            "common_mistakes": [
+              "錯：Va-y !；正：Vas-y !"
+            ],
+            "comparisons": [],
+            "source_type": "assistant"
+          }
+        }
+      ],
+      "reference": {
+        "path": "parcours/unit-16/lesson.json",
+        "id": "U16-G006"
+      }
+    },
+    {
+      "id": "U16-G007",
+      "name": "禁止或提醒不要做某事",
+      "explanation_zh_TW": "用 ne…pas 表達否定。若有代名詞，放回動詞前。",
+      "examples": [
+        {
+          "fr": "Ne parle pas !",
+          "zh_TW": "不要說話！",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Ne"
+            },
+            {
+              "kind": "form",
+              "text": "parle"
+            },
+            {
+              "kind": "structure",
+              "text": "pas"
+            }
+          ],
+          "en": "Don’t speak!"
+        },
+        {
+          "fr": "Ne bougez pas !",
+          "zh_TW": "請不要動！",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Ne"
+            },
+            {
+              "kind": "form",
+              "text": "bougez"
+            },
+            {
+              "kind": "structure",
+              "text": "pas"
+            }
+          ],
+          "en": "Don’t move!"
+        },
+        {
+          "fr": "N’oubliez pas !",
+          "zh_TW": "不要忘記！",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "N’"
+            },
+            {
+              "kind": "form",
+              "text": "oubliez"
+            },
+            {
+              "kind": "structure",
+              "text": "pas"
+            }
+          ],
+          "en": "Don’t forget!"
+        },
+        {
+          "fr": "Ne soyez pas en retard !",
+          "zh_TW": "請不要遲到！",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Ne"
+            },
+            {
+              "kind": "form",
+              "text": "soyez"
+            },
+            {
+              "kind": "structure",
+              "text": "pas"
+            }
+          ],
+          "en": "Don’t be late!"
+        },
+        {
+          "fr": "N’y va pas !",
+          "zh_TW": "不要去那裡！",
+          "en": "Don’t go there!",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "N’y"
+            },
+            {
+              "kind": "form",
+              "text": "va"
+            },
+            {
+              "kind": "structure",
+              "text": "pas"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "file": "french_notes_2026-10-15_units_01-04.json",
+          "level": "A2",
+          "record": {
+            "id": "grammar_007",
+            "title": "Impératif：否定式",
+            "unit_id": "unit_03",
+            "level": "A2",
+            "explanation_zh": "否定命令式以 ne…pas 包住命令式動詞。",
+            "formation": "Ne/N’ + impératif + pas。",
+            "usage": "禁止、提醒不要做某事。",
+            "examples": [
+              {
+                "fr": "Ne parle pas !",
+                "zh": "不要說話！"
+              },
+              {
+                "fr": "Ne bougez pas !",
+                "zh": "請不要動！"
+              },
+              {
+                "fr": "N’oubliez pas !",
+                "zh": "不要忘記！"
+              },
+              {
+                "fr": "Ne soyez pas en retard !",
+                "zh": "請不要遲到！"
+              }
+            ],
+            "common_mistakes": [],
+            "comparisons": [],
+            "source_type": "assistant"
+          }
+        }
+      ],
+      "reference": {
+        "path": "parcours/unit-16/lesson.json",
+        "id": "U16-G007"
+      }
+    },
+    {
+      "id": "U06-G06",
+      "name": "日常動作與自我提醒",
+      "explanation_zh_TW": "肯定句將反身代名詞放在動詞後，否定句將代名詞放回動詞前。",
+      "examples": [
+        {
+          "fr": "Lave-toi les mains !",
+          "zh_TW": "洗手！",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "Lave"
+            },
+            {
+              "kind": "structure",
+              "text": "-toi"
+            }
+          ],
+          "en": "Wash your hands!"
+        },
+        {
+          "fr": "Ne te dépêche pas !",
+          "zh_TW": "不要急！",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Ne te"
+            },
+            {
+              "kind": "form",
+              "text": "dépêche"
+            },
+            {
+              "kind": "structure",
+              "text": "pas"
+            }
+          ],
+          "en": "Don’t rush!"
+        }
+      ],
+      "reference": {
+        "path": "parcours/unit-06/lesson.json",
+        "id": "U06-G06"
+      }
+    },
+    {
+      "id": "R-SQI-G002",
+      "name": "有條件的建議與邀請",
+      "explanation_zh_TW": "先用 si + 現在式說明條件，再用命令式提出建議或邀請。",
+      "examples": [
+        {
+          "fr": "Si vous devez aller au supermarché, laissez votre portable à la maison.",
+          "zh_TW": "如果你要去超市，就把手機留在家裡。",
+          "en": "If you need to go to the supermarket, leave your phone at home.",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Si"
+            },
+            {
+              "kind": "form",
+              "text": "devez"
+            },
+            {
+              "kind": "form",
+              "text": "laissez"
+            }
+          ]
+        },
+        {
+          "fr": "Si tu es fatigué, repose-toi !",
+          "zh_TW": "如果你累了，就休息吧！",
+          "en": "If you are tired, get some rest.",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Si"
+            },
+            {
+              "kind": "form",
+              "text": "es"
+            },
+            {
+              "kind": "form",
+              "text": "repose"
+            },
+            {
+              "kind": "structure",
+              "text": "toi"
+            }
+          ]
+        },
+        {
+          "fr": "S’il fait beau, promenons-nous !",
+          "zh_TW": "如果天氣好，我們就去散步吧！",
+          "en": "If the weather is nice, let’s go for a walk!",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "S’"
+            },
+            {
+              "kind": "form",
+              "text": "fait"
+            },
+            {
+              "kind": "form",
+              "text": "promenons"
+            },
+            {
+              "kind": "structure",
+              "text": "nous"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "file": "french_ressources_grammar_2026-10-16.json",
+          "level": "A2",
+          "record": {
+            "id": "grammar_002",
+            "title": "Si + présent → impératif",
+            "unit_id": "unit_02",
+            "level": "A2",
+            "explanation_zh": "si 後的條件使用現在式，結果以命令式提出建議、指示、邀請。",
+            "formation": "Si + présent, impératif (tu / nous / vous; sans sujet).",
+            "usage": "給建議、指令",
+            "examples": [
+              {
+                "french": "Si vous devez aller au supermarché, laissez votre portable à la maison.",
+                "chinese": "如果你要去超市，就把手機留在家裡。",
+                "english": "If you need to go to the supermarket, leave your phone at home."
+              },
+              {
+                "french": "Si tu es fatigué, repose-toi !",
+                "chinese": "如果你累了，就休息吧！",
+                "english": "If you are tired, get some rest."
+              },
+              {
+                "french": "S’il fait beau, promenons-nous !",
+                "chinese": "如果天氣好，我們就去散步吧！",
+                "english": "If the weather is nice, let’s go for a walk!"
+              }
+            ],
+            "common_mistakes": [
+              "命令式通常不寫 tu、nous、vous 主詞。"
+            ],
+            "comparisons": [],
+            "source_type": [
+              "teacher",
+              "textbook",
+              "assistant"
+            ]
+          }
+        }
+      ],
+      "reference": {
+        "path": "ressources/si-quand-imperatif/grammar.json",
+        "id": "R-SQI-G002"
+      }
+    }
+  ],
+  "presentation": "expanded",
+  "grammar_display": "usage"
+}

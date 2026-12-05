@@ -1,0 +1,1714 @@
+{
+  "schema_version": "1.0.0",
+  "unit_id": "05",
+  "title_fr": "En route vers le futur !",
+  "level": "A2",
+  "learning_objectives": [
+    "談論未來",
+    "描述物品用途",
+    "表達驚訝",
+    "表達希望"
+  ],
+  "grammar": [
+    {
+      "id": "u05-g01",
+      "title_fr": "Le futur simple",
+      "title_en": "Simple future",
+      "title_zh_tw": "簡單未來式",
+      "explanation_zh_tw": "描述未來的計畫、預測、承諾或想像。",
+      "rules": [
+        {
+          "pattern": "infinitif + ai, as, a, ons, ez, ont",
+          "explanation_zh_tw": "大多數 -er/-ir 動詞使用不定詞；-re 動詞去掉最後 e。"
+        },
+        {
+          "pattern": "être → ser- ; avoir → aur- ; aller → ir- ; faire → fer-",
+          "explanation_zh_tw": "常見不規則字幹。"
+        },
+        {
+          "pattern": "venir → viendr- ; pouvoir → pourr- ; devoir → devr- ; vouloir → voudr- ; savoir → saur- ; voir → verr-",
+          "explanation_zh_tw": "不規則字幹仍加同一套詞尾。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Demain, je travaillerai à la maison.",
+          "en": "Tomorrow I will work from home.",
+          "zh_tw": "明天我會在家工作。",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "travaillerai"
+            }
+          ]
+        },
+        {
+          "fr": "Il y aura des robots dans les écoles.",
+          "en": "There will be robots in schools.",
+          "zh_tw": "學校將會有機器人。",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "aura"
+            }
+          ]
+        },
+        {
+          "fr": "Nous pourrons voyager plus facilement.",
+          "en": "We will be able to travel more easily.",
+          "zh_tw": "我們將可以更輕鬆旅行。",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "pourrons"
+            }
+          ]
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Je vaisrai.",
+          "correct": "J’irai.",
+          "why_zh_tw": "aller 未來式字幹 ir-。"
+        }
+      ],
+      "conjugations": {
+        "être": [
+          "serai",
+          "seras",
+          "sera",
+          "serons",
+          "serez",
+          "seront"
+        ],
+        "avoir": [
+          "aurai",
+          "auras",
+          "aura",
+          "aurons",
+          "aurez",
+          "auront"
+        ],
+        "faire": [
+          "ferai",
+          "feras",
+          "fera",
+          "ferons",
+          "ferez",
+          "feront"
+        ]
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u05-g02",
+      "title_fr": "La condition avec si",
+      "title_en": "Real conditions with si",
+      "title_zh_tw": "Si 條件句",
+      "explanation_zh_tw": "表達可能實現的條件及其結果。",
+      "rules": [
+        {
+          "pattern": "si + présent, futur simple",
+          "explanation_zh_tw": "條件現在式，結果未來式。"
+        },
+        {
+          "pattern": "si + présent, impératif",
+          "explanation_zh_tw": "條件成立時給指示。"
+        },
+        {
+          "pattern": "si + présent, présent",
+          "explanation_zh_tw": "一般性結果或當下安排。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Si tu éteins ton téléphone, tu te sentiras mieux.",
+          "en": "If you turn off your phone, you will feel better.",
+          "zh_tw": "如果你關掉手機，你會感覺比較好。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Si"
+            },
+            {
+              "kind": "form",
+              "text": "éteins"
+            },
+            {
+              "kind": "form",
+              "text": "sentiras"
+            }
+          ]
+        },
+        {
+          "fr": "Si tu as un problème, appelle-moi.",
+          "en": "If you have a problem, call me.",
+          "zh_tw": "如果有問題就打給我。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Si"
+            },
+            {
+              "kind": "form",
+              "text": "as"
+            },
+            {
+              "kind": "form",
+              "text": "appelle"
+            }
+          ]
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Si tu viendras, je serai contente.",
+          "correct": "Si tu viens, je serai contente.",
+          "why_zh_tw": "si 後不用未來式。"
+        }
+      ],
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u05-g03",
+      "title_fr": "Le pronom on",
+      "title_en": "The pronoun on",
+      "title_zh_tw": "不定主詞 on",
+      "explanation_zh_tw": "on 可代表我們、人們、某個不特定的人。動詞固定第三人稱單數。",
+      "rules": [
+        {
+          "pattern": "on = nous",
+          "explanation_zh_tw": "口語常替代 nous。"
+        },
+        {
+          "pattern": "on = les gens / tout le monde",
+          "explanation_zh_tw": "表示一般人。"
+        },
+        {
+          "pattern": "on = quelqu’un",
+          "explanation_zh_tw": "不知道或不指定誰。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "On va au cinéma ce soir.",
+          "en": "We are going to the cinema tonight.",
+          "zh_tw": "我們今晚去看電影。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "On"
+            }
+          ]
+        },
+        {
+          "fr": "En France, on parle français.",
+          "en": "In France, people speak French.",
+          "zh_tw": "在法國，人們說法語。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "on"
+            }
+          ]
+        },
+        {
+          "fr": "On frappe à la porte.",
+          "en": "Someone is knocking at the door.",
+          "zh_tw": "有人在敲門。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "On"
+            }
+          ]
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "On sommes prêts.",
+          "correct": "On est prêts.",
+          "why_zh_tw": "動詞使用第三人稱單數；形容詞可依實際所指配合。"
+        }
+      ],
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "readings": [
+    {
+      "id": "u05-a",
+      "document_label": "A",
+      "title_fr": "Comment seront nos vies en 2050 ?",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Oh là là, comme ça paraît loin la vie dans trente ans ! Certains enfants ne savent pas du tout comment leur vie sera à ce moment-là. Et puis d’autres ont des idées bien précises.",
+          "en": "Oh my, how far away life in thirty years seems! Some children have no idea what their lives will be like then. Others have very specific ideas.",
+          "zh_tw": "預測未來使用 futur simple。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Jules, 8 ans, Bayonne : « Bientôt, il y aura des maisons qui pourront se téléporter jusqu’à la plage. Elles flotteront dans les airs, avec des escaliers volants et une piscine. À l’intérieur, il y aura plusieurs types de robots : un qui fera le ménage, un qui fera la cuisine et qui pourra tout cuire très vite, un qui fera apparaître des burgers, des frites, des jouets... »",
+          "en": "Jules, 8, Bayonne: “Soon there will be houses that can teleport to the beach. They will float in the air, with flying stairs and a swimming pool. Inside there will be several kinds of robots: one that does the housework, one that cooks and can cook everything very quickly, and one that makes burgers, fries and toys appear...”",
+          "zh_tw": "il y aura 是 il y a 的未來式；pourront、feront 等不規則字幹。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Léa, 10 ans, Paris : « Un jour, pour remplacer les transports en commun, il y aura de petites navettes individuelles. Comme de petites soucoupes volantes. Elles seront sous terre, dans des tubes, et elles sauront leur chemin, donc nous n’aurons pas besoin d’avoir un volant. Le GPS pourra conduire tout seul. Il y aura des tickets comme dans le bus. »",
+          "en": "Léa, 10, Paris: “One day, to replace public transport, there will be small individual shuttles, like little flying saucers. They will be underground, in tubes, and know their way, so we won’t need a steering wheel. GPS will be able to drive on its own. There will be tickets like on buses.”",
+          "zh_tw": "avoir besoin de 是需要；savoir → saur-。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Anas, 7 ans, Rennes : « Dans le futur, on mangera un comprimé, quatre fois par jour pour avoir tous nos repas. Mais on aura le choix, on pourra aussi continuer à manger d’autres aliments. Et dans un avenir proche, des robots nous serviront, à la maison et au restaurant. »",
+          "en": "Anas, 7, Rennes: “In the future, we’ll eat a pill four times a day for all our meals. But we’ll have a choice; we’ll also be able to continue eating other foods. And in the near future, robots will serve us at home and in restaurants.”",
+          "zh_tw": "avoir le choix 是有選擇；dans un avenir proche 指不久的將來。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "futur simple"
+      ],
+      "translation_status": "full_text_translated",
+      "pairs": [
+        [
+          "Oh là là, comme ça paraît loin la vie dans trente ans ! Certains enfants ne savent pas du tout comment leur vie sera à ce moment-là. Et puis d’autres ont des idées bien précises.",
+          "Oh my, how far away life in thirty years seems! Some children have no idea what their lives will be like then. Others have very specific ideas."
+        ],
+        [
+          "Jules, 8 ans, Bayonne : « Bientôt, il y aura des maisons qui pourront se téléporter jusqu’à la plage. Elles flotteront dans les airs, avec des escaliers volants et une piscine. À l’intérieur, il y aura plusieurs types de robots : un qui fera le ménage, un qui fera la cuisine et qui pourra tout cuire très vite, un qui fera apparaître des burgers, des frites, des jouets... »",
+          "Jules, 8, Bayonne: “Soon there will be houses that can teleport to the beach. They will float in the air, with flying stairs and a swimming pool. Inside there will be several kinds of robots: one that does the housework, one that cooks and can cook everything very quickly, and one that makes burgers, fries and toys appear...”"
+        ],
+        [
+          "Léa, 10 ans, Paris : « Un jour, pour remplacer les transports en commun, il y aura de petites navettes individuelles. Comme de petites soucoupes volantes. Elles seront sous terre, dans des tubes, et elles sauront leur chemin, donc nous n’aurons pas besoin d’avoir un volant. Le GPS pourra conduire tout seul. Il y aura des tickets comme dans le bus. »",
+          "Léa, 10, Paris: “One day, to replace public transport, there will be small individual shuttles, like little flying saucers. They will be underground, in tubes, and know their way, so we won’t need a steering wheel. GPS will be able to drive on its own. There will be tickets like on buses.”"
+        ],
+        [
+          "Anas, 7 ans, Rennes : « Dans le futur, on mangera un comprimé, quatre fois par jour pour avoir tous nos repas. Mais on aura le choix, on pourra aussi continuer à manger d’autres aliments. Et dans un avenir proche, des robots nous serviront, à la maison et au restaurant. »",
+          "Anas, 7, Rennes: “In the future, we’ll eat a pill four times a day for all our meals. But we’ll have a choice; we’ll also be able to continue eating other foods. And in the near future, robots will serve us at home and in restaurants.”"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Oh là là, comme ça paraît loin la vie dans trente ans ! ",
+            "Oh my, how far away life in thirty years seems! "
+          ],
+          [
+            "Certains enfants ne savent pas du tout comment leur vie sera à ce moment-là. ",
+            "Some children have no idea what their lives will be like then. "
+          ],
+          [
+            "Et puis d’autres ont des idées bien précises.",
+            "Others have very specific ideas."
+          ]
+        ],
+        [
+          [
+            "Jules, 8 ans, Bayonne : « Bientôt, il y aura des maisons qui pourront se téléporter jusqu’à la plage. ",
+            "Jules, 8, Bayonne: “Soon there will be houses that can teleport to the beach. "
+          ],
+          [
+            "Elles flotteront dans les airs, avec des escaliers volants et une piscine. ",
+            "They will float in the air, with flying stairs and a swimming pool. "
+          ],
+          [
+            "À l’intérieur, il y aura plusieurs types de robots : un qui fera le ménage, un qui fera la cuisine et qui pourra tout cuire très vite, un qui fera apparaître des burgers, des frites, des jouets... »",
+            "Inside there will be several kinds of robots: one that does the housework, one that cooks and can cook everything very quickly, and one that makes burgers, fries and toys appear...”"
+          ]
+        ],
+        [
+          [
+            "Léa, 10 ans, Paris : « Un jour, pour remplacer les transports en commun, il y aura de petites navettes individuelles. ",
+            "Léa, 10, Paris: “One day, to replace public transport, there will be small individual shuttles, "
+          ],
+          [
+            "Comme de petites soucoupes volantes. ",
+            "like little flying saucers. "
+          ],
+          [
+            "Elles seront sous terre, dans des tubes, et elles sauront leur chemin, donc nous n’aurons pas besoin d’avoir un volant. ",
+            "They will be underground, in tubes, and know their way, so we won’t need a steering wheel. "
+          ],
+          [
+            "Le GPS pourra conduire tout seul. ",
+            "GPS will be able to drive on its own. "
+          ],
+          [
+            "Il y aura des tickets comme dans le bus. »",
+            "There will be tickets like on buses.”"
+          ]
+        ],
+        [
+          [
+            "Anas, 7 ans, Rennes : « Dans le futur, on mangera un comprimé, quatre fois par jour pour avoir tous nos repas. ",
+            "Anas, 7, Rennes: “In the future, we’ll eat a pill four times a day for all our meals. "
+          ],
+          [
+            "Mais on aura le choix, ",
+            "But we’ll have a choice; "
+          ],
+          [
+            "on pourra aussi continuer à manger d’autres aliments. ",
+            "we’ll also be able to continue eating other foods. "
+          ],
+          [
+            "Et dans un avenir proche, des robots nous serviront, à la maison et au restaurant. »",
+            "And in the near future, robots will serve us at home and in restaurants.”"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "u05-b",
+      "document_label": "B",
+      "title_fr": "Les innovations du futur",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Le document présente des innovations et invite à décrire leur utilité, notamment pour la planète.",
+          "en": "The document introduces innovations and their uses, particularly for the planet.",
+          "zh_tw": "聽力介紹創新發明與用途。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "servir à"
+      ],
+      "translation_status": "summary_only",
+      "pairs": [
+        [
+          "Le document présente des innovations et invite à décrire leur utilité, notamment pour la planète.",
+          "The document introduces innovations and their uses, particularly for the planet."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Le document présente des innovations et invite à décrire leur utilité, notamment pour la planète.",
+            "The document introduces innovations and their uses, particularly for the planet."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "u05-c",
+      "document_label": "C",
+      "title_fr": "L’école de demain",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Un jour, les technologies seront partout dans les écoles : en classe, en amphi ou à la cantine.",
+          "en": "One day, technology will be everywhere in schools: in classrooms, lecture theatres and canteens.",
+          "zh_tw": "amphi 是 amphithéâtre 的口語縮寫。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Dans un avenir proche, chaque enfant aura une tablette numérique à l’école et pourra faire ses exercices à son rythme. Quand un élève aura des difficultés à comprendre un texte ou un exercice, la tablette modifiera automatiquement le contenu de l’activité et l’adaptera à son niveau. Ces appareils seront aussi indispensables pour les professeurs qui pourront connaître immédiatement les difficultés de chaque élève.",
+          "en": "In the near future, every child will have a digital tablet at school and be able to do exercises at their own pace. When a pupil has trouble understanding a text or an exercise, the tablet will automatically modify the activity’s content and adapt it to their level. These devices will also be essential for teachers, who will immediately know each pupil’s difficulties.",
+          "zh_tw": "à son rythme 是依自己的步調；quand + futur simple。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Dans les universités, les professeurs utiliseront les hologrammes pour donner des cours à distance. Les étudiants verront leur enseignant apparaître en 3D dans leur amphi et auront l’impression qu’il est vraiment devant eux.",
+          "en": "At universities, professors will use holograms to teach remotely. Students will see their teacher appear in 3D in their lecture theatre and have the impression that the teacher is actually in front of them.",
+          "zh_tw": "avoir l’impression que 是覺得、感覺好像。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "La technologie sera aussi présente dans les cantines. La reconnaissance faciale permettra d’adapter la nourriture à chaque élève. Par exemple, on servira directement des plats sans viande aux élèves végétariens. On adaptera aussi les quantités de nourriture à l’âge de chaque enfant. Cela permettra donc d’avoir une alimentation saine et de gaspiller moins de nourriture.",
+          "en": "Technology will also be present in canteens. Facial recognition will make it possible to adapt food to each pupil. For example, vegetarian pupils will be served meat-free dishes directly. Food quantities will also be adapted to each child’s age. This will therefore make it possible to have a healthy diet and waste less food.",
+          "zh_tw": "permettre de + 原形動詞；gaspiller 是浪費。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "futur simple"
+      ],
+      "translation_status": "full_text_translated",
+      "pairs": [
+        [
+          "Un jour, les technologies seront partout dans les écoles : en classe, en amphi ou à la cantine.",
+          "One day, technology will be everywhere in schools: in classrooms, lecture theatres and canteens."
+        ],
+        [
+          "Dans un avenir proche, chaque enfant aura une tablette numérique à l’école et pourra faire ses exercices à son rythme. Quand un élève aura des difficultés à comprendre un texte ou un exercice, la tablette modifiera automatiquement le contenu de l’activité et l’adaptera à son niveau. Ces appareils seront aussi indispensables pour les professeurs qui pourront connaître immédiatement les difficultés de chaque élève.",
+          "In the near future, every child will have a digital tablet at school and be able to do exercises at their own pace. When a pupil has trouble understanding a text or an exercise, the tablet will automatically modify the activity’s content and adapt it to their level. These devices will also be essential for teachers, who will immediately know each pupil’s difficulties."
+        ],
+        [
+          "Dans les universités, les professeurs utiliseront les hologrammes pour donner des cours à distance. Les étudiants verront leur enseignant apparaître en 3D dans leur amphi et auront l’impression qu’il est vraiment devant eux.",
+          "At universities, professors will use holograms to teach remotely. Students will see their teacher appear in 3D in their lecture theatre and have the impression that the teacher is actually in front of them."
+        ],
+        [
+          "La technologie sera aussi présente dans les cantines. La reconnaissance faciale permettra d’adapter la nourriture à chaque élève. Par exemple, on servira directement des plats sans viande aux élèves végétariens. On adaptera aussi les quantités de nourriture à l’âge de chaque enfant. Cela permettra donc d’avoir une alimentation saine et de gaspiller moins de nourriture.",
+          "Technology will also be present in canteens. Facial recognition will make it possible to adapt food to each pupil. For example, vegetarian pupils will be served meat-free dishes directly. Food quantities will also be adapted to each child’s age. This will therefore make it possible to have a healthy diet and waste less food."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Un jour, les technologies seront partout dans les écoles : en classe, en amphi ou à la cantine.",
+            "One day, technology will be everywhere in schools: in classrooms, lecture theatres and canteens."
+          ]
+        ],
+        [
+          [
+            "Dans un avenir proche, chaque enfant aura une tablette numérique à l’école et pourra faire ses exercices à son rythme. ",
+            "In the near future, every child will have a digital tablet at school and be able to do exercises at their own pace. "
+          ],
+          [
+            "Quand un élève aura des difficultés à comprendre un texte ou un exercice, ",
+            "When a pupil has trouble understanding a text or an exercise, "
+          ],
+          [
+            "la tablette modifiera automatiquement le contenu de l’activité et l’adaptera à son niveau. ",
+            "the tablet will automatically modify the activity’s content and adapt it to their level. "
+          ],
+          [
+            "Ces appareils seront aussi indispensables pour les professeurs qui pourront connaître immédiatement les difficultés de chaque élève.",
+            "These devices will also be essential for teachers, who will immediately know each pupil’s difficulties."
+          ]
+        ],
+        [
+          [
+            "Dans les universités, les professeurs utiliseront les hologrammes pour donner des cours à distance. ",
+            "At universities, professors will use holograms to teach remotely. "
+          ],
+          [
+            "Les étudiants verront leur enseignant apparaître en 3D dans leur amphi et auront l’impression qu’il est vraiment devant eux.",
+            "Students will see their teacher appear in 3D in their lecture theatre and have the impression that the teacher is actually in front of them."
+          ]
+        ],
+        [
+          [
+            "La technologie sera aussi présente dans les cantines. ",
+            "Technology will also be present in canteens. "
+          ],
+          [
+            "La reconnaissance faciale permettra d’adapter la nourriture à chaque élève. ",
+            "Facial recognition will make it possible to adapt food to each pupil. "
+          ],
+          [
+            "Par exemple, on servira directement des plats sans viande aux élèves végétariens. ",
+            "For example, vegetarian pupils will be served meat-free dishes directly. "
+          ],
+          [
+            "On adaptera aussi les quantités de nourriture à l’âge de chaque enfant. ",
+            "Food quantities will also be adapted to each child’s age. "
+          ],
+          [
+            "Cela permettra donc d’avoir une alimentation saine et de gaspiller moins de nourriture.",
+            "This will therefore make it possible to have a healthy diet and waste less food."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "u05-d",
+      "document_label": "D",
+      "title_fr": "Accro aux nouvelles technologies",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Marine et Eva discutent de leur usage des appareils numériques et de la possibilité de passer du temps sans ordinateur ni smartphone.",
+          "en": "Marine and Eva discuss their use of digital devices and the possibility of spending time without a computer or smartphone.",
+          "zh_tw": "兩人討論數位依賴及離開電子產品的可能。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "si + présent + futur"
+      ],
+      "translation_status": "summary_only",
+      "pairs": [
+        [
+          "Marine et Eva discutent de leur usage des appareils numériques et de la possibilité de passer du temps sans ordinateur ni smartphone.",
+          "Marine and Eva discuss their use of digital devices and the possibility of spending time without a computer or smartphone."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Marine et Eva discutent de leur usage des appareils numériques et de la possibilité de passer du temps sans ordinateur ni smartphone.",
+            "Marine and Eva discuss their use of digital devices and the possibility of spending time without a computer or smartphone."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "u05-e",
+      "document_label": "E",
+      "title_fr": "Comment vivre sans téléphone portable ?",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Vous voulez utiliser moins souvent votre téléphone portable mais vous ne savez pas comment faire ? Suivez ces conseils.",
+          "en": "Do you want to use your mobile phone less often but don’t know how? Follow these tips.",
+          "zh_tw": "moins souvent 是較不常；suivez 是命令式。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "1) Faites des recherches à l’avance sur les itinéraires. Si vous devez aller dans un endroit où vous n’êtes jamais allé(e), utilisez un ordinateur pour trouver l’itinéraire à l’avance. Si vous vous perdez, vous pourrez demander votre chemin à quelqu’un.",
+          "en": "1) Research routes in advance. If you have to go somewhere you have never been, use a computer to find the route in advance. If you get lost, you can ask someone for directions.",
+          "zh_tw": "si + 現在式 + 未來式；se perdre 是迷路。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "2) Faites d’autres activités. Utilisez le temps que vous passez normalement sur votre smartphone pour faire d’autres activités. Par exemple, si vous avez l’habitude de jouer à des jeux sur votre portable ou d’envoyer des SMS pendant la pause déjeuner, lisez ou écoutez de la musique.",
+          "en": "2) Do other activities. Use the time you normally spend on your smartphone to do something else. For example, if you usually play games on your phone or send texts during your lunch break, read or listen to music.",
+          "zh_tw": "avoir l’habitude de 是習慣做……。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "3) Essayez de laisser votre portable à la maison quand vous sortez. Si vous devez aller au supermarché, laissez votre smartphone à la maison. Si vous êtes habitué(e) à sortir sans portable quand vous faites des petites courses, essayez de le laisser à la maison pendant toute une journée.",
+          "en": "3) Try leaving your phone at home when you go out. If you have to go to the supermarket, leave your smartphone at home. If you are used to going out without your phone when doing small errands, try leaving it at home for a whole day.",
+          "zh_tw": "essayer de；être habitué à；faire des courses。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "4) Informez vos contacts de votre nouveau moyen de communication. Vos proches ne seront donc pas énervés si vous ne décrochez pas votre téléphone. Donnez des informations sur la meilleure façon de vous contacter, par téléphone fixe ou par courriel.",
+          "en": "4) Inform your contacts of your new way of communicating. Your loved ones will therefore not be annoyed if you do not answer your phone. Give them information about the best way to contact you, by landline or email.",
+          "zh_tw": "informer quelqu’un de；décrocher 是接電話。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "condition"
+      ],
+      "translation_status": "full_text_translated",
+      "pairs": [
+        [
+          "Vous voulez utiliser moins souvent votre téléphone portable mais vous ne savez pas comment faire ? Suivez ces conseils.",
+          "Do you want to use your mobile phone less often but don’t know how? Follow these tips."
+        ],
+        [
+          "1) Faites des recherches à l’avance sur les itinéraires. Si vous devez aller dans un endroit où vous n’êtes jamais allé(e), utilisez un ordinateur pour trouver l’itinéraire à l’avance. Si vous vous perdez, vous pourrez demander votre chemin à quelqu’un.",
+          "1) Research routes in advance. If you have to go somewhere you have never been, use a computer to find the route in advance. If you get lost, you can ask someone for directions."
+        ],
+        [
+          "2) Faites d’autres activités. Utilisez le temps que vous passez normalement sur votre smartphone pour faire d’autres activités. Par exemple, si vous avez l’habitude de jouer à des jeux sur votre portable ou d’envoyer des SMS pendant la pause déjeuner, lisez ou écoutez de la musique.",
+          "2) Do other activities. Use the time you normally spend on your smartphone to do something else. For example, if you usually play games on your phone or send texts during your lunch break, read or listen to music."
+        ],
+        [
+          "3) Essayez de laisser votre portable à la maison quand vous sortez. Si vous devez aller au supermarché, laissez votre smartphone à la maison. Si vous êtes habitué(e) à sortir sans portable quand vous faites des petites courses, essayez de le laisser à la maison pendant toute une journée.",
+          "3) Try leaving your phone at home when you go out. If you have to go to the supermarket, leave your smartphone at home. If you are used to going out without your phone when doing small errands, try leaving it at home for a whole day."
+        ],
+        [
+          "4) Informez vos contacts de votre nouveau moyen de communication. Vos proches ne seront donc pas énervés si vous ne décrochez pas votre téléphone. Donnez des informations sur la meilleure façon de vous contacter, par téléphone fixe ou par courriel.",
+          "4) Inform your contacts of your new way of communicating. Your loved ones will therefore not be annoyed if you do not answer your phone. Give them information about the best way to contact you, by landline or email."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Vous voulez utiliser moins souvent votre téléphone portable mais vous ne savez pas comment faire ? ",
+            "Do you want to use your mobile phone less often but don’t know how? "
+          ],
+          [
+            "Suivez ces conseils.",
+            "Follow these tips."
+          ]
+        ],
+        [
+          [
+            "1) Faites des recherches à l’avance sur les itinéraires. ",
+            "1) Research routes in advance. "
+          ],
+          [
+            "Si vous devez aller dans un endroit où vous n’êtes jamais allé(e), ",
+            "If you have to go somewhere you have never been, "
+          ],
+          [
+            "utilisez un ordinateur pour trouver l’itinéraire à l’avance. ",
+            "use a computer to find the route in advance. "
+          ],
+          [
+            "Si vous vous perdez, ",
+            "If you get lost, "
+          ],
+          [
+            "vous pourrez demander votre chemin à quelqu’un.",
+            "you can ask someone for directions."
+          ]
+        ],
+        [
+          [
+            "2) Faites d’autres activités. ",
+            "2) Do other activities. "
+          ],
+          [
+            "Utilisez le temps que vous passez normalement sur votre smartphone pour faire d’autres activités. ",
+            "Use the time you normally spend on your smartphone to do something else. "
+          ],
+          [
+            "Par exemple, si vous avez l’habitude de jouer à des jeux sur votre portable ou d’envoyer des SMS pendant la pause déjeuner, lisez ou écoutez de la musique.",
+            "For example, if you usually play games on your phone or send texts during your lunch break, read or listen to music."
+          ]
+        ],
+        [
+          [
+            "3) Essayez de laisser votre portable à la maison quand vous sortez. ",
+            "3) Try leaving your phone at home when you go out. "
+          ],
+          [
+            "Si vous devez aller au supermarché, ",
+            "If you have to go to the supermarket, "
+          ],
+          [
+            "laissez votre smartphone à la maison. ",
+            "leave your smartphone at home. "
+          ],
+          [
+            "Si vous êtes habitué(e) à sortir sans portable quand vous faites des petites courses, ",
+            "If you are used to going out without your phone when doing small errands, "
+          ],
+          [
+            "essayez de le laisser à la maison pendant toute une journée.",
+            "try leaving it at home for a whole day."
+          ]
+        ],
+        [
+          [
+            "4) Informez vos contacts de votre nouveau moyen de communication. ",
+            "4) Inform your contacts of your new way of communicating. "
+          ],
+          [
+            "Vos proches ne seront donc pas énervés si vous ne décrochez pas votre téléphone. ",
+            "Your loved ones will therefore not be annoyed if you do not answer your phone. "
+          ],
+          [
+            "Donnez des informations sur la meilleure façon de vous contacter, par téléphone fixe ou par courriel.",
+            "Give them information about the best way to contact you, by landline or email."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "u05-f",
+      "document_label": "F",
+      "title_fr": "16 levers de soleil",
+      "type": "video_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Le document montre l’expérience de Thomas Pesquet dans l’espace et la vie à bord de la station spatiale.",
+          "en": "The document shows Thomas Pesquet’s experience in space and life aboard the space station.",
+          "zh_tw": "影片介紹 Thomas Pesquet 的太空生活。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "science"
+      ],
+      "translation_status": "summary_only",
+      "pairs": [
+        [
+          "Le document montre l’expérience de Thomas Pesquet dans l’espace et la vie à bord de la station spatiale.",
+          "The document shows Thomas Pesquet’s experience in space and life aboard the space station."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Le document montre l’expérience de Thomas Pesquet dans l’espace et la vie à bord de la station spatiale.",
+            "The document shows Thomas Pesquet’s experience in space and life aboard the space station."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "u05-g",
+      "document_label": "G",
+      "title_fr": "Connecté, même dans l’espace",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Un selfie dans l’espace, une séquence d’air guitar ou simplement la vue sous ses pieds : pendant son premier séjour sur la Station spatiale internationale (ISS) il y a quatre ans, le spationaute français Thomas Pesquet a fait sensation avec ses messages depuis les étoiles sur Twitter. Et il n’a pas déçu son million d’abonnés depuis son retour sur l’ISS, avec déjà une vingtaine de tweets, en français et en anglais.",
+          "en": "A selfie in space, a bit of air guitar or simply the view beneath his feet: during his first stay on the International Space Station (ISS) four years earlier, French astronaut Thomas Pesquet made a sensation with his messages from the stars on Twitter. And he has not disappointed his million followers since his return to the ISS, already posting around twenty tweets in French and English.",
+          "zh_tw": "faire sensation 是引起轟動；une vingtaine 約二十；原文為 2021 年報導。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Thomas Pesquet tweete-t-il entre deux missions depuis la Station spatiale, avec un smartphone ? Pas exactement. Mais il choisit la majorité des tweets que son équipe de communication au sol envoie. Occasionnellement, il peut lui-même les envoyer via un accès personnel à Internet.",
+          "en": "Does Thomas Pesquet tweet between missions from the space station using a smartphone? Not exactly. But he chooses most of the tweets that his communications team on the ground sends. Occasionally, he can send them himself via personal Internet access.",
+          "zh_tw": "au sol 指地面；lui-même 是他自己。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "L’essentiel des messages « passe par un système d’échange de mails », explique l’équipe de communication de l’ESA (European Space Agency). « Il nous envoie textes et images, on les met en forme, on traduit si nécessaire, on lui renvoie, il valide puis on se charge de le mettre en ligne sur ses réseaux, depuis la Terre. » L’équipe de communication peut « faire des propositions » à l’astronaute mais rien n’est envoyé sans son accord.",
+          "en": "Most messages “go through an email exchange system”, explains the ESA communications team. “He sends us text and images, we format them, translate if necessary, send them back to him, he approves them, and then we take care of posting them on his social networks from Earth.” The communications team can “make suggestions” to the astronaut, but nothing is sent without his approval.",
+          "zh_tw": "mettre en forme 是排版；se charger de 是負責；on 指團隊。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "communication"
+      ],
+      "translation_status": "full_text_translated",
+      "pairs": [
+        [
+          "Un selfie dans l’espace, une séquence d’air guitar ou simplement la vue sous ses pieds : pendant son premier séjour sur la Station spatiale internationale (ISS) il y a quatre ans, le spationaute français Thomas Pesquet a fait sensation avec ses messages depuis les étoiles sur Twitter. Et il n’a pas déçu son million d’abonnés depuis son retour sur l’ISS, avec déjà une vingtaine de tweets, en français et en anglais.",
+          "A selfie in space, a bit of air guitar or simply the view beneath his feet: during his first stay on the International Space Station (ISS) four years earlier, French astronaut Thomas Pesquet made a sensation with his messages from the stars on Twitter. And he has not disappointed his million followers since his return to the ISS, already posting around twenty tweets in French and English."
+        ],
+        [
+          "Thomas Pesquet tweete-t-il entre deux missions depuis la Station spatiale, avec un smartphone ? Pas exactement. Mais il choisit la majorité des tweets que son équipe de communication au sol envoie. Occasionnellement, il peut lui-même les envoyer via un accès personnel à Internet.",
+          "Does Thomas Pesquet tweet between missions from the space station using a smartphone? Not exactly. But he chooses most of the tweets that his communications team on the ground sends. Occasionally, he can send them himself via personal Internet access."
+        ],
+        [
+          "L’essentiel des messages « passe par un système d’échange de mails », explique l’équipe de communication de l’ESA (European Space Agency). « Il nous envoie textes et images, on les met en forme, on traduit si nécessaire, on lui renvoie, il valide puis on se charge de le mettre en ligne sur ses réseaux, depuis la Terre. » L’équipe de communication peut « faire des propositions » à l’astronaute mais rien n’est envoyé sans son accord.",
+          "Most messages “go through an email exchange system”, explains the ESA communications team. “He sends us text and images, we format them, translate if necessary, send them back to him, he approves them, and then we take care of posting them on his social networks from Earth.” The communications team can “make suggestions” to the astronaut, but nothing is sent without his approval."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Un selfie dans l’espace, une séquence d’air guitar ou simplement la vue sous ses pieds : pendant son premier séjour sur la Station spatiale internationale (ISS) il y a quatre ans, le spationaute français Thomas Pesquet a fait sensation avec ses messages depuis les étoiles sur Twitter. ",
+            "A selfie in space, a bit of air guitar or simply the view beneath his feet: during his first stay on the International Space Station (ISS) four years earlier, French astronaut Thomas Pesquet made a sensation with his messages from the stars on Twitter. "
+          ],
+          [
+            "Et il n’a pas déçu son million d’abonnés depuis son retour sur l’ISS, avec déjà une vingtaine de tweets, en français et en anglais.",
+            "And he has not disappointed his million followers since his return to the ISS, already posting around twenty tweets in French and English."
+          ]
+        ],
+        [
+          [
+            "Thomas Pesquet tweete-t-il entre deux missions depuis la Station spatiale, avec un smartphone ? ",
+            "Does Thomas Pesquet tweet between missions from the space station using a smartphone? "
+          ],
+          [
+            "Pas exactement. ",
+            "Not exactly. "
+          ],
+          [
+            "Mais il choisit la majorité des tweets que son équipe de communication au sol envoie. ",
+            "But he chooses most of the tweets that his communications team on the ground sends. "
+          ],
+          [
+            "Occasionnellement, il peut lui-même les envoyer via un accès personnel à Internet.",
+            "Occasionally, he can send them himself via personal Internet access."
+          ]
+        ],
+        [
+          [
+            "L’essentiel des messages « passe par un système d’échange de mails », explique l’équipe de communication de l’ESA (European Space Agency). ",
+            "Most messages “go through an email exchange system”, explains the ESA communications team. "
+          ],
+          [
+            "« Il nous envoie textes et images, on les met en forme, on traduit si nécessaire, on lui renvoie, il valide puis on se charge de le mettre en ligne sur ses réseaux, depuis la Terre. » ",
+            "“He sends us text and images, we format them, translate if necessary, send them back to him, he approves them, and then we take care of posting them on his social networks from Earth.” "
+          ],
+          [
+            "L’équipe de communication peut « faire des propositions » à l’astronaute mais rien n’est envoyé sans son accord.",
+            "The communications team can “make suggestions” to the astronaut, but nothing is sent without his approval."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "u05-h",
+      "document_label": "H",
+      "title_fr": "Je fais un rêve",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Robot rouge : C’est vrai ce qu’on raconte ? Robot jaune : Quoi ??? Robot rouge : Que nous les robots, on ne peut pas rêver ? Robot jaune : Oui… Pourquoi tu me demandes ça ?",
+          "en": "Red robot: Is what people say true? Yellow robot: What??? Red robot: That we robots can’t dream? Yellow robot: Yes… Why do you ask me that?",
+          "zh_tw": "ce qu’on raconte 是人們所說的事。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Robot rouge : Je fais un rêve… Je fais un rêve, qu’un jour je ne repasserai plus le linge… Je fais un rêve, qu’un jour je ne ferai plus la vaisselle…",
+          "en": "Red robot: I have a dream… I have a dream that one day I will no longer iron the laundry… I have a dream that one day I will no longer do the dishes…",
+          "zh_tw": "futur simple + ne… plus：未來將不再做某事。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Robot jaune : Oui, alors là tu rêves… Va plutôt promener l’aspirateur…",
+          "en": "Yellow robot: Yes, now you really are dreaming… Go take the vacuum cleaner for a walk instead…",
+          "zh_tw": "tu rêves 也有你想得美的意思；va plutôt + 原形動詞。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "on",
+        "futur"
+      ],
+      "translation_status": "full_text_translated",
+      "pairs": [
+        [
+          "Robot rouge : C’est vrai ce qu’on raconte ? Robot jaune : Quoi ??? Robot rouge : Que nous les robots, on ne peut pas rêver ? Robot jaune : Oui… Pourquoi tu me demandes ça ?",
+          "Red robot: Is what people say true? Yellow robot: What??? Red robot: That we robots can’t dream? Yellow robot: Yes… Why do you ask me that?"
+        ],
+        [
+          "Robot rouge : Je fais un rêve… Je fais un rêve, qu’un jour je ne repasserai plus le linge… Je fais un rêve, qu’un jour je ne ferai plus la vaisselle…",
+          "Red robot: I have a dream… I have a dream that one day I will no longer iron the laundry… I have a dream that one day I will no longer do the dishes…"
+        ],
+        [
+          "Robot jaune : Oui, alors là tu rêves… Va plutôt promener l’aspirateur…",
+          "Yellow robot: Yes, now you really are dreaming… Go take the vacuum cleaner for a walk instead…"
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Robot rouge",
+          "Robot jaune"
+        ],
+        "en": [
+          "Red robot",
+          "Yellow robot"
+        ]
+      },
+      "focus_pairs": [
+        [
+          [
+            "Robot rouge : C’est vrai ce qu’on raconte ? ",
+            "Red robot: Is what people say true? "
+          ],
+          [
+            "Robot jaune : Quoi ??? ",
+            "Yellow robot: What??? "
+          ],
+          [
+            "Robot rouge : Que nous les robots, on ne peut pas rêver ? ",
+            "Red robot: That we robots can’t dream? "
+          ],
+          [
+            "Robot jaune : Oui… ",
+            "Yellow robot: Yes… "
+          ],
+          [
+            "Pourquoi tu me demandes ça ?",
+            "Why do you ask me that?"
+          ]
+        ],
+        [
+          [
+            "Robot rouge : Je fais un rêve… ",
+            "Red robot: I have a dream… "
+          ],
+          [
+            "Je fais un rêve, qu’un jour je ne repasserai plus le linge… ",
+            "I have a dream that one day I will no longer iron the laundry… "
+          ],
+          [
+            "Je fais un rêve, qu’un jour je ne ferai plus la vaisselle…",
+            "I have a dream that one day I will no longer do the dishes…"
+          ]
+        ],
+        [
+          [
+            "Robot jaune : Oui, alors là tu rêves… ",
+            "Yellow robot: Yes, now you really are dreaming… "
+          ],
+          [
+            "Va plutôt promener l’aspirateur…",
+            "Go take the vacuum cleaner for a walk instead…"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "u05-i",
+      "document_label": "I",
+      "title_fr": "Rendez-vous à la RoboCup !",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "La RoboCup rassemble des équipes qui développent des robots. L’objectif évoqué est de rendre leurs performances de plus en plus proches de celles des humains.",
+          "en": "RoboCup brings together teams developing robots. The goal discussed is to bring their performance closer to that of humans.",
+          "zh_tw": "機器人世界盃讓團隊開發機器人，期望逐步提升表現。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "espérer que + futur"
+      ],
+      "translation_status": "summary_only",
+      "pairs": [
+        [
+          "La RoboCup rassemble des équipes qui développent des robots. L’objectif évoqué est de rendre leurs performances de plus en plus proches de celles des humains.",
+          "RoboCup brings together teams developing robots. The goal discussed is to bring their performance closer to that of humans."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "La RoboCup rassemble des équipes qui développent des robots. ",
+            "RoboCup brings together teams developing robots. "
+          ],
+          [
+            "L’objectif évoqué est de rendre leurs performances de plus en plus proches de celles des humains.",
+            "The goal discussed is to bring their performance closer to that of humans."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "u05-extra-10",
+      "title_fr": "Marie Curie",
+      "type": "supplemental_reading",
+      "segments": [
+        {
+          "fr": "Marie Curie : physicienne et chimiste polonaise, naturalisée française. Découverte du radium et du polonium (éléments chimiques radioactifs).",
+          "en": "Marie Curie: Polish physicist and chemist, naturalised French. Discovery of radium and polonium (radioactive chemical elements).",
+          "zh_tw": "naturaliser 給予國籍；découverte 發現。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "1891-1894 : arrivée à Paris + études de physique et de mathématiques. 1903 : recherches sur la radioactivité (avec son mari Pierre Curie) → Prix Nobel de physique. 1911 : découverte du radium et du polonium → Prix Nobel de chimie. Aujourd’hui : seule femme avec deux prix Nobel dans deux domaines scientifiques.",
+          "en": "1891–1894: arrival in Paris and studies in physics and mathematics. 1903: research on radioactivity (with her husband Pierre Curie) → Nobel Prize in Physics. 1911: discovery of radium and polonium → Nobel Prize in Chemistry. Today: the only woman with two Nobel Prizes in two scientific fields.",
+          "zh_tw": "依教材時間表翻譯；其中發現年份的表述為教材原有，非另行史實查證。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "content_origin": "source_transcription",
+      "translation_status": "full_text_translated",
+      "key_grammar": [],
+      "document_label": "",
+      "pairs": [
+        [
+          "Marie Curie : physicienne et chimiste polonaise, naturalisée française. Découverte du radium et du polonium (éléments chimiques radioactifs).",
+          "Marie Curie: Polish physicist and chemist, naturalised French. Discovery of radium and polonium (radioactive chemical elements)."
+        ],
+        [
+          "1891-1894 : arrivée à Paris + études de physique et de mathématiques. 1903 : recherches sur la radioactivité (avec son mari Pierre Curie) → Prix Nobel de physique. 1911 : découverte du radium et du polonium → Prix Nobel de chimie. Aujourd’hui : seule femme avec deux prix Nobel dans deux domaines scientifiques.",
+          "1891–1894: arrival in Paris and studies in physics and mathematics. 1903: research on radioactivity (with her husband Pierre Curie) → Nobel Prize in Physics. 1911: discovery of radium and polonium → Nobel Prize in Chemistry. Today: the only woman with two Nobel Prizes in two scientific fields."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Marie Curie : physicienne et chimiste polonaise, naturalisée française. ",
+            "Marie Curie: Polish physicist and chemist, naturalised French. "
+          ],
+          [
+            "Découverte du radium et du polonium (éléments chimiques radioactifs).",
+            "Discovery of radium and polonium (radioactive chemical elements)."
+          ]
+        ],
+        [
+          [
+            "1891-1894 : arrivée à Paris + études de physique et de mathématiques. ",
+            "1891–1894: arrival in Paris and studies in physics and mathematics. "
+          ],
+          [
+            "1903 : recherches sur la radioactivité (avec son mari Pierre Curie) → Prix Nobel de physique. ",
+            "1903: research on radioactivity (with her husband Pierre Curie) → Nobel Prize in Physics. "
+          ],
+          [
+            "1911 : découverte du radium et du polonium → Prix Nobel de chimie. ",
+            "1911: discovery of radium and polonium → Nobel Prize in Chemistry. "
+          ],
+          [
+            "Aujourd’hui : seule femme avec deux prix Nobel dans deux domaines scientifiques.",
+            "Today: the only woman with two Nobel Prizes in two scientific fields."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "u05-extra-11",
+      "title_fr": "Les frères Montgolfier",
+      "type": "supplemental_reading",
+      "segments": [
+        {
+          "fr": "Les frères Montgolfier (Joseph et Étienne) : inventeurs français. La montgolfière : ballon à air chaud. 1782 : invention du ballon à air chaud.",
+          "en": "The Montgolfier brothers (Joseph and Étienne): French inventors. The hot-air balloon. 1782: invention of the hot-air balloon.",
+          "zh_tw": "la montgolfière 熱氣球。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "1783 : vol du premier ballon avec trois animaux à bord, devant le roi Louis XVI à Versailles ; premier vol avec deux hommes à bord, à Paris : 39 km à 1000 m de hauteur. Aujourd’hui : activité de loisir partout dans le monde.",
+          "en": "1783: flight of the first balloon with three animals on board before King Louis XVI in Versailles; first flight with two men on board, in Paris: 39 km at a height of 1,000 m. Today: a leisure activity around the world.",
+          "zh_tw": "à bord 在交通工具上；數值依教材原文。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "content_origin": "source_transcription",
+      "translation_status": "full_text_translated",
+      "key_grammar": [],
+      "document_label": "",
+      "pairs": [
+        [
+          "Les frères Montgolfier (Joseph et Étienne) : inventeurs français. La montgolfière : ballon à air chaud. 1782 : invention du ballon à air chaud.",
+          "The Montgolfier brothers (Joseph and Étienne): French inventors. The hot-air balloon. 1782: invention of the hot-air balloon."
+        ],
+        [
+          "1783 : vol du premier ballon avec trois animaux à bord, devant le roi Louis XVI à Versailles ; premier vol avec deux hommes à bord, à Paris : 39 km à 1000 m de hauteur. Aujourd’hui : activité de loisir partout dans le monde.",
+          "1783: flight of the first balloon with three animals on board before King Louis XVI in Versailles; first flight with two men on board, in Paris: 39 km at a height of 1,000 m. Today: a leisure activity around the world."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Les frères Montgolfier (Joseph et Étienne) : inventeurs français. ",
+            "The Montgolfier brothers (Joseph and Étienne): French inventors. "
+          ],
+          [
+            "La montgolfière : ballon à air chaud. ",
+            "The hot-air balloon. "
+          ],
+          [
+            "1782 : invention du ballon à air chaud.",
+            "1782: invention of the hot-air balloon."
+          ]
+        ],
+        [
+          [
+            "1783 : vol du premier ballon avec trois animaux à bord, devant le roi Louis XVI à Versailles ; ",
+            "1783: flight of the first balloon with three animals on board before King Louis XVI in Versailles; "
+          ],
+          [
+            "premier vol avec deux hommes à bord, à Paris : 39 km à 1000 m de hauteur. ",
+            "first flight with two men on board, in Paris: 39 km at a height of 1,000 m. "
+          ],
+          [
+            "Aujourd’hui : activité de loisir partout dans le monde.",
+            "Today: a leisure activity around the world."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "u05-extra-12",
+      "title_fr": "Arthur Zang",
+      "type": "supplemental_reading",
+      "segments": [
+        {
+          "fr": "Arthur Zang : ingénieur et informaticien camerounais. Le CardioPad : tablette pour examen du cœur à distance.",
+          "en": "Arthur Zang: Cameroonian engineer and computer scientist. CardioPad: a tablet for remote heart examinations.",
+          "zh_tw": "à distance 遠端。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "2009-2010 : études d’ingénieur en informatique + stage dans un service de cardiologie. 2010-2014 : vidéo de présentation du CardioPad pour obtenir des prix et financements. 2014 : création de l’entreprise Himore Medical Equipment pour fabriquer et vendre le CardioPad. Aujourd’hui : vente du CardioPad dans plusieurs pays d’Afrique et d’Asie.",
+          "en": "2009–2010: computer engineering studies and an internship in a cardiology department. 2010–2014: video presenting CardioPad to obtain awards and funding. 2014: establishment of Himore Medical Equipment to manufacture and sell CardioPad. Today: CardioPad sold in several African and Asian countries.",
+          "zh_tw": "pour + 原形動詞表示目的。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "content_origin": "source_transcription",
+      "translation_status": "full_text_translated",
+      "key_grammar": [],
+      "document_label": "",
+      "pairs": [
+        [
+          "Arthur Zang : ingénieur et informaticien camerounais. Le CardioPad : tablette pour examen du cœur à distance.",
+          "Arthur Zang: Cameroonian engineer and computer scientist. CardioPad: a tablet for remote heart examinations."
+        ],
+        [
+          "2009-2010 : études d’ingénieur en informatique + stage dans un service de cardiologie. 2010-2014 : vidéo de présentation du CardioPad pour obtenir des prix et financements. 2014 : création de l’entreprise Himore Medical Equipment pour fabriquer et vendre le CardioPad. Aujourd’hui : vente du CardioPad dans plusieurs pays d’Afrique et d’Asie.",
+          "2009–2010: computer engineering studies and an internship in a cardiology department. 2010–2014: video presenting CardioPad to obtain awards and funding. 2014: establishment of Himore Medical Equipment to manufacture and sell CardioPad. Today: CardioPad sold in several African and Asian countries."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Arthur Zang : ingénieur et informaticien camerounais. ",
+            "Arthur Zang: Cameroonian engineer and computer scientist. "
+          ],
+          [
+            "Le CardioPad : tablette pour examen du cœur à distance.",
+            "CardioPad: a tablet for remote heart examinations."
+          ]
+        ],
+        [
+          [
+            "2009-2010 : études d’ingénieur en informatique + stage dans un service de cardiologie. ",
+            "2009–2010: computer engineering studies and an internship in a cardiology department. "
+          ],
+          [
+            "2010-2014 : vidéo de présentation du CardioPad pour obtenir des prix et financements. ",
+            "2010–2014: video presenting CardioPad to obtain awards and funding. "
+          ],
+          [
+            "2014 : création de l’entreprise Himore Medical Equipment pour fabriquer et vendre le CardioPad. ",
+            "2014: establishment of Himore Medical Equipment to manufacture and sell CardioPad. "
+          ],
+          [
+            "Aujourd’hui : vente du CardioPad dans plusieurs pays d’Afrique et d’Asie.",
+            "Today: CardioPad sold in several African and Asian countries."
+          ]
+        ]
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "u05-v001",
+      "category": "Les sciences et les techniques",
+      "fr": "le progrès",
+      "en": "progress",
+      "zh_tw": "進步",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u05-v002",
+      "category": "Les sciences et les techniques",
+      "fr": "la science",
+      "en": "science",
+      "zh_tw": "科學",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u05-v003",
+      "category": "Les sciences et les techniques",
+      "fr": "la technique",
+      "en": "technique",
+      "zh_tw": "技術",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u05-v004",
+      "category": "Les sciences et les techniques",
+      "fr": "la technologie",
+      "en": "technology",
+      "zh_tw": "科技",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u05-v005",
+      "category": "Les sciences et les techniques",
+      "fr": "l’innovation",
+      "en": "innovation",
+      "zh_tw": "創新",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u05-v006",
+      "category": "Les sciences et les techniques",
+      "fr": "l’invention",
+      "en": "invention",
+      "zh_tw": "發明",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u05-v007",
+      "category": "Les sciences et les techniques",
+      "fr": "la découverte",
+      "en": "discovery",
+      "zh_tw": "發現",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u05-v008",
+      "category": "Les sciences et les techniques",
+      "fr": "le scientifique, la scientifique",
+      "en": "scientist",
+      "zh_tw": "科學家",
+      "part_of_speech": "noun",
+      "gender": "masculine/feminine"
+    },
+    {
+      "id": "u05-v009",
+      "category": "Les sciences et les techniques",
+      "fr": "l’ingénieur",
+      "en": "engineer",
+      "zh_tw": "工程師",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u05-v010",
+      "category": "Les sciences et les techniques",
+      "fr": "le robot",
+      "en": "robot",
+      "zh_tw": "機器人",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u05-v011",
+      "category": "Les sciences et les techniques",
+      "fr": "la machine",
+      "en": "machine",
+      "zh_tw": "機器",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u05-v012",
+      "category": "Les sciences et les techniques",
+      "fr": "l’appareil",
+      "en": "device",
+      "zh_tw": "裝置",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u05-v013",
+      "category": "Les sciences et les techniques",
+      "fr": "l’objet",
+      "en": "object",
+      "zh_tw": "物品",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u05-v014",
+      "category": "Les sciences et les techniques",
+      "fr": "le fonctionnement",
+      "en": "operation",
+      "zh_tw": "運作方式",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u05-v015",
+      "category": "Les sciences et les techniques",
+      "fr": "la caractéristique",
+      "en": "feature",
+      "zh_tw": "特性",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u05-v016",
+      "category": "Les sciences et les techniques",
+      "fr": "fonctionner",
+      "en": "to work, function",
+      "zh_tw": "運作",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u05-v017",
+      "category": "Les sciences et les techniques",
+      "fr": "inventer",
+      "en": "to invent",
+      "zh_tw": "發明",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u05-v018",
+      "category": "Les sciences et les techniques",
+      "fr": "améliorer",
+      "en": "to improve",
+      "zh_tw": "改善",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u05-v019",
+      "category": "Les sciences et les techniques",
+      "fr": "remplacer",
+      "en": "to replace",
+      "zh_tw": "取代",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u05-v020",
+      "category": "Les sciences et les techniques",
+      "fr": "utile",
+      "en": "useful",
+      "zh_tw": "有用的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u05-v021",
+      "category": "Les sciences et les techniques",
+      "fr": "performant",
+      "en": "high-performing",
+      "zh_tw": "效能良好的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u05-v022",
+      "category": "Les sciences et les techniques",
+      "fr": "l’avenir",
+      "en": "future",
+      "zh_tw": "未來",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u05-v023",
+      "category": "Les sciences et les techniques",
+      "fr": "la planète",
+      "en": "planet",
+      "zh_tw": "星球",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u05-v024",
+      "category": "Les sciences et les techniques",
+      "fr": "le spationaute",
+      "en": "astronaut",
+      "zh_tw": "太空人",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u05-v025",
+      "category": "Les technologies de la communication",
+      "fr": "le téléphone portable",
+      "en": "mobile phone",
+      "zh_tw": "手機",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u05-v026",
+      "category": "Les technologies de la communication",
+      "fr": "le smartphone",
+      "en": "smartphone",
+      "zh_tw": "智慧型手機",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u05-v027",
+      "category": "Les technologies de la communication",
+      "fr": "la batterie",
+      "en": "battery",
+      "zh_tw": "電池",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u05-v028",
+      "category": "Les technologies de la communication",
+      "fr": "le chargeur",
+      "en": "charger",
+      "zh_tw": "充電器",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u05-v029",
+      "category": "Les technologies de la communication",
+      "fr": "l’écran",
+      "en": "screen",
+      "zh_tw": "螢幕",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u05-v030",
+      "category": "Les technologies de la communication",
+      "fr": "l’ordinateur",
+      "en": "computer",
+      "zh_tw": "電腦",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u05-v031",
+      "category": "Les technologies de la communication",
+      "fr": "le clavier",
+      "en": "keyboard",
+      "zh_tw": "鍵盤",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u05-v032",
+      "category": "Les technologies de la communication",
+      "fr": "la souris",
+      "en": "mouse",
+      "zh_tw": "滑鼠",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u05-v033",
+      "category": "Les technologies de la communication",
+      "fr": "le logiciel",
+      "en": "software",
+      "zh_tw": "軟體",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u05-v034",
+      "category": "Les technologies de la communication",
+      "fr": "l’application",
+      "en": "app",
+      "zh_tw": "應用程式",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u05-v035",
+      "category": "Les technologies de la communication",
+      "fr": "le fichier",
+      "en": "file",
+      "zh_tw": "檔案",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u05-v036",
+      "category": "Les technologies de la communication",
+      "fr": "le réseau",
+      "en": "network",
+      "zh_tw": "網路",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u05-v037",
+      "category": "Les technologies de la communication",
+      "fr": "la connexion",
+      "en": "connection",
+      "zh_tw": "連線",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u05-v038",
+      "category": "Les technologies de la communication",
+      "fr": "se connecter",
+      "en": "to connect, log in",
+      "zh_tw": "連線、登入",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u05-v039",
+      "category": "Les technologies de la communication",
+      "fr": "télécharger",
+      "en": "to download",
+      "zh_tw": "下載",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u05-v040",
+      "category": "Les technologies de la communication",
+      "fr": "allumer",
+      "en": "to switch on",
+      "zh_tw": "打開",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u05-v041",
+      "category": "Les technologies de la communication",
+      "fr": "éteindre",
+      "en": "to switch off",
+      "zh_tw": "關閉",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u05-v042",
+      "category": "Les technologies de la communication",
+      "fr": "appeler",
+      "en": "to call",
+      "zh_tw": "打電話",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u05-v043",
+      "category": "Les technologies de la communication",
+      "fr": "raccrocher",
+      "en": "to hang up",
+      "zh_tw": "掛電話",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u05-v044",
+      "category": "Les technologies de la communication",
+      "fr": "l’internaute",
+      "en": "internet user",
+      "zh_tw": "網路使用者",
+      "part_of_speech": "noun",
+      "gender": "masculine/feminine"
+    },
+    {
+      "id": "u05-v045",
+      "category": "Les technologies de la communication",
+      "fr": "accro",
+      "en": "addicted",
+      "zh_tw": "成癮的",
+      "part_of_speech": "adjective",
+      "gender": null
+    }
+  ],
+  "expressions": [
+    {
+      "id": "u05-e001",
+      "fr": "servir à",
+      "en": "to be used for",
+      "zh_tw": "用來",
+      "example": {
+        "fr": "Ce robot sert à nettoyer la maison.",
+        "en": "This robot is used to clean the house.",
+        "zh_tw": "這個機器人用來打掃房子。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u05-e002",
+      "fr": "permettre de",
+      "en": "to enable",
+      "zh_tw": "使…能夠",
+      "example": {
+        "fr": "Cette application permet de communiquer.",
+        "en": "This app enables communication.",
+        "zh_tw": "這個應用程式讓人能夠溝通。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u05-e003",
+      "fr": "être accro à",
+      "en": "to be addicted to",
+      "zh_tw": "對…上癮",
+      "example": {
+        "fr": "Il est accro à son téléphone.",
+        "en": "He is addicted to his phone.",
+        "zh_tw": "他對手機上癮。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u05-e004",
+      "fr": "se rendre compte",
+      "en": "to realise",
+      "zh_tw": "意識到",
+      "example": {
+        "fr": "Tu te rends compte ?",
+        "en": "Can you believe it?",
+        "zh_tw": "你有意識到嗎？"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u05-e005",
+      "fr": "perdre l’habitude de",
+      "en": "to lose the habit of",
+      "zh_tw": "不再習慣",
+      "example": {
+        "fr": "Je perdrai l’habitude de regarder mon écran.",
+        "en": "I will lose the habit of looking at my screen.",
+        "zh_tw": "我將不再習慣一直看螢幕。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u05-e006",
+      "fr": "être en panne",
+      "en": "to be out of order",
+      "zh_tw": "故障",
+      "example": {
+        "fr": "Mon ordinateur est en panne.",
+        "en": "My computer is out of order.",
+        "zh_tw": "我的電腦故障了。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u05-e007",
+      "fr": "ça alors !",
+      "en": "wow!",
+      "zh_tw": "哇、怎麼會",
+      "example": {
+        "fr": "Ça alors ! C’est incroyable.",
+        "en": "Wow! That’s incredible.",
+        "zh_tw": "哇，真不可思議。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u05-e008",
+      "fr": "espérer que",
+      "en": "to hope that",
+      "zh_tw": "希望",
+      "example": {
+        "fr": "J’espère que tout ira bien.",
+        "en": "I hope everything will go well.",
+        "zh_tw": "我希望一切順利。"
+      },
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "communication": [
+    {
+      "id": "u05-c01",
+      "function_fr": "Parler du futur",
+      "function_zh_tw": "談論未來",
+      "patterns": [
+        {
+          "fr": "Un jour, il y aura…",
+          "en": "One day, there will be…",
+          "zh_tw": "有一天將會有……"
+        },
+        {
+          "fr": "En 2050, on pourra…",
+          "en": "In 2050, we will be able to…",
+          "zh_tw": "2050 年我們將能……"
+        }
+      ]
+    },
+    {
+      "id": "u05-c02",
+      "function_fr": "Décrire l’utilité d’un objet",
+      "function_zh_tw": "描述用途",
+      "patterns": [
+        {
+          "fr": "Ça sert à quoi ?",
+          "en": "What is it used for?",
+          "zh_tw": "這是用來做什麼的？"
+        },
+        {
+          "fr": "Ça permet de gagner du temps.",
+          "en": "It saves time.",
+          "zh_tw": "它可以節省時間。"
+        }
+      ]
+    },
+    {
+      "id": "u05-c03",
+      "function_fr": "Exprimer sa surprise",
+      "function_zh_tw": "表達驚訝",
+      "patterns": [
+        {
+          "fr": "Ça alors !",
+          "en": "Wow!",
+          "zh_tw": "哇！"
+        },
+        {
+          "fr": "Ce n’est pas possible !",
+          "en": "That can’t be true!",
+          "zh_tw": "不可能吧！"
+        }
+      ]
+    },
+    {
+      "id": "u05-c04",
+      "function_fr": "Exprimer un espoir",
+      "function_zh_tw": "表達希望",
+      "patterns": [
+        {
+          "fr": "J’espère que ça marchera.",
+          "en": "I hope it will work.",
+          "zh_tw": "我希望它會成功。"
+        }
+      ]
+    }
+  ]
+}

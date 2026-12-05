@@ -1,0 +1,499 @@
+{
+  "unit": {
+    "id": "unit_03",
+    "title_fr": "Comme à la maison",
+    "title_zh_TW": "我在這裡真的有家的感覺。",
+    "topics_zh_TW": [
+      "住家",
+      "家具",
+      "社區",
+      "住所比較"
+    ],
+    "vocabulary": [
+      {
+        "id": "U03-V001",
+        "fr": "un appartement",
+        "zh_TW": "公寓",
+        "en": "apartment",
+        "pos": "nom masculin",
+        "example_fr": "Mon appartement est lumineux.",
+        "example_zh_TW": "我的公寓採光很好。"
+      },
+      {
+        "id": "U03-V002",
+        "fr": "un immeuble",
+        "zh_TW": "公寓大樓",
+        "en": "apartment building",
+        "pos": "nom masculin",
+        "example_fr": "Il y a un ascenseur dans l’immeuble.",
+        "example_zh_TW": "大樓裡有電梯。"
+      },
+      {
+        "id": "U03-V003",
+        "fr": "un loyer",
+        "zh_TW": "租金",
+        "en": "rent",
+        "pos": "nom masculin",
+        "example_fr": "Le loyer est cher.",
+        "example_zh_TW": "租金很貴。"
+      },
+      {
+        "id": "U03-V004",
+        "fr": "un propriétaire",
+        "zh_TW": "房東；屋主",
+        "en": "landlord / owner",
+        "pos": "nom masculin",
+        "example_fr": "Le propriétaire est gentil.",
+        "example_zh_TW": "房東很友善。"
+      },
+      {
+        "id": "U03-V005",
+        "fr": "un voisin / une voisine",
+        "zh_TW": "鄰居",
+        "en": "neighbor",
+        "pos": "nom",
+        "example_fr": "Mes voisins sont calmes.",
+        "example_zh_TW": "我的鄰居很安靜。"
+      },
+      {
+        "id": "U03-V006",
+        "fr": "une chambre",
+        "zh_TW": "臥室",
+        "en": "bedroom",
+        "pos": "nom féminin",
+        "example_fr": "Il y a deux chambres.",
+        "example_zh_TW": "有兩間臥室。"
+      },
+      {
+        "id": "U03-V007",
+        "fr": "un salon",
+        "zh_TW": "客廳",
+        "en": "living room",
+        "pos": "nom masculin",
+        "example_fr": "Le salon est petit.",
+        "example_zh_TW": "客廳很小。"
+      },
+      {
+        "id": "U03-V008",
+        "fr": "une cuisine",
+        "zh_TW": "廚房",
+        "en": "kitchen",
+        "pos": "nom féminin",
+        "example_fr": "La cuisine est moderne.",
+        "example_zh_TW": "廚房很現代。"
+      },
+      {
+        "id": "U03-V009",
+        "fr": "lumineux / lumineuse",
+        "zh_TW": "明亮的",
+        "en": "bright",
+        "pos": "adjectif",
+        "example_fr": "Cette pièce est lumineuse.",
+        "example_zh_TW": "這個房間很明亮。"
+      },
+      {
+        "id": "U03-V010",
+        "fr": "calme",
+        "zh_TW": "安靜的",
+        "en": "quiet",
+        "pos": "adjectif",
+        "example_fr": "Le quartier est calme.",
+        "example_zh_TW": "這個街區很安靜。"
+      },
+      {
+        "id": "U03-V011",
+        "fr": "bruyant / bruyante",
+        "zh_TW": "吵鬧的",
+        "en": "noisy",
+        "pos": "adjectif",
+        "example_fr": "La rue est bruyante.",
+        "example_zh_TW": "這條街很吵。"
+      },
+      {
+        "id": "U03-V012",
+        "fr": "pratique",
+        "zh_TW": "方便的",
+        "en": "convenient",
+        "pos": "adjectif",
+        "example_fr": "C’est pratique pour aller au travail.",
+        "example_zh_TW": "這對通勤很方便。"
+      },
+      {
+        "id": "U03-V013",
+        "fr": "près de",
+        "zh_TW": "靠近",
+        "en": "near",
+        "pos": "préposition",
+        "example_fr": "J’habite près du métro.",
+        "example_zh_TW": "我住在地鐵附近。"
+      },
+      {
+        "id": "U03-V014",
+        "fr": "loin de",
+        "zh_TW": "遠離",
+        "en": "far from",
+        "pos": "préposition",
+        "example_fr": "C’est loin du centre-ville.",
+        "example_zh_TW": "那離市中心很遠。"
+      },
+      {
+        "id": "U03-V015",
+        "fr": "un ascenseur",
+        "zh_TW": "電梯",
+        "en": "elevator",
+        "pos": "nom masculin",
+        "example_fr": "Il n’y a pas d’ascenseur.",
+        "example_zh_TW": "沒有電梯。"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "U03-G01",
+        "name": "Pronom relatif qui",
+        "explanation_zh_TW": "qui 取代關係子句的主詞，後面通常直接接動詞。",
+        "examples": [
+          {
+            "fr": "C’est un appartement qui est lumineux.",
+            "zh_TW": "這是一間採光好的公寓。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "qui"
+              }
+            ]
+          },
+          {
+            "fr": "J’ai un voisin qui travaille la nuit.",
+            "zh_TW": "我有個晚上工作的鄰居。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "qui"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "錯：un appartement que est lumineux。對：qui est lumineux。"
+      },
+      {
+        "id": "U03-G02",
+        "name": "Pronom relatif que / qu’",
+        "explanation_zh_TW": "que 取代關係子句的直接受詞，後面接主詞及動詞；母音前縮寫 qu’。",
+        "examples": [
+          {
+            "fr": "C’est un quartier que j’aime.",
+            "zh_TW": "這是我喜歡的街區。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "que"
+              }
+            ]
+          },
+          {
+            "fr": "Voici l’appartement qu’elle a visité.",
+            "zh_TW": "這是她參觀過的公寓。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "qu’"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "錯：le quartier qui j’aime。對：que j’aime。"
+      },
+      {
+        "id": "U03-G03",
+        "name": "Pronom relatif où",
+        "explanation_zh_TW": "où 用來連接表示地點或時間的先行詞。",
+        "examples": [
+          {
+            "fr": "C’est la ville où j’habite.",
+            "zh_TW": "這是我居住的城市。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "ville"
+              },
+              {
+                "kind": "structure",
+                "text": "où"
+              }
+            ]
+          },
+          {
+            "fr": "C’est le jour où j’ai déménagé.",
+            "zh_TW": "那是我搬家的日子。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "jour"
+              },
+              {
+                "kind": "structure",
+                "text": "où"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "不要把所有表示地點的句子都用 que 連接。"
+      },
+      {
+        "id": "U03-G04",
+        "name": "Comparatif : plus / moins / aussi",
+        "explanation_zh_TW": "形容詞／副詞：plus、moins、aussi + 形容詞／副詞 + que；名詞數量：plus de、moins de、autant de + 名詞 + que。",
+        "examples": [
+          {
+            "fr": "Mon studio est plus petit que le tien.",
+            "zh_TW": "我的套房比你的更小。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "plus"
+              },
+              {
+                "kind": "structure",
+                "text": "que"
+              }
+            ]
+          },
+          {
+            "fr": "Ce quartier est aussi calme que l’autre.",
+            "zh_TW": "這個街區和另一個一樣安靜。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "aussi"
+              },
+              {
+                "kind": "structure",
+                "text": "que"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "錯：plus grand de。對：plus grand que。"
+      },
+      {
+        "id": "U03-G05",
+        "name": "Meilleur vs mieux",
+        "explanation_zh_TW": "meilleur 是 bon 的比較級，通常修飾名詞；mieux 是 bien 的比較級，常修飾動詞或描述狀態。",
+        "examples": [
+          {
+            "fr": "Cet appartement est meilleur que l’ancien.",
+            "zh_TW": "這間公寓比舊的更好。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "meilleur"
+              },
+              {
+                "kind": "structure",
+                "text": "que"
+              }
+            ]
+          },
+          {
+            "fr": "Je dors mieux ici.",
+            "zh_TW": "我在這裡睡得更好。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "dors"
+              },
+              {
+                "kind": "form",
+                "text": "mieux"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "錯：Je dors meilleur。對：Je dors mieux。"
+      }
+    ],
+    "expressions": [
+      {
+        "id": "U03-E01",
+        "fr": "J’habite dans un petit appartement.",
+        "zh_TW": "我住在一間小公寓。",
+        "context_zh_TW": "介紹住所"
+      },
+      {
+        "id": "U03-E02",
+        "fr": "Il y a un ascenseur dans l’immeuble.",
+        "zh_TW": "大樓裡有電梯。",
+        "context_zh_TW": "設備"
+      },
+      {
+        "id": "U03-E03",
+        "fr": "Mon appartement est plus lumineux qu’avant.",
+        "zh_TW": "我的公寓比以前更明亮。",
+        "context_zh_TW": "比較"
+      },
+      {
+        "id": "U03-E04",
+        "fr": "Je mets quinze minutes pour aller au travail.",
+        "zh_TW": "我通勤到公司要十五分鐘。",
+        "context_zh_TW": "交通"
+      },
+      {
+        "id": "U03-E05",
+        "fr": "Le métro est juste à côté de chez moi.",
+        "zh_TW": "地鐵就在我家旁邊。",
+        "context_zh_TW": "交通"
+      },
+      {
+        "id": "U03-E06",
+        "fr": "C’est un quartier que j’aime beaucoup.",
+        "zh_TW": "這是我很喜歡的街區。",
+        "context_zh_TW": "關係子句"
+      },
+      {
+        "id": "U03-E07",
+        "fr": "Le seul problème, c’est le loyer.",
+        "zh_TW": "唯一的問題是租金。",
+        "context_zh_TW": "抱怨"
+      },
+      {
+        "id": "U03-E08",
+        "fr": "Je me sens vraiment chez moi ici.",
+        "zh_TW": "我在這裡真的有家的感覺。",
+        "context_zh_TW": "感受"
+      }
+    ]
+  },
+  "activity": {
+    "title_zh": "像在家一樣",
+    "reading": {
+      "title": "Un appartement près du métro",
+      "pairs": [
+        [
+          "J’habite dans un appartement qui est très lumineux.",
+          "I live in a very bright apartment."
+        ],
+        [
+          "Il est moins grand que mon ancien appartement,",
+          "It’s smaller than my old apartment,"
+        ],
+        [
+          "mais il est plus calme.",
+          "but it’s quieter."
+        ],
+        [
+          "C’est un quartier que j’aime beaucoup.",
+          "It’s a neighborhood I really like."
+        ],
+        [
+          "Il y a un parc",
+          "There’s a park"
+        ],
+        [
+          "où je me promène le soir.",
+          "where I take walks in the evening."
+        ],
+        [
+          "Le métro est juste à côté de chez moi",
+          "The metro is right next to my place,"
+        ],
+        [
+          "et je mets quinze minutes pour aller au travail.",
+          "and it takes me fifteen minutes to get to work."
+        ],
+        [
+          "Je dors mieux ici.",
+          "I sleep better here."
+        ]
+      ],
+      "title_en": "An Apartment Near the Metro",
+      "zh": "我住在一間很明亮的公寓。它沒有以前的公寓那麼大，但比較安靜。這是我很喜歡的街區。這裡有一座公園，我晚上會去那裡散步。地鐵就在我家旁邊，我通勤只要十五分鐘。我在這裡睡得比較好。"
+    },
+    "grammar": {
+      "U03-G01": [
+        "Je visite un appartement ___ a deux chambres.",
+        [
+          "où",
+          "qui",
+          "que"
+        ],
+        1
+      ],
+      "U03-G02": [
+        "C’est un immeuble ___ je connais bien.",
+        [
+          "qui",
+          "où",
+          "que"
+        ],
+        2
+      ],
+      "U03-G03": [
+        "Voici le quartier ___ j’habite.",
+        [
+          "où",
+          "que",
+          "qui"
+        ],
+        0
+      ],
+      "U03-G04": [
+        "Le salon est plus grand ___ la chambre.",
+        [
+          "de",
+          "que",
+          "à"
+        ],
+        1
+      ],
+      "U03-G05": [
+        "Je dors ___ depuis mon déménagement.",
+        [
+          "meilleur",
+          "bonne",
+          "mieux"
+        ],
+        2
+      ]
+    },
+    "context": "你帶朋友參觀新公寓，並比較新舊住所。",
+    "quiz": [
+      [
+        "哪個詞是「租金」？",
+        [
+          "un loyer",
+          "un ascenseur",
+          "un voisin"
+        ],
+        0
+      ],
+      [
+        "C’est un quartier ___ j’aime beaucoup.",
+        [
+          "où",
+          "que",
+          "qui"
+        ],
+        1
+      ],
+      [
+        "你想說「地鐵就在我家旁邊」。哪一句合適？",
+        [
+          "Il y a un ascenseur dans l’immeuble.",
+          "Le seul problème, c’est le loyer.",
+          "Le métro est juste à côté de chez moi."
+        ],
+        2
+      ],
+      [
+        "新住所和舊住所一樣安靜。哪一句合適？",
+        [
+          "Il est aussi calme que l’ancien.",
+          "Il est moins calme que l’ancien.",
+          "Il est plus calme que l’ancien."
+        ],
+        0
+      ]
+    ],
+    "practice": "用 4–6 句介紹你現在住的地方，並與以前的住處比較。至少用一次 qui 或 que、一次 où，以及一個比較級。"
+  }
+}

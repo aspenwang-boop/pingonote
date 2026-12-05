@@ -1,0 +1,731 @@
+{
+  "title_fr": "Si, quand",
+  "title_zh_TW": "條件與時間表達",
+  "level": "A2",
+  "grammar": [
+    {
+      "id": "R-SQI-G001",
+      "name": "條件成立時的一般反應",
+      "explanation_zh_TW": "Si + présent → présent。描述習慣、一般情況或當下可行的選擇。",
+      "examples": [
+        {
+          "fr": "Si quelqu’un m’appelle, je réponds.",
+          "zh_TW": "如果有人打電話給我，我就接。",
+          "en": "If someone calls, I answer.",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Si"
+            },
+            {
+              "kind": "structure",
+              "text": "m’"
+            },
+            {
+              "kind": "form",
+              "text": "appelle"
+            },
+            {
+              "kind": "form",
+              "text": "réponds"
+            }
+          ]
+        },
+        {
+          "fr": "Si tu te perds, tu peux demander ton chemin.",
+          "zh_TW": "如果你迷路，可以問路。",
+          "en": "If you get lost, you can ask for directions.",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Si"
+            },
+            {
+              "kind": "structure",
+              "text": "te"
+            },
+            {
+              "kind": "form",
+              "text": "perds"
+            },
+            {
+              "kind": "form",
+              "text": "peux"
+            }
+          ]
+        },
+        {
+          "fr": "Si tu veux utiliser moins ton téléphone, tu peux télécharger Forest.",
+          "zh_TW": "如果你想少用手機，可以下載 Forest。",
+          "en": "If you want to use your phone less, you can download Forest.",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Si"
+            },
+            {
+              "kind": "form",
+              "text": "veux"
+            },
+            {
+              "kind": "form",
+              "text": "peux"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "file": "french_ressources_grammar_2026-10-16.json",
+          "level": "A2",
+          "record": {
+            "id": "grammar_001",
+            "title": "Si + présent → présent",
+            "unit_id": "unit_02",
+            "level": "A2",
+            "explanation_zh": "條件子句用現在式，結果用現在式表示習慣、一般情況、能力或當下可行的選擇。",
+            "formation": "Si + sujet + verbe au présent, sujet + verbe au présent.",
+            "usage": "習慣、一般情況、目前可能的結果",
+            "examples": [
+              {
+                "french": "Si quelqu’un m’appelle, je réponds.",
+                "chinese": "如果有人打電話給我，我就接。",
+                "english": "If someone calls, I answer."
+              },
+              {
+                "french": "Si tu te perds, tu peux demander ton chemin.",
+                "chinese": "如果你迷路，可以問路。",
+                "english": "If you get lost, you can ask for directions."
+              },
+              {
+                "french": "Si tu veux utiliser moins ton téléphone, tu peux télécharger Forest.",
+                "chinese": "如果你想少用手機，可以下載 Forest。",
+                "english": "If you want to use your phone less, you can download Forest."
+              }
+            ],
+            "common_mistakes": [
+              "不要把所有 si 句型都當成必須用 futur simple。"
+            ],
+            "comparisons": [
+              "présent 偏陳述現有選擇；impératif 是建議；futur simple 指向未來結果。"
+            ],
+            "source_type": [
+              "teacher",
+              "textbook",
+              "assistant"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "R-SQI-G002",
+      "name": "依條件提出建議",
+      "explanation_zh_TW": "Si + présent → impératif。先說明條件，再提出建議、指示或邀請。",
+      "examples": [
+        {
+          "fr": "Si vous devez aller au supermarché, laissez votre portable à la maison.",
+          "zh_TW": "如果你要去超市，就把手機留在家裡。",
+          "en": "If you need to go to the supermarket, leave your phone at home.",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Si"
+            },
+            {
+              "kind": "form",
+              "text": "devez"
+            },
+            {
+              "kind": "form",
+              "text": "laissez"
+            }
+          ]
+        },
+        {
+          "fr": "Si tu es fatigué, repose-toi !",
+          "zh_TW": "如果你累了，就休息吧！",
+          "en": "If you are tired, get some rest.",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Si"
+            },
+            {
+              "kind": "form",
+              "text": "es"
+            },
+            {
+              "kind": "form",
+              "text": "repose"
+            },
+            {
+              "kind": "structure",
+              "text": "toi"
+            }
+          ]
+        },
+        {
+          "fr": "S’il fait beau, promenons-nous !",
+          "zh_TW": "如果天氣好，我們就去散步吧！",
+          "en": "If the weather is nice, let’s go for a walk!",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "S’"
+            },
+            {
+              "kind": "form",
+              "text": "fait"
+            },
+            {
+              "kind": "form",
+              "text": "promenons"
+            },
+            {
+              "kind": "structure",
+              "text": "nous"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "file": "french_ressources_grammar_2026-10-16.json",
+          "level": "A2",
+          "record": {
+            "id": "grammar_002",
+            "title": "Si + présent → impératif",
+            "unit_id": "unit_02",
+            "level": "A2",
+            "explanation_zh": "si 後的條件使用現在式，結果以命令式提出建議、指示、邀請。",
+            "formation": "Si + présent, impératif (tu / nous / vous; sans sujet).",
+            "usage": "給建議、指令",
+            "examples": [
+              {
+                "french": "Si vous devez aller au supermarché, laissez votre portable à la maison.",
+                "chinese": "如果你要去超市，就把手機留在家裡。",
+                "english": "If you need to go to the supermarket, leave your phone at home."
+              },
+              {
+                "french": "Si tu es fatigué, repose-toi !",
+                "chinese": "如果你累了，就休息吧！",
+                "english": "If you are tired, get some rest."
+              },
+              {
+                "french": "S’il fait beau, promenons-nous !",
+                "chinese": "如果天氣好，我們就去散步吧！",
+                "english": "If the weather is nice, let’s go for a walk!"
+              }
+            ],
+            "common_mistakes": [
+              "命令式通常不寫 tu、nous、vous 主詞。"
+            ],
+            "comparisons": [],
+            "source_type": [
+              "teacher",
+              "textbook",
+              "assistant"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "R-SQI-G003",
+      "name": "條件成立後的未來結果",
+      "explanation_zh_TW": "Si + présent → futur simple。說明某個條件成立後，將會發生什麼。",
+      "examples": [
+        {
+          "fr": "Si vous vous perdez, vous pourrez demander votre chemin.",
+          "zh_TW": "如果你迷路，你就能問路。",
+          "en": "If you get lost, you will be able to ask for directions.",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Si"
+            },
+            {
+              "kind": "structure",
+              "text": "vous vous"
+            },
+            {
+              "kind": "form",
+              "text": "perdez"
+            },
+            {
+              "kind": "form",
+              "text": "pourrez"
+            }
+          ]
+        },
+        {
+          "fr": "Si tu passes une semaine sans ordi et sans smartphone, tu perdras l’habitude.",
+          "zh_TW": "如果你一週不使用電腦和智慧型手機，你就會改掉習慣。",
+          "en": "If you spend a week without a computer or smartphone, you will break the habit.",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Si"
+            },
+            {
+              "kind": "form",
+              "text": "passes"
+            },
+            {
+              "kind": "form",
+              "text": "perdras"
+            }
+          ]
+        },
+        {
+          "fr": "Si tu as le temps, je viendrai.",
+          "zh_TW": "如果你有時間，我就會來。",
+          "en": "If you have time, I will come.",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Si"
+            },
+            {
+              "kind": "form",
+              "text": "as"
+            },
+            {
+              "kind": "form",
+              "text": "viendrai"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "file": "french_ressources_grammar_2026-10-16.json",
+          "level": "A2",
+          "record": {
+            "id": "grammar_003",
+            "title": "Si + présent → futur simple",
+            "unit_id": "unit_02",
+            "level": "A2",
+            "explanation_zh": "si 子句提出尚未實現、未來可能成立的條件，結果用簡單未來式。",
+            "formation": "Si + présent, futur simple.",
+            "usage": "預測未來可能的結果",
+            "examples": [
+              {
+                "french": "Si vous vous perdez, vous pourrez demander votre chemin.",
+                "chinese": "如果你迷路，你就能問路。",
+                "english": "If you get lost, you will be able to ask for directions."
+              },
+              {
+                "french": "Si tu passes une semaine sans ordi et sans smartphone, tu perdras l’habitude.",
+                "chinese": "如果你一週不使用電腦和智慧型手機，你就會改掉習慣。",
+                "english": "If you spend a week without a computer or smartphone, you will break the habit."
+              },
+              {
+                "french": "Si tu as le temps, je viendrai.",
+                "chinese": "如果你有時間，我就會來。",
+                "english": "If you have time, I will come."
+              }
+            ],
+            "common_mistakes": [
+              "錯：Si j’irai à Paris, je visiterai le Louvre. 正：Si je vais à Paris, je visiterai le Louvre.",
+              "老師說 si 後永遠用 présent 是針對本課的未來真實條件句，不是所有假設句。"
+            ],
+            "comparisons": [
+              "與 quand + futur → futur 比較：si 強調條件是否成立不確定。"
+            ],
+            "source_type": [
+              "teacher",
+              "textbook",
+              "assistant"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "R-SQI-G004",
+      "name": "反覆發生的習慣",
+      "explanation_zh_TW": "Quand + présent → présent。描述每次到了某個時候，通常會做的事。",
+      "examples": [
+        {
+          "fr": "Quand je me réveille, je regarde mon téléphone.",
+          "zh_TW": "每當我醒來就看手機。",
+          "en": "When I wake up, I check my phone.",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Quand"
+            },
+            {
+              "kind": "structure",
+              "text": "me"
+            },
+            {
+              "kind": "form",
+              "text": "réveille"
+            },
+            {
+              "kind": "form",
+              "text": "regarde"
+            }
+          ]
+        },
+        {
+          "fr": "Quand j’ai faim, je mange.",
+          "zh_TW": "我餓的時候就吃東西。",
+          "en": "When I am hungry, I eat.",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Quand"
+            },
+            {
+              "kind": "form",
+              "text": "ai"
+            },
+            {
+              "kind": "form",
+              "text": "mange"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "file": "french_ressources_grammar_2026-10-16.json",
+          "level": "A2",
+          "record": {
+            "id": "grammar_004",
+            "title": "Quand + présent → présent",
+            "unit_id": "unit_02",
+            "level": "A2",
+            "explanation_zh": "當 quand 表示反覆發生的習慣，兩個子句都可用現在式。",
+            "formation": "Quand + présent, présent.",
+            "usage": "描述日常習慣",
+            "examples": [
+              {
+                "french": "Quand je me réveille, je regarde mon téléphone.",
+                "chinese": "每當我醒來就看手機。",
+                "english": "When I wake up, I check my phone."
+              },
+              {
+                "french": "Quand j’ai faim, je mange.",
+                "chinese": "我餓的時候就吃東西。",
+                "english": "When I am hungry, I eat."
+              }
+            ],
+            "common_mistakes": [],
+            "comparisons": [
+              "quand 有「當⋯⋯時」的時間意義；si 有條件意義。"
+            ],
+            "source_type": [
+              "teacher",
+              "assistant"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "R-SQI-G005",
+      "name": "未來某個時間的行動",
+      "explanation_zh_TW": "Quand + futur simple → futur simple。說明到了未來某個時間，將會做什麼。",
+      "examples": [
+        {
+          "fr": "Quand tu auras 18 ans, je t’achèterai un ordinateur.",
+          "zh_TW": "等你滿十八歲，我會買電腦給你。",
+          "en": "When you turn 18, I will buy you a computer.",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Quand"
+            },
+            {
+              "kind": "form",
+              "text": "auras"
+            },
+            {
+              "kind": "structure",
+              "text": "t’"
+            },
+            {
+              "kind": "form",
+              "text": "achèterai"
+            }
+          ]
+        },
+        {
+          "fr": "Quand j’arriverai à la maison, je t’appellerai.",
+          "zh_TW": "等我到家，我會打給你。",
+          "en": "When I get home, I will call you.",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Quand"
+            },
+            {
+              "kind": "form",
+              "text": "arriverai"
+            },
+            {
+              "kind": "structure",
+              "text": "t’"
+            },
+            {
+              "kind": "form",
+              "text": "appellerai"
+            }
+          ]
+        },
+        {
+          "fr": "Quand j’aurai le temps, je viendrai.",
+          "zh_TW": "等我有時間，我就會來。",
+          "en": "When I have time, I will come.",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Quand"
+            },
+            {
+              "kind": "form",
+              "text": "aurai"
+            },
+            {
+              "kind": "form",
+              "text": "viendrai"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "file": "french_ressources_grammar_2026-10-16.json",
+          "level": "A2-B1",
+          "record": {
+            "id": "grammar_005",
+            "title": "Quand + futur simple → futur simple",
+            "unit_id": "unit_02",
+            "level": "A2-B1",
+            "explanation_zh": "當 quand 引導未來預期發生的時間事件時，法文可在 quand 子句中使用 futur simple；英文相應 when 子句通常用現在式。",
+            "formation": "Quand + futur simple, futur simple.",
+            "usage": "預期的未來事件與後續行動",
+            "examples": [
+              {
+                "french": "Quand tu auras 18 ans, je t’achèterai un ordinateur.",
+                "chinese": "等你滿十八歲，我會買電腦給你。",
+                "english": "When you turn 18, I will buy you a computer."
+              },
+              {
+                "french": "Quand j’arriverai à la maison, je t’appellerai.",
+                "chinese": "等我到家，我會打給你。",
+                "english": "When I get home, I will call you."
+              },
+              {
+                "french": "Quand j’aurai le temps, je viendrai.",
+                "chinese": "等我有時間，我就會來。",
+                "english": "When I have time, I will come."
+              }
+            ],
+            "common_mistakes": [
+              "不要機械套用英文 when + present 的時態到法文未來時間子句。"
+            ],
+            "comparisons": [
+              "quand 是預期會有該時間點，不是邏輯上保證一定發生。"
+            ],
+            "source_type": [
+              "teacher",
+              "textbook",
+              "assistant"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "R-SQI-G007",
+      "name": "有條件的打算與未來行動",
+      "explanation_zh_TW": "Si 後用現在式，後半句可用 futur proche 表達打算，或用 futur simple 表達未來結果。",
+      "examples": [
+        {
+          "fr": "S’il fait beau, je vais me promener.",
+          "zh_TW": "如果天氣好，我打算去散步。",
+          "en": "If the weather is nice, I am going to go for a walk.",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "S’"
+            },
+            {
+              "kind": "form",
+              "text": "fait"
+            },
+            {
+              "kind": "form",
+              "text": "vais"
+            },
+            {
+              "kind": "structure",
+              "text": "me promener"
+            }
+          ]
+        },
+        {
+          "fr": "S’il fait beau, je me promènerai.",
+          "zh_TW": "如果天氣好，我就會去散步。",
+          "en": "If the weather is nice, I will go for a walk.",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "S’"
+            },
+            {
+              "kind": "form",
+              "text": "fait"
+            },
+            {
+              "kind": "structure",
+              "text": "me"
+            },
+            {
+              "kind": "form",
+              "text": "promènerai"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "file": "french_ressources_grammar_2026-10-16.json",
+          "level": "A2",
+          "record": {
+            "id": "grammar_007",
+            "title": "Futur proche 與 futur simple",
+            "unit_id": "unit_02",
+            "level": "A2",
+            "explanation_zh": "je vais + infinitif 整體是 futur proche，即使 vais 是現在式變位；futur simple 直接使用未來式變位。",
+            "formation": "aller (présent) + infinitif / verbe au futur simple.",
+            "usage": "描述近期打算或未來預期",
+            "examples": [
+              {
+                "french": "S’il fait beau, je vais me promener.",
+                "chinese": "如果天氣好，我打算去散步。",
+                "english": "If the weather is nice, I am going to go for a walk."
+              },
+              {
+                "french": "S’il fait beau, je me promènerai.",
+                "chinese": "如果天氣好，我就會去散步。",
+                "english": "If the weather is nice, I will go for a walk."
+              }
+            ],
+            "common_mistakes": [
+              "不能將 je vais me promener 整體標成單純 présent；它是 futur proche。"
+            ],
+            "comparisons": [],
+            "source_type": [
+              "teacher",
+              "assistant"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "R-SQI-G008",
+      "name": "Si 與 quand 的差別",
+      "explanation_zh_TW": "Si 表示「如果」，強調條件是否成立。Quand 表示「當……時」，著重說話者預期會出現的時間點。",
+      "examples": [
+        {
+          "fr": "Si j’ai le temps, je t’appellerai.",
+          "zh_TW": "如果我有時間，我就會打給你。",
+          "en": "If I have time, I will call you.",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Si"
+            },
+            {
+              "kind": "form",
+              "text": "ai"
+            },
+            {
+              "kind": "form",
+              "text": "appellerai"
+            }
+          ]
+        },
+        {
+          "fr": "Quand j’aurai le temps, je t’appellerai.",
+          "zh_TW": "等我有時間，我會打給你。",
+          "en": "When I have time, I will call you.",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Quand"
+            },
+            {
+              "kind": "form",
+              "text": "aurai"
+            },
+            {
+              "kind": "form",
+              "text": "appellerai"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "file": "french_ressources_grammar_2026-10-16.json",
+          "level": "A2",
+          "record": {
+            "id": "note_005",
+            "title": "Quand 與 Si 的概念差別",
+            "content_zh": "si 強調「如果條件成立」；quand 指時間點，未來句常表達說話者預期會發生的事件，但不等於絕對確定。英文 when 子句常用現在式，法文未來事件可用 futur。",
+            "examples": [
+              "Si j’ai le temps, je t’appellerai.",
+              "Quand j’aurai le temps, je t’appellerai."
+            ],
+            "unit_id": "unit_02",
+            "source_type": [
+              "teacher",
+              "assistant"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "import_sources": [
+    {
+      "file": "french_ressources_grammar_2026-10-16.json",
+      "level": "A2",
+      "lesson_date": "2026-10-16",
+      "schema_version": "1.0",
+      "document_type": "french_learning_notes",
+      "source_conversation": "current_conversation_only",
+      "source_unit_id": "unit_02",
+      "resource_type": "grammar_reference",
+      "destination": "Ressources/Grammar",
+      "archived_notes": [
+        {
+          "file": "french_ressources_grammar_2026-10-16.json",
+          "level": "A2",
+          "record": {
+            "id": "note_003",
+            "title": "課本第 75 頁：條件句功能與練習",
+            "content_zh": "Fonctionnement 展示 si + présent → présent / impératif / futur simple，以及 quand + futur → futur。練習 3 配對：a-5,b-1,c-2,d-4,e-3。練習 4：a achetez/pouvez；b veux/télécharge；c saurons/fabriquerons；d dois/mets；e a/fera。練習 5 是開放式完成句，先前回覆給過參考句；本資料庫不收錄寫作練習答案。練習 6 為親子討論購買手機、雙方使用條件句的角色扮演，不收錄作文／對話範本。",
+            "examples": [
+              "Si quelqu’un m’appelle, je réponds.",
+              "Quand tu auras 18 ans, je t’achèterai un ordinateur."
+            ],
+            "unit_id": "unit_02",
+            "source_type": "textbook"
+          }
+        }
+      ]
+    }
+  ],
+  "presentation": "expanded",
+  "grammar_display": "usage"
+}

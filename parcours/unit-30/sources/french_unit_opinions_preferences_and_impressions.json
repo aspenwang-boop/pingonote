@@ -1,0 +1,2445 @@
+{
+  "schema_version": "1.0",
+  "document_type": "french_learning_unit",
+  "unit_id": "opinions_preferences_and_impressions",
+  "title_fr": "Exprimer ses opinions, ses préférences et ses impressions",
+  "title_zh": "表達個人觀點、偏好與感受",
+  "description_zh": "依本對話課堂資料整理，以詞彙與實用表達為主，不另設時態或語式教學。",
+  "level": "A2–B1",
+  "source_conversation": "current_conversation_only",
+  "lesson_date": "2026-11-10",
+  "topics": [
+    "興趣",
+    "偏好",
+    "原因與結果",
+    "必要性",
+    "旅行感受"
+  ],
+  "tags": [
+    "興趣",
+    "偏好",
+    "原因與結果",
+    "必要性",
+    "旅行感受"
+  ],
+  "vocabulary": [
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_001",
+      "french": "préférer",
+      "chinese": "比較喜歡",
+      "english": "prefer",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_002",
+      "french": "aimer mieux",
+      "chinese": "比較喜歡",
+      "english": "prefer",
+      "part_of_speech": "固定搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_003",
+      "french": "s’intéresser à",
+      "chinese": "對…有興趣",
+      "english": "be interested in",
+      "part_of_speech": "固定搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_004",
+      "french": "passionner",
+      "chinese": "使著迷",
+      "english": "fascinate",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_005",
+      "french": "curieux / curieuse",
+      "chinese": "好奇的",
+      "english": "curious",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_006",
+      "french": "fascinant",
+      "chinese": "迷人的",
+      "english": "fascinating",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "C’est fascinant !",
+      "example_zh": "真迷人！",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_007",
+      "french": "passionnant",
+      "chinese": "引人入勝的",
+      "english": "exciting",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "C’est passionnant !",
+      "example_zh": "太有意思了！",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_008",
+      "french": "un passe-temps",
+      "chinese": "消遣",
+      "english": "pastime",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "des passe-temps",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_009",
+      "french": "falloir",
+      "chinese": "必須",
+      "english": "be necessary",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_010",
+      "french": "important",
+      "chinese": "重要的",
+      "english": "important",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Il est important qu’il mange.",
+      "example_zh": "他吃東西很重要。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_011",
+      "french": "nécessaire",
+      "chinese": "必要的",
+      "english": "necessary",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Il est nécessaire que vous visitiez le Louvre.",
+      "example_zh": "你們有必要參觀羅浮宮。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_012",
+      "french": "la nécessité",
+      "chinese": "必要性",
+      "english": "necessity",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_013",
+      "french": "parce que",
+      "chinese": "因為",
+      "english": "because",
+      "part_of_speech": "連接詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Je m’informe sur mon téléphone parce que je n’ai pas de télévision chez moi.",
+      "example_zh": "我用手機看資訊，因為家裡沒有電視。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_014",
+      "french": "car",
+      "chinese": "因為",
+      "english": "for",
+      "part_of_speech": "連接詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Je reste chez moi, car je suis fatiguée.",
+      "example_zh": "我待在家，因為累了。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_015",
+      "french": "à cause de",
+      "chinese": "因為（常負面）",
+      "english": "because of",
+      "part_of_speech": "介系詞搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "À cause de la grève, j’ai raté mon train.",
+      "example_zh": "因為罷工我錯過火車。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_016",
+      "french": "grâce à",
+      "chinese": "多虧",
+      "english": "thanks to",
+      "part_of_speech": "介系詞搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Grâce à Marie, j’ai retrouvé mon téléphone.",
+      "example_zh": "多虧 Marie 我找回手機。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_017",
+      "french": "donc",
+      "chinese": "所以",
+      "english": "so",
+      "part_of_speech": "連接詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Je suis malade, donc je ne vais pas travailler.",
+      "example_zh": "我生病了，所以不上班。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_018",
+      "french": "alors",
+      "chinese": "所以、那麼",
+      "english": "so, then",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Je n’ai pas de vêtements, alors je vais au centre commercial pour m’acheter des vêtements.",
+      "example_zh": "我沒有衣服，所以去購物中心買衣服。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_019",
+      "french": "c’est pourquoi",
+      "chinese": "這就是為什麼",
+      "english": "this is why",
+      "part_of_speech": "固定搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "J’aime beaucoup les animaux. C’est pourquoi je veux être vétérinaire.",
+      "example_zh": "我很喜歡動物，所以想當獸醫。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_020",
+      "french": "c’est pour ça que",
+      "chinese": "這就是為什麼",
+      "english": "that’s why",
+      "part_of_speech": "固定搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Il pleut, c’est pour ça que je reste à la maison.",
+      "example_zh": "下雨了，所以我待在家。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_021",
+      "french": "c’est pour cela que",
+      "chinese": "這就是為什麼",
+      "english": "that’s why",
+      "part_of_speech": "固定搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_022",
+      "french": "un espace",
+      "chinese": "空間",
+      "english": "space",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "C’est important qu’on ait notre propre espace.",
+      "example_zh": "我們有自己的空間很重要。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_023",
+      "french": "propre",
+      "chinese": "自己的",
+      "english": "own",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "C’est important qu’on ait notre propre espace.",
+      "example_zh": "我們有自己的空間很重要。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_024",
+      "french": "chacun",
+      "chinese": "每個人",
+      "english": "everyone",
+      "part_of_speech": "代名詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "C’est important que chacun ait son propre espace.",
+      "example_zh": "每個人有自己的空間很重要。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_025",
+      "french": "heureux / heureuse",
+      "chinese": "開心的",
+      "english": "happy",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_026",
+      "french": "content / contente",
+      "chinese": "高興的",
+      "english": "pleased",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Il ne faisait pas beau et nous avions froid, mais nous étions contents de visiter Nice.",
+      "example_zh": "天氣不好，我們覺得冷，但很開心參觀尼斯。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_027",
+      "french": "fatigué / fatiguée",
+      "chinese": "累的",
+      "english": "tired",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Je reste chez moi parce que je suis fatiguée.",
+      "example_zh": "我待在家，因為累了。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_028",
+      "french": "sympa",
+      "chinese": "不錯、親切",
+      "english": "nice",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "C’était très sympa !",
+      "example_zh": "當時真的很棒！",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_029",
+      "french": "un paysage",
+      "chinese": "風景",
+      "english": "landscape",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "des paysages",
+      "conjugation": null,
+      "example_fr": "Les paysages étaient incroyables !",
+      "example_zh": "風景太美了！",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_030",
+      "french": "incroyable",
+      "chinese": "令人驚嘆的",
+      "english": "incredible",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Les paysages étaient incroyables !",
+      "example_zh": "風景太美了！",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_031",
+      "french": "une ambiance",
+      "chinese": "氣氛",
+      "english": "atmosphere",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Il y avait beaucoup de touristes, mais l’ambiance était sympa.",
+      "example_zh": "很多觀光客但氣氛很好。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_032",
+      "french": "un touriste",
+      "chinese": "觀光客",
+      "english": "tourist",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Il y avait beaucoup de touristes, mais l’ambiance était sympa.",
+      "example_zh": "很多觀光客但氣氛很好。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_033",
+      "french": "faire beau",
+      "chinese": "天氣好",
+      "english": "be nice out",
+      "part_of_speech": "固定搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_034",
+      "french": "faire chaud",
+      "chinese": "天氣熱",
+      "english": "be hot out",
+      "part_of_speech": "固定搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_035",
+      "french": "avoir froid",
+      "chinese": "覺得冷",
+      "english": "feel cold",
+      "part_of_speech": "固定搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_036",
+      "french": "avoir chaud",
+      "chinese": "覺得熱",
+      "english": "feel hot",
+      "part_of_speech": "固定搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_037",
+      "french": "pleuvoir",
+      "chinese": "下雨",
+      "english": "rain",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_038",
+      "french": "un copain",
+      "chinese": "朋友",
+      "english": "friend",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Il y avait tous nos copains d’université.",
+      "example_zh": "大學朋友都在場。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_039",
+      "french": "revoir",
+      "chinese": "再次見到",
+      "english": "see again",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "J’étais heureuse de revoir tout le monde !",
+      "example_zh": "很開心再次見到大家！",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_040",
+      "french": "tout le monde",
+      "chinese": "每個人",
+      "english": "everyone",
+      "part_of_speech": "代名詞搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "J’étais heureuse de revoir tout le monde !",
+      "example_zh": "很開心再次見到大家！",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_041",
+      "french": "lire",
+      "chinese": "閱讀",
+      "english": "read",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "J’aime mieux lire que regarder la télévision.",
+      "example_zh": "比起看電視我更喜歡閱讀。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_042",
+      "french": "regarder",
+      "chinese": "觀看",
+      "english": "watch",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "J’aime mieux lire que regarder la télévision.",
+      "example_zh": "比起看電視我更喜歡閱讀。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_043",
+      "french": "visiter",
+      "chinese": "參觀",
+      "english": "visit",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Il ne faisait pas beau et nous avions froid, mais nous étions contents de visiter Nice.",
+      "example_zh": "天氣不好，我們覺得冷，但很開心參觀尼斯。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_044",
+      "french": "chanter",
+      "chinese": "唱歌",
+      "english": "sing",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_045",
+      "french": "manger",
+      "chinese": "吃",
+      "english": "eat",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_046",
+      "french": "étudier",
+      "chinese": "讀書",
+      "english": "study",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Il faut étudier.",
+      "example_zh": "必須讀書。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_047",
+      "french": "le métro",
+      "chinese": "地鐵",
+      "english": "metro",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Prendre le métro pour venir à l’école, c’est mieux que de venir à pied.",
+      "example_zh": "搭地鐵來學校比走路好。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_048",
+      "french": "le vélo",
+      "chinese": "腳踏車",
+      "english": "bicycle",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_049",
+      "french": "le taxi",
+      "chinese": "計程車",
+      "english": "taxi",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_050",
+      "french": "la voiture",
+      "chinese": "汽車",
+      "english": "car",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_051",
+      "french": "à pied",
+      "chinese": "步行",
+      "english": "on foot",
+      "part_of_speech": "固定搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Prendre le métro pour venir à l’école, c’est mieux que de venir à pied.",
+      "example_zh": "搭地鐵來學校比走路好。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_052",
+      "french": "une grève",
+      "chinese": "罷工",
+      "english": "strike",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "À cause de la grève, j’ai raté mon train.",
+      "example_zh": "因為罷工我錯過火車。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_053",
+      "french": "rater",
+      "chinese": "錯過",
+      "english": "miss",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_054",
+      "french": "retrouver",
+      "chinese": "找回",
+      "english": "find again",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_055",
+      "french": "un vétérinaire",
+      "chinese": "獸醫",
+      "english": "vet",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "J’aime beaucoup les animaux. C’est pourquoi je veux être vétérinaire.",
+      "example_zh": "我很喜歡動物，所以想當獸醫。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_056",
+      "french": "un centre commercial",
+      "chinese": "購物中心",
+      "english": "shopping centre",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Je n’ai pas de vêtements, alors je vais au centre commercial pour m’acheter des vêtements.",
+      "example_zh": "我沒有衣服，所以去購物中心買衣服。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_057",
+      "french": "un vêtement",
+      "chinese": "衣服",
+      "english": "item of clothing",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Je n’ai pas de vêtements, alors je vais au centre commercial pour m’acheter des vêtements.",
+      "example_zh": "我沒有衣服，所以去購物中心買衣服。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_058",
+      "french": "une série",
+      "chinese": "影集",
+      "english": "series",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Je préfère les livres aux séries.",
+      "example_zh": "比起影集我更喜歡書。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_059",
+      "french": "un livre",
+      "chinese": "書",
+      "english": "book",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Je préfère les livres aux séries.",
+      "example_zh": "比起影集我更喜歡書。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_060",
+      "french": "le café",
+      "chinese": "咖啡",
+      "english": "coffee",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Je préfère le café au thé.",
+      "example_zh": "比起茶我更喜歡咖啡。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_061",
+      "french": "le thé",
+      "chinese": "茶",
+      "english": "tea",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Je préfère le café au thé.",
+      "example_zh": "比起茶我更喜歡咖啡。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_062",
+      "french": "mieux",
+      "chinese": "更好",
+      "english": "better",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "J’aime mieux le café que le thé.",
+      "example_zh": "我比較喜歡咖啡。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_vocabulary_063",
+      "french": "meilleur",
+      "chinese": "更好的",
+      "english": "better",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant",
+        "user"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "opinions_preferences_and_impressions_grammar_001",
+      "title_fr": "Préférer",
+      "title_zh": "表達偏好",
+      "level": "A2–B1",
+      "explanation_zh": "名詞比較用 à；動作比較可用 plutôt que。",
+      "formation": "préférer A à B",
+      "usage": "名詞比較用 à；動作比較可用 plutôt que。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Je préfère les livres aux séries.",
+          "chinese": "比起影集更喜歡書。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_grammar_002",
+      "title_fr": "Aimer mieux",
+      "title_zh": "比較喜歡",
+      "level": "A2–B1",
+      "explanation_zh": "可接名詞或動詞原形，口語常見。",
+      "formation": "aimer mieux A que B",
+      "usage": "可接名詞或動詞原形，口語常見。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "J’aime mieux lire que regarder la télévision.",
+          "chinese": "比起看電視更喜歡閱讀。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_grammar_003",
+      "title_fr": "C’est mieux",
+      "title_zh": "評價選擇",
+      "level": "A2–B1",
+      "explanation_zh": "表示選擇更好，不只是個人喜好。 mieux 是 bien 的比較級；meilleur 是 bon 的比較級。",
+      "formation": "c’est mieux de / c’est mieux que de",
+      "usage": "表示選擇更好，不只是個人喜好。 mieux 是 bien 的比較級；meilleur 是 bon 的比較級。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "C’est mieux de prendre le métro.",
+          "chinese": "搭地鐵比較好。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_grammar_004",
+      "title_fr": "À et les articles",
+      "title_zh": "冠詞縮合",
+      "level": "A2–B1",
+      "explanation_zh": "依名詞冠詞選擇。",
+      "formation": "à + le = au; à + les = aux; à la; à l’",
+      "usage": "依名詞冠詞選擇。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Je préfère le café au thé.",
+          "chinese": "我比較喜歡咖啡。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_grammar_005",
+      "title_fr": "Exprimer son intérêt",
+      "title_zh": "表達興趣",
+      "level": "A2–B1",
+      "explanation_zh": "前者以事物為主詞；後者以人為主詞。",
+      "formation": "ça m’intéresse / je m’intéresse à / être curieux de",
+      "usage": "前者以事物為主詞；後者以人為主詞。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Je suis curieuse de savoir comment ça fonctionne.",
+          "chinese": "我很好奇它怎麼運作。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_grammar_006",
+      "title_fr": "Parce que et car",
+      "title_zh": "原因",
+      "level": "A2–B1",
+      "explanation_zh": "parce que 常用於口語及書面，也可在句首；car 較書面，通常連接子句。",
+      "formation": "parce que / car + 子句",
+      "usage": "parce que 常用於口語及書面，也可在句首；car 較書面，通常連接子句。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Je reste chez moi parce que je suis fatiguée.",
+          "chinese": "我待在家因為累了。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_grammar_007",
+      "title_fr": "À cause de et grâce à",
+      "title_zh": "原因的語氣",
+      "level": "A2–B1",
+      "explanation_zh": "前者通常負面，後者通常正面；不是絕對，後者也可能反諷。",
+      "formation": "à cause de / grâce à + 名詞",
+      "usage": "前者通常負面，後者通常正面；不是絕對，後者也可能反諷。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Grâce à Marie, j’ai retrouvé mon téléphone.",
+          "chinese": "多虧 Marie 我找回手機。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_grammar_008",
+      "title_fr": "Donc et alors",
+      "title_zh": "結果",
+      "level": "A2–B1",
+      "explanation_zh": "donc 強調邏輯結果；alors 也可開啟對話或表示時間順序。",
+      "formation": "原因 + donc / alors + 結果",
+      "usage": "donc 強調邏輯結果；alors 也可開啟對話或表示時間順序。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Alors, tu fais quoi ce week-end ?",
+          "chinese": "那麼你週末做什麼？"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_grammar_009",
+      "title_fr": "C’est pourquoi",
+      "title_zh": "結果表達",
+      "level": "A2–B1",
+      "explanation_zh": "意思相近；ça 口語，cela 中性至正式，pourquoi 較書面，不斷言使用頻率。",
+      "formation": "c’est pourquoi / c’est pour ça que / c’est pour cela que",
+      "usage": "意思相近；ça 口語，cela 中性至正式，pourquoi 較書面，不斷言使用頻率。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Il pleut, c’est pour ça que je reste à la maison.",
+          "chinese": "下雨所以待在家。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_grammar_010",
+      "title_fr": "Exprimer la nécessité",
+      "title_zh": "必要性",
+      "level": "A2–B1",
+      "explanation_zh": "不指定主詞可用動詞原形；指定主詞使用 que 結構及正確動詞形式，不展開語式教學。",
+      "formation": "il faut + infinitif / il faut que + sujet + verbe; il est important / nécessaire de ou que",
+      "usage": "不指定主詞可用動詞原形；指定主詞使用 que 結構及正確動詞形式，不展開語式教學。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Il faut que tu regardes un film.",
+          "chinese": "你必須看電影。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_grammar_011",
+      "title_fr": "On, nous et propre",
+      "title_zh": "主詞與自己的空間",
+      "level": "A2–B1",
+      "explanation_zh": "on 即使指我們仍用單數；que 遇 on 或 il 省音。 notre propre espace 指我們自己的空間；chacun ait son propre espace 強調每個人。",
+      "formation": "on + 第三人稱單數; nous + 第一人稱複數; possessif + propre + nom",
+      "usage": "on 即使指我們仍用單數；que 遇 on 或 il 省音。 notre propre espace 指我們自己的空間；chacun ait son propre espace 強調每個人。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "C’est important qu’on ait notre propre espace.",
+          "chinese": "我們有自己的空間很重要。"
+        },
+        {
+          "french": "C’est important que nous ayons notre propre espace.",
+          "chinese": "我們有自己的空間很重要。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_grammar_012",
+      "title_fr": "Il y a, faire et avoir",
+      "title_zh": "存在、天氣及感受",
+      "level": "A2–B1",
+      "explanation_zh": "存在句固定用 il；天氣用 faire，人的冷熱感受用 avoir；複數主詞須配合動詞。",
+      "formation": "il y a / il y avait; il fait beau / chaud; avoir froid / chaud",
+      "usage": "存在句固定用 il；天氣用 faire，人的冷熱感受用 avoir；複數主詞須配合動詞。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Il y avait tous nos copains.",
+          "chinese": "朋友都在場。"
+        },
+        {
+          "french": "Il faisait très chaud.",
+          "chinese": "天氣很熱。"
+        },
+        {
+          "french": "Nous avions froid.",
+          "chinese": "我們覺得冷。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "opinions_preferences_and_impressions_expressions_001",
+      "french": "Ça m’intéresse !",
+      "chinese": "我有興趣！",
+      "english": "I’m interested!",
+      "context": "日常或課堂表達",
+      "pattern": "",
+      "register": "口語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_002",
+      "french": "Ça me passionne.",
+      "chinese": "我對這個很著迷。",
+      "english": "I’m passionate about it.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_003",
+      "french": "Je m’intéresse à leur vie !",
+      "chinese": "我對他們的生活感興趣！",
+      "english": "I’m interested in their lives.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_004",
+      "french": "C’est fascinant !",
+      "chinese": "真迷人！",
+      "english": "It’s fascinating!",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_005",
+      "french": "C’est passionnant !",
+      "chinese": "太有意思了！",
+      "english": "It’s fascinating!",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_006",
+      "french": "Je suis curieuse de savoir comment ça fonctionne.",
+      "chinese": "我很好奇它怎麼運作。",
+      "english": "I’m curious to know how it works.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_007",
+      "french": "Je m’intéresse à l’intelligence artificielle.",
+      "chinese": "我對人工智慧感興趣。",
+      "english": "I’m interested in AI.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_008",
+      "french": "Je m’intéresse aux nouvelles technologies.",
+      "chinese": "我對新科技感興趣。",
+      "english": "I’m interested in new technologies.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_009",
+      "french": "Je préfère les livres aux séries.",
+      "chinese": "比起影集我更喜歡書。",
+      "english": "I prefer books to TV series.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_010",
+      "french": "Je préfère le café au thé.",
+      "chinese": "比起茶我更喜歡咖啡。",
+      "english": "I prefer coffee to tea.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_011",
+      "french": "J’aime mieux le café que le thé.",
+      "chinese": "我比較喜歡咖啡。",
+      "english": "I prefer coffee to tea.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_012",
+      "french": "J’aime mieux lire que regarder la télévision.",
+      "chinese": "比起看電視我更喜歡閱讀。",
+      "english": "I’d rather read than watch TV.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_013",
+      "french": "Je préfère travailler à la maison plutôt qu’au bureau.",
+      "chinese": "比起辦公室我更喜歡在家工作。",
+      "english": "I prefer working at home to working at the office.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_014",
+      "french": "Je préfère lire plutôt que regarder la télévision.",
+      "chinese": "比起看電視我更喜歡閱讀。",
+      "english": "I prefer reading to watching TV.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_015",
+      "french": "Prendre le métro pour venir à l’école, c’est mieux que de venir à pied.",
+      "chinese": "搭地鐵來學校比走路好。",
+      "english": "Taking the metro to school is better than walking.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_016",
+      "french": "C’est mieux de prendre le métro.",
+      "chinese": "搭地鐵比較好。",
+      "english": "It’s better to take the metro.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_017",
+      "french": "Je m’informe sur mon téléphone parce que je n’ai pas de télévision chez moi.",
+      "chinese": "我用手機看資訊，因為家裡沒有電視。",
+      "english": "I get my news on my phone because I don’t have a TV at home.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_018",
+      "french": "À cause de la grève, j’ai raté mon train.",
+      "chinese": "因為罷工我錯過火車。",
+      "english": "Because of the strike, I missed my train.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_019",
+      "french": "Grâce à Marie, j’ai retrouvé mon téléphone.",
+      "chinese": "多虧 Marie 我找回手機。",
+      "english": "Thanks to Marie, I found my phone.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_020",
+      "french": "Je n’ai pas de vêtements, alors je vais au centre commercial pour m’acheter des vêtements.",
+      "chinese": "我沒有衣服，所以去購物中心買衣服。",
+      "english": "I have no clothes, so I’m going to the mall to buy some.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_021",
+      "french": "Il pleut, c’est pour ça que je reste à la maison.",
+      "chinese": "下雨了，所以我待在家。",
+      "english": "It’s raining, that’s why I’m staying home.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_022",
+      "french": "J’aime beaucoup les animaux. C’est pourquoi je veux être vétérinaire.",
+      "chinese": "我很喜歡動物，所以想當獸醫。",
+      "english": "I love animals. That’s why I want to be a vet.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_023",
+      "french": "Je reste chez moi parce que je suis fatiguée.",
+      "chinese": "我待在家，因為累了。",
+      "english": "I stay home because I’m tired.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_024",
+      "french": "Je reste chez moi, car je suis fatiguée.",
+      "chinese": "我待在家，因為累了。",
+      "english": "I stay home because I’m tired.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_025",
+      "french": "Je suis malade, donc je ne vais pas travailler.",
+      "chinese": "我生病了，所以不上班。",
+      "english": "I’m ill, so I’m not going to work.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_026",
+      "french": "Je suis malade, alors je reste chez moi.",
+      "chinese": "我生病了，所以待在家。",
+      "english": "I’m ill, so I’m staying home.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_027",
+      "french": "Alors, tu fais quoi ce week-end ?",
+      "chinese": "那麼你週末要做什麼？",
+      "english": "So, what are you doing this weekend?",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_028",
+      "french": "J’ai mal dormi hier, donc je suis fatiguée aujourd’hui.",
+      "chinese": "昨天沒睡好，所以今天累。",
+      "english": "I slept badly yesterday, so I’m tired today.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_029",
+      "french": "Je suis fatiguée aujourd’hui parce que j’ai mal dormi hier.",
+      "chinese": "今天累，因為昨天沒睡好。",
+      "english": "I’m tired today because I slept badly yesterday.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_030",
+      "french": "À cause de ma mauvaise nuit, je suis fatiguée aujourd’hui.",
+      "chinese": "因為昨晚沒睡好，今天累。",
+      "english": "Because of my bad night, I’m tired today.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_031",
+      "french": "J’ai mal dormi hier. C’est pourquoi je suis fatiguée aujourd’hui.",
+      "chinese": "昨天沒睡好，這就是今天累的原因。",
+      "english": "I slept badly yesterday. That’s why I’m tired today.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_032",
+      "french": "Il faut fermer la porte.",
+      "chinese": "必須關門。",
+      "english": "We need to close the door.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_033",
+      "french": "Il faut faire attention.",
+      "chinese": "必須小心。",
+      "english": "Be careful.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_034",
+      "french": "Il est nécessaire que vous visitiez le Louvre.",
+      "chinese": "你們有必要參觀羅浮宮。",
+      "english": "You need to visit the Louvre.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_035",
+      "french": "Il faut que tu regardes un film.",
+      "chinese": "你必須看一部電影。",
+      "english": "You need to watch a movie.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_036",
+      "french": "Il est important qu’il mange.",
+      "chinese": "他吃東西很重要。",
+      "english": "It’s important that he eats.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_037",
+      "french": "Il faut que nous chantions au concert de ce soir.",
+      "chinese": "我們必須在今晚演唱會唱歌。",
+      "english": "We need to sing at tonight’s concert.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_038",
+      "french": "Il faut étudier.",
+      "chinese": "必須讀書。",
+      "english": "We need to study.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_039",
+      "french": "Il faut que tu étudies.",
+      "chinese": "你必須讀書。",
+      "english": "You need to study.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_040",
+      "french": "Il faut partir tôt.",
+      "chinese": "必須早點出發。",
+      "english": "We need to leave early.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_041",
+      "french": "Il faut que nous partions tôt.",
+      "chinese": "我們必須早點出發。",
+      "english": "We need to leave early.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_042",
+      "french": "C’est important qu’on ait notre propre espace.",
+      "chinese": "我們有自己的空間很重要。",
+      "english": "It’s important that we have our own space.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "user",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_043",
+      "french": "C’est important que nous ayons notre propre espace.",
+      "chinese": "我們有自己的空間很重要。",
+      "english": "It’s important that we have our own space.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_044",
+      "french": "C’est important que chacun ait son propre espace.",
+      "chinese": "每個人有自己的空間很重要。",
+      "english": "It’s important that everyone has their own space.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_045",
+      "french": "C’était très sympa !",
+      "chinese": "當時真的很棒！",
+      "english": "It was really nice!",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "user",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_046",
+      "french": "Il y avait tous nos copains d’université.",
+      "chinese": "大學朋友都在場。",
+      "english": "All our university friends were there.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "user",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_047",
+      "french": "J’étais heureuse de revoir tout le monde !",
+      "chinese": "很開心再次見到大家！",
+      "english": "I was happy to see everyone again!",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "user",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_048",
+      "french": "Les paysages étaient incroyables !",
+      "chinese": "風景太美了！",
+      "english": "The scenery was incredible!",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "user",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_049",
+      "french": "C’était super mais il faisait très chaud !",
+      "chinese": "很棒但天氣很熱！",
+      "english": "It was great but really hot!",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "user",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_050",
+      "french": "Il ne faisait pas beau et nous avions froid, mais nous étions contents de visiter Nice.",
+      "chinese": "天氣不好，我們覺得冷，但很開心參觀尼斯。",
+      "english": "The weather wasn’t nice and we were cold, but we were happy to visit Nice.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "user",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_051",
+      "french": "C’était génial !",
+      "chinese": "太棒了！",
+      "english": "It was amazing!",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_052",
+      "french": "Il faisait beau.",
+      "chinese": "當時天氣很好。",
+      "english": "The weather was nice.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_053",
+      "french": "Il y avait beaucoup de monde.",
+      "chinese": "當時很多人。",
+      "english": "There were lots of people.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_054",
+      "french": "J’étais très fatiguée.",
+      "chinese": "我當時很累。",
+      "english": "I was very tired.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_055",
+      "french": "J’ai visité un musée.",
+      "chinese": "我參觀了博物館。",
+      "english": "I visited a museum.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_056",
+      "french": "J’ai mangé dans un restaurant.",
+      "chinese": "我在餐廳吃飯。",
+      "english": "I ate at a restaurant.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_057",
+      "french": "J’ai rencontré des amis.",
+      "chinese": "我遇見朋友。",
+      "english": "I met friends.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_058",
+      "french": "Je suis allée à la plage.",
+      "chinese": "我去了海灘。",
+      "english": "I went to the beach.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_059",
+      "french": "C’était super ! Il faisait très beau.",
+      "chinese": "很棒！天氣非常好。",
+      "english": "It was great! The weather was lovely.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_060",
+      "french": "On a visité la vieille ville et on a mangé au restaurant.",
+      "chinese": "我們參觀老城區並去餐廳吃飯。",
+      "english": "We visited the old town and ate at a restaurant.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_061",
+      "french": "Il y avait beaucoup de touristes, mais l’ambiance était sympa.",
+      "chinese": "很多觀光客但氣氛很好。",
+      "english": "There were lots of tourists but the atmosphere was nice.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_062",
+      "french": "J’étais fatiguée.",
+      "chinese": "我當時很累。",
+      "english": "I was tired.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_063",
+      "french": "J’ai été malade pendant trois jours.",
+      "chinese": "我生病了三天。",
+      "english": "I was ill for three days.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_064",
+      "french": "Il pleuvait.",
+      "chinese": "當時在下雨。",
+      "english": "It was raining.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_065",
+      "french": "Il a plu toute la journée.",
+      "chinese": "下了一整天雨。",
+      "english": "It rained all day.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_066",
+      "french": "J’avais peur.",
+      "chinese": "我當時害怕。",
+      "english": "I was scared.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_067",
+      "french": "J’ai eu peur.",
+      "chinese": "我感到害怕。",
+      "english": "I got scared.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_068",
+      "french": "Je faisais du sport tous les jours.",
+      "chinese": "我以前每天運動。",
+      "english": "I used to exercise every day.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_expressions_069",
+      "french": "J’ai fait du sport hier.",
+      "chinese": "我昨天運動了。",
+      "english": "I exercised yesterday.",
+      "context": "日常或課堂表達",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    }
+  ],
+  "corrections": [
+    {
+      "id": "opinions_preferences_and_impressions_corrections_001",
+      "original": "C’est important que on ayons le space oueselves",
+      "corrected": "C’est important qu’on ait notre propre espace.",
+      "chinese": "我們有自己的空間很重要。",
+      "explanation_zh": "que on 省音；on 配 ait；espace 是法文，notre propre 表示自己的。",
+      "error_type": [
+        "conjugation",
+        "spelling",
+        "vocabulary",
+        "pronoun"
+      ],
+      "grammar_id": "opinions_preferences_and_impressions_grammar_011",
+      "correction_type": "actual_error"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_corrections_002",
+      "original": "Il y avions tous nos copains d’université.",
+      "corrected": "Il y avait tous nos copains d’université.",
+      "chinese": "大學朋友都在場。",
+      "explanation_zh": "存在句固定使用 il。",
+      "error_type": [
+        "conjugation",
+        "vocabulary"
+      ],
+      "grammar_id": "opinions_preferences_and_impressions_grammar_012",
+      "correction_type": "actual_error"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_corrections_003",
+      "original": "Les paysages étions incroyables !",
+      "corrected": "Les paysages étaient incroyables !",
+      "chinese": "風景令人驚嘆。",
+      "explanation_zh": "les paysages 為第三人稱複數。",
+      "error_type": [
+        "conjugation",
+        "vocabulary"
+      ],
+      "grammar_id": "opinions_preferences_and_impressions_grammar_012",
+      "correction_type": "actual_error"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_corrections_004",
+      "original": "Il était très chaud !",
+      "corrected": "Il faisait très chaud !",
+      "chinese": "天氣很熱。",
+      "explanation_zh": "描述天氣使用 faire。",
+      "error_type": [
+        "conjugation",
+        "vocabulary"
+      ],
+      "grammar_id": "opinions_preferences_and_impressions_grammar_012",
+      "correction_type": "actual_error"
+    },
+    {
+      "id": "opinions_preferences_and_impressions_corrections_005",
+      "original": "Il ne était pas beau.",
+      "corrected": "Il ne faisait pas beau.",
+      "chinese": "天氣不好。",
+      "explanation_zh": "描述天氣使用 faire；原填空為 était。",
+      "error_type": [
+        "conjugation",
+        "vocabulary"
+      ],
+      "grammar_id": "opinions_preferences_and_impressions_grammar_012",
+      "correction_type": "actual_error"
+    }
+  ],
+  "learning_notes": [
+    {
+      "id": "opinions_preferences_and_impressions_learning_notes_001",
+      "title": "先前批改修正",
+      "content_zh": "照片共有八個填空，四個錯誤；三個照片配對 B、C、A 正確。先前 AI 誤判只有一個錯誤。保留訂正，不保留測驗。",
+      "examples": [],
+      "source_type": [
+        "user",
+        "assistant"
+      ]
+    },
+    {
+      "id": "opinions_preferences_and_impressions_learning_notes_002",
+      "title": "講義與白板來源",
+      "content_zh": "Unité 8 講義：偏好、原因與結果。白板：必要性句型及四個例句。講義中 parce que 必定在句中、à cause de 必定負面等絕對化說法已在文法項目修正。白板羅浮宮例句採用自然形式 visiter le Louvre，而非 au Louvre。",
+      "examples": [],
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant"
+      ]
+    }
+  ],
+  "unverified_content": [
+    {
+      "content": "白板右側部分裁切文字",
+      "reason": "無法完整辨識，不補寫。"
+    }
+  ]
+}

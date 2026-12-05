@@ -1,0 +1,26 @@
+{
+  "levels": [
+    {
+      "id": "a2",
+      "title": "Édito A2",
+      "level": "A2"
+    }
+  ],
+  "reading_palette": {
+    "id": "atelier",
+    "colors": [
+      "#D9A6AA",
+      "#CAD09B",
+      "#B7C9D8",
+      "#E8C495",
+      "#D2B7A1",
+      "#A8C7BD",
+      "#E1B6C2",
+      "#CFD4BB",
+      "#D3B086",
+      "#B1CBD2",
+      "#DEB49E",
+      "#D8D1C3"
+    ]
+  }
+}

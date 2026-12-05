@@ -1,0 +1,1913 @@
+{
+  "unit": {
+    "id": "unit_15",
+    "title_fr": "Le futur simple et la ville en 2046",
+    "title_zh_TW": "簡單未來式與 2046 年的城市",
+    "level": "A2",
+    "topics_zh_TW": [
+      "未來式",
+      "城市生活",
+      "交通與科技"
+    ],
+    "vocabulary": [
+      {
+        "id": "U15-V067",
+        "fr": "le futur simple",
+        "zh_TW": "簡單未來式",
+        "en": "simple future",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_067",
+              "french": "le futur simple",
+              "chinese": "簡單未來式",
+              "english": "simple future",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V068",
+        "fr": "dans vingt ans",
+        "zh_TW": "二十年後",
+        "en": "in twenty years",
+        "pos": "expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_068",
+              "french": "dans vingt ans",
+              "chinese": "二十年後",
+              "english": "in twenty years",
+              "part_of_speech": "expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V069",
+        "fr": "dans cent ans",
+        "zh_TW": "一百年後",
+        "en": "in a hundred years",
+        "pos": "expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_069",
+              "french": "dans cent ans",
+              "chinese": "一百年後",
+              "english": "in a hundred years",
+              "part_of_speech": "expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V070",
+        "fr": "flotter",
+        "zh_TW": "漂浮",
+        "en": "to float",
+        "pos": "verb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_070",
+              "french": "flotter",
+              "chinese": "漂浮",
+              "english": "to float",
+              "part_of_speech": "verb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V071",
+        "fr": "dans les airs",
+        "zh_TW": "在空中",
+        "en": "in the air",
+        "pos": "expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_071",
+              "french": "dans les airs",
+              "chinese": "在空中",
+              "english": "in the air",
+              "part_of_speech": "expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V072",
+        "fr": "un comprimé",
+        "zh_TW": "藥錠",
+        "en": "pill",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_072",
+              "french": "un comprimé",
+              "chinese": "藥錠",
+              "english": "pill",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V073",
+        "fr": "un ticket",
+        "zh_TW": "票券",
+        "en": "ticket",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_073",
+              "french": "un ticket",
+              "chinese": "票券",
+              "english": "ticket",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V074",
+        "fr": "une armoire intelligente",
+        "zh_TW": "智慧衣櫃",
+        "en": "smart wardrobe",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_074",
+              "french": "une armoire intelligente",
+              "chinese": "智慧衣櫃",
+              "english": "smart wardrobe",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V075",
+        "fr": "selon la température",
+        "zh_TW": "根據氣溫",
+        "en": "according to temperature",
+        "pos": "expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_075",
+              "french": "selon la température",
+              "chinese": "根據氣溫",
+              "english": "according to temperature",
+              "part_of_speech": "expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V076",
+        "fr": "analyser",
+        "zh_TW": "分析",
+        "en": "to analyze",
+        "pos": "verb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_076",
+              "french": "analyser",
+              "chinese": "分析",
+              "english": "to analyze",
+              "part_of_speech": "verb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V077",
+        "fr": "la santé",
+        "zh_TW": "健康",
+        "en": "health",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_077",
+              "french": "la santé",
+              "chinese": "健康",
+              "english": "health",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V078",
+        "fr": "les vitamines adaptées",
+        "zh_TW": "適合的維他命",
+        "en": "suitable vitamins",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_078",
+              "french": "les vitamines adaptées",
+              "chinese": "適合的維他命",
+              "english": "suitable vitamins",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V079",
+        "fr": "un véhicule",
+        "zh_TW": "載具、交通工具",
+        "en": "vehicle",
+        "pos": "noun",
+        "example_fr": "Nos véhicules pourront rouler sur la route, naviguer sur l’eau et voler dans le ciel.",
+        "example_zh_TW": "我們的載具將能在陸地行駛、水上航行和空中飛行。",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_079",
+              "french": "un véhicule",
+              "chinese": "載具、交通工具",
+              "english": "vehicle",
+              "part_of_speech": "noun",
+              "example_fr": "Nos véhicules pourront rouler sur la route, naviguer sur l’eau et voler dans le ciel.",
+              "example_zh": "我們的載具將能在陸地行駛、水上航行和空中飛行。",
+              "unit_id": "unit_02",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V080",
+        "fr": "rouler",
+        "zh_TW": "在道路上行駛",
+        "en": "to drive / roll",
+        "pos": "verb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_080",
+              "french": "rouler",
+              "chinese": "在道路上行駛",
+              "english": "to drive / roll",
+              "part_of_speech": "verb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V081",
+        "fr": "naviguer",
+        "zh_TW": "航行",
+        "en": "to navigate / sail",
+        "pos": "verb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_081",
+              "french": "naviguer",
+              "chinese": "航行",
+              "english": "to navigate / sail",
+              "part_of_speech": "verb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V082",
+        "fr": "voler",
+        "zh_TW": "飛行",
+        "en": "to fly",
+        "pos": "verb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_082",
+              "french": "voler",
+              "chinese": "飛行",
+              "english": "to fly",
+              "part_of_speech": "verb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V083",
+        "fr": "automatiquement",
+        "zh_TW": "自動地",
+        "en": "automatically",
+        "pos": "adverb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_083",
+              "french": "automatiquement",
+              "chinese": "自動地",
+              "english": "automatically",
+              "part_of_speech": "adverb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V084",
+        "fr": "le chemin le plus rapide",
+        "zh_TW": "最快的路線",
+        "en": "fastest route",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_084",
+              "french": "le chemin le plus rapide",
+              "chinese": "最快的路線",
+              "english": "fastest route",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V085",
+        "fr": "arriver à destination",
+        "zh_TW": "抵達目的地",
+        "en": "to reach the destination",
+        "pos": "expression",
+        "example_fr": "Ils choisiront automatiquement le chemin le plus rapide pour arriver à destination.",
+        "example_zh_TW": "它們會自動選擇最快的路線抵達目的地。",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_085",
+              "french": "arriver à destination",
+              "chinese": "抵達目的地",
+              "english": "to reach the destination",
+              "part_of_speech": "expression",
+              "example_fr": "Ils choisiront automatiquement le chemin le plus rapide pour arriver à destination.",
+              "example_zh": "它們會自動選擇最快的路線抵達目的地。",
+              "unit_id": "unit_02",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V086",
+        "fr": "conduire",
+        "zh_TW": "駕駛",
+        "en": "to drive",
+        "pos": "verb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_086",
+              "french": "conduire",
+              "chinese": "駕駛",
+              "english": "to drive",
+              "part_of_speech": "verb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V087",
+        "fr": "le téléphone portable",
+        "zh_TW": "手機",
+        "en": "mobile phone",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_087",
+              "french": "le téléphone portable",
+              "chinese": "手機",
+              "english": "mobile phone",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V088",
+        "fr": "le cerveau",
+        "zh_TW": "大腦",
+        "en": "brain",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_088",
+              "french": "le cerveau",
+              "chinese": "大腦",
+              "english": "brain",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V089",
+        "fr": "communiquer",
+        "zh_TW": "溝通",
+        "en": "to communicate",
+        "pos": "verb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_089",
+              "french": "communiquer",
+              "chinese": "溝通",
+              "english": "to communicate",
+              "part_of_speech": "verb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V090",
+        "fr": "gagner du temps",
+        "zh_TW": "節省時間",
+        "en": "to save time",
+        "pos": "expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_090",
+              "french": "gagner du temps",
+              "chinese": "節省時間",
+              "english": "to save time",
+              "part_of_speech": "expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V091",
+        "fr": "le temps libre",
+        "zh_TW": "空閒時間",
+        "en": "free time",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_091",
+              "french": "le temps libre",
+              "chinese": "空閒時間",
+              "english": "free time",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V092",
+        "fr": "efficace",
+        "zh_TW": "有效率的",
+        "en": "efficient",
+        "pos": "adjective",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_092",
+              "french": "efficace",
+              "chinese": "有效率的",
+              "english": "efficient",
+              "part_of_speech": "adjective",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V093",
+        "fr": "distant(e)",
+        "zh_TW": "疏遠的",
+        "en": "distant",
+        "pos": "adjective",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_093",
+              "french": "distant(e)",
+              "chinese": "疏遠的",
+              "english": "distant",
+              "part_of_speech": "adjective",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V094",
+        "fr": "froid(e)",
+        "zh_TW": "冷漠的",
+        "en": "cold",
+        "pos": "adjective",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_094",
+              "french": "froid(e)",
+              "chinese": "冷漠的",
+              "english": "cold",
+              "part_of_speech": "adjective",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V095",
+        "fr": "indifférent(e)",
+        "zh_TW": "冷漠的",
+        "en": "indifferent",
+        "pos": "adjective",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_095",
+              "french": "indifférent(e)",
+              "chinese": "冷漠的",
+              "english": "indifferent",
+              "part_of_speech": "adjective",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V096",
+        "fr": "les uns des autres",
+        "zh_TW": "彼此",
+        "en": "from one another",
+        "pos": "expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_096",
+              "french": "les uns des autres",
+              "chinese": "彼此",
+              "english": "from one another",
+              "part_of_speech": "expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V097",
+        "fr": "un logement",
+        "zh_TW": "住宅",
+        "en": "housing",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_097",
+              "french": "un logement",
+              "chinese": "住宅",
+              "english": "housing",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V098",
+        "fr": "un commerce",
+        "zh_TW": "商店、商業",
+        "en": "shop / commerce",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_098",
+              "french": "un commerce",
+              "chinese": "商店、商業",
+              "english": "shop / commerce",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V099",
+        "fr": "un parc",
+        "zh_TW": "公園",
+        "en": "park",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_099",
+              "french": "un parc",
+              "chinese": "公園",
+              "english": "park",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V100",
+        "fr": "un jardin",
+        "zh_TW": "花園",
+        "en": "garden",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_100",
+              "french": "un jardin",
+              "chinese": "花園",
+              "english": "garden",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V101",
+        "fr": "un professeur",
+        "zh_TW": "老師",
+        "en": "teacher",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_101",
+              "french": "un professeur",
+              "chinese": "老師",
+              "english": "teacher",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-V102",
+        "fr": "un livre",
+        "zh_TW": "書",
+        "en": "book",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_102",
+              "french": "un livre",
+              "chinese": "書",
+              "english": "book",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_02",
+              "source_type": "user"
+            }
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "id": "U15-G001",
+        "name": "Futur simple：規則動詞與六個字尾",
+        "explanation_zh_TW": "表示未來的預測、計畫、承諾。-er、-ir 一般保留原形；-re 通常去掉最後 e。",
+        "formation": "-er/-ir 原形 + -ai,-as,-a,-ons,-ez,-ont；-re 去 e + 同樣字尾。parler: parlerai, parleras, parlera, parlerons, parlerez, parleront；finir: finirai, finiras, finira, finirons, finirez, finiront；prendre: prendrai, prendras, prendra, prendrons, prendrez, prendront。",
+        "usage": "描述 2046 年城市、科技、未來生活。",
+        "examples": [
+          {
+            "fr": "Dans vingt ans, les robots parleront plusieurs langues.",
+            "zh_TW": "二十年後，機器人將會說多種語言。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "parleront"
+              }
+            ]
+          },
+          {
+            "fr": "On mangera un comprimé.",
+            "zh_TW": "我們將吃一顆藥錠。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "mangera"
+              }
+            ]
+          },
+          {
+            "fr": "Elles flotteront dans les airs.",
+            "zh_TW": "它們將漂浮在空中。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "flotteront"
+              }
+            ]
+          },
+          {
+            "fr": "Des robots nous serviront.",
+            "zh_TW": "機器人將為我們服務。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "serviront"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [
+          "錯：je prendreai；正：je prendrai（去掉 -re 的 e）。"
+        ],
+        "comparisons": [
+          "futur proche：aller 現在式 + 不定詞；兩者都能表達未來，futur proche 常用於近期或已有安排，futur simple 常見於預測、承諾；並非絕對依時間遠近劃分。"
+        ],
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "grammar_001",
+              "title": "Futur simple：規則動詞與六個字尾",
+              "unit_id": "unit_02",
+              "level": "A2",
+              "explanation_zh": "表示未來的預測、計畫、承諾。-er、-ir 一般保留原形；-re 通常去掉最後 e。",
+              "formation": "-er/-ir 原形 + -ai,-as,-a,-ons,-ez,-ont；-re 去 e + 同樣字尾。parler: parlerai, parleras, parlera, parlerons, parlerez, parleront；finir: finirai, finiras, finira, finirons, finirez, finiront；prendre: prendrai, prendras, prendra, prendrons, prendrez, prendront。",
+              "usage": "描述 2046 年城市、科技、未來生活。",
+              "examples": [
+                {
+                  "fr": "Dans vingt ans, les robots parleront plusieurs langues.",
+                  "zh": "二十年後，機器人將會說多種語言。"
+                },
+                {
+                  "fr": "On mangera un comprimé.",
+                  "zh": "我們將吃一顆藥錠。"
+                },
+                {
+                  "fr": "Elles flotteront dans les airs.",
+                  "zh": "它們將漂浮在空中。"
+                },
+                {
+                  "fr": "Des robots nous serviront.",
+                  "zh": "機器人將為我們服務。"
+                }
+              ],
+              "common_mistakes": [
+                "錯：je prendreai；正：je prendrai（去掉 -re 的 e）。"
+              ],
+              "comparisons": [
+                "futur proche：aller 現在式 + 不定詞；兩者都能表達未來，futur proche 常用於近期或已有安排，futur simple 常見於預測、承諾；並非絕對依時間遠近劃分。"
+              ],
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-G002",
+        "name": "Futur simple：不規則詞根",
+        "explanation_zh_TW": "不規則動詞更換未來式詞根，但字尾不變。",
+        "formation": "être ser- (je serai; tu seras; il sera; nous serons; vous serez; ils seront); avoir aur-; aller ir-; faire fer-; pouvoir pourr-; vouloir voudr-; venir viendr-; voir verr-; savoir saur-; devoir devr-; envoyer enverr-。所有詞根加 -ai,-as,-a,-ons,-ez,-ont。",
+        "usage": "未來式動詞變位。",
+        "examples": [
+          {
+            "fr": "Il y aura des tickets.",
+            "zh_TW": "將會有票券。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "aura"
+              }
+            ]
+          },
+          {
+            "fr": "Ces appareils seront indispensables.",
+            "zh_TW": "這些設備將不可或缺。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "seront"
+              }
+            ]
+          },
+          {
+            "fr": "Je pourrai transformer les aliments.",
+            "zh_TW": "我將能夠改造食物。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "pourrai"
+              }
+            ]
+          },
+          {
+            "fr": "Dans cent ans, les robots feront la cuisine.",
+            "zh_TW": "一百年後，機器人將會做飯。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "feront"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [
+          "錯：je allerai；正：j’irai。",
+          "錯：ils êtreont；正：ils seront。"
+        ],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "grammar_002",
+              "title": "Futur simple：不規則詞根",
+              "unit_id": "unit_02",
+              "level": "A2",
+              "explanation_zh": "不規則動詞更換未來式詞根，但字尾不變。",
+              "formation": "être ser- (je serai; tu seras; il sera; nous serons; vous serez; ils seront); avoir aur-; aller ir-; faire fer-; pouvoir pourr-; vouloir voudr-; venir viendr-; voir verr-; savoir saur-; devoir devr-; envoyer enverr-。所有詞根加 -ai,-as,-a,-ons,-ez,-ont。",
+              "usage": "未來式動詞變位。",
+              "examples": [
+                {
+                  "fr": "Il y aura des tickets.",
+                  "zh": "將會有票券。"
+                },
+                {
+                  "fr": "Ces appareils seront indispensables.",
+                  "zh": "這些設備將不可或缺。"
+                },
+                {
+                  "fr": "Je pourrai transformer les aliments.",
+                  "zh": "我將能夠改造食物。"
+                },
+                {
+                  "fr": "Dans cent ans, les robots feront la cuisine.",
+                  "zh": "一百年後，機器人將會做飯。"
+                }
+              ],
+              "common_mistakes": [
+                "錯：je allerai；正：j’irai。",
+                "錯：ils êtreont；正：ils seront。"
+              ],
+              "comparisons": [],
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-G003",
+        "name": "Futur simple：拼字變化",
+        "explanation_zh_TW": "部分 -er 動詞未來式詞根有重音或雙寫字母變化。",
+        "formation": "acheter → achèter-; lever → lèver-; appeler → appeller-; jeter → jetter-; nettoyer → nettoier-。再加未來式字尾。",
+        "usage": "未來式書寫與變位。",
+        "examples": [
+          {
+            "fr": "J’achèterai un nouvel ordinateur.",
+            "zh_TW": "我將買一台新電腦。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "achèterai"
+              }
+            ]
+          },
+          {
+            "fr": "Je nettoierai la maison.",
+            "zh_TW": "我將打掃房子。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "nettoierai"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [
+          "錯：j’acheterai；正：j’achèterai。"
+        ],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2-B1",
+            "record": {
+              "id": "grammar_003",
+              "title": "Futur simple：拼字變化",
+              "unit_id": "unit_02",
+              "level": "A2-B1",
+              "explanation_zh": "部分 -er 動詞未來式詞根有重音或雙寫字母變化。",
+              "formation": "acheter → achèter-; lever → lèver-; appeler → appeller-; jeter → jetter-; nettoyer → nettoier-。再加未來式字尾。",
+              "usage": "未來式書寫與變位。",
+              "examples": [
+                {
+                  "fr": "J’achèterai un nouvel ordinateur.",
+                  "zh": "我將買一台新電腦。"
+                },
+                {
+                  "fr": "Je nettoierai la maison.",
+                  "zh": "我將打掃房子。"
+                }
+              ],
+              "common_mistakes": [
+                "錯：j’acheterai；正：j’achèterai。"
+              ],
+              "comparisons": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-G004",
+        "name": "Quand + futur simple",
+        "explanation_zh_TW": "當兩個事件都指向未來時，法文 quand 子句也常用未來式，與英文 when 子句常用現在式不同。",
+        "formation": "Quand + futur simple, futur simple。",
+        "usage": "表達未來某個時間點後會做的事。",
+        "examples": [
+          {
+            "fr": "Quand j’aurai cette imprimante, je pourrai transformer les légumes en plats amusants.",
+            "zh_TW": "等我有了這台列印機，就能把蔬菜變成有趣的料理。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Quand"
+              },
+              {
+                "kind": "form",
+                "text": "aurai"
+              },
+              {
+                "kind": "form",
+                "text": "pourrai"
+              }
+            ]
+          },
+          {
+            "fr": "Quand j’aurai le temps, je voyagerai.",
+            "zh_TW": "等我有時間，我就會去旅行。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Quand"
+              },
+              {
+                "kind": "form",
+                "text": "aurai"
+              },
+              {
+                "kind": "form",
+                "text": "voyagerai"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [
+          "英文 When I have time, I will travel；法文 Quand j’aurai le temps, je voyagerai。"
+        ],
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2-B1",
+            "record": {
+              "id": "grammar_004",
+              "title": "Quand + futur simple",
+              "unit_id": "unit_02",
+              "level": "A2-B1",
+              "explanation_zh": "當兩個事件都指向未來時，法文 quand 子句也常用未來式，與英文 when 子句常用現在式不同。",
+              "formation": "Quand + futur simple, futur simple。",
+              "usage": "表達未來某個時間點後會做的事。",
+              "examples": [
+                {
+                  "fr": "Quand j’aurai cette imprimante, je pourrai transformer les légumes en plats amusants.",
+                  "zh": "等我有了這台列印機，就能把蔬菜變成有趣的料理。"
+                },
+                {
+                  "fr": "Quand j’aurai le temps, je voyagerai.",
+                  "zh": "等我有時間，我就會去旅行。"
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [
+                "英文 When I have time, I will travel；法文 Quand j’aurai le temps, je voyagerai。"
+              ],
+              "source_type": [
+                "teacher",
+                "assistant"
+              ],
+              "related_unit_ids": [
+                "unit_01"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-G018",
+        "name": "Ne…plus / ne…plus besoin de",
+        "explanation_zh_TW": "表示不再……；avoir besoin de 表示需要。",
+        "formation": "ne + verbe + plus；ne plus avoir besoin de + nom/infinitif。",
+        "usage": "描述未來手機不再必要。",
+        "examples": [
+          {
+            "fr": "Nous n’aurons plus besoin de téléphone portable.",
+            "zh_TW": "我們將不再需要手機。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "n’"
+              },
+              {
+                "kind": "form",
+                "text": "aurons"
+              },
+              {
+                "kind": "structure",
+                "text": "plus besoin de"
+              }
+            ]
+          },
+          {
+            "fr": "Il n’y aura plus de livres.",
+            "zh_TW": "將不再有書本。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "n’"
+              },
+              {
+                "kind": "form",
+                "text": "aura"
+              },
+              {
+                "kind": "structure",
+                "text": "plus"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "grammar_018",
+              "title": "Ne…plus / ne…plus besoin de",
+              "unit_id": "unit_02",
+              "level": "A2",
+              "explanation_zh": "表示不再……；avoir besoin de 表示需要。",
+              "formation": "ne + verbe + plus；ne plus avoir besoin de + nom/infinitif。",
+              "usage": "描述未來手機不再必要。",
+              "examples": [
+                {
+                  "fr": "Nous n’aurons plus besoin de téléphone portable.",
+                  "zh": "我們將不再需要手機。"
+                },
+                {
+                  "fr": "Il n’y aura plus de livres.",
+                  "zh": "將不再有書本。"
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [],
+              "source_type": [
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-G019",
+        "name": "Au lieu de / sans + infinitif",
+        "explanation_zh_TW": "au lieu de 表示而不是；sans + 原形動詞表示不做某事而……。",
+        "formation": "au lieu de + infinitif；sans + infinitif。",
+        "usage": "比較科技進步與人際關係。",
+        "examples": [
+          {
+            "fr": "Au lieu de devenir plus distants et plus froids avec les autres.",
+            "zh_TW": "而不是變得與他人更加疏遠與冷漠。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Au lieu de devenir"
+              }
+            ]
+          },
+          {
+            "fr": "Nous pourrons aller partout sans conduire.",
+            "zh_TW": "我們不需要自己駕駛，就能前往任何地方。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "sans conduire"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2-B1",
+            "record": {
+              "id": "grammar_019",
+              "title": "Au lieu de / sans + infinitif",
+              "unit_id": "unit_02",
+              "level": "A2-B1",
+              "explanation_zh": "au lieu de 表示而不是；sans + 原形動詞表示不做某事而……。",
+              "formation": "au lieu de + infinitif；sans + infinitif。",
+              "usage": "比較科技進步與人際關係。",
+              "examples": [
+                {
+                  "fr": "Au lieu de devenir plus distants et plus froids avec les autres.",
+                  "zh": "而不是變得與他人更加疏遠與冷漠。"
+                },
+                {
+                  "fr": "Nous pourrons aller partout sans conduire.",
+                  "zh": "我們不需要自己駕駛，就能前往任何地方。"
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [],
+              "source_type": [
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-G020",
+        "name": "Espérer que + futur / penser que + futur",
+        "explanation_zh_TW": "表達對未來的希望或看法；主句可用現在式，從句用 futur simple。",
+        "formation": "J’espère que / Je pense que + proposition au futur simple。",
+        "usage": "未來城市、科技影響。",
+        "examples": [
+          {
+            "fr": "J’espère que la technologie nous aidera à gagner du temps.",
+            "zh_TW": "我希望科技能幫助我們節省時間。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "J’espère que"
+              },
+              {
+                "kind": "form",
+                "text": "aidera"
+              }
+            ]
+          },
+          {
+            "fr": "Je pense que la vie sera plus facile.",
+            "zh_TW": "我認為生活將更容易。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Je pense que"
+              },
+              {
+                "kind": "form",
+                "text": "sera"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2-B1",
+            "record": {
+              "id": "grammar_020",
+              "title": "Espérer que + futur / penser que + futur",
+              "unit_id": "unit_02",
+              "level": "A2-B1",
+              "explanation_zh": "表達對未來的希望或看法；主句可用現在式，從句用 futur simple。",
+              "formation": "J’espère que / Je pense que + proposition au futur simple。",
+              "usage": "未來城市、科技影響。",
+              "examples": [
+                {
+                  "fr": "J’espère que la technologie nous aidera à gagner du temps.",
+                  "zh": "我希望科技能幫助我們節省時間。"
+                },
+                {
+                  "fr": "Je pense que la vie sera plus facile.",
+                  "zh": "我認為生活將更容易。"
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [],
+              "source_type": [
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "expressions": [
+      {
+        "id": "U15-E014",
+        "fr": "Dans vingt ans, il y aura plus de parcs.",
+        "zh_TW": "二十年後將會有更多公園。",
+        "context_zh_TW": "預測未來",
+        "pattern": "Dans + durée, il y aura + nom",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_014",
+              "french": "Dans vingt ans, il y aura plus de parcs.",
+              "chinese": "二十年後將會有更多公園。",
+              "context": "預測未來",
+              "pattern": "Dans + durée, il y aura + nom",
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-E015",
+        "fr": "Les gens utiliseront des robots.",
+        "zh_TW": "人們將會使用機器人。",
+        "context_zh_TW": "預測未來",
+        "pattern": "sujet + futur simple",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_015",
+              "french": "Les gens utiliseront des robots.",
+              "chinese": "人們將會使用機器人。",
+              "context": "預測未來",
+              "pattern": "sujet + futur simple",
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-E016",
+        "fr": "On pourra utiliser des robots.",
+        "zh_TW": "我們將能使用機器人。",
+        "context_zh_TW": "未來能力",
+        "pattern": "on pourra + infinitif",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_016",
+              "french": "On pourra utiliser des robots.",
+              "chinese": "我們將能使用機器人。",
+              "context": "未來能力",
+              "pattern": "on pourra + infinitif",
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-E017",
+        "fr": "Il n’y aura plus de livres.",
+        "zh_TW": "將不再有書本。",
+        "context_zh_TW": "未來變化",
+        "pattern": "il n’y aura plus de + nom",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_017",
+              "french": "Il n’y aura plus de livres.",
+              "chinese": "將不再有書本。",
+              "context": "未來變化",
+              "pattern": "il n’y aura plus de + nom",
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-E018",
+        "fr": "Quand j’aurai le temps, je voyagerai.",
+        "zh_TW": "等我有時間，我就會去旅行。",
+        "context_zh_TW": "未來計畫",
+        "pattern": "Quand + futur, futur",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_018",
+              "french": "Quand j’aurai le temps, je voyagerai.",
+              "chinese": "等我有時間，我就會去旅行。",
+              "context": "未來計畫",
+              "pattern": "Quand + futur, futur",
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-E019",
+        "fr": "Selon la température du jour.",
+        "zh_TW": "根據當天的氣溫。",
+        "context_zh_TW": "穿搭建議",
+        "pattern": "selon + nom",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_019",
+              "french": "Selon la température du jour.",
+              "chinese": "根據當天的氣溫。",
+              "context": "穿搭建議",
+              "pattern": "selon + nom",
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-E020",
+        "fr": "Ils choisiront automatiquement le chemin le plus rapide.",
+        "zh_TW": "它們將自動選擇最快路線。",
+        "context_zh_TW": "未來交通",
+        "pattern": "choisir + le chemin le plus rapide",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_020",
+              "french": "Ils choisiront automatiquement le chemin le plus rapide.",
+              "chinese": "它們將自動選擇最快路線。",
+              "context": "未來交通",
+              "pattern": "choisir + le chemin le plus rapide",
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-E021",
+        "fr": "Nous n’aurons plus besoin de conduire.",
+        "zh_TW": "我們將不再需要自己開車。",
+        "context_zh_TW": "未來交通",
+        "pattern": "ne plus avoir besoin de + infinitif",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_021",
+              "french": "Nous n’aurons plus besoin de conduire.",
+              "chinese": "我們將不再需要自己開車。",
+              "context": "未來交通",
+              "pattern": "ne plus avoir besoin de + infinitif",
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-E022",
+        "fr": "Nous n’aurons plus besoin de téléphone portable.",
+        "zh_TW": "我們將不再需要手機。",
+        "context_zh_TW": "未來科技",
+        "pattern": "ne plus avoir besoin de + nom",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_022",
+              "french": "Nous n’aurons plus besoin de téléphone portable.",
+              "chinese": "我們將不再需要手機。",
+              "context": "未來科技",
+              "pattern": "ne plus avoir besoin de + nom",
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-E023",
+        "fr": "J’espère que la technologie nous aidera à gagner du temps.",
+        "zh_TW": "我希望科技幫我們節省時間。",
+        "context_zh_TW": "表達願望",
+        "pattern": "J’espère que + futur simple",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_023",
+              "french": "J’espère que la technologie nous aidera à gagner du temps.",
+              "chinese": "我希望科技幫我們節省時間。",
+              "context": "表達願望",
+              "pattern": "J’espère que + futur simple",
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-E024",
+        "fr": "Nous aurons plus de temps libre pour faire ce que nous aimons.",
+        "zh_TW": "我們將有更多空閒時間做喜歡的事。",
+        "context_zh_TW": "未來願望",
+        "pattern": "avoir plus de temps libre pour + infinitif",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_024",
+              "french": "Nous aurons plus de temps libre pour faire ce que nous aimons.",
+              "chinese": "我們將有更多空閒時間做喜歡的事。",
+              "context": "未來願望",
+              "pattern": "avoir plus de temps libre pour + infinitif",
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-E025",
+        "fr": "Sans devenir plus froids et plus distants avec les autres.",
+        "zh_TW": "而不會變得對他人更冷漠疏遠。",
+        "context_zh_TW": "科技與人際關係",
+        "pattern": "sans devenir + adjectifs",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_025",
+              "french": "Sans devenir plus froids et plus distants avec les autres.",
+              "chinese": "而不會變得對他人更冷漠疏遠。",
+              "context": "科技與人際關係",
+              "pattern": "sans devenir + adjectifs",
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U15-E026",
+        "fr": "Au lieu de devenir plus distants et plus froids avec les autres.",
+        "zh_TW": "而不是變得與他人更加疏遠與冷漠。",
+        "context_zh_TW": "科技與人際關係",
+        "pattern": "au lieu de + infinitif",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_026",
+              "french": "Au lieu de devenir plus distants et plus froids avec les autres.",
+              "chinese": "而不是變得與他人更加疏遠與冷漠。",
+              "context": "科技與人際關係",
+              "pattern": "au lieu de + infinitif",
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      }
+    ],
+    "learning_notes": [
+      {
+        "file": "french_notes_2026-10-15_units_01-04.json",
+        "level": "A2",
+        "record": {
+          "id": "note_002",
+          "title": "作文表達的可選優化（非錯誤）",
+          "content_zh": "原句「Les voitures, les bateaux et les avions seront autonomes. Nous pourrons aller partout sans conduire.」文法可接受，但使用者實際想表達同一種載具可依路線切換陸、海、空模式。建議改為「Nos véhicules pourront rouler sur la route, naviguer sur l’eau et voler dans le ciel. Ils choisiront automatiquement le chemin le plus rapide pour arriver à destination.」；標記 optional_improvement，非文法錯誤。",
+          "examples": [
+            {
+              "original": "Les voitures, les bateaux et les avions seront autonomes. Nous pourrons aller partout sans conduire.",
+              "optional_improvement": "Nos véhicules pourront rouler sur la route, naviguer sur l’eau et voler dans le ciel. Ils choisiront automatiquement le chemin le plus rapide pour arriver à destination."
+            }
+          ],
+          "unit_id": "unit_02",
+          "source_type": "user"
+        }
+      },
+      {
+        "file": "french_notes_2026-10-15_units_01-04.json",
+        "level": "A2",
+        "record": {
+          "id": "note_003",
+          "title": "作文結尾的可選優化（非錯誤）",
+          "content_zh": "使用者希望強調科技提升效率、讓人有時間做喜歡的事，而不是人際關係疏遠冷漠。可選用「J’espère que la technologie nous aidera à gagner du temps. Nous aurons plus de temps libre pour faire ce que nous aimons, sans devenir plus froids et plus distants avec les autres.」；不是修正原句文法錯誤。",
+          "examples": [
+            {
+              "optional_improvement": "J’espère que la technologie nous aidera à gagner du temps. Nous aurons plus de temps libre pour faire ce que nous aimons, sans devenir plus froids et plus distants avec les autres."
+            }
+          ],
+          "unit_id": "unit_02",
+          "source_type": "user"
+        }
+      }
+    ],
+    "corrections": [],
+    "import_sources": [
+      {
+        "file": "french_notes_2026-10-15_units_01-04.json",
+        "level": "A2",
+        "unit": {
+          "id": "unit_02",
+          "title": "Le futur simple et la ville en 2046",
+          "topics": [
+            "futur simple",
+            "prévisions",
+            "mobilité",
+            "technologie quotidienne"
+          ]
+        },
+        "lesson_date": "2026-10-15",
+        "schema_version": "1.0",
+        "document_type": "french_learning_notes",
+        "source_conversation": "current_conversation_only",
+        "archived_notes": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "note_001",
+              "title": "個人訂正紀錄範圍",
+              "content_zh": "本對話中使用者自行提供的完整 2046 作文在文法上基本正確；後續修改多為意圖澄清、簡化或自然度調整，不應記為確定錯誤。課堂逐字稿中不流暢的口語無法確認是否為使用者本人，因此不放入 corrections。",
+              "examples": [],
+              "unit_id": "unit_02",
+              "source_type": "assistant"
+            }
+          },
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "note_008",
+              "title": "老師交代的作業",
+              "content_zh": "老師要求完成文法練習單第 5 題：想像 20 年後（2046 年）任一城市的住宅、交通、商店、公園、學校、教師、全像投影等；並完成動詞變位練習。老師中途說過「dans 5 ans」，但多次提到 20 年與 2046 年，故以 20 年後為主。此處只記作業要求，不收錄作文範本或寫作題。",
+              "examples": [],
+              "unit_id": "unit_02",
+              "source_type": "teacher"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "activity": {
+    "title_zh": "簡單未來式與 2046 年的城市",
+    "reading": {
+      "title": "Les transports en 2046",
+      "title_en": "Transport in 2046",
+      "pairs": [
+        [
+          "Les voitures, les bateaux et les avions seront autonomes.",
+          "Cars, boats, and planes will be autonomous."
+        ],
+        [
+          "Nous pourrons aller partout sans conduire.",
+          "We’ll be able to go anywhere without driving."
+        ]
+      ],
+      "zh": "汽車、船和飛機都將能自主行駛。我們不用自己駕駛就能去任何地方。",
+      "sources": [
+        {
+          "file": "french_notes_2026-10-15_units_01-04.json",
+          "level": "A2",
+          "record": {
+            "id": "note_002",
+            "title": "作文表達的可選優化（非錯誤）",
+            "content_zh": "原句「Les voitures, les bateaux et les avions seront autonomes. Nous pourrons aller partout sans conduire.」文法可接受，但使用者實際想表達同一種載具可依路線切換陸、海、空模式。建議改為「Nos véhicules pourront rouler sur la route, naviguer sur l’eau et voler dans le ciel. Ils choisiront automatiquement le chemin le plus rapide pour arriver à destination.」；標記 optional_improvement，非文法錯誤。",
+            "examples": [
+              {
+                "original": "Les voitures, les bateaux et les avions seront autonomes. Nous pourrons aller partout sans conduire.",
+                "optional_improvement": "Nos véhicules pourront rouler sur la route, naviguer sur l’eau et voler dans le ciel. Ils choisiront automatiquement le chemin le plus rapide pour arriver à destination."
+              }
+            ],
+            "unit_id": "unit_02",
+            "source_type": "user"
+          }
+        }
+      ]
+    },
+    "grammar": {}
+  }
+}

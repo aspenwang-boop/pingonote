@@ -1,0 +1,1107 @@
+{
+  "schema_version": "1.0.0",
+  "unit_id": "10",
+  "title_fr": "Envies d’ailleurs ?",
+  "level": "A2",
+  "learning_objectives": [
+    "組織敘述",
+    "詢問旅遊資訊",
+    "談論觀光行程",
+    "表達與回應不耐煩"
+  ],
+  "grammar": [
+    {
+      "id": "u10-g01",
+      "title_fr": "Le passé composé et l’imparfait dans le récit",
+      "title_en": "Compound past and imperfect in narration",
+      "title_zh_tw": "敘事中的複合過去式與未完成過去式",
+      "explanation_zh_tw": "用 imparfait 建立過去背景、描述習慣或正在進行的狀態，用 passé composé 推進事件、表達完成動作。",
+      "rules": [
+        {
+          "pattern": "imparfait = description / habitude / situation en cours",
+          "explanation_zh_tw": "背景、過去習慣、正在持續的動作。"
+        },
+        {
+          "pattern": "passé composé = événement / action terminée",
+          "explanation_zh_tw": "事件、已完成的動作。"
+        },
+        {
+          "pattern": "quand + passé composé, imparfait",
+          "explanation_zh_tw": "某個事件發生時，另一動作正在進行；兩個時態可依語意交換位置。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Il faisait beau quand nous sommes arrivés.",
+          "en": "The weather was nice when we arrived.",
+          "zh_tw": "我們抵達時天氣很好。"
+        },
+        {
+          "fr": "Je travaillais à Montréal quand j’ai décidé de partir.",
+          "en": "I was working in Montreal when I decided to leave.",
+          "zh_tw": "我在蒙特婁工作時，決定出發。"
+        },
+        {
+          "fr": "Nous avons visité le musée, puis nous avons pris le bus.",
+          "en": "We visited the museum, then took the bus.",
+          "zh_tw": "我們參觀博物館，然後搭公車。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Quand j’étais petite, je suis allée à l’école tous les jours.",
+          "correct": "Quand j’étais petite, j’allais à l’école tous les jours.",
+          "why_zh_tw": "描述過去反覆習慣時通常用 imparfait。"
+        }
+      ],
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u10-g02",
+      "title_fr": "L’accord du participe passé",
+      "title_en": "Past participle agreement",
+      "title_zh_tw": "過去分詞性數配合",
+      "explanation_zh_tw": "使用 être 時通常與主詞配合；使用 avoir 時，若 COD 位於動詞前，過去分詞與 COD 配合。",
+      "rules": [
+        {
+          "pattern": "être + participe passé",
+          "explanation_zh_tw": "一般依主詞性數變化：parti, partie, partis, parties。"
+        },
+        {
+          "pattern": "avoir + participe passé + COD",
+          "explanation_zh_tw": "COD 在後時不配合。"
+        },
+        {
+          "pattern": "COD + avoir + participe passé",
+          "explanation_zh_tw": "COD 在前時，依其性數配合；例如 le/la/les 或 que。"
+        },
+        {
+          "pattern": "verbes pronominaux",
+          "explanation_zh_tw": "代名動詞須判斷 se 是 COD 還是 COI；這是補充規則。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Elles sont parties hier.",
+          "en": "They left yesterday.",
+          "zh_tw": "她們昨天離開了。"
+        },
+        {
+          "fr": "J’ai acheté des cartes postales.",
+          "en": "I bought postcards.",
+          "zh_tw": "我買了明信片。"
+        },
+        {
+          "fr": "Les cartes que j’ai achetées sont belles.",
+          "en": "The postcards I bought are beautiful.",
+          "zh_tw": "我買的明信片很漂亮。"
+        },
+        {
+          "fr": "Je les ai prises hier.",
+          "en": "I took them yesterday.",
+          "zh_tw": "我昨天拍了它們（指陰性複數名詞）。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Les photos que j’ai pris.",
+          "correct": "Les photos que j’ai prises.",
+          "why_zh_tw": "photos 是先行 COD，陰性複數。"
+        }
+      ],
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u10-g03",
+      "title_fr": "Les pronoms démonstratifs",
+      "title_en": "Demonstrative pronouns",
+      "title_zh_tw": "指示代名詞",
+      "explanation_zh_tw": "用 celui/celle/ceux/celles 代替前文名詞，區分特定事物或選項。",
+      "rules": [
+        {
+          "pattern": "celui / celle / ceux / celles",
+          "explanation_zh_tw": "陽單、陰單、陽複、陰複。"
+        },
+        {
+          "pattern": "celui-ci / celui-là",
+          "explanation_zh_tw": "這個／那個；可用於比較。"
+        },
+        {
+          "pattern": "celui de + nom / celle qui + verbe / ceux que + sujet",
+          "explanation_zh_tw": "常搭配補語或關係子句。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Je préfère celle-ci.",
+          "en": "I prefer this one.",
+          "zh_tw": "我比較喜歡這個（陰性）。"
+        },
+        {
+          "fr": "Ce musée est plus grand que celui de Lyon.",
+          "en": "This museum is bigger than the one in Lyon.",
+          "zh_tw": "這個博物館比里昂的那個大。"
+        },
+        {
+          "fr": "Ceux qui aiment la nature peuvent faire une randonnée.",
+          "en": "Those who love nature can go hiking.",
+          "zh_tw": "喜歡大自然的人可以健行。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Je préfère cette (sans nom).",
+          "correct": "Je préfère celle-ci.",
+          "why_zh_tw": "cette 是限定詞，需要名詞；celle 是代名詞。"
+        }
+      ],
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "readings": [
+    {
+      "id": "u10-a",
+      "document_label": "A",
+      "title_fr": "Voyage sur-mesure !",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Vous passerez un séjour unique au Vietnam ! Entre amis, en famille, ou en couple, vous pourrez d’abord découvrir la capitale, Hanoï. Ensuite, direction la Baie d’Halong pour une croisière inoubliable. Après, vous pourrez prendre un vol pour aller dans la ville de Hué et visiter ses magnifiques monuments. Enfin, selon l’itinéraire choisi, vous pourrez aller à Hoi An. À vous sa campagne, ses rizières et ses plages !",
+          "en": "You will enjoy a unique stay in Vietnam! With friends, family or as a couple, you can first discover the capital, Hanoi. Next, head to Ha Long Bay for an unforgettable cruise. Afterwards, you can take a flight to Hue and visit its magnificent monuments. Finally, depending on the chosen itinerary, you can go to Hoi An. Its countryside, rice fields and beaches are yours to explore!",
+          "zh_tw": "旅行社用 futur simple 介紹越南行程；d’abord、ensuite、après、enfin 組織順序。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Pendant votre voyage, nous vous proposons de rencontrer des locaux si vous passez par la ville où ils habitent. Avec un(e) guide, vous en apprenez plus sur l’histoire de la ville et ses incontournables. Avec un(e) Welcome Host, francophone et expert(e) de sa ville, vous la découvrez sous l’angle du quotidien et l’appréhendez non plus comme un(e) touriste mais comme un(e) habitant(e) : vous découvrez une ville autrement !",
+          "en": "During your trip, we offer you the chance to meet locals if you pass through the city where they live. With a guide, you learn more about the city’s history and its must-see sights. With a French-speaking Welcome Host who knows their city well, you discover it from an everyday perspective and experience it no longer as a tourist but as a resident: you discover a city differently!",
+          "zh_tw": "proposer de + 原形動詞；en apprendre plus sur 是更深入了解。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Idée de circuit de 12 jours : jours 1-2, Hanoï ; jour 3, baie d’Halong ; jour 4, Hanoï ; jours 5-6-7, Hué ; jours 8-9-10-11-12, Hoi An.",
+          "en": "Suggested 12-day itinerary: days 1–2, Hanoi; day 3, Ha Long Bay; day 4, Hanoi; days 5–7, Hue; days 8–12, Hoi An.",
+          "zh_tw": "附圖行程表。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "voyage sur mesure"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u10-b",
+      "document_label": "B",
+      "title_fr": "Allô, j’écoute !",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Joan téléphone à Florence pour demander des renseignements sur le voyage. Il demande notamment si les vols sont compris dans le prix.",
+          "en": "Joan calls Florence for information about the trip. He asks whether flights are included in the price.",
+          "zh_tw": "Joan 打電話詢問旅遊資訊與機票是否包含在價格中。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "demande de renseignements"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u10-c",
+      "document_label": "C",
+      "title_fr": "Quelles aventures !",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Charlotte T. : J’ai adoré ce livre ! Je suis moi aussi passionnée de voyage en van. Les anecdotes que l’auteur raconte montrent très bien la réalité du quotidien quand on fait ce type de voyage. Le passage que j’ai préféré, c’est quand il raconte comment cette aventure a commencé pour lui : il travaillait dans une agence à Montréal, dans un bureau qui avait une vue sur la montagne. Mais il commençait à s’ennuyer, à trouver le temps long… Et l’agence a supprimé son poste ! Alors, à 33 ans, il a profité de l’occasion pour partir faire un road trip de 4 000 km entre Montréal et le Mexique ! J’ai adoré lire ses récits, ça m’a rappelé les voyages que j’ai faits en Argentine et au Chili. C’était extraordinaire. On sort de sa zone de confort, mais quelle liberté !",
+          "en": "Charlotte T.: I loved this book! I’m passionate about travelling by van too. The anecdotes the author tells illustrate the reality of everyday life on this kind of trip very well. My favourite passage is when he tells how this adventure began for him: he was working at an agency in Montreal, in an office with a view of the mountain. But he was beginning to get bored and feel that time was dragging… And the agency cut his job! So at 33, he took the opportunity to go on a 4,000-kilometre road trip between Montreal and Mexico! I loved reading his accounts; they reminded me of the trips I took in Argentina and Chile. It was extraordinary. You step out of your comfort zone, but what freedom!",
+          "zh_tw": "imparfait 描述工作背景；passé composé 表示職位被裁撤及啟程；les voyages que j’ai faits 過去分詞配合。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Julien Roussin-Côté est aussi le fondateur du magazine en ligne Go-Van consacré à la culture de la Van life. Il était en route vers le Mexique quand il a eu l’idée de créer cette plateforme de voyageurs en van. On peut y partager des idées, des histoires, des conseils, des destinations sympas, des photos, des vidéos, etc. Il anime aussi une émission de télévision La belle vie avec Go-Van.",
+          "en": "Julien Roussin-Côté is also the founder of the online magazine Go-Van, dedicated to van-life culture. He was on his way to Mexico when he had the idea of creating this platform for van travellers. People can share ideas, stories, advice, nice destinations, photos, videos and so on there. He also hosts a television programme, La belle vie avec Go-Van.",
+          "zh_tw": "en route vers 是正在前往；avoir l’idée de 是想到做……；y 指平台。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "passé composé / imparfait"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u10-d",
+      "document_label": "D",
+      "title_fr": "Un bus amphibie !",
+      "type": "video_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Marcel le Canard est un bus amphibie qui permet de visiter Paris et ses environs sur la route et sur la Seine.",
+          "en": "Marcel le Canard is an amphibious bus that allows visitors to explore Paris and its surroundings by road and on the Seine.",
+          "zh_tw": "水陸兩用巴士可在道路與塞納河上帶旅客觀光。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "tourisme"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u10-e",
+      "document_label": "E",
+      "title_fr": "Ça vous a plu ?",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Jami — Amphicoincoin. C’est une visite de Paris que nous avons adorée ! Quelle bonne idée de proposer un bus touristique qui roule et qui flotte ! Dans ce « bus bateau » on découvre la capitale autrement : les informations sur l’histoire et le patrimoine de la ville, on les a eues en faisant un quiz ! Les questions sur les fontaines de la Concorde et sur le pont des Arts étaient très intéressantes. Merci à la guide pour cette visite originale et ludique !",
+          "en": "Jami — Amphicoincoin. We loved this tour of Paris! What a great idea to offer a tourist bus that drives and floats! In this “bus boat” you discover the capital differently: we got information about the city’s history and heritage by doing a quiz! The questions about the fountains at Place de la Concorde and the Pont des Arts were very interesting. Thank you to the guide for this original and entertaining tour!",
+          "zh_tw": "正面評價；adorée 配合 une visite，eues 配合 les informations。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Antonia V — N’hésitez pas si vous passez dans le coin-coin ! Quelle excursion ! On fait souvent des visites guidées, mais en bus amphibie, ça change ! Et les anecdotes que la guide a racontées étaient très drôles ! C’est mieux qu’avec un audioguide, mais 35 euros pour 1 h 45 de visite, c’est un peu cher pour ce que c’est… la visite d’1 h 30 qu’on a faite des ruines romaines du quartier latin ne coûte que 15 euros.",
+          "en": "Antonia V — Don’t hesitate if you’re in the neighbourhood (quack-quack)! What an outing! We often take guided tours, but an amphibious bus makes a nice change! And the anecdotes the guide told were very funny! It’s better than using an audio guide, but €35 for a one-hour-and-45-minute tour is a bit expensive for what it is… the hour-and-a-half tour we took of the Roman ruins in the Latin Quarter costs only €15.",
+          "zh_tw": "混合評價；cher pour ce que c’est 是以內容來說太貴；ne… que 表示只有。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Eva — À éviter. Après le Vercors, les volcans d’Auvergne, les grottes de Lascaux et les falaises d’Étretat, j’ai fini mon tour de France à Paris. À l’hôtel, j’ai vu la brochure du bus amphibie et à l’office de tourisme, on m’a donné toutes les informations pratiques. Mais quelle déception ! Cette visite ne m’a pas plu, pour moi, elle est sans intérêt. Et puis j’ai eu froid, c’était horrible ! Et je n’ai pas pu profiter des monuments… C’était trop rapide pour moi ! Disons que ce n’est pas mon style de visite !",
+          "en": "Eva — To be avoided. After the Vercors, the volcanoes of Auvergne, the caves of Lascaux and the cliffs of Étretat, I ended my tour of France in Paris. At the hotel, I saw the amphibious bus brochure, and at the tourist office they gave me all the practical information. But what a disappointment! I didn’t enjoy the tour; to me it was uninteresting. And I was cold; it was horrible! I couldn’t enjoy the monuments… It was too quick for me! Let’s say it’s not my kind of tour!",
+          "zh_tw": "負面評價；plaire à quelqu’un；profiter de 是享受、好好利用。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "accord du participe passé"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u10-f",
+      "document_label": "F",
+      "title_fr": "Les Français ont envie de nature !",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "La tendance est claire : 82 % des Français ont envie de nature ! Ce désir de nature et de grands espaces montre que les Français sont de plus en plus sensibles à l’écologie. Les Français ont aussi un grand intérêt pour le tourisme local.",
+          "en": "The trend is clear: 82% of French people want to spend time in nature! This desire for nature and wide open spaces shows that French people are increasingly concerned about the environment. They are also very interested in local tourism.",
+          "zh_tw": "教材調查指出自然、環境及在地觀光趨勢；de plus en plus 是越來越。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Parmi les Français interrogés qui disent que l’écologie et le tourisme local sont importants dans leurs choix de voyage, 52 % sont des femmes.",
+          "en": "Among the French people surveyed who say ecology and local tourism are important in their travel choices, 52% are women.",
+          "zh_tw": "parmi 是在……之中。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Le touriste responsable français est un adepte de la tendance du slow tourisme (ou tourisme lent) : il veut pouvoir communiquer avec les locaux quand il voyage, il veut rencontrer de nouvelles personnes et vivre des expériences culturelles sur place.",
+          "en": "The responsible French tourist is a fan of the slow tourism trend: they want to communicate with locals when travelling, meet new people and enjoy cultural experiences on site.",
+          "zh_tw": "慢旅行強調與在地人交流和文化體驗。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Enfin, pour le logement, les Français souhaitent des hébergements plus locaux ou authentiques.",
+          "en": "Finally, in terms of accommodation, French people want more local or authentic places to stay.",
+          "zh_tw": "希望住宿更具地方特色。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "tourisme responsable"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u10-g",
+      "document_label": "G",
+      "title_fr": "Voyager en solo !",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Le document traite des expériences et motivations liées au fait de voyager seul.",
+          "en": "The document discusses experiences and motivations associated with travelling alone.",
+          "zh_tw": "內容討論獨自旅行的經驗及動機。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "voyage"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u10-h",
+      "document_label": "H",
+      "title_fr": "Les applis s’invitent en voyage…",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Protection solaire, plages, cartes postales, préparation des valises… Les applications qui permettent de faciliter les vacances sont nombreuses. Voici notre sélection !",
+          "en": "Sun protection, beaches, postcards, packing suitcases… There are many apps that make holidays easier. Here is our selection!",
+          "zh_tw": "faciliter 是讓……更容易。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "UV du jour. Pour qui ? Ceux qui ne font pas assez attention au soleil. À quoi ça sert ? À connaître l’indice UV du jour et savoir combien de temps vous pouvez rester au soleil sans protection et sans risque.",
+          "en": "Daily UV. For whom? People who don’t pay enough attention to the sun. What is it for? To find out the day’s UV index and know how long you can stay in the sun without protection and without risk.",
+          "zh_tw": "教材描述 APP 功能；ceux qui 指那些……的人。此處為原文翻譯，不是防曬建議。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Plages pour tous. Pour qui ? Ceux qui cherchent une plage avec des critères précis. À quoi ça sert ? À trouver des plages surveillées, des plages accessibles aux personnes handicapées, ou encore des plages où les chiens sont autorisés.",
+          "en": "Beaches for everyone. For whom? People looking for a beach with specific criteria. What is it for? To find supervised beaches, beaches accessible to people with disabilities, or beaches where dogs are allowed.",
+          "zh_tw": "où 表地點；autorisés 是被允許的。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Carte à la carte. Pour qui ? Ceux qui aiment bien envoyer des cartes postales depuis leur téléphone ou leur tablette. À quoi ça sert ? À envoyer de vraies cartes postales, originales et personnalisées.",
+          "en": "Custom postcards. For whom? People who like sending postcards from their phone or tablet. What is it for? To send real, original and personalised postcards.",
+          "zh_tw": "depuis 在這裡表示從某設備操作。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Ma valise facile. Pour qui ? Ceux qui oublient souvent quelque chose. À quoi ça sert ? À faire votre valise ! Vous indiquez votre destination, la durée de votre séjour, la date de votre départ, les activités prévues, etc. et l’application vous aide à faire votre valise et vous indique les papiers indispensables pour votre voyage.",
+          "en": "My easy suitcase. For whom? People who often forget something. What is it for? Packing your suitcase! You enter your destination, the length of your stay, your departure date, planned activities and so on, and the app helps you pack your suitcase and tells you which documents are essential for your trip.",
+          "zh_tw": "faire sa valise 是打包行李；aider à + 原形動詞。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "pronoms démonstratifs"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u10-i",
+      "document_label": "I",
+      "title_fr": "Vous voyagez avec ou sans appli ?",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Chloé cherche une information dans son application de voyage. Son interlocuteur l’invite à profiter de la visite sans rester constamment sur son téléphone.",
+          "en": "Chloé looks for information in her travel app. Her companion encourages her to enjoy the visit without constantly using her phone.",
+          "zh_tw": "Chloé 使用旅遊 App，同伴希望她不要一直看手機，專心享受旅程。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "agacement"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u10-at1",
+      "document_label": "AT1",
+      "title_fr": "La Guadeloupe",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "La Guadeloupe, ou Karukera en créole, est un archipel des Antilles situé au sud de la mer des Caraïbes. Vue du ciel, la Guadeloupe a la forme d’un papillon. Ses deux plus grandes îles, Grande-Terre et Basse-Terre, forment ses ailes. Grande-Terre (590 m²) est l’endroit idéal pour faire des balades en bateau sur une eau bleue magnifique, presque transparente. Parfois, les dauphins accompagnent les bateaux… Sur l’île de Basse-Terre (848 m²), les passionnés de nature pourront visiter le parc national de la Guadeloupe et ses chutes du Carbet ou encore gravir le volcan de la Soufrière.",
+          "en": "Guadeloupe, or Karukera in Creole, is an archipelago in the Antilles located in the southern Caribbean Sea. Seen from the sky, Guadeloupe is shaped like a butterfly. Its two largest islands, Grande-Terre and Basse-Terre, form its wings. Grande-Terre (590 m²) is the ideal place for boat trips on magnificent, almost transparent blue water. Sometimes dolphins accompany the boats… On Basse-Terre (848 m²), nature lovers can visit Guadeloupe National Park and its Carbet Falls, or climb the Soufrière volcano.",
+          "zh_tw": "瓜德羅普群島的自然景觀。課本面積標為 m²，疑為 km² 的排印錯誤，原文及英譯保留教材寫法。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "La petite île de Marie-Galante fera le bonheur des amateurs de marche grâce à ses nombreux sentiers de randonnée. Mais elle plaira aussi, comme les îles La Désirade ou Les Saintes, aux amateurs de plongée sous-marine qui pourront admirer les fonds marins et les récifs coralliens.",
+          "en": "The little island of Marie-Galante will delight walking enthusiasts thanks to its many hiking trails. Like the islands of La Désirade and Les Saintes, it will also appeal to scuba-diving enthusiasts, who will be able to admire the seabed and coral reefs.",
+          "zh_tw": "faire le bonheur de 是讓……開心；plaire à 是討……喜歡。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Sur ce territoire français d’Outre-mer vous profiterez des richesses naturelles, des plaisirs de la mer et des spécialités culinaires bien épicées !",
+          "en": "In this French overseas territory you will enjoy its natural riches, the pleasures of the sea and its nicely spiced culinary specialities!",
+          "zh_tw": "profiter de + 名詞，享受……。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "description",
+        "futur simple"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u10-at2",
+      "document_label": "AT2",
+      "title_fr": "Montréal",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Située au Québec, à l’est du Canada, Montréal est une des villes multiculturelles les plus attractives du pays et du monde. Elle est à la fois moderne et historique. Son quartier le Vieux Montréal date du XVIIe siècle. On peut y voir la basilique Notre-Dame et les ruines archéologiques de la ville dans le musée Pointe-à-Callière. Ses rues pavées vous mènent aussi vers des boutiques et des restaurants très modernes.",
+          "en": "Located in Quebec, in eastern Canada, Montreal is one of the most attractive multicultural cities in the country and the world. It is both modern and historic. Its Old Montreal district dates back to the 17th century. There you can see Notre-Dame Basilica and the city’s archaeological ruins in the Pointe-à-Callière Museum. Its cobbled streets also lead you to very modern shops and restaurants.",
+          "zh_tw": "à la fois… et… 表示同時具備兩種特質；dater de 追溯至。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Le Vieux-Montréal est un quartier en constante évolution, c’est l’un des plus dynamiques de la ville, comme le quartier du Vieux-Port, situé au bord du fleuve Saint-Laurent. Il abrite le Centre des sciences de Montréal et la célèbre tour de l’horloge. Du sommet de la tour, on a une magnifique vue sur les environs. En été, il est possible de faire une croisière sur le Saint-Laurent ou une excursion vers les îles du parc Jean-Drapeau.",
+          "en": "Old Montreal is a constantly evolving district; it is one of the city's most dynamic, like the Old Port district located on the banks of the St Lawrence River. It is home to the Montreal Science Centre and the famous Clock Tower. From the top of the tower, there is a magnificent view of the surrounding area. In summer, you can take a cruise on the St Lawrence or an excursion to the islands of Parc Jean-Drapeau.",
+          "zh_tw": "abriter 是容納、設有；au bord de 是在……岸邊。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "En plein milieu du Saint-Laurent, deux îles forment un espace vert d’environ 2,6 km² pour le divertissement et le sport. Piscine, plage, location de barques, rollers, vélos, etc. Et il y a des pique-niques avec de la musique électronique les dimanches en été, un parc d’attractions, un casino, deux musées… Montréal est une ville vivante et pleine d’histoire !",
+          "en": "Right in the middle of the St Lawrence, two islands form a green space of about 2.6 square kilometres for recreation and sport. A swimming pool, beach, boat rentals, rollerblades, bicycles and so on. There are also picnics with electronic music on Sundays in summer, an amusement park, a casino, two museums… Montreal is a lively city full of history!",
+          "zh_tw": "en plein milieu de 是正中央；plein de 是充滿。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "description"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u10-at3",
+      "document_label": "AT3",
+      "title_fr": "Lausanne",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Située sur les bords du lac Léman, Lausanne est une ville très agréable à vivre. Elle n’est qu’à une heure des montagnes du Jura et des Alpes suisses. Et la campagne est accessible en très peu de temps.",
+          "en": "Located on the shores of Lake Geneva, Lausanne is a very pleasant city to live in. It is only an hour away from the Jura Mountains and the Swiss Alps. And the countryside can be reached in very little time.",
+          "zh_tw": "agréable à vivre 是宜居；ne… que 表示只有。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "La vie culturelle de Lausanne est d’une incroyable richesse pour une ville de cette taille. On y trouve de nombreux musées, comme le Musée Olympique, la Collection de l’art brut, ou encore le Musée de l’Élysée (musée de photographie). Et grâce aux nombreux festivals, aux petites scènes et théâtres qui animent les quartiers, tout le monde peut profiter de la culture.",
+          "en": "Lausanne has an incredibly rich cultural life for a city of its size. There are numerous museums, including the Olympic Museum, the Collection de l’Art Brut and the Musée de l’Élysée (a photography museum). And thanks to the many festivals, small stages and theatres that bring neighbourhoods to life, everyone can enjoy culture.",
+          "zh_tw": "grâce à 表示多虧、得益於；animer 是讓……活躍。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Dans la ville de Lausanne, il y a trois collines : la Cité, le Bourg et Saint-Laurent. Se promener dans cette ville, c’est donc sportif ! On monte et on descend les petites rues, on prend des escaliers… Au cœur de la Cité, qui est le quartier historique de la ville, la cathédrale de Lausanne domine la ville. C’est l’un des plus beaux monuments d’art gothique d’Europe. La Cité, c’est aussi le quartier des petits bistrots typiques et de l’artisanat. Et si vous souhaitez profiter du lac, vous pouvez faire une balade en barque sur ses eaux tranquilles.",
+          "en": "Lausanne has three hills: la Cité, le Bourg and Saint-Laurent. Walking around this city is therefore quite a workout! You go up and down little streets and take stairs… At the heart of la Cité, the historic district, Lausanne Cathedral overlooks the city. It is one of the most beautiful Gothic monuments in Europe. La Cité is also the district of typical little bistros and crafts. And if you want to enjoy the lake, you can take a boat ride on its calm waters.",
+          "zh_tw": "au cœur de 是核心地帶；dominer 是俯瞰；faire une balade en barque 是搭小船遊覽。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "description"
+      ],
+      "translation_status": "full_text_translated"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "u10-v001",
+      "category": "Le voyage",
+      "fr": "le voyage",
+      "en": "trip, journey",
+      "zh_tw": "旅行",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u10-v002",
+      "category": "Le voyage",
+      "fr": "le séjour",
+      "en": "stay",
+      "zh_tw": "停留、旅程",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u10-v003",
+      "category": "Le voyage",
+      "fr": "l’hébergement",
+      "en": "accommodation",
+      "zh_tw": "住宿",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u10-v004",
+      "category": "Le voyage",
+      "fr": "l’hôtel",
+      "en": "hotel",
+      "zh_tw": "飯店",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u10-v005",
+      "category": "Le voyage",
+      "fr": "l’auberge de jeunesse",
+      "en": "youth hostel",
+      "zh_tw": "青年旅館",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u10-v006",
+      "category": "Le voyage",
+      "fr": "le camping",
+      "en": "camping",
+      "zh_tw": "露營",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u10-v007",
+      "category": "Le voyage",
+      "fr": "le gîte",
+      "en": "holiday cottage",
+      "zh_tw": "度假小屋",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u10-v008",
+      "category": "Le voyage",
+      "fr": "la chambre d’hôtes",
+      "en": "guest room, B&B",
+      "zh_tw": "民宿",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u10-v009",
+      "category": "Le voyage",
+      "fr": "la réservation",
+      "en": "booking",
+      "zh_tw": "預訂",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u10-v010",
+      "category": "Le voyage",
+      "fr": "le devis",
+      "en": "quote",
+      "zh_tw": "報價",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u10-v011",
+      "category": "Le voyage",
+      "fr": "le forfait",
+      "en": "package",
+      "zh_tw": "套裝方案",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u10-v012",
+      "category": "Le voyage",
+      "fr": "le vol",
+      "en": "flight",
+      "zh_tw": "航班",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u10-v013",
+      "category": "Le voyage",
+      "fr": "l’aéroport",
+      "en": "airport",
+      "zh_tw": "機場",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u10-v014",
+      "category": "Le voyage",
+      "fr": "le billet d’avion",
+      "en": "plane ticket",
+      "zh_tw": "機票",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u10-v015",
+      "category": "Le voyage",
+      "fr": "le décollage",
+      "en": "take-off",
+      "zh_tw": "起飛",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u10-v016",
+      "category": "Le voyage",
+      "fr": "l’atterrissage",
+      "en": "landing",
+      "zh_tw": "降落",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u10-v017",
+      "category": "Le voyage",
+      "fr": "décoller",
+      "en": "to take off",
+      "zh_tw": "起飛",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u10-v018",
+      "category": "Le voyage",
+      "fr": "atterrir",
+      "en": "to land",
+      "zh_tw": "降落",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u10-v019",
+      "category": "Le voyage",
+      "fr": "la valise",
+      "en": "suitcase",
+      "zh_tw": "行李箱",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u10-v020",
+      "category": "Le voyage",
+      "fr": "les bagages",
+      "en": "luggage",
+      "zh_tw": "行李",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u10-v021",
+      "category": "Le voyage",
+      "fr": "le départ",
+      "en": "departure",
+      "zh_tw": "出發",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u10-v022",
+      "category": "Le voyage",
+      "fr": "l’arrivée",
+      "en": "arrival",
+      "zh_tw": "抵達",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u10-v023",
+      "category": "Le voyage",
+      "fr": "le trajet",
+      "en": "journey",
+      "zh_tw": "路程",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u10-v024",
+      "category": "Le voyage",
+      "fr": "la destination",
+      "en": "destination",
+      "zh_tw": "目的地",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u10-v025",
+      "category": "Le voyage",
+      "fr": "la prestation",
+      "en": "service",
+      "zh_tw": "服務項目",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u10-v026",
+      "category": "Le voyage",
+      "fr": "inclus",
+      "en": "included",
+      "zh_tw": "包含的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u10-v027",
+      "category": "Le tourisme",
+      "fr": "le guide touristique",
+      "en": "tour guide",
+      "zh_tw": "導遊",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u10-v028",
+      "category": "Le tourisme",
+      "fr": "la visite guidée",
+      "en": "guided tour",
+      "zh_tw": "導覽",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u10-v029",
+      "category": "Le tourisme",
+      "fr": "le circuit",
+      "en": "tour, itinerary",
+      "zh_tw": "環遊行程",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u10-v030",
+      "category": "Le tourisme",
+      "fr": "le site touristique",
+      "en": "tourist site",
+      "zh_tw": "觀光景點",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u10-v031",
+      "category": "Le tourisme",
+      "fr": "le monument",
+      "en": "monument",
+      "zh_tw": "古蹟",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u10-v032",
+      "category": "Le tourisme",
+      "fr": "le musée",
+      "en": "museum",
+      "zh_tw": "博物館",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u10-v033",
+      "category": "Le tourisme",
+      "fr": "le patrimoine",
+      "en": "heritage",
+      "zh_tw": "文化遺產",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u10-v034",
+      "category": "Le tourisme",
+      "fr": "le paysage",
+      "en": "landscape",
+      "zh_tw": "景觀",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u10-v035",
+      "category": "Le tourisme",
+      "fr": "l’archipel",
+      "en": "archipelago",
+      "zh_tw": "群島",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u10-v036",
+      "category": "Le tourisme",
+      "fr": "la cascade",
+      "en": "waterfall",
+      "zh_tw": "瀑布",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u10-v037",
+      "category": "Le tourisme",
+      "fr": "le volcan",
+      "en": "volcano",
+      "zh_tw": "火山",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u10-v038",
+      "category": "Le tourisme",
+      "fr": "la plongée",
+      "en": "diving",
+      "zh_tw": "潛水",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u10-v039",
+      "category": "Le tourisme",
+      "fr": "la randonnée",
+      "en": "hiking",
+      "zh_tw": "健行",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u10-v040",
+      "category": "Le tourisme",
+      "fr": "le tourisme local",
+      "en": "local tourism",
+      "zh_tw": "在地旅遊",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u10-v041",
+      "category": "Le tourisme",
+      "fr": "le tourisme responsable",
+      "en": "responsible tourism",
+      "zh_tw": "責任旅遊",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u10-v042",
+      "category": "Le tourisme",
+      "fr": "le tourisme lent",
+      "en": "slow tourism",
+      "zh_tw": "慢旅遊",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u10-v043",
+      "category": "Le tourisme",
+      "fr": "la carte postale",
+      "en": "postcard",
+      "zh_tw": "明信片",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u10-v044",
+      "category": "Le tourisme",
+      "fr": "la visite",
+      "en": "visit",
+      "zh_tw": "參觀",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u10-v045",
+      "category": "Le tourisme",
+      "fr": "la découverte",
+      "en": "discovery",
+      "zh_tw": "探索",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u10-v046",
+      "category": "Le tourisme",
+      "fr": "l’aventure",
+      "en": "adventure",
+      "zh_tw": "冒險",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u10-v047",
+      "category": "Le tourisme",
+      "fr": "le souvenir",
+      "en": "memory, souvenir",
+      "zh_tw": "回憶、紀念品",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u10-v048",
+      "category": "Le tourisme",
+      "fr": "amphibie",
+      "en": "amphibious",
+      "zh_tw": "水陸兩用的",
+      "part_of_speech": "adjective",
+      "gender": null
+    }
+  ],
+  "expressions": [
+    {
+      "id": "u10-e001",
+      "fr": "sur mesure",
+      "en": "tailor-made",
+      "zh_tw": "客製化",
+      "example": {
+        "fr": "Nous proposons un voyage sur mesure.",
+        "en": "We offer a tailor-made trip.",
+        "zh_tw": "我們提供客製化旅遊。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u10-e002",
+      "fr": "demander des renseignements",
+      "en": "to ask for information",
+      "zh_tw": "詢問資訊",
+      "example": {
+        "fr": "Je voudrais demander des renseignements.",
+        "en": "I’d like to ask for information.",
+        "zh_tw": "我想詢問資訊。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u10-e003",
+      "fr": "être compris dans",
+      "en": "to be included in",
+      "zh_tw": "包含在…",
+      "example": {
+        "fr": "Le petit déjeuner est compris dans le prix.",
+        "en": "Breakfast is included in the price.",
+        "zh_tw": "早餐包含在價格內。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u10-e004",
+      "fr": "partir en voyage",
+      "en": "to go on a trip",
+      "zh_tw": "出發旅行",
+      "example": {
+        "fr": "Je pars en voyage demain.",
+        "en": "I’m going on a trip tomorrow.",
+        "zh_tw": "我明天出發旅行。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u10-e005",
+      "fr": "profiter de",
+      "en": "to enjoy, make the most of",
+      "zh_tw": "享受、善用",
+      "example": {
+        "fr": "On profite du beau temps.",
+        "en": "We make the most of the nice weather.",
+        "zh_tw": "我們享受好天氣。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u10-e006",
+      "fr": "faire de la randonnée",
+      "en": "to go hiking",
+      "zh_tw": "去健行",
+      "example": {
+        "fr": "On a fait de la randonnée.",
+        "en": "We went hiking.",
+        "zh_tw": "我們去健行了。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u10-e007",
+      "fr": "tu exagères",
+      "en": "you’re going too far",
+      "zh_tw": "你太誇張了",
+      "example": {
+        "fr": "Tu exagères, on est en vacances !",
+        "en": "You’re going too far, we’re on holiday!",
+        "zh_tw": "你太誇張了，我們正在度假！"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u10-e008",
+      "fr": "ça vaut le détour",
+      "en": "it’s worth a detour",
+      "zh_tw": "值得特地去",
+      "example": {
+        "fr": "Ce village vaut le détour.",
+        "en": "This village is worth a detour.",
+        "zh_tw": "這個村莊值得特地去。"
+      },
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "communication": [
+    {
+      "id": "u10-c01",
+      "function_fr": "Structurer son propos",
+      "function_zh_tw": "組織敘述",
+      "patterns": [
+        {
+          "fr": "D’abord, nous avons visité…",
+          "en": "First, we visited…",
+          "zh_tw": "首先我們參觀了……"
+        },
+        {
+          "fr": "Ensuite, nous sommes partis…",
+          "en": "Then we left…",
+          "zh_tw": "接著我們出發……"
+        },
+        {
+          "fr": "Enfin, nous sommes rentrés.",
+          "en": "Finally, we returned.",
+          "zh_tw": "最後我們回去了。"
+        }
+      ]
+    },
+    {
+      "id": "u10-c02",
+      "function_fr": "Demander des renseignements sur un voyage",
+      "function_zh_tw": "詢問旅行資訊",
+      "patterns": [
+        {
+          "fr": "Je voudrais avoir des renseignements.",
+          "en": "I would like some information.",
+          "zh_tw": "我想詢問一些資訊。"
+        },
+        {
+          "fr": "Les vols sont-ils inclus dans le prix ?",
+          "en": "Are flights included in the price?",
+          "zh_tw": "機票包含在價格中嗎？"
+        }
+      ]
+    },
+    {
+      "id": "u10-c03",
+      "function_fr": "Parler d’une visite touristique",
+      "function_zh_tw": "談論觀光行程",
+      "patterns": [
+        {
+          "fr": "Ce qui m’a plu, c’est…",
+          "en": "What I enjoyed was…",
+          "zh_tw": "我喜歡的是……"
+        },
+        {
+          "fr": "La visite était très intéressante.",
+          "en": "The visit was very interesting.",
+          "zh_tw": "這次參觀很有趣。"
+        }
+      ]
+    },
+    {
+      "id": "u10-c04",
+      "function_fr": "Exprimer et répondre à l’agacement",
+      "function_zh_tw": "表達與回應不耐煩",
+      "patterns": [
+        {
+          "fr": "Tu exagères !",
+          "en": "You’re going too far!",
+          "zh_tw": "你太誇張了！"
+        },
+        {
+          "fr": "Bon, d’accord. Tu as raison.",
+          "en": "Okay, fine. You’re right.",
+          "zh_tw": "好吧，你說得對。"
+        }
+      ]
+    }
+  ]
+}

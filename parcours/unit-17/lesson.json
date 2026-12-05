@@ -1,0 +1,2098 @@
+{
+  "unit": {
+    "id": "unit_17",
+    "title_fr": "Humanité, environnement et technologie",
+    "title_zh_TW": "人類、環境與科技",
+    "level": "A2",
+    "topics_zh_TW": [
+      "環境與人口",
+      "科技與人工智慧",
+      "氣候與社會議題"
+    ],
+    "vocabulary": [
+      {
+        "id": "U17-V136",
+        "fr": "consommer",
+        "zh_TW": "消費、消耗",
+        "en": "to consume",
+        "pos": "verb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_136",
+              "french": "consommer",
+              "chinese": "消費、消耗",
+              "english": "to consume",
+              "part_of_speech": "verb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V138",
+        "fr": "une mauvaise idée",
+        "zh_TW": "不好的想法",
+        "en": "bad idea",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_138",
+              "french": "une mauvaise idée",
+              "chinese": "不好的想法",
+              "english": "bad idea",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V139",
+        "fr": "l’inconscience",
+        "zh_TW": "缺乏意識、不負責任",
+        "en": "thoughtlessness",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_139",
+              "french": "l’inconscience",
+              "chinese": "缺乏意識、不負責任",
+              "english": "thoughtlessness",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V140",
+        "fr": "l’humanité",
+        "zh_TW": "人類、人性",
+        "en": "humanity",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_140",
+              "french": "l’humanité",
+              "chinese": "人類、人性",
+              "english": "humanity",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V141",
+        "fr": "l’être humain",
+        "zh_TW": "人類、個人",
+        "en": "human being",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_141",
+              "french": "l’être humain",
+              "chinese": "人類、個人",
+              "english": "human being",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V142",
+        "fr": "l’égoïsme",
+        "zh_TW": "自私",
+        "en": "selfishness",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_142",
+              "french": "l’égoïsme",
+              "chinese": "自私",
+              "english": "selfishness",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V143",
+        "fr": "égoïste",
+        "zh_TW": "自私的",
+        "en": "selfish",
+        "pos": "adjective",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_143",
+              "french": "égoïste",
+              "chinese": "自私的",
+              "english": "selfish",
+              "part_of_speech": "adjective",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V144",
+        "fr": "cupide",
+        "zh_TW": "貪婪的",
+        "en": "greedy",
+        "pos": "adjective",
+        "example_fr": "Les êtres humains sont parfois cupides.",
+        "example_zh_TW": "人類有時候很貪婪。",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_144",
+              "french": "cupide",
+              "chinese": "貪婪的",
+              "english": "greedy",
+              "part_of_speech": "adjective",
+              "example_fr": "Les êtres humains sont parfois cupides.",
+              "example_zh": "人類有時候很貪婪。",
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V145",
+        "fr": "la cupidité",
+        "zh_TW": "貪婪",
+        "en": "greed",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_145",
+              "french": "la cupidité",
+              "chinese": "貪婪",
+              "english": "greed",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V146",
+        "fr": "principal(e)",
+        "zh_TW": "主要的",
+        "en": "main",
+        "pos": "adjective",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_146",
+              "french": "principal(e)",
+              "chinese": "主要的",
+              "english": "main",
+              "part_of_speech": "adjective",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V147",
+        "fr": "la population",
+        "zh_TW": "人口",
+        "en": "population",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_147",
+              "french": "la population",
+              "chinese": "人口",
+              "english": "population",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V148",
+        "fr": "nombreux / nombreuse",
+        "zh_TW": "數量眾多的",
+        "en": "numerous",
+        "pos": "adjective",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_148",
+              "french": "nombreux / nombreuse",
+              "chinese": "數量眾多的",
+              "english": "numerous",
+              "part_of_speech": "adjective",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V149",
+        "fr": "trop nombreux / nombreuses",
+        "zh_TW": "數量過多的",
+        "en": "too numerous",
+        "pos": "adjective",
+        "example_fr": "Dans cent ans, nous serons peut-être trop nombreux.",
+        "example_zh_TW": "一百年後，我們的人口也許會太多。",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_149",
+              "french": "trop nombreux / nombreuses",
+              "chinese": "數量過多的",
+              "english": "too numerous",
+              "part_of_speech": "adjective",
+              "example_fr": "Dans cent ans, nous serons peut-être trop nombreux.",
+              "example_zh": "一百年後，我們的人口也許會太多。",
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V150",
+        "fr": "absolument",
+        "zh_TW": "絕對地",
+        "en": "absolutely",
+        "pos": "adverb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_150",
+              "french": "absolument",
+              "chinese": "絕對地",
+              "english": "absolutely",
+              "part_of_speech": "adverb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V151",
+        "fr": "un problème",
+        "zh_TW": "問題",
+        "en": "problem",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_151",
+              "french": "un problème",
+              "chinese": "問題",
+              "english": "problem",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V152",
+        "fr": "se concentrer sur",
+        "zh_TW": "專注於",
+        "en": "to focus on",
+        "pos": "expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_152",
+              "french": "se concentrer sur",
+              "chinese": "專注於",
+              "english": "to focus on",
+              "part_of_speech": "expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V153",
+        "fr": "l’avenir / le futur",
+        "zh_TW": "未來",
+        "en": "future",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_153",
+              "french": "l’avenir / le futur",
+              "chinese": "未來",
+              "english": "future",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V155",
+        "fr": "détruire",
+        "zh_TW": "破壞、摧毀",
+        "en": "to destroy",
+        "pos": "verb",
+        "example_fr": "Les humains ont détruit la nature.",
+        "example_zh_TW": "人類破壞了大自然。",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_155",
+              "french": "détruire",
+              "chinese": "破壞、摧毀",
+              "english": "to destroy",
+              "part_of_speech": "verb",
+              "example_fr": "Les humains ont détruit la nature.",
+              "example_zh": "人類破壞了大自然。",
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V156",
+        "fr": "détruit / détruite",
+        "zh_TW": "被摧毀的；détruire 過去分詞",
+        "en": "destroyed",
+        "pos": "participle/adjective",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_156",
+              "french": "détruit / détruite",
+              "chinese": "被摧毀的；détruire 過去分詞",
+              "english": "destroyed",
+              "part_of_speech": "participle/adjective",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V157",
+        "fr": "la destruction",
+        "zh_TW": "破壞、毀滅",
+        "en": "destruction",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_157",
+              "french": "la destruction",
+              "chinese": "破壞、毀滅",
+              "english": "destruction",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V158",
+        "fr": "les animaux",
+        "zh_TW": "動物",
+        "en": "animals",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_158",
+              "french": "les animaux",
+              "chinese": "動物",
+              "english": "animals",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V159",
+        "fr": "la planète",
+        "zh_TW": "星球、行星",
+        "en": "planet",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_159",
+              "french": "la planète",
+              "chinese": "星球、行星",
+              "english": "planet",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V160",
+        "fr": "le colonialisme",
+        "zh_TW": "殖民主義",
+        "en": "colonialism",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_160",
+              "french": "le colonialisme",
+              "chinese": "殖民主義",
+              "english": "colonialism",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V161",
+        "fr": "une autre forme de",
+        "zh_TW": "另一種形式的",
+        "en": "another form of",
+        "pos": "expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_161",
+              "french": "une autre forme de",
+              "chinese": "另一種形式的",
+              "english": "another form of",
+              "part_of_speech": "expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V162",
+        "fr": "encore",
+        "zh_TW": "再次、仍然",
+        "en": "again / still",
+        "pos": "adverb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_162",
+              "french": "encore",
+              "chinese": "再次、仍然",
+              "english": "again / still",
+              "part_of_speech": "adverb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V163",
+        "fr": "la même chose",
+        "zh_TW": "同樣的事情",
+        "en": "the same thing",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_163",
+              "french": "la même chose",
+              "chinese": "同樣的事情",
+              "english": "the same thing",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V164",
+        "fr": "avoir besoin de",
+        "zh_TW": "需要",
+        "en": "to need",
+        "pos": "expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_164",
+              "french": "avoir besoin de",
+              "chinese": "需要",
+              "english": "to need",
+              "part_of_speech": "expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V165",
+        "fr": "de plus en plus",
+        "zh_TW": "越來越多",
+        "en": "more and more",
+        "pos": "adverbial",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_165",
+              "french": "de plus en plus",
+              "chinese": "越來越多",
+              "english": "more and more",
+              "part_of_speech": "adverbial",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V166",
+        "fr": "l’argent",
+        "zh_TW": "金錢",
+        "en": "money",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_166",
+              "french": "l’argent",
+              "chinese": "金錢",
+              "english": "money",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V168",
+        "fr": "le climat",
+        "zh_TW": "氣候",
+        "en": "climate",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_168",
+              "french": "le climat",
+              "chinese": "氣候",
+              "english": "climate",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V169",
+        "fr": "une maladie",
+        "zh_TW": "疾病",
+        "en": "illness",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_169",
+              "french": "une maladie",
+              "chinese": "疾病",
+              "english": "illness",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V171",
+        "fr": "lutter contre",
+        "zh_TW": "對抗",
+        "en": "to fight against",
+        "pos": "expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_171",
+              "french": "lutter contre",
+              "chinese": "對抗",
+              "english": "to fight against",
+              "part_of_speech": "expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V173",
+        "fr": "la littérature",
+        "zh_TW": "文學",
+        "en": "literature",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_173",
+              "french": "la littérature",
+              "chinese": "文學",
+              "english": "literature",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V174",
+        "fr": "compétitif / compétitive",
+        "zh_TW": "有競爭力的",
+        "en": "competitive",
+        "pos": "adjective",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_174",
+              "french": "compétitif / compétitive",
+              "chinese": "有競爭力的",
+              "english": "competitive",
+              "part_of_speech": "adjective",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V175",
+        "fr": "avoir un avantage",
+        "zh_TW": "具有優勢",
+        "en": "to have an advantage",
+        "pos": "expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_175",
+              "french": "avoir un avantage",
+              "chinese": "具有優勢",
+              "english": "to have an advantage",
+              "part_of_speech": "expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V176",
+        "fr": "donner des instructions",
+        "zh_TW": "下指令",
+        "en": "to give instructions",
+        "pos": "expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_176",
+              "french": "donner des instructions",
+              "chinese": "下指令",
+              "english": "to give instructions",
+              "part_of_speech": "expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V177",
+        "fr": "savoir",
+        "zh_TW": "知道；懂得如何",
+        "en": "to know / know how",
+        "pos": "verb",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_177",
+              "french": "savoir",
+              "chinese": "知道；懂得如何",
+              "english": "to know / know how",
+              "part_of_speech": "verb",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-V178",
+        "fr": "poser les bonnes questions",
+        "zh_TW": "提出好的問題",
+        "en": "to ask the right questions",
+        "pos": "expression",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_178",
+              "french": "poser les bonnes questions",
+              "chinese": "提出好的問題",
+              "english": "to ask the right questions",
+              "part_of_speech": "expression",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "id": "U17-G008",
+        "name": "Passé composé：avoir + détruit",
+        "explanation_zh_TW": "détruire 的過去分詞是 détruit；使用 avoir 構成複合過去式。",
+        "formation": "avoir 現在式 + détruit。現在式：je détruis, tu détruis, il détruit, nous détruisons, vous détruisez, ils détruisent。",
+        "usage": "描述過去已發生的破壞。",
+        "examples": [
+          {
+            "fr": "Les humains ont détruit la nature.",
+            "zh_TW": "人類破壞了大自然。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "ont"
+              },
+              {
+                "kind": "form",
+                "text": "détruit"
+              }
+            ]
+          },
+          {
+            "fr": "Nous avons détruit notre planète.",
+            "zh_TW": "我們已經破壞了我們的星球。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "avons"
+              },
+              {
+                "kind": "form",
+                "text": "détruit"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [
+          "détruire 的過去分詞不是 détrué，而是 détruit。"
+        ],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "grammar_008",
+              "title": "Passé composé：avoir + détruit",
+              "unit_id": "unit_04",
+              "level": "A2",
+              "explanation_zh": "détruire 的過去分詞是 détruit；使用 avoir 構成複合過去式。",
+              "formation": "avoir 現在式 + détruit。現在式：je détruis, tu détruis, il détruit, nous détruisons, vous détruisez, ils détruisent。",
+              "usage": "描述過去已發生的破壞。",
+              "examples": [
+                {
+                  "fr": "Les humains ont détruit la nature.",
+                  "zh": "人類破壞了大自然。"
+                },
+                {
+                  "fr": "Nous avons détruit notre planète.",
+                  "zh": "我們已經破壞了我們的星球。"
+                }
+              ],
+              "common_mistakes": [
+                "détruire 的過去分詞不是 détrué，而是 détruit。"
+              ],
+              "comparisons": [],
+              "source_type": [
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-G009",
+        "name": "Détruit：形容詞／過去分詞配合",
+        "explanation_zh_TW": "détruit 可作現在式 il détruit、過去分詞或形容詞；形容詞及被動結構中需按主詞性數配合。",
+        "formation": "détruit (m.sg.), détruite (f.sg.), détruits (m.pl.), détruites (f.pl.)。被動：être + participe passé。",
+        "usage": "描述破壞的狀態或被動。",
+        "examples": [
+          {
+            "fr": "Il détruit la planète.",
+            "zh_TW": "他正在破壞地球。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "détruit"
+              }
+            ]
+          },
+          {
+            "fr": "Il a détruit la planète.",
+            "zh_TW": "他破壞了地球。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "a"
+              },
+              {
+                "kind": "form",
+                "text": "détruit"
+              }
+            ]
+          },
+          {
+            "fr": "La planète est détruite.",
+            "zh_TW": "地球被摧毀了。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "est"
+              },
+              {
+                "kind": "form",
+                "text": "détruite"
+              }
+            ]
+          },
+          {
+            "fr": "Beaucoup d’habitats naturels ont été détruits.",
+            "zh_TW": "許多自然棲地已經遭到破壞。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "ont été"
+              },
+              {
+                "kind": "form",
+                "text": "détruits"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [
+          "錯：La planète est détruit；正：La planète est détruite。"
+        ],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2-B1",
+            "record": {
+              "id": "grammar_009",
+              "title": "Détruit：形容詞／過去分詞配合",
+              "unit_id": "unit_04",
+              "level": "A2-B1",
+              "explanation_zh": "détruit 可作現在式 il détruit、過去分詞或形容詞；形容詞及被動結構中需按主詞性數配合。",
+              "formation": "détruit (m.sg.), détruite (f.sg.), détruits (m.pl.), détruites (f.pl.)。被動：être + participe passé。",
+              "usage": "描述破壞的狀態或被動。",
+              "examples": [
+                {
+                  "fr": "Il détruit la planète.",
+                  "zh": "他正在破壞地球。"
+                },
+                {
+                  "fr": "Il a détruit la planète.",
+                  "zh": "他破壞了地球。"
+                },
+                {
+                  "fr": "La planète est détruite.",
+                  "zh": "地球被摧毀了。"
+                },
+                {
+                  "fr": "Beaucoup d’habitats naturels ont été détruits.",
+                  "zh": "許多自然棲地已經遭到破壞。"
+                }
+              ],
+              "common_mistakes": [
+                "錯：La planète est détruit；正：La planète est détruite。"
+              ],
+              "comparisons": [],
+              "source_type": [
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-G010",
+        "name": "Nombreux：形容詞性數變化與 trop de",
+        "explanation_zh_TW": "nombreux 用於形容複數名詞或群體；trop de + 名詞也可表示太多。",
+        "formation": "masc.sg nombreux; fem.sg nombreuse; masc.pl nombreux; fem.pl nombreuses。être + trop nombreux；trop de + nom。",
+        "usage": "討論人口、數量。",
+        "examples": [
+          {
+            "fr": "Les êtres humains sont trop nombreux sur Terre.",
+            "zh_TW": "地球上的人類太多了。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "trop"
+              },
+              {
+                "kind": "form",
+                "text": "nombreux"
+              }
+            ]
+          },
+          {
+            "fr": "Il y a trop de personnes dans cette ville.",
+            "zh_TW": "這座城市有太多人。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "trop de"
+              }
+            ]
+          },
+          {
+            "fr": "Nous sommes trop nombreux dans cette salle.",
+            "zh_TW": "這個房間裡的人太多了。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "trop"
+              },
+              {
+                "kind": "form",
+                "text": "nombreux"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [
+          "trop nombreux 修飾人群；trop de personnes 直接修飾名詞。"
+        ],
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "grammar_010",
+              "title": "Nombreux：形容詞性數變化與 trop de",
+              "unit_id": "unit_04",
+              "level": "A2",
+              "explanation_zh": "nombreux 用於形容複數名詞或群體；trop de + 名詞也可表示太多。",
+              "formation": "masc.sg nombreux; fem.sg nombreuse; masc.pl nombreux; fem.pl nombreuses。être + trop nombreux；trop de + nom。",
+              "usage": "討論人口、數量。",
+              "examples": [
+                {
+                  "fr": "Les êtres humains sont trop nombreux sur Terre.",
+                  "zh": "地球上的人類太多了。"
+                },
+                {
+                  "fr": "Il y a trop de personnes dans cette ville.",
+                  "zh": "這座城市有太多人。"
+                },
+                {
+                  "fr": "Nous sommes trop nombreux dans cette salle.",
+                  "zh": "這個房間裡的人太多了。"
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [
+                "trop nombreux 修飾人群；trop de personnes 直接修飾名詞。"
+              ],
+              "source_type": [
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-G014",
+        "name": "Savoir + infinitif",
+        "explanation_zh_TW": "savoir + 原形動詞表示懂得如何做某事。",
+        "formation": "savoir（變位）+ infinitif；ils savent donner。",
+        "usage": "討論使用 AI 的能力。",
+        "examples": [
+          {
+            "fr": "Les personnes qui savent donner des instructions à l’intelligence artificielle auront un avantage.",
+            "zh_TW": "懂得向人工智慧下指令的人會有優勢。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "savent"
+              },
+              {
+                "kind": "structure",
+                "text": "donner"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "grammar_014",
+              "title": "Savoir + infinitif",
+              "unit_id": "unit_04",
+              "level": "A2",
+              "explanation_zh": "savoir + 原形動詞表示懂得如何做某事。",
+              "formation": "savoir（變位）+ infinitif；ils savent donner。",
+              "usage": "討論使用 AI 的能力。",
+              "examples": [
+                {
+                  "fr": "Les personnes qui savent donner des instructions à l’intelligence artificielle auront un avantage.",
+                  "zh": "懂得向人工智慧下指令的人會有優勢。"
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [],
+              "source_type": [
+                "user",
+                "assistant"
+              ],
+              "related_unit_ids": [
+                "unit_02"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-G015",
+        "name": "Qui：關係代名詞作主詞",
+        "explanation_zh_TW": "qui 連接關係子句，作子句主詞，指前面的 les personnes。",
+        "formation": "nom + qui + verbe。",
+        "usage": "描述具有某項能力的人。",
+        "examples": [
+          {
+            "fr": "Les personnes qui ont étudié la littérature et qui savent donner des instructions à l’intelligence artificielle seront les plus compétitives.",
+            "zh_TW": "學過文學且懂得向 AI 下指令的人將最有競爭力。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "qui"
+              },
+              {
+                "kind": "structure",
+                "text": "qui"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2-B1",
+            "record": {
+              "id": "grammar_015",
+              "title": "Qui：關係代名詞作主詞",
+              "unit_id": "unit_04",
+              "level": "A2-B1",
+              "explanation_zh": "qui 連接關係子句，作子句主詞，指前面的 les personnes。",
+              "formation": "nom + qui + verbe。",
+              "usage": "描述具有某項能力的人。",
+              "examples": [
+                {
+                  "fr": "Les personnes qui ont étudié la littérature et qui savent donner des instructions à l’intelligence artificielle seront les plus compétitives.",
+                  "zh": "學過文學且懂得向 AI 下指令的人將最有競爭力。"
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-G025",
+        "name": "Améliorer / résoudre / lutter contre / protéger",
+        "explanation_zh_TW": "améliorer 讓狀況變好；résoudre 解決問題；lutter contre 對抗；protéger 保護。",
+        "formation": "améliorer + objet；résoudre + problème；lutter contre + nom；protéger + nom。",
+        "usage": "討論氣候與疾病。",
+        "examples": [
+          {
+            "fr": "Améliorer la qualité de vie.",
+            "zh_TW": "改善生活品質。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Améliorer"
+              }
+            ]
+          },
+          {
+            "fr": "Résoudre un problème.",
+            "zh_TW": "解決問題。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Résoudre"
+              }
+            ]
+          },
+          {
+            "fr": "Lutter contre le changement climatique.",
+            "zh_TW": "對抗氣候變遷。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Lutter contre"
+              }
+            ]
+          },
+          {
+            "fr": "Protéger notre planète.",
+            "zh_TW": "保護地球。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Protéger"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2-B1",
+            "record": {
+              "id": "grammar_025",
+              "title": "Améliorer / résoudre / lutter contre / protéger",
+              "unit_id": "unit_04",
+              "level": "A2-B1",
+              "explanation_zh": "améliorer 讓狀況變好；résoudre 解決問題；lutter contre 對抗；protéger 保護。",
+              "formation": "améliorer + objet；résoudre + problème；lutter contre + nom；protéger + nom。",
+              "usage": "討論氣候與疾病。",
+              "examples": [
+                {
+                  "fr": "Améliorer la qualité de vie.",
+                  "zh": "改善生活品質。"
+                },
+                {
+                  "fr": "Résoudre un problème.",
+                  "zh": "解決問題。"
+                },
+                {
+                  "fr": "Lutter contre le changement climatique.",
+                  "zh": "對抗氣候變遷。"
+                },
+                {
+                  "fr": "Protéger notre planète.",
+                  "zh": "保護地球。"
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [],
+              "source_type": [
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-G026",
+        "name": "Égoïste / cupide",
+        "explanation_zh_TW": "égoïste 強調自私、只顧自己；cupide 強調對金錢或物質利益的貪婪。",
+        "formation": "être égoïste / être cupide；la cupidité = 貪婪。",
+        "usage": "討論人性。",
+        "examples": [
+          {
+            "fr": "Les êtres humains sont parfois cupides.",
+            "zh_TW": "人類有時候很貪婪。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "cupides"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "grammar_026",
+              "title": "Égoïste / cupide",
+              "unit_id": "unit_04",
+              "level": "A2",
+              "explanation_zh": "égoïste 強調自私、只顧自己；cupide 強調對金錢或物質利益的貪婪。",
+              "formation": "être égoïste / être cupide；la cupidité = 貪婪。",
+              "usage": "討論人性。",
+              "examples": [
+                {
+                  "fr": "Les êtres humains sont parfois cupides.",
+                  "zh": "人類有時候很貪婪。"
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [],
+              "source_type": [
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-G027",
+        "name": "De plus en plus / beaucoup trop de",
+        "explanation_zh_TW": "de plus en plus 表示越來越……；beaucoup trop de 表示實在太多。",
+        "formation": "de plus en plus de + nom；beaucoup trop de + nom。",
+        "usage": "討論人口與資源需求。",
+        "examples": [
+          {
+            "fr": "On a besoin de plus en plus de ressources.",
+            "zh_TW": "我們需要越來越多資源。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "de plus en plus de"
+              }
+            ]
+          },
+          {
+            "fr": "Il y a beaucoup trop de personnes sur Terre.",
+            "zh_TW": "地球上的人實在太多了。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "beaucoup trop de"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "grammar_027",
+              "title": "De plus en plus / beaucoup trop de",
+              "unit_id": "unit_04",
+              "level": "A2",
+              "explanation_zh": "de plus en plus 表示越來越……；beaucoup trop de 表示實在太多。",
+              "formation": "de plus en plus de + nom；beaucoup trop de + nom。",
+              "usage": "討論人口與資源需求。",
+              "examples": [
+                {
+                  "fr": "On a besoin de plus en plus de ressources.",
+                  "zh": "我們需要越來越多資源。"
+                },
+                {
+                  "fr": "Il y a beaucoup trop de personnes sur Terre.",
+                  "zh": "地球上的人實在太多了。"
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [],
+              "source_type": [
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-G028",
+        "name": "Conditionnel présent：pourrait / pourraient",
+        "explanation_zh_TW": "討論未來可能性時，助理曾用 pourrait / pourraient 表示「可能會」，與確定性較高的 futur simple 有差異。",
+        "formation": "pouvoir au conditionnel présent：je pourrais, il pourrait, ils pourraient。",
+        "usage": "提出假設而非確定預測。",
+        "examples": [
+          {
+            "fr": "Cela pourrait créer beaucoup de problèmes.",
+            "zh_TW": "這可能造成很多問題。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "pourrait"
+              }
+            ]
+          },
+          {
+            "fr": "Certaines évolutions pourraient être bénéfiques pour les animaux.",
+            "zh_TW": "某些改變可能對動物有益。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "pourraient"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [
+          "futur simple：sera（將會）；conditionnel：pourrait（可能會）。"
+        ],
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "B1",
+            "record": {
+              "id": "grammar_028",
+              "title": "Conditionnel présent：pourrait / pourraient",
+              "unit_id": "unit_04",
+              "level": "B1",
+              "explanation_zh": "討論未來可能性時，助理曾用 pourrait / pourraient 表示「可能會」，與確定性較高的 futur simple 有差異。",
+              "formation": "pouvoir au conditionnel présent：je pourrais, il pourrait, ils pourraient。",
+              "usage": "提出假設而非確定預測。",
+              "examples": [
+                {
+                  "fr": "Cela pourrait créer beaucoup de problèmes.",
+                  "zh": "這可能造成很多問題。"
+                },
+                {
+                  "fr": "Certaines évolutions pourraient être bénéfiques pour les animaux.",
+                  "zh": "某些改變可能對動物有益。"
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [
+                "futur simple：sera（將會）；conditionnel：pourrait（可能會）。"
+              ],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      }
+    ],
+    "expressions": [
+      {
+        "id": "U17-E039",
+        "fr": "Peut-être que dans cent ans, il y aura trop d’êtres humains sur Terre.",
+        "zh_TW": "也許一百年後地球上會有太多人。",
+        "context_zh_TW": "社會討論",
+        "pattern": "peut-être que + proposition",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_039",
+              "french": "Peut-être que dans cent ans, il y aura trop d’êtres humains sur Terre.",
+              "chinese": "也許一百年後地球上會有太多人。",
+              "context": "社會討論",
+              "pattern": "peut-être que + proposition",
+              "unit_id": "unit_04",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-E040",
+        "fr": "Nous devons penser à une solution pour l’avenir.",
+        "zh_TW": "我們必須為未來想解決方案。",
+        "context_zh_TW": "提出建議",
+        "pattern": "devoir + infinitif",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_040",
+              "french": "Nous devons penser à une solution pour l’avenir.",
+              "chinese": "我們必須為未來想解決方案。",
+              "context": "提出建議",
+              "pattern": "devoir + infinitif",
+              "unit_id": "unit_04",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-E041",
+        "fr": "C’est peut-être bon pour les animaux.",
+        "zh_TW": "這對動物可能是好事。",
+        "context_zh_TW": "討論環境",
+        "pattern": "être bon pour + nom",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_041",
+              "french": "C’est peut-être bon pour les animaux.",
+              "chinese": "這對動物可能是好事。",
+              "context": "討論環境",
+              "pattern": "être bon pour + nom",
+              "unit_id": "unit_04",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-E042",
+        "fr": "C’est une autre forme de colonialisme.",
+        "zh_TW": "這是另一種形式的殖民主義。",
+        "context_zh_TW": "表達批評",
+        "pattern": "c’est une autre forme de + nom",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_042",
+              "french": "C’est une autre forme de colonialisme.",
+              "chinese": "這是另一種形式的殖民主義。",
+              "context": "表達批評",
+              "pattern": "c’est une autre forme de + nom",
+              "unit_id": "unit_04",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-E043",
+        "fr": "On a besoin de plus en plus de ressources.",
+        "zh_TW": "我們需要越來越多資源。",
+        "context_zh_TW": "資源討論",
+        "pattern": "avoir besoin de plus en plus de + nom",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_043",
+              "french": "On a besoin de plus en plus de ressources.",
+              "chinese": "我們需要越來越多資源。",
+              "context": "資源討論",
+              "pattern": "avoir besoin de plus en plus de + nom",
+              "unit_id": "unit_04",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-E044",
+        "fr": "Avec cet argent, on peut améliorer les choses.",
+        "zh_TW": "有這筆錢，我們可以改善現況。",
+        "context_zh_TW": "政策討論",
+        "pattern": "Avec + nom, on peut + infinitif",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_044",
+              "french": "Avec cet argent, on peut améliorer les choses.",
+              "chinese": "有這筆錢，我們可以改善現況。",
+              "context": "政策討論",
+              "pattern": "Avec + nom, on peut + infinitif",
+              "unit_id": "unit_04",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-E045",
+        "fr": "Au lieu d’explorer d’autres planètes, on pourrait résoudre les problèmes sur Terre.",
+        "zh_TW": "與其探索其他星球，我們可以先解決地球問題。",
+        "context_zh_TW": "辯論",
+        "pattern": "au lieu de + infinitif",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_045",
+              "french": "Au lieu d’explorer d’autres planètes, on pourrait résoudre les problèmes sur Terre.",
+              "chinese": "與其探索其他星球，我們可以先解決地球問題。",
+              "context": "辯論",
+              "pattern": "au lieu de + infinitif",
+              "unit_id": "unit_04",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-E046",
+        "fr": "Certaines personnes disent qu’à l’avenir, les personnes qui ont étudié la littérature seront les plus compétitives.",
+        "zh_TW": "有人說未來學文學的人會最有競爭力。",
+        "context_zh_TW": "AI 課堂討論",
+        "pattern": "Certaines personnes disent que + proposition",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_046",
+              "french": "Certaines personnes disent qu’à l’avenir, les personnes qui ont étudié la littérature seront les plus compétitives.",
+              "chinese": "有人說未來學文學的人會最有競爭力。",
+              "context": "AI 課堂討論",
+              "pattern": "Certaines personnes disent que + proposition",
+              "unit_id": "unit_04",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-E047",
+        "fr": "J’ai entendu dire que les personnes qui étudient la littérature auront un avantage.",
+        "zh_TW": "我聽說學文學的人將有優勢。",
+        "context_zh_TW": "轉述觀點",
+        "pattern": "J’ai entendu dire que + proposition",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_047",
+              "french": "J’ai entendu dire que les personnes qui étudient la littérature auront un avantage.",
+              "chinese": "我聽說學文學的人將有優勢。",
+              "context": "轉述觀點",
+              "pattern": "J’ai entendu dire que + proposition",
+              "unit_id": "unit_04",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U17-E048",
+        "fr": "Parce qu’ils savent utiliser les mots de manière précise et poser les bonnes questions.",
+        "zh_TW": "因為他們懂得精確用字並提出好的問題。",
+        "context_zh_TW": "AI 課堂討論",
+        "pattern": "savoir + infinitif",
+        "sources": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_048",
+              "french": "Parce qu’ils savent utiliser les mots de manière précise et poser les bonnes questions.",
+              "chinese": "因為他們懂得精確用字並提出好的問題。",
+              "context": "AI 課堂討論",
+              "pattern": "savoir + infinitif",
+              "unit_id": "unit_04",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      }
+    ],
+    "learning_notes": [
+      {
+        "file": "french_notes_2026-10-15_units_01-04.json",
+        "level": "A2",
+        "record": {
+          "id": "note_013",
+          "title": "科技與人性課堂討論",
+          "content_zh": "口語逐字稿提到人類自私、貪婪、人口過多、自然棲地遭破壞；另一段把對其他星球的擴張比作另一種殖民主義，並討論應否將金錢與發明投入氣候與疾病問題。此為課堂意見，並非經驗事實。",
+          "examples": [
+            {
+              "fr": "C’est une autre forme de colonialisme.",
+              "zh": "這是另一種形式的殖民主義。"
+            }
+          ],
+          "unit_id": "unit_04",
+          "source_type": "user"
+        }
+      },
+      {
+        "file": "french_notes_2026-10-15_units_01-04.json",
+        "level": "A2",
+        "record": {
+          "id": "note_014",
+          "title": "文學與 AI 指令能力的課堂觀點",
+          "content_zh": "使用者想表達「有人認為未來學文學、懂得向 AI 下指令的人會更有競爭力」。此為轉述觀點，不是已證實的未來預測。",
+          "examples": [
+            {
+              "fr": "Certaines personnes disent qu’à l’avenir, les personnes qui ont étudié la littérature et qui savent donner des instructions à l’intelligence artificielle seront les plus compétitives.",
+              "zh": "有人說未來學過文學、懂得向人工智慧下指令的人最有競爭力。"
+            }
+          ],
+          "unit_id": "unit_04",
+          "source_type": "user"
+        }
+      }
+    ],
+    "corrections": [],
+    "import_sources": [
+      {
+        "file": "french_notes_2026-10-15_units_01-04.json",
+        "level": "A2",
+        "unit": {
+          "id": "unit_04",
+          "title": "Humanité, environnement et technologie",
+          "topics": [
+            "population",
+            "cupidité",
+            "colonialisme",
+            "climat",
+            "IA"
+          ]
+        },
+        "lesson_date": "2026-10-15",
+        "schema_version": "1.0",
+        "document_type": "french_learning_notes",
+        "source_conversation": "current_conversation_only",
+        "archived_notes": [
+          {
+            "file": "french_notes_2026-10-15_units_01-04.json",
+            "level": "A2",
+            "record": {
+              "id": "note_004",
+              "title": "課堂逐字稿的辨識限制",
+              "content_zh": "兩段討論人類、殖民主義、科技的逐字稿存在語音辨識斷句、錯詞與不完整句子；僅保留可辨識的主題、詞彙及已討論的自然改寫，不將其視為使用者親自寫錯的法文。",
+              "examples": [],
+              "unit_id": "unit_04",
+              "source_type": "user"
+            }
+          }
+        ]
+      }
+    ],
+    "vocabulary_refs": [
+      {
+        "unit_id": "unit_05",
+        "entry_id": "U05-V015",
+        "source": {
+          "file": "french_notes_2026-10-15_units_01-04.json",
+          "level": "A2",
+          "record": {
+            "id": "vocab_137",
+            "french": "un projet",
+            "chinese": "計畫、專案",
+            "english": "project",
+            "part_of_speech": "noun",
+            "example_fr": null,
+            "example_zh": null,
+            "unit_id": "unit_04",
+            "source_type": "user"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_04",
+        "entry_id": "U04-V052",
+        "source": {
+          "file": "french_notes_2026-10-15_units_01-04.json",
+          "level": "A2",
+          "record": {
+            "id": "vocab_154",
+            "french": "une solution",
+            "chinese": "解決方案",
+            "english": "solution",
+            "part_of_speech": "noun",
+            "example_fr": null,
+            "example_zh": null,
+            "unit_id": "unit_04",
+            "source_type": "user"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_05",
+        "entry_id": "U05-V012",
+        "source": {
+          "file": "french_notes_2026-10-15_units_01-04.json",
+          "level": "A2",
+          "record": {
+            "id": "vocab_167",
+            "french": "améliorer",
+            "chinese": "改善",
+            "english": "to improve",
+            "part_of_speech": "verb",
+            "example_fr": null,
+            "example_zh": null,
+            "unit_id": "unit_04",
+            "source_type": "user"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_04",
+        "entry_id": "U04-V049",
+        "source": {
+          "file": "french_notes_2026-10-15_units_01-04.json",
+          "level": "A2",
+          "record": {
+            "id": "vocab_170",
+            "french": "résoudre",
+            "chinese": "解決",
+            "english": "to solve",
+            "part_of_speech": "verb",
+            "example_fr": null,
+            "example_zh": null,
+            "unit_id": "unit_04",
+            "source_type": "user"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_05",
+        "entry_id": "U05-V010",
+        "source": {
+          "file": "french_notes_2026-10-15_units_01-04.json",
+          "level": "A2",
+          "record": {
+            "id": "vocab_172",
+            "french": "protéger",
+            "chinese": "保護",
+            "english": "to protect",
+            "part_of_speech": "verb",
+            "example_fr": null,
+            "example_zh": null,
+            "unit_id": "unit_04",
+            "source_type": "user"
+          }
+        }
+      }
+    ]
+  },
+  "activity": {
+    "title_zh": "人類、環境與科技",
+    "reading": {
+      "title": "Deux points de vue discutés en cours",
+      "title_en": "Two Viewpoints Discussed in Class",
+      "pairs": [
+        [
+          "C’est une autre forme de colonialisme.",
+          "It’s another form of colonialism."
+        ],
+        [
+          "Certaines personnes disent qu’à l’avenir,",
+          "Some people say that in the future,"
+        ],
+        [
+          "les personnes qui ont étudié la littérature",
+          "people who have studied literature"
+        ],
+        [
+          "et qui savent donner des instructions à l’intelligence artificielle",
+          "and know how to give instructions to AI"
+        ],
+        [
+          "seront les plus compétitives.",
+          "will be the most competitive."
+        ]
+      ],
+      "zh": "這是另一種形式的殖民主義。有人說未來學過文學、懂得向人工智慧下指令的人最有競爭力。",
+      "sources": [
+        {
+          "file": "french_notes_2026-10-15_units_01-04.json",
+          "level": "A2",
+          "record": {
+            "id": "note_013",
+            "title": "科技與人性課堂討論",
+            "content_zh": "口語逐字稿提到人類自私、貪婪、人口過多、自然棲地遭破壞；另一段把對其他星球的擴張比作另一種殖民主義，並討論應否將金錢與發明投入氣候與疾病問題。此為課堂意見，並非經驗事實。",
+            "examples": [
+              {
+                "fr": "C’est une autre forme de colonialisme.",
+                "zh": "這是另一種形式的殖民主義。"
+              }
+            ],
+            "unit_id": "unit_04",
+            "source_type": "user"
+          }
+        },
+        {
+          "file": "french_notes_2026-10-15_units_01-04.json",
+          "level": "A2",
+          "record": {
+            "id": "note_014",
+            "title": "文學與 AI 指令能力的課堂觀點",
+            "content_zh": "使用者想表達「有人認為未來學文學、懂得向 AI 下指令的人會更有競爭力」。此為轉述觀點，不是已證實的未來預測。",
+            "examples": [
+              {
+                "fr": "Certaines personnes disent qu’à l’avenir, les personnes qui ont étudié la littérature et qui savent donner des instructions à l’intelligence artificielle seront les plus compétitives.",
+                "zh": "有人說未來學過文學、懂得向人工智慧下指令的人最有競爭力。"
+              }
+            ],
+            "unit_id": "unit_04",
+            "source_type": "user"
+          }
+        }
+      ]
+    },
+    "grammar": {}
+  }
+}

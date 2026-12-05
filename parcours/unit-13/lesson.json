@@ -1,0 +1,1425 @@
+{
+  "unit": {
+    "id": "unit_13",
+    "title_fr": "Règles sociales et vie publique",
+    "title_zh_TW": "社會規範、公共生活與課堂逐字稿",
+    "level": "A2",
+    "topics_zh_TW": [
+      "社會規範",
+      "公共生活與逐字稿"
+    ],
+    "vocabulary": [
+      {
+        "id": "U13-V001",
+        "fr": "un cendrier",
+        "zh_TW": "菸灰缸",
+        "en": "an ashtray",
+        "pos": "noun",
+        "example_fr": "Il y a des cendriers.",
+        "example_zh_TW": "有菸灰缸。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_054",
+              "french": "un cendrier",
+              "chinese": "菸灰缸",
+              "english": "an ashtray",
+              "part_of_speech": "noun",
+              "example_fr": "Il y a des cendriers.",
+              "example_zh": "有菸灰缸。",
+              "unit_id": "unit_04",
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U13-V002",
+        "fr": "le tabac",
+        "zh_TW": "菸草",
+        "en": "tobacco",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_055",
+              "french": "le tabac",
+              "chinese": "菸草",
+              "english": "tobacco",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U13-V003",
+        "fr": "la fumée",
+        "zh_TW": "煙霧",
+        "en": "smoke",
+        "pos": "noun",
+        "example_fr": "Il y a trop de fumée dans le café.",
+        "example_zh_TW": "咖啡廳有太多煙。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_056",
+              "french": "la fumée",
+              "chinese": "煙霧",
+              "english": "smoke",
+              "part_of_speech": "noun",
+              "example_fr": "Il y a trop de fumée dans le café.",
+              "example_zh": "咖啡廳有太多煙。",
+              "unit_id": "unit_04",
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U13-V004",
+        "fr": "fumer",
+        "zh_TW": "抽菸",
+        "en": "to smoke",
+        "pos": "verb",
+        "example_fr": "C'est interdit de fumer ici.",
+        "example_zh_TW": "這裡禁止吸菸。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_057",
+              "french": "fumer",
+              "chinese": "抽菸",
+              "english": "to smoke",
+              "part_of_speech": "verb",
+              "example_fr": "C'est interdit de fumer ici.",
+              "example_zh": "這裡禁止吸菸。",
+              "unit_id": "unit_04",
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U13-V005",
+        "fr": "un café",
+        "zh_TW": "咖啡廳；咖啡",
+        "en": "a café; coffee",
+        "pos": "noun",
+        "example_fr": "Dans le café, il y a des gens qui fument.",
+        "example_zh_TW": "在咖啡廳裡有人抽菸。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_058",
+              "french": "un café",
+              "chinese": "咖啡廳；咖啡",
+              "english": "a café; coffee",
+              "part_of_speech": "noun",
+              "example_fr": "Dans le café, il y a des gens qui fument.",
+              "example_zh": "在咖啡廳裡有人抽菸。",
+              "unit_id": "unit_04",
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U13-V006",
+        "fr": "une manifestation",
+        "zh_TW": "抗議、示威活動；也可指文化活動或表現",
+        "en": "a demonstration; a protest; an event",
+        "pos": "noun",
+        "example_fr": "Il y a une manifestation à Paris aujourd’hui.",
+        "example_zh_TW": "今天巴黎有示威活動。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_059",
+              "french": "une manifestation",
+              "chinese": "抗議、示威活動；也可指文化活動或表現",
+              "english": "a demonstration; a protest; an event",
+              "part_of_speech": "noun",
+              "example_fr": "Il y a une manifestation à Paris aujourd’hui.",
+              "example_zh": "今天巴黎有示威活動。",
+              "unit_id": "unit_04",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U13-V007",
+        "fr": "une manif",
+        "zh_TW": "示威遊行（口語）",
+        "en": "a protest (informal)",
+        "pos": "noun",
+        "example_fr": "Tu vas à la manif ?",
+        "example_zh_TW": "你要去參加示威嗎？",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_060",
+              "french": "une manif",
+              "chinese": "示威遊行（口語）",
+              "english": "a protest (informal)",
+              "part_of_speech": "noun",
+              "example_fr": "Tu vas à la manif ?",
+              "example_zh": "你要去參加示威嗎？",
+              "unit_id": "unit_04",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U13-V008",
+        "fr": "manifester",
+        "zh_TW": "示威、抗議",
+        "en": "to protest; to demonstrate",
+        "pos": "verb",
+        "example_fr": "Les étudiants manifestent contre la réforme.",
+        "example_zh_TW": "學生抗議改革。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_061",
+              "french": "manifester",
+              "chinese": "示威、抗議",
+              "english": "to protest; to demonstrate",
+              "part_of_speech": "verb",
+              "example_fr": "Les étudiants manifestent contre la réforme.",
+              "example_zh": "學生抗議改革。",
+              "unit_id": "unit_04",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U13-V009",
+        "fr": "un manifestant / une manifestante",
+        "zh_TW": "示威者",
+        "en": "a protester",
+        "pos": "noun",
+        "example_fr": null,
+        "example_zh_TW": null,
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_062",
+              "french": "un manifestant / une manifestante",
+              "chinese": "示威者",
+              "english": "a protester",
+              "part_of_speech": "noun",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_04",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U13-V010",
+        "fr": "une grève",
+        "zh_TW": "罷工",
+        "en": "a strike",
+        "pos": "noun",
+        "example_fr": "Les employés font grève.",
+        "example_zh_TW": "員工正在罷工。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_063",
+              "french": "une grève",
+              "chinese": "罷工",
+              "english": "a strike",
+              "part_of_speech": "noun",
+              "example_fr": "Les employés font grève.",
+              "example_zh": "員工正在罷工。",
+              "unit_id": "unit_04",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U13-V011",
+        "fr": "faire grève",
+        "zh_TW": "罷工",
+        "en": "to go on strike",
+        "pos": "verbal expression",
+        "example_fr": "Les employés font grève et organisent une manifestation.",
+        "example_zh_TW": "員工罷工並組織示威。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_064",
+              "french": "faire grève",
+              "chinese": "罷工",
+              "english": "to go on strike",
+              "part_of_speech": "verbal expression",
+              "example_fr": "Les employés font grève et organisent une manifestation.",
+              "example_zh": "員工罷工並組織示威。",
+              "unit_id": "unit_04",
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U13-V012",
+        "fr": "autorisé / autorisée",
+        "zh_TW": "允許的",
+        "en": "allowed; permitted",
+        "pos": "adjective",
+        "example_fr": "C'était autorisé de fumer à l'intérieur.",
+        "example_zh_TW": "以前允許在室內吸菸。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_065",
+              "french": "autorisé / autorisée",
+              "chinese": "允許的",
+              "english": "allowed; permitted",
+              "part_of_speech": "adjective",
+              "example_fr": "C'était autorisé de fumer à l'intérieur.",
+              "example_zh": "以前允許在室內吸菸。",
+              "unit_id": "unit_04",
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U13-V013",
+        "fr": "interdit / interdite",
+        "zh_TW": "禁止的",
+        "en": "forbidden; prohibited",
+        "pos": "adjective",
+        "example_fr": "Maintenant, c’est complètement interdit.",
+        "example_zh_TW": "現在這是完全禁止的。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_066",
+              "french": "interdit / interdite",
+              "chinese": "禁止的",
+              "english": "forbidden; prohibited",
+              "part_of_speech": "adjective",
+              "example_fr": "Maintenant, c’est complètement interdit.",
+              "example_zh": "現在這是完全禁止的。",
+              "unit_id": "unit_04",
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U13-V014",
+        "fr": "à l’époque",
+        "zh_TW": "當時、那個年代",
+        "en": "back then; at the time",
+        "pos": "adverbial phrase",
+        "example_fr": "À l’époque, c’était autorisé.",
+        "example_zh_TW": "當時這是被允許的。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_067",
+              "french": "à l’époque",
+              "chinese": "當時、那個年代",
+              "english": "back then; at the time",
+              "part_of_speech": "adverbial phrase",
+              "example_fr": "À l’époque, c’était autorisé.",
+              "example_zh": "當時這是被允許的。",
+              "unit_id": "unit_04",
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U13-V015",
+        "fr": "à l’intérieur",
+        "zh_TW": "在室內",
+        "en": "indoors",
+        "pos": "adverbial phrase",
+        "example_fr": "Fumer à l'intérieur.",
+        "example_zh_TW": "在室內吸菸。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_068",
+              "french": "à l’intérieur",
+              "chinese": "在室內",
+              "english": "indoors",
+              "part_of_speech": "adverbial phrase",
+              "example_fr": "Fumer à l'intérieur.",
+              "example_zh": "在室內吸菸。",
+              "unit_id": "unit_04",
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U13-V016",
+        "fr": "se plaindre",
+        "zh_TW": "抱怨",
+        "en": "to complain",
+        "pos": "pronominal verb",
+        "example_fr": "Elle se plaint parce qu’elle est malade.",
+        "example_zh_TW": "她因為身體不舒服而抱怨。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_069",
+              "french": "se plaindre",
+              "chinese": "抱怨",
+              "english": "to complain",
+              "part_of_speech": "pronominal verb",
+              "example_fr": "Elle se plaint parce qu’elle est malade.",
+              "example_zh": "她因為身體不舒服而抱怨。",
+              "unit_id": "unit_04",
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U13-V017",
+        "fr": "remarquer",
+        "zh_TW": "注意到",
+        "en": "to notice",
+        "pos": "verb",
+        "example_fr": "Une chose que je remarque à chaque fois que je regarde ce film.",
+        "example_zh_TW": "每次看這部電影，我都會注意到的一件事。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_070",
+              "french": "remarquer",
+              "chinese": "注意到",
+              "english": "to notice",
+              "part_of_speech": "verb",
+              "example_fr": "Une chose que je remarque à chaque fois que je regarde ce film.",
+              "example_zh": "每次看這部電影，我都會注意到的一件事。",
+              "unit_id": "unit_04",
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U13-V018",
+        "fr": "conseiller",
+        "zh_TW": "建議、推薦",
+        "en": "to recommend; to advise",
+        "pos": "verb",
+        "example_fr": "Est-ce que c’est un film que vous pourriez conseiller ?",
+        "example_zh_TW": "這是你們會推薦的電影嗎？",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_071",
+              "french": "conseiller",
+              "chinese": "建議、推薦",
+              "english": "to recommend; to advise",
+              "part_of_speech": "verb",
+              "example_fr": "Est-ce que c’est un film que vous pourriez conseiller ?",
+              "example_zh": "這是你們會推薦的電影嗎？",
+              "unit_id": "unit_04",
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U13-V019",
+        "fr": "avoir le droit de",
+        "zh_TW": "有權利／被允許做……",
+        "en": "to be allowed to",
+        "pos": "verbal expression",
+        "example_fr": "Vous avez le droit de ne pas aimer.",
+        "example_zh_TW": "你們有權利不喜歡。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_072",
+              "french": "avoir le droit de",
+              "chinese": "有權利／被允許做……",
+              "english": "to be allowed to",
+              "part_of_speech": "verbal expression",
+              "example_fr": "Vous avez le droit de ne pas aimer.",
+              "example_zh": "你們有權利不喜歡。",
+              "unit_id": "unit_04",
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U13-V020",
+        "fr": "flexible",
+        "zh_TW": "有彈性、寬鬆的",
+        "en": "flexible",
+        "pos": "adjective",
+        "example_fr": "Peut-être que c’était un peu flexible.",
+        "example_zh_TW": "當時也許比較寬鬆。",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "vocab_073",
+              "french": "flexible",
+              "chinese": "有彈性、寬鬆的",
+              "english": "flexible",
+              "part_of_speech": "adjective",
+              "example_fr": "Peut-être que c’était un peu flexible.",
+              "example_zh": "當時也許比較寬鬆。",
+              "unit_id": "unit_04",
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "id": "U13-G01",
+        "name": "代名動詞 se plaindre（現在式）",
+        "explanation_zh_TW": "se plaindre 為代名動詞，意為抱怨；主詞不同，反身代名詞也不同。",
+        "formation": "je me plains；tu te plains；il/elle se plaint（本對話曾列出的變化）",
+        "usage": "描述咖啡廳角色抱怨煙霧。",
+        "examples": [
+          {
+            "fr": "Elle se plaint parce qu’elle est malade.",
+            "zh_TW": "她因為身體不舒服而抱怨。",
+            "en": "She complains because she is sick.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "se"
+              },
+              {
+                "kind": "form",
+                "text": "plaint"
+              }
+            ]
+          },
+          {
+            "fr": "Elle se plaint parce qu’il y a trop de fumée.",
+            "zh_TW": "她因為煙太多而抱怨。",
+            "en": "She complains because there is too much smoke.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "se"
+              },
+              {
+                "kind": "form",
+                "text": "plaint"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "elle plaint",
+            "correct": "elle se plaint",
+            "why_zh": "此義須使用代名動詞 se plaindre。"
+          }
+        ],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2–B1",
+            "record": {
+              "id": "grammar_006",
+              "title": "代名動詞 se plaindre（現在式）",
+              "unit_id": "unit_04",
+              "level": "A2–B1",
+              "explanation_zh": "se plaindre 為代名動詞，意為抱怨；主詞不同，反身代名詞也不同。",
+              "formation": "je me plains；tu te plains；il/elle se plaint（本對話曾列出的變化）",
+              "usage": "描述咖啡廳角色抱怨煙霧。",
+              "examples": [
+                {
+                  "fr": "Elle se plaint parce qu’elle est malade.",
+                  "zh": "她因為身體不舒服而抱怨。",
+                  "en": "She complains because she is sick."
+                },
+                {
+                  "fr": "Elle se plaint parce qu’il y a trop de fumée.",
+                  "zh": "她因為煙太多而抱怨。",
+                  "en": "She complains because there is too much smoke."
+                }
+              ],
+              "common_mistakes": [
+                {
+                  "wrong": "elle plaint",
+                  "correct": "elle se plaint",
+                  "why_zh": "此義須使用代名動詞 se plaindre。"
+                }
+              ],
+              "comparisons": [],
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U13-G02",
+        "name": "形容詞 interdit / autorisé + de + 不定詞",
+        "explanation_zh_TW": "用 c’est interdit de / c’est autorisé de + infinitif 表示規範。實際口語常說 Il est interdit de… 或 On a le droit de…。",
+        "formation": "C’est interdit / autorisé de + infinitif；Il est interdit de + infinitif",
+        "usage": "討論室內禁菸、騎車安全規定。",
+        "examples": [
+          {
+            "fr": "C’est interdit de fumer ici.",
+            "zh_TW": "這裡禁止吸菸。",
+            "en": "Smoking is forbidden here.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "interdit"
+              },
+              {
+                "kind": "structure",
+                "text": "de fumer"
+              }
+            ]
+          },
+          {
+            "fr": "C’était autorisé de fumer à l’intérieur.",
+            "zh_TW": "以前允許在室內吸菸。",
+            "en": "Smoking indoors used to be allowed.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "autorisé"
+              },
+              {
+                "kind": "structure",
+                "text": "de fumer"
+              }
+            ]
+          },
+          {
+            "fr": "C’est autorisé de prendre des photos ?",
+            "zh_TW": "可以拍照嗎？",
+            "en": "Is taking photos allowed?",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "autorisé"
+              },
+              {
+                "kind": "structure",
+                "text": "de prendre"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [
+          {
+            "item": "avoir le droit de + infinitif",
+            "difference_zh": "強調人擁有做某事的權利，例如 Vous avez le droit de ne pas aimer。"
+          }
+        ],
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "grammar_007",
+              "title": "形容詞 interdit / autorisé + de + 不定詞",
+              "unit_id": "unit_04",
+              "level": "A2",
+              "explanation_zh": "用 c’est interdit de / c’est autorisé de + infinitif 表示規範。實際口語常說 Il est interdit de… 或 On a le droit de…。",
+              "formation": "C’est interdit / autorisé de + infinitif；Il est interdit de + infinitif",
+              "usage": "討論室內禁菸、騎車安全規定。",
+              "examples": [
+                {
+                  "fr": "C’est interdit de fumer ici.",
+                  "zh": "這裡禁止吸菸。",
+                  "en": "Smoking is forbidden here."
+                },
+                {
+                  "fr": "C’était autorisé de fumer à l’intérieur.",
+                  "zh": "以前允許在室內吸菸。",
+                  "en": "Smoking indoors used to be allowed."
+                },
+                {
+                  "fr": "C’est autorisé de prendre des photos ?",
+                  "zh": "可以拍照嗎？",
+                  "en": "Is taking photos allowed?"
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [
+                {
+                  "item": "avoir le droit de + infinitif",
+                  "difference_zh": "強調人擁有做某事的權利，例如 Vous avez le droit de ne pas aimer。"
+                }
+              ],
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U13-G03",
+        "name": "passé composé 與 imparfait：課堂片段對照",
+        "explanation_zh_TW": "逐字稿中有複合過去式（a été fait、a été interdit、avez vu）及未完成過去式（c’était autorisé）。這裡僅記錄本對話實際例句，未曾完整進行兩時態系統比較。",
+        "formation": "passé composé：avoir/être au présent + participe passé；imparfait：過去習慣／背景，例 c’était",
+        "usage": "描述歷史背景（當時允許吸菸）及完成事件（後來被禁止）。",
+        "examples": [
+          {
+            "fr": "Ce film a été fait à une époque où c’était autorisé de fumer à l’intérieur.",
+            "zh_TW": "這部電影拍攝於當時還能在室內抽菸的年代。",
+            "en": "This film was made at a time when smoking indoors was allowed.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "a été"
+              },
+              {
+                "kind": "form",
+                "text": "fait"
+              },
+              {
+                "kind": "form",
+                "text": "c’était"
+              },
+              {
+                "kind": "form",
+                "text": "autorisé"
+              }
+            ]
+          },
+          {
+            "fr": "Ça a été interdit.",
+            "zh_TW": "這件事後來被禁止了。",
+            "en": "It was banned.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "a été"
+              },
+              {
+                "kind": "form",
+                "text": "interdit"
+              }
+            ]
+          },
+          {
+            "fr": "Vous l’avez vu ?",
+            "zh_TW": "你們看到了嗎？",
+            "en": "Did you see it?",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "avez"
+              },
+              {
+                "kind": "form",
+                "text": "vu"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [
+          {
+            "item": "passé composé vs imparfait",
+            "difference_zh": "本對話示例中，a été interdit 指發生的禁止事件，c’était autorisé 描述過去的狀態；並非本對話中完整講授的對比。"
+          }
+        ],
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "grammar_013",
+              "title": "passé composé 與 imparfait：課堂片段對照",
+              "unit_id": "unit_04",
+              "level": "A2",
+              "explanation_zh": "逐字稿中有複合過去式（a été fait、a été interdit、avez vu）及未完成過去式（c’était autorisé）。這裡僅記錄本對話實際例句，未曾完整進行兩時態系統比較。",
+              "formation": "passé composé：avoir/être au présent + participe passé；imparfait：過去習慣／背景，例 c’était",
+              "usage": "描述歷史背景（當時允許吸菸）及完成事件（後來被禁止）。",
+              "examples": [
+                {
+                  "fr": "Ce film a été fait à une époque où c’était autorisé de fumer à l’intérieur.",
+                  "zh": "這部電影拍攝於當時還能在室內抽菸的年代。",
+                  "en": "This film was made at a time when smoking indoors was allowed."
+                },
+                {
+                  "fr": "Ça a été interdit.",
+                  "zh": "這件事後來被禁止了。",
+                  "en": "It was banned."
+                },
+                {
+                  "fr": "Vous l’avez vu ?",
+                  "zh": "你們看到了嗎？",
+                  "en": "Did you see it?"
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [
+                {
+                  "item": "passé composé vs imparfait",
+                  "difference_zh": "本對話示例中，a été interdit 指發生的禁止事件，c’était autorisé 描述過去的狀態；並非本對話中完整講授的對比。"
+                }
+              ],
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U13-G04",
+        "name": "被動語態 être + participe passé",
+        "explanation_zh_TW": "「a été fait / a été interdit」是過去時態中的被動形式，être 的過去分詞 été 後再加主要動詞過去分詞。",
+        "formation": "passé composé passif：avoir + été + participe passé（依被動主詞一致）",
+        "usage": "描述電影製作與規定何時被禁止。",
+        "examples": [
+          {
+            "fr": "Ce film a été fait à une époque où…",
+            "zh_TW": "這部電影是在某個年代製作的……",
+            "en": "This film was made at a time when…",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "a été"
+              },
+              {
+                "kind": "form",
+                "text": "fait"
+              }
+            ]
+          },
+          {
+            "fr": "Ça a été interdit.",
+            "zh_TW": "那後來被禁止了。",
+            "en": "That was banned.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "a été"
+              },
+              {
+                "kind": "form",
+                "text": "interdit"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "B1",
+            "record": {
+              "id": "grammar_014",
+              "title": "被動語態 être + participe passé",
+              "unit_id": "unit_04",
+              "level": "B1",
+              "explanation_zh": "「a été fait / a été interdit」是過去時態中的被動形式，être 的過去分詞 été 後再加主要動詞過去分詞。",
+              "formation": "passé composé passif：avoir + été + participe passé（依被動主詞一致）",
+              "usage": "描述電影製作與規定何時被禁止。",
+              "examples": [
+                {
+                  "fr": "Ce film a été fait à une époque où…",
+                  "zh": "這部電影是在某個年代製作的……",
+                  "en": "This film was made at a time when…"
+                },
+                {
+                  "fr": "Ça a été interdit.",
+                  "zh": "那後來被禁止了。",
+                  "en": "That was banned."
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [],
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U13-G05",
+        "name": "否定句 ne…pas 與口語省略 ne",
+        "explanation_zh_TW": "書寫標準法文通常採 ne + verbe + pas，日常口說可能省略 ne；老師原話「Vous avez le droit de pas aimer」即口語省略。",
+        "formation": "ne + verbe + pas；avoir le droit de ne pas + infinitif",
+        "usage": "課堂聽力與標準書寫的差別。",
+        "examples": [
+          {
+            "fr": "Vous avez le droit de ne pas aimer.",
+            "zh_TW": "你們有權利不喜歡。",
+            "en": "You're allowed not to like it.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "ne pas"
+              }
+            ]
+          },
+          {
+            "fr": "Vous avez le droit de pas aimer.",
+            "zh_TW": "（口語）你們可以不喜歡。",
+            "en": "You're allowed not to like it.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "pas"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Vous avez le droit de pas aimer.（正式寫作）",
+            "correct": "Vous avez le droit de ne pas aimer.",
+            "why_zh": "老師口語省略 ne 不代表對話錯誤；正式書寫須補 ne。"
+          }
+        ],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A1–A2",
+            "record": {
+              "id": "grammar_015",
+              "title": "否定句 ne…pas 與口語省略 ne",
+              "unit_id": "unit_04",
+              "level": "A1–A2",
+              "explanation_zh": "書寫標準法文通常採 ne + verbe + pas，日常口說可能省略 ne；老師原話「Vous avez le droit de pas aimer」即口語省略。",
+              "formation": "ne + verbe + pas；avoir le droit de ne pas + infinitif",
+              "usage": "課堂聽力與標準書寫的差別。",
+              "examples": [
+                {
+                  "fr": "Vous avez le droit de ne pas aimer.",
+                  "zh": "你們有權利不喜歡。",
+                  "en": "You're allowed not to like it."
+                },
+                {
+                  "fr": "Vous avez le droit de pas aimer.",
+                  "zh": "（口語）你們可以不喜歡。",
+                  "en": "You're allowed not to like it."
+                }
+              ],
+              "common_mistakes": [
+                {
+                  "wrong": "Vous avez le droit de pas aimer.（正式寫作）",
+                  "correct": "Vous avez le droit de ne pas aimer.",
+                  "why_zh": "老師口語省略 ne 不代表對話錯誤；正式書寫須補 ne。"
+                }
+              ],
+              "comparisons": [],
+              "source_type": [
+                "teacher",
+                "assistant"
+              ],
+              "related_unit_ids": [
+                "unit_01"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U13-G06",
+        "name": "avoir le droit de + infinitif",
+        "explanation_zh_TW": "表示有權利或被允許做某件事；可接否定不定詞 ne pas + infinitif。",
+        "formation": "avoir le droit de (+ ne pas) + infinitif",
+        "usage": "老師說學生可以不喜歡電影。",
+        "examples": [
+          {
+            "fr": "Vous avez le droit de ne pas aimer.",
+            "zh_TW": "你們有權利不喜歡。",
+            "en": "You're allowed not to like it.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "avez le droit de"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "grammar_018",
+              "title": "avoir le droit de + infinitif",
+              "unit_id": "unit_04",
+              "level": "A2",
+              "explanation_zh": "表示有權利或被允許做某件事；可接否定不定詞 ne pas + infinitif。",
+              "formation": "avoir le droit de (+ ne pas) + infinitif",
+              "usage": "老師說學生可以不喜歡電影。",
+              "examples": [
+                {
+                  "fr": "Vous avez le droit de ne pas aimer.",
+                  "zh": "你們有權利不喜歡。",
+                  "en": "You're allowed not to like it."
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [],
+              "source_type": [
+                "teacher",
+                "assistant"
+              ],
+              "related_unit_ids": [
+                "unit_01"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "U13-G07",
+        "name": "il y a + 名詞；trop de + 名詞",
+        "explanation_zh_TW": "il y a 表示「有」；trop de 後直接接名詞，表示太多。",
+        "formation": "il y a + nom；trop de + nom",
+        "usage": "描述咖啡廳的菸灰缸、吸菸者與煙霧。",
+        "examples": [
+          {
+            "fr": "Il y a des cendriers et des gens qui fument.",
+            "zh_TW": "有菸灰缸和正在抽菸的人。",
+            "en": "There are ashtrays and people smoking.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Il y a"
+              }
+            ]
+          },
+          {
+            "fr": "Il y a trop de fumée dans le café.",
+            "zh_TW": "咖啡廳裡有太多煙。",
+            "en": "There is too much smoke in the café.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Il y a"
+              },
+              {
+                "kind": "structure",
+                "text": "trop de"
+              }
+            ]
+          }
+        ],
+        "common_mistakes": [],
+        "comparisons": [],
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A1–A2",
+            "record": {
+              "id": "grammar_019",
+              "title": "il y a + 名詞；trop de + 名詞",
+              "unit_id": "unit_04",
+              "level": "A1–A2",
+              "explanation_zh": "il y a 表示「有」；trop de 後直接接名詞，表示太多。",
+              "formation": "il y a + nom；trop de + nom",
+              "usage": "描述咖啡廳的菸灰缸、吸菸者與煙霧。",
+              "examples": [
+                {
+                  "fr": "Il y a des cendriers et des gens qui fument.",
+                  "zh": "有菸灰缸和正在抽菸的人。",
+                  "en": "There are ashtrays and people smoking."
+                },
+                {
+                  "fr": "Il y a trop de fumée dans le café.",
+                  "zh": "咖啡廳裡有太多煙。",
+                  "en": "There is too much smoke in the café."
+                }
+              ],
+              "common_mistakes": [],
+              "comparisons": [],
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "expressions": [
+      {
+        "id": "U13-E01",
+        "fr": "Il y a une manif demain.",
+        "zh_TW": "明天有示威。",
+        "en": "There's a protest tomorrow.",
+        "context_zh_TW": "生活中的示威消息",
+        "pattern": "Il y a + événement + moment",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_031",
+              "french": "Il y a une manif demain.",
+              "chinese": "明天有示威。",
+              "context": "生活中的示威消息",
+              "pattern": "Il y a + événement + moment",
+              "unit_id": "unit_04",
+              "source_type": "assistant",
+              "english": "There's a protest tomorrow."
+            }
+          }
+        ]
+      },
+      {
+        "id": "U13-E02",
+        "fr": "Tu vas à la manif ?",
+        "zh_TW": "你要去示威嗎？",
+        "en": "Are you going to the protest?",
+        "context_zh_TW": "詢問是否參加",
+        "pattern": "aller à + événement",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_032",
+              "french": "Tu vas à la manif ?",
+              "chinese": "你要去示威嗎？",
+              "context": "詢問是否參加",
+              "pattern": "aller à + événement",
+              "unit_id": "unit_04",
+              "source_type": "assistant",
+              "english": "Are you going to the protest?"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U13-E03",
+        "fr": "Faire grève.",
+        "zh_TW": "罷工。",
+        "en": "To go on strike.",
+        "context_zh_TW": "勞資或社會事件",
+        "pattern": "faire grève",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_033",
+              "french": "Faire grève.",
+              "chinese": "罷工。",
+              "context": "勞資或社會事件",
+              "pattern": "faire grève",
+              "unit_id": "unit_04",
+              "source_type": "assistant",
+              "english": "To go on strike."
+            }
+          }
+        ]
+      },
+      {
+        "id": "U13-E04",
+        "fr": "C’est interdit de fumer ici.",
+        "zh_TW": "這裡禁止吸菸。",
+        "en": "Smoking is forbidden here.",
+        "context_zh_TW": "場所規則",
+        "pattern": "C’est interdit de + infinitif",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_034",
+              "french": "C’est interdit de fumer ici.",
+              "chinese": "這裡禁止吸菸。",
+              "context": "場所規則",
+              "pattern": "C’est interdit de + infinitif",
+              "unit_id": "unit_04",
+              "source_type": "assistant",
+              "english": "Smoking is forbidden here."
+            }
+          }
+        ]
+      },
+      {
+        "id": "U13-E05",
+        "fr": "C’est autorisé de prendre des photos ?",
+        "zh_TW": "這裡可以拍照嗎？",
+        "en": "Is taking photos allowed?",
+        "context_zh_TW": "詢問規則",
+        "pattern": "C’est autorisé de + infinitif ?",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_035",
+              "french": "C’est autorisé de prendre des photos ?",
+              "chinese": "這裡可以拍照嗎？",
+              "context": "詢問規則",
+              "pattern": "C’est autorisé de + infinitif ?",
+              "unit_id": "unit_04",
+              "source_type": "assistant",
+              "english": "Is taking photos allowed?"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U13-E06",
+        "fr": "Vous avez le droit de ne pas aimer.",
+        "zh_TW": "你們可以不喜歡。",
+        "en": "You're allowed not to like it.",
+        "context_zh_TW": "教師允許不同意見",
+        "pattern": "avoir le droit de + infinitif",
+        "sources": [
+          {
+            "file": "french_notes_undated_4units.json",
+            "level": "A2",
+            "record": {
+              "id": "expression_036",
+              "french": "Vous avez le droit de ne pas aimer.",
+              "chinese": "你們可以不喜歡。",
+              "context": "教師允許不同意見",
+              "pattern": "avoir le droit de + infinitif",
+              "unit_id": "unit_04",
+              "source_type": "assistant",
+              "english": "You're allowed not to like it."
+            }
+          }
+        ]
+      }
+    ],
+    "learning_notes": [
+      {
+        "file": "french_notes_undated_4units.json",
+        "level": "A2",
+        "record": {
+          "id": "note_002",
+          "title": "Manifestation 不一定是示威",
+          "content_zh": "此字在新聞、街頭生活可指示威，但 une manifestation culturelle 也能指文化活動；不要一律翻成抗議。",
+          "examples": [
+            {
+              "fr": "Une manifestation culturelle.",
+              "en": "A cultural event.",
+              "zh": "文化活動。"
+            }
+          ],
+          "unit_id": "unit_04",
+          "source_type": "assistant"
+        }
+      },
+      {
+        "file": "french_notes_undated_4units.json",
+        "level": "A2",
+        "record": {
+          "id": "note_003",
+          "title": "Manifestation 與 grève",
+          "content_zh": "manifestation 是示威／集會；grève 是停止工作以表達訴求（罷工），兩者可同時發生。",
+          "examples": [
+            {
+              "fr": "Les employés font grève et organisent une manifestation.",
+              "en": "The employees are on strike and are organizing a protest.",
+              "zh": "員工罷工並舉行示威。"
+            }
+          ],
+          "unit_id": "unit_04",
+          "source_type": "assistant"
+        }
+      },
+      {
+        "file": "french_notes_undated_4units.json",
+        "level": "A2",
+        "record": {
+          "id": "note_007",
+          "title": "影視文化觀察與歷史事實區分",
+          "content_zh": "老師注意到咖啡廳內的菸灰缸、室內吸菸及結尾未戴安全帽的騎車畫面。老師口述禁菸年份約 2005／2006，但其後助理指出法國咖啡廳／餐廳的室內禁菸主要於 2008 年實施；老師推測當年機車規定寬鬆也不可當作已證實法律事實。年份和法規宜依可靠資料再核對。",
+          "examples": [
+            {
+              "fr": "Avant ça, c’était autorisé de fumer à l’intérieur.",
+              "en": "Before that, smoking indoors was allowed.",
+              "zh": "在那之前允許在室內吸菸。"
+            },
+            {
+              "fr": "Amélie et Nino ne portent pas de casque.",
+              "en": "Amélie and Nino are not wearing helmets.",
+              "zh": "艾蜜莉和尼諾沒有戴安全帽。"
+            }
+          ],
+          "unit_id": "unit_04",
+          "source_type": [
+            "teacher",
+            "assistant"
+          ]
+        }
+      }
+    ],
+    "corrections": [],
+    "import_sources": [
+      {
+        "file": "french_notes_undated_4units.json",
+        "level": "A2",
+        "unit": {
+          "unit_id": "unit_04",
+          "title_zh": "社會規範、公共生活與課堂逐字稿"
+        },
+        "lesson_date": null
+      }
+    ]
+  },
+  "activity": {
+    "title_zh": "社會規範、公共生活與課堂逐字稿",
+    "reading": {
+      "title": "Extraits sur ce que montre le film",
+      "title_en": "Excerpts About What the Film Shows",
+      "pairs": [
+        [
+          "Avant ça, c’était autorisé de fumer à l’intérieur.",
+          "Before that, smoking indoors was allowed."
+        ],
+        [
+          "Amélie et Nino ne portent pas de casque.",
+          "Amélie and Nino are not wearing helmets."
+        ]
+      ],
+      "zh": "在那之前允許在室內吸菸。艾蜜莉和尼諾沒有戴安全帽。",
+      "source": {
+        "file": "french_notes_undated_4units.json",
+        "level": "A2",
+        "record": {
+          "id": "note_007",
+          "title": "影視文化觀察與歷史事實區分",
+          "content_zh": "老師注意到咖啡廳內的菸灰缸、室內吸菸及結尾未戴安全帽的騎車畫面。老師口述禁菸年份約 2005／2006，但其後助理指出法國咖啡廳／餐廳的室內禁菸主要於 2008 年實施；老師推測當年機車規定寬鬆也不可當作已證實法律事實。年份和法規宜依可靠資料再核對。",
+          "examples": [
+            {
+              "fr": "Avant ça, c’était autorisé de fumer à l’intérieur.",
+              "en": "Before that, smoking indoors was allowed.",
+              "zh": "在那之前允許在室內吸菸。"
+            },
+            {
+              "fr": "Amélie et Nino ne portent pas de casque.",
+              "en": "Amélie and Nino are not wearing helmets.",
+              "zh": "艾蜜莉和尼諾沒有戴安全帽。"
+            }
+          ],
+          "unit_id": "unit_04",
+          "source_type": [
+            "teacher",
+            "assistant"
+          ]
+        }
+      }
+    },
+    "grammar": {}
+  }
+}

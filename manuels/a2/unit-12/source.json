@@ -1,0 +1,1304 @@
+{
+  "schema_version": "1.0.0",
+  "unit_id": "12",
+  "title_fr": "Soif de nature",
+  "level": "A2",
+  "learning_objectives": [
+    "表達害怕與擔憂",
+    "表達能力",
+    "表達贊同",
+    "提出抗議",
+    "說明自己會做的事"
+  ],
+  "grammar": [
+    {
+      "id": "u12-g01",
+      "title_fr": "L’impératif et les pronoms",
+      "title_en": "The imperative and pronouns",
+      "title_zh_tw": "命令式與代名詞",
+      "explanation_zh_tw": "命令式通常省略主詞，使用 tu、nous、vous 的變位。肯定命令與否定命令的代名詞位置不同。",
+      "rules": [
+        {
+          "pattern": "impératif affirmatif : verbe-pronom",
+          "explanation_zh_tw": "肯定放動詞後，使用連字號；me/te 常變 moi/toi。"
+        },
+        {
+          "pattern": "impératif négatif : ne + pronom + verbe + pas",
+          "explanation_zh_tw": "否定放動詞前。"
+        },
+        {
+          "pattern": "verbe + le/la/les / lui/leur / en / y",
+          "explanation_zh_tw": "依受詞類型選擇代名詞。"
+        },
+        {
+          "pattern": "-er, aller (tu) + en/y",
+          "explanation_zh_tw": "為連音通常加 s：manges-en, vas-y。"
+        },
+        {
+          "pattern": "verbe pronominal : lève-toi / ne te lève pas",
+          "explanation_zh_tw": "肯定與否定時反身代名詞位置不同。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Triez les déchets. Triez-les !",
+          "en": "Sort the waste. Sort it!",
+          "zh_tw": "將垃圾分類！"
+        },
+        {
+          "fr": "Ne leur faites pas peur !",
+          "en": "Don’t scare them!",
+          "zh_tw": "別嚇到牠們！"
+        },
+        {
+          "fr": "Fabriquez-en vous-même !",
+          "en": "Make some yourself!",
+          "zh_tw": "自己製作一些！"
+        },
+        {
+          "fr": "Va au jardin. Vas-y !",
+          "en": "Go to the garden. Go there!",
+          "zh_tw": "去花園吧！"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Ne jetez-les pas.",
+          "correct": "Ne les jetez pas.",
+          "why_zh_tw": "否定命令式代名詞放前。"
+        }
+      ],
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u12-g02",
+      "title_fr": "L’expression du but",
+      "title_en": "Expressing purpose",
+      "title_zh_tw": "目的表達",
+      "explanation_zh_tw": "說明為了達成某個目的或避免某個結果而採取行動。",
+      "rules": [
+        {
+          "pattern": "pour / afin de + infinitif",
+          "explanation_zh_tw": "主詞相同，表示為了做某事。"
+        },
+        {
+          "pattern": "pour ne pas / afin de ne pas + infinitif",
+          "explanation_zh_tw": "表示為了避免某事。"
+        },
+        {
+          "pattern": "pour que + subjonctif",
+          "explanation_zh_tw": "不同主詞時可使用此結構，為額外文法補充。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "On trie les déchets pour protéger la nature.",
+          "en": "We sort waste to protect nature.",
+          "zh_tw": "我們分類垃圾以保護自然。"
+        },
+        {
+          "fr": "Il se dépêche pour ne pas être en retard.",
+          "en": "He hurries so as not to be late.",
+          "zh_tw": "他加快速度以免遲到。"
+        },
+        {
+          "fr": "Je ferme la porte pour que le chat ne sorte pas.",
+          "en": "I close the door so that the cat doesn’t get out.",
+          "zh_tw": "我關門以免貓跑出去。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Pour pas polluer, je prends le vélo.",
+          "correct": "Pour ne pas polluer, je prends le vélo.",
+          "why_zh_tw": "書面語中用 pour ne pas + 原形動詞。"
+        }
+      ],
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u12-g03",
+      "title_fr": "La forme passive",
+      "title_en": "The passive voice",
+      "title_zh_tw": "被動語態",
+      "explanation_zh_tw": "強調動作接受者，而非動作者；由主動句 COD 轉為被動句主詞。",
+      "rules": [
+        {
+          "pattern": "sujet + être conjugué + participe passé + (par + agent)",
+          "explanation_zh_tw": "être 依所需時態變位，過去分詞與被動主詞性數配合。"
+        },
+        {
+          "pattern": "présent : est/sont + participe passé",
+          "explanation_zh_tw": "現在被動式。"
+        },
+        {
+          "pattern": "passé composé : a/ont été + participe passé",
+          "explanation_zh_tw": "過去被動式。"
+        },
+        {
+          "pattern": "futur : sera/seront + participe passé",
+          "explanation_zh_tw": "未來被動式。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Les bénévoles nettoient la plage. → La plage est nettoyée par les bénévoles.",
+          "en": "Volunteers clean the beach. → The beach is cleaned by volunteers.",
+          "zh_tw": "志工清理海灘。→ 海灘由志工清理。"
+        },
+        {
+          "fr": "Des arbres ont été plantés.",
+          "en": "Trees have been planted.",
+          "zh_tw": "樹木已被種植。"
+        },
+        {
+          "fr": "Les espèces seront protégées.",
+          "en": "The species will be protected.",
+          "zh_tw": "物種將受到保護。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Les arbres sont planté.",
+          "correct": "Les arbres sont plantés.",
+          "why_zh_tw": "被動語態過去分詞與主詞性數配合。"
+        }
+      ],
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "readings": [
+    {
+      "id": "u12-a",
+      "document_label": "A",
+      "title_fr": "Nettoyons les déchets !",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Quotidiennement, nous constatons que les déchets sont partout autour de nous, dans nos villes, mais aussi dans les parcs naturels et les espaces protégés. Ils polluent les plages, les mers et les océans. On les retrouve même dans les déserts ou en Antarctique. Cela nous fait peur.",
+          "en": "Every day, we see that waste is everywhere around us, in our cities but also in natural parks and protected areas. It pollutes beaches, seas and oceans. It is even found in deserts and Antarctica. This scares us.",
+          "zh_tw": "constater 是察覺事實；faire peur à 表示使人害怕。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Nous sommes inquiets car des centaines de milliers d’animaux meurent chaque année à cause de la pollution plastique. Nous avons peur pour notre faune et notre flore.",
+          "en": "We are worried because hundreds of thousands of animals die every year because of plastic pollution. We are afraid for our wildlife and plant life.",
+          "zh_tw": "avoir peur pour 是擔心某人或某事的安危。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Comme nous, vous vous inquiétez de l’avenir de notre Terre ? Mobilisons-nous et prenons nos responsabilités ensemble ! Le Groupement Astre a décidé d’agir à son échelle. Ce sont les petits gestes qui comptent. Multiplions-les pour faire changer les choses !",
+          "en": "Are you, like us, worried about the future of our Earth? Let’s mobilise and take responsibility together! The Astre Group has decided to act on its own scale. It is small actions that count. Let’s multiply them to make things change!",
+          "zh_tw": "肯定命令式代名詞放在動詞後；à son échelle 依自己的能力範圍。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Nous vous proposons de participer au Trashtag Challenge. Vous avez sans doute vu passer ce concept sur les réseaux sociaux. Cela consiste à nettoyer un endroit plein de déchets et à poster des photos avant/après. Individuellement ou collectivement, avec vos collègues ou votre famille, participez au nom de votre entreprise.",
+          "en": "We invite you to take part in the Trashtag Challenge. You have probably seen this concept on social media. It involves cleaning up a place full of waste and posting before-and-after photos. Individually or collectively, with your colleagues or family, take part on behalf of your company.",
+          "zh_tw": "consister à + 原形動詞表示內容或做法；au nom de 代表。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Un jury sélectionnera les meilleures photos et vidéos et les publiera sur nos réseaux ! Et rappelez-vous, le meilleur déchet est celui que l’on ne produit pas !",
+          "en": "A jury will select the best photos and videos and publish them on our networks! And remember, the best waste is the waste we do not produce!",
+          "zh_tw": "celui 取代陽性單數名詞 déchet。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "impératif",
+        "expression du but"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u12-b",
+      "document_label": "B",
+      "title_fr": "La fête de l’environnement",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Une fête de l’environnement en Nouvelle-Calédonie permet au public de découvrir la nature et de mieux comprendre sa protection.",
+          "en": "An environmental festival in New Caledonia lets people discover nature and better understand its protection.",
+          "zh_tw": "新喀里多尼亞的環境活動讓民眾認識並保護自然。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "capacité"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u12-c",
+      "document_label": "C",
+      "title_fr": "Agir pour la biodiversité",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "La biodiversité, c’est la vie ! Indispensable pour manger, boire, respirer, elle régule aussi le climat.",
+          "en": "Biodiversity is life! Essential for eating, drinking and breathing, it also regulates the climate.",
+          "zh_tw": "indispensable pour 對……不可或缺。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Les causes de la disparition des espèces sont connues : destruction des milieux naturels, surexploitation des ressources, changement climatique, pollutions, etc. Il n’est pas trop tard. État, entreprises, associations, citoyens : chacun a un rôle à jouer, chacun peut aider à préserver la biodiversité.",
+          "en": "The causes of species loss are well known: destruction of natural habitats, overexploitation of resources, climate change, pollution, etc. It is not too late. The state, businesses, associations and citizens: everyone has a role to play; everyone can help preserve biodiversity.",
+          "zh_tw": "avoir un rôle à jouer 有一份角色或責任；aider à 幫助做某事。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Ne jetez pas les appareils cassés. Réparez-les !",
+          "en": "Do not throw away broken appliances. Repair them!",
+          "zh_tw": "les 放在肯定命令式後方。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Choisissez des produits ménagers écologiques, ou fabriquez-en vous-même avec des ingrédients naturels.",
+          "en": "Choose environmentally friendly household products, or make some yourself using natural ingredients.",
+          "zh_tw": "en 代替 des produits ménagers écologiques。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Ne laissez pas vos déchets dans la nature, triez-les et jetez-les à la poubelle !",
+          "en": "Do not leave your waste in nature; sort it and put it in the bin!",
+          "zh_tw": "trier les déchets 做垃圾分類。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "En mer, en forêt ou en montagne, soyez discret. Laissez les animaux où ils sont et ne leur faites pas peur.",
+          "en": "At sea, in forests or in the mountains, be unobtrusive. Leave animals where they are and do not frighten them.",
+          "zh_tw": "否定命令式代名詞 leur 位於動詞前。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "impératif et pronoms"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u12-d",
+      "document_label": "D",
+      "title_fr": "Festival L’animal qui court",
+      "type": "video_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Le festival présente des films et des documentaires sur les animaux, la nature et les dangers qui menacent la biodiversité.",
+          "en": "The festival presents films and documentaries about animals, nature and threats to biodiversity.",
+          "zh_tw": "影展呈現動物、自然與生物多樣性面臨的危機。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "but"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u12-e",
+      "document_label": "E",
+      "title_fr": "Ces étranges comportements d’animaux",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Pour se protéger, s’amuser, se nourrir, les animaux ont parfois des comportements surprenants. Un livre nous explique pourquoi. Extraits.",
+          "en": "To protect themselves, have fun and feed themselves, animals sometimes display surprising behaviour. A book explains why. Extracts.",
+          "zh_tw": "pour + 原形動詞表示目的。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "L’eau à la bouche. Par instinct, les chats préfèrent boire l’eau du robinet plutôt que celle de leur bol. Leurs ancêtres félins ne buvaient pas d’eau stagnante pour ne pas s’empoisonner. Pour la même raison, ils ne buvaient pas d’eau près de leur proie. Pour que votre chat se sente bien, éloignez la gamelle du bol d’eau !",
+          "en": "Mouth-watering. Instinctively, cats prefer drinking tap water to water in their bowl. Their feline ancestors did not drink stagnant water so as not to poison themselves. For the same reason, they did not drink water near their prey. So that your cat feels comfortable, move its food dish away from its water bowl!",
+          "zh_tw": "celle 代替 l’eau；pour que + subjonctif 表目的。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Alerte au poulailler. La poule possède au moins vingt-quatre cris différents, utilisés pour que ses camarades sachent qu’il y a un danger. Connu pour son cocorico matinal, le coq, lui aussi, adapte ses chants en fonction des situations, surtout pour informer en cas d’urgence.",
+          "en": "Alert in the henhouse. A hen has at least twenty-four different calls, used so that its companions know there is danger. Known for its morning crow, the rooster also adapts its calls according to the situation, especially to alert others in an emergency.",
+          "zh_tw": "sachent 為 savoir 的虛擬式；en fonction de 依據。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Minuteur intégré. Sur la terre ferme ou sous l’eau, l’hippopotame peut dormir partout. Il doit reprendre son souffle à la surface toutes les cinq minutes, mais la nature fait bien les choses : même en pleine sieste, il a un réflexe naturel et remonte automatiquement pour ne pas manquer d’oxygène.",
+          "en": "Built-in timer. On dry land or underwater, the hippopotamus can sleep anywhere. It must come to the surface to breathe every five minutes, but nature takes care of things: even in the middle of a nap, it has a natural reflex and rises automatically so as not to run out of oxygen.",
+          "zh_tw": "reprendre son souffle 換氣；manquer de 缺少。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Joyeux compagnon. Détesté et chassé par les hommes, le rat est aussi un bon camarade. D’après les chercheurs, il adore le contact et les jeux avec les humains. Mieux, ce rongeur est un excellent conducteur. Au volant de mini-véhicules, il sait se diriger dans toutes les directions.",
+          "en": "Cheerful companion. Hated and chased away by humans, the rat is also a good companion. According to researchers, it loves contact and playing with humans. Better still, this rodent is an excellent driver. Behind the wheel of miniature vehicles, it knows how to steer in all directions.",
+          "zh_tw": "détesté et chassé 為過去分詞用法；au volant de 開著某車。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Dancing queen. Lorsque les abeilles découvrent de nouvelles fleurs, elles font une sorte de danse pour que les autres abeilles de la ruche comprennent où est le lieu intéressant.",
+          "en": "Dancing queen. When bees discover new flowers, they perform a kind of dance so the other bees in the hive understand where the interesting location is.",
+          "zh_tw": "lorsque 等同 quand；comprennent 在此是虛擬式。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "expression du but"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u12-f",
+      "document_label": "F",
+      "title_fr": "Des espèces menacées en Outre-mer…",
+      "type": "infographic",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "État de la biodiversité ultramarine. Martinique : oiseaux (118), 21 % ; mollusques continentaux (54), 28 %. Guadeloupe : flore (1 706), 15 %. Guyane : poissons d’eau douce (545), 13 % ; amphibiens (130), 5 %.",
+          "en": "State of biodiversity in overseas territories. Martinique: birds (118), 21%; land and freshwater molluscs (54), 28%. Guadeloupe: flora (1,706), 15%. French Guiana: freshwater fish (545), 13%; amphibians (130), 5%.",
+          "zh_tw": "圖表為教材所列物種數量及受威脅比例，非即時統計。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Mayotte : reptiles terrestres (12), 42 % ; flore (610), 43 % ; coraux (257), 7 %. La Réunion : flore (905), 30 % ; libellules (19), 21 % ; poissons d’eau douce (24), 33 %. Terres australes : oiseaux (49), 29 %. Polynésie française : oiseaux (100), 34 %.",
+          "en": "Mayotte: terrestrial reptiles (12), 42%; flora (610), 43%; corals (257), 7%. Réunion: flora (905), 30%; dragonflies (19), 21%; freshwater fish (24), 33%. French Southern Territories: birds (49), 29%. French Polynesia: birds (100), 34%.",
+          "zh_tw": "flore 植物群；coraux 珊瑚；libellules 蜻蜓。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "biodiversité"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u12-g",
+      "document_label": "G",
+      "title_fr": "… mais aussi des espèces préservées !",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Il y a parfois des informations positives sur l’environnement et la biodiversité. Heureusement ! Nous sommes pour les bonnes nouvelles ! En voici quelques-unes :",
+          "en": "There is sometimes positive news about the environment and biodiversity. Fortunately! We are all for good news! Here is some of it:",
+          "zh_tw": "être pour 支持；quelques-unes 指幾則消息。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "On a découvert à Madagascar le plus petit reptile du monde. Le mâle mesure 13,5 millimètres et tient sur le bout d’un doigt ! Il s’appelle Brookesia nana et appartient à la famille du caméléon. Les scientifiques viennent de l’identifier, et ils sont déjà d’accord pour le protéger. La déforestation est une menace pour lui.",
+          "en": "The world’s smallest reptile was discovered in Madagascar. The male measures 13.5 millimetres and fits on a fingertip! It is called Brookesia nana and belongs to the chameleon family. Scientists have just identified it and already agree to protect it. Deforestation is a threat to it.",
+          "zh_tw": "venir de + 動詞表示剛剛；appartenir à 屬於。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "L’Inde compte aujourd’hui 3 000 tigres sauvages. En cinq ans, c’est une augmentation de 30 % ! L’Inde, comme treize autres pays, s’est engagée à protéger et à faire augmenter régulièrement sa population de tigres. Bravo !",
+          "en": "India now has 3,000 wild tigers. In five years, that is an increase of 30%! India, like thirteen other countries, has committed itself to protecting and steadily increasing its tiger population. Well done!",
+          "zh_tw": "s’engager à 承諾；數據為原文當時情況。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "L’an dernier, quatorze pays se sont mis d’accord pour réduire la pêche dans les mers et les océans. Pour que la pêche soit plus responsable, ils ont décidé de favoriser le renouvellement des poissons. Nous approuvons cette décision !",
+          "en": "Last year, fourteen countries reached an agreement to reduce fishing in seas and oceans. To make fishing more responsible, they decided to encourage the replenishment of fish populations. We approve of this decision!",
+          "zh_tw": "se mettre d’accord 達成共識；soit 為 être 虛擬式。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "approbation"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u12-h",
+      "document_label": "H",
+      "title_fr": "Une action de reforestation en Côte d’Ivoire",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Le document présente l’importance des forêts et une action permettant de financer la plantation d’arbres en Côte d’Ivoire.",
+          "en": "The document presents the importance of forests and an initiative to fund tree planting in Côte d’Ivoire.",
+          "zh_tw": "介紹森林的重要性及象牙海岸的植樹行動。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "reforestation"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u12-i",
+      "document_label": "I",
+      "title_fr": "Initiatives pour la forêt",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Droits de l’arbre. Aujourd’hui, en France, les arbres sont encore considérés comme des objets. L’association A.R.B.R.E.S n’est pas d’accord avec cela. Le 5 avril, elle a rédigé une déclaration des droits de l’arbre. Quel est son but ? Protéger les arbres en France. Le texte affirme que « l’arbre est un être vivant ». Il doit donc être respecté comme tous les êtres vivants. Le texte propose aussi de considérer certains arbres comme des « monuments naturels ».",
+          "en": "Tree rights. Today, in France, trees are still considered objects. The A.R.B.R.E.S association disagrees with this. On 5 April, it drafted a declaration of tree rights. What is its aim? To protect trees in France. The text states that “a tree is a living being”. It must therefore be respected like all living beings. The text also proposes considering some trees as “natural monuments”.",
+          "zh_tw": "être considéré comme 被視為；doit être respecté 是義務加被動語態。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Nantes : ils font pousser des forêts cent fois plus riches en biodiversité. « MiniBigForest », c’est l’art de faire pousser 300 arbres sur l’équivalent de six places de parking ! La méthode consiste à créer une micro-forêt primitive. Elle a été développée par un botaniste japonais, Akira Miyawaki. La forêt est créée plus rapidement ; elle est trente fois plus dense, avec cent fois plus de biodiversité qu’une forêt traditionnelle.",
+          "en": "Nantes: they grow forests a hundred times richer in biodiversity. “MiniBigForest” is the art of growing 300 trees in the equivalent of six parking spaces! The method involves creating a primitive micro-forest. It was developed by a Japanese botanist, Akira Miyawaki. The forest is created more quickly; it is thirty times denser, with a hundred times more biodiversity than a traditional forest.",
+          "zh_tw": "faire pousser 讓植物生長；a été développée 為複合過去式被動語態。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "#NOUSSOMMESFORÊT. Des citoyens et des associations de protection de la nature et de la santé protestent contre la destruction inutile des arbres. Ils se mobilisent et disent non à la violence contre les forêts et contre la nature en général.",
+          "en": "#WEAREFOREST. Citizens and associations protecting nature and health protest against the unnecessary destruction of trees. They mobilise and say no to violence against forests and against nature in general.",
+          "zh_tw": "protester contre 抗議；dire non à 拒絕。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "forme passive"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u12-j",
+      "document_label": "J",
+      "title_fr": "Jardinons ensemble !",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Le site plantezcheznous met en relation des personnes qui ont un jardin et celles qui souhaitent jardiner. Chantal Perdigau explique le fonctionnement de ce réseau de co-jardinage.",
+          "en": "The plantezcheznous website connects people who have gardens with those who want to garden. Chantal Perdigau explains how this co-gardening network works.",
+          "zh_tw": "平台媒合有花園和想園藝的人，介紹共同園藝網絡。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "forme passive",
+        "savoir faire"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u12-at1",
+      "document_label": "AT1",
+      "title_fr": "À Aurore",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "La nature est tout ce qu’on voit, / Tout ce qu’on veut, tout ce qu’on aime. / Tout ce qu’on sait, tout ce qu’on croit, / Tout ce que l’on sent en soi-même.",
+          "en": "Nature is everything we see, / Everything we want, everything we love. / Everything we know, everything we believe, / Everything we feel within ourselves.",
+          "zh_tw": "ce que 指「……的事物」；斜線代表詩行分隔。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Elle est belle pour qui la voit, / Elle est bonne à celui qui l’aime, / Elle est juste quand on y croit / Et qu’on la respecte en soi-même.",
+          "en": "It is beautiful to whoever sees it, / It is good to the one who loves it, / It is just when we believe in it / And respect it within ourselves.",
+          "zh_tw": "y 取代 à la nature；la 是直接受詞代名詞。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Regarde le ciel, il te voit, / Embrasse la terre, elle t’aime. / La vérité c’est ce qu’on croit / En la nature c’est toi-même.",
+          "en": "Look at the sky, it sees you, / Embrace the earth, it loves you. / Truth is what we believe, / In nature, it is yourself.",
+          "zh_tw": "regarde、embrasse 是命令式；英文為意譯以協助理解詩意。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "nature"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u12-at2",
+      "document_label": "AT2",
+      "title_fr": "Cette planète n’est pas très sûre",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Comment sait-on que les dinosaures ont disparu ? Et… est-ce bien sûr ?",
+          "en": "How do we know that dinosaurs have disappeared? And… is that really certain?",
+          "zh_tw": "sait-on 是主詞倒裝的疑問句。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "En ce début de troisième millénaire, on pourrait croire que les dinosaures ne sont pas tous morts depuis longtemps, tant ils nous sont familiers. Ils sont presque des animaux de compagnie, très présents dans notre imaginaire, et l’imaginaire est quand même une part réelle de notre vie. (…) ",
+          "en": "At the beginning of this third millennium, one might think that dinosaurs have not all been dead for a long time, so familiar are they to us. They are almost like pets, very present in our imagination, and imagination is nevertheless a real part of our lives. (…) ",
+          "zh_tw": "on pourrait 是條件式；quand même 仍然、畢竟。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "On les aime, les dinosaures, parce que leur corps spectaculaire montre ce dont ils sont capables par leur forme même, (…) on les aime parce qu’ils sont terribles et disparus. Mais toujours là. Oui, ces animaux familiers depuis l’enfance, on pourrait les croire encore parmi nous, on en parle tellement qu’on pourrait penser qu’ils n’ont pas disparu, tous ensemble et définitivement, il y a 660 000 siècles. (…) « Mais au fait, les dinosaures… comment sait-on qu’ils ont disparu ? » (…) ",
+          "en": "We love dinosaurs because their spectacular bodies show what they are capable of through their very shape, (…) we love them because they are terrifying and gone. Yet still here. Yes, these animals familiar since childhood might seem to be still among us; we talk about them so much that we might think they did not disappear, all together and for good, 660,000 centuries ago. (…) “But by the way, dinosaurs… how do we know they disappeared?” (…) ",
+          "zh_tw": "ce dont 取代 de 的補語；en parler 是談論牠們。省略號來自教材。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "« Ben… ça se voit, non ? Il n’y en a plus… » Et un geste circulaire accompagne ce soupir, comme pour prouver que vraiment, là autour, il n’y en a plus. Vraiment.",
+          "en": "“Well… you can see that, can’t you? There aren’t any left…” And a circular gesture accompanies this sigh, as if to prove that really, all around us, there are none left. Really.",
+          "zh_tw": "il n’y en a plus 表示已經沒有了。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "nature"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u12-r13",
+      "title_fr": "Nageur d’alerte",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Dans les années 1980, j’ai vu le film Le Lauréat. Benjamin, le personnage joué par Dustin Hoffman, vient juste de finir ses études. Un ami lui demande ce qu’il envisage de faire comme métier. Comme il n’en a pas la moindre idée, son ami lui dit : « Le plastique, c’est l’avenir. ». (…) Nous savons depuis plusieurs années que le plastique tel qu’on le connaît et l’utilise n’a pas d’avenir. J’ai donc choisi de traverser le continent de plastique en nageant, d’une part pour sensibiliser le public à cette pollution et d’autre part pour effectuer des prélèvements. (…) ",
+          "en": "In the 1980s, I saw the film The Graduate. Benjamin, the character played by Dustin Hoffman, has just finished his studies. A friend asks what career he is considering. As he has not the slightest idea, his friend tells him: “Plastics are the future.” (…) We have known for several years that plastic as we know and use it has no future. I therefore chose to swim across the continent of plastic, partly to raise public awareness of this pollution and partly to collect samples. (…) ",
+          "zh_tw": "en nageant 是副動詞；d’une part… d’autre part 表一方面……另一方面。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "À chaque fois que nous utilisons un produit en plastique, il y a de grandes chances pour qu’à la fin de son cycle de vie, il contribue à la dégradation de notre environnement et de notre qualité de vie. (…) ",
+          "en": "Every time we use a plastic product, there is a good chance that at the end of its life cycle it will contribute to the degradation of our environment and quality of life. (…) ",
+          "zh_tw": "contribuer à 對……有所影響；à chaque fois que 每當。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Nous sommes dans une période de transition et en recherche de solutions. Quel est le rôle du plastique dans l’avenir de chacun d’entre nous ? Nous avons considéré la terre, et surtout l’océan, comme un monde qui absorbait tout ce qu’on jetait. Et comme par magie, dans l’océan, tout disparaissait, du moins de notre vue. Mais depuis plusieurs années, on a pris conscience des limites de l’océan et de l’impact de nos activités sur la vie marine, ce qui est particulièrement perceptible avec le plastique.",
+          "en": "We are in a period of transition and searching for solutions. What is the role of plastic in the future of each of us? We regarded the earth, and especially the ocean, as a world that absorbed everything we threw away. And as if by magic, everything disappeared into the ocean, at least from our sight. But for several years we have become aware of the limits of the ocean and the impact of our activities on marine life, which is especially noticeable with plastic.",
+          "zh_tw": "prendre conscience de 意識到；du moins 至少。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "content_origin": "source_transcription",
+      "translation_status": "full_text_translated",
+      "key_grammar": [],
+      "document_label": ""
+    },
+    {
+      "id": "u12-extra-14",
+      "title_fr": "Les 10 commandements du citoyen responsable",
+      "type": "supplemental_reading",
+      "segments": [
+        {
+          "fr": "1. Tu protégeras l’environnement. 2. Tu ne gaspilleras pas les ressources naturelles. 3. Tu trieras tes déchets correctement. 4. Tu préserveras la biodiversité. 5. Tu consommeras raisonnablement.",
+          "en": "1. You will protect the environment. 2. You will not waste natural resources. 3. You will sort your waste correctly. 4. You will preserve biodiversity. 5. You will consume responsibly.",
+          "zh_tw": "futur simple 在此用來表達規範或承諾。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "6. Tu achèteras des produits de saison. 7. Tu échangeras des objets ou des services. 8. Tu te déplaceras à pied ou à vélo. 9. Tu utiliseras des produits écologiques. 10. Tu apprécieras la beauté de la nature.",
+          "en": "6. You will buy seasonal products. 7. You will exchange objects or services. 8. You will travel on foot or by bicycle. 9. You will use environmentally friendly products. 10. You will appreciate the beauty of nature.",
+          "zh_tw": "de saison 當季；se déplacer 移動、出行。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "content_origin": "source_transcription",
+      "translation_status": "full_text_translated",
+      "key_grammar": [],
+      "document_label": ""
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "u12-v001",
+      "category": "La géographie et l’environnement",
+      "fr": "la nature",
+      "en": "nature",
+      "zh_tw": "自然",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u12-v002",
+      "category": "La géographie et l’environnement",
+      "fr": "la forêt",
+      "en": "forest",
+      "zh_tw": "森林",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u12-v003",
+      "category": "La géographie et l’environnement",
+      "fr": "la montagne",
+      "en": "mountain",
+      "zh_tw": "山",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u12-v004",
+      "category": "La géographie et l’environnement",
+      "fr": "le désert",
+      "en": "desert",
+      "zh_tw": "沙漠",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u12-v005",
+      "category": "La géographie et l’environnement",
+      "fr": "l’océan",
+      "en": "ocean",
+      "zh_tw": "海洋",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u12-v006",
+      "category": "La géographie et l’environnement",
+      "fr": "la mer",
+      "en": "sea",
+      "zh_tw": "海",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u12-v007",
+      "category": "La géographie et l’environnement",
+      "fr": "la rivière",
+      "en": "river",
+      "zh_tw": "河流",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u12-v008",
+      "category": "La géographie et l’environnement",
+      "fr": "le fleuve",
+      "en": "river flowing into the sea",
+      "zh_tw": "流入海洋的大河",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u12-v009",
+      "category": "La géographie et l’environnement",
+      "fr": "le lac",
+      "en": "lake",
+      "zh_tw": "湖泊",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u12-v010",
+      "category": "La géographie et l’environnement",
+      "fr": "la plage",
+      "en": "beach",
+      "zh_tw": "海灘",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u12-v011",
+      "category": "La géographie et l’environnement",
+      "fr": "le parc naturel",
+      "en": "nature park",
+      "zh_tw": "自然公園",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u12-v012",
+      "category": "La géographie et l’environnement",
+      "fr": "l’espace protégé",
+      "en": "protected area",
+      "zh_tw": "保護區",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u12-v013",
+      "category": "La géographie et l’environnement",
+      "fr": "l’environnement",
+      "en": "environment",
+      "zh_tw": "環境",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u12-v014",
+      "category": "La géographie et l’environnement",
+      "fr": "la biodiversité",
+      "en": "biodiversity",
+      "zh_tw": "生物多樣性",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u12-v015",
+      "category": "La géographie et l’environnement",
+      "fr": "la faune",
+      "en": "fauna, wildlife",
+      "zh_tw": "動物群",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u12-v016",
+      "category": "La géographie et l’environnement",
+      "fr": "la flore",
+      "en": "flora",
+      "zh_tw": "植物群",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u12-v017",
+      "category": "La géographie et l’environnement",
+      "fr": "l’espèce",
+      "en": "species",
+      "zh_tw": "物種",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u12-v018",
+      "category": "La géographie et l’environnement",
+      "fr": "la pollution",
+      "en": "pollution",
+      "zh_tw": "污染",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u12-v019",
+      "category": "La géographie et l’environnement",
+      "fr": "le déchet",
+      "en": "waste",
+      "zh_tw": "垃圾",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u12-v020",
+      "category": "La géographie et l’environnement",
+      "fr": "la poubelle",
+      "en": "rubbish bin",
+      "zh_tw": "垃圾桶",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u12-v021",
+      "category": "La géographie et l’environnement",
+      "fr": "le changement climatique",
+      "en": "climate change",
+      "zh_tw": "氣候變遷",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u12-v022",
+      "category": "La géographie et l’environnement",
+      "fr": "la déforestation",
+      "en": "deforestation",
+      "zh_tw": "森林砍伐",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u12-v023",
+      "category": "La géographie et l’environnement",
+      "fr": "la reforestation",
+      "en": "reforestation",
+      "zh_tw": "重新造林",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u12-v024",
+      "category": "La géographie et l’environnement",
+      "fr": "la ressource",
+      "en": "resource",
+      "zh_tw": "資源",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u12-v025",
+      "category": "La géographie et l’environnement",
+      "fr": "préserver",
+      "en": "to preserve",
+      "zh_tw": "保存、保護",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u12-v026",
+      "category": "La géographie et l’environnement",
+      "fr": "protéger",
+      "en": "to protect",
+      "zh_tw": "保護",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u12-v027",
+      "category": "La géographie et l’environnement",
+      "fr": "polluer",
+      "en": "to pollute",
+      "zh_tw": "污染",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u12-v028",
+      "category": "La géographie et l’environnement",
+      "fr": "trier",
+      "en": "to sort",
+      "zh_tw": "分類",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u12-v029",
+      "category": "La géographie et l’environnement",
+      "fr": "recycler",
+      "en": "to recycle",
+      "zh_tw": "回收再利用",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u12-v030",
+      "category": "La géographie et l’environnement",
+      "fr": "jeter",
+      "en": "to throw away",
+      "zh_tw": "丟棄",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u12-v031",
+      "category": "La géographie et l’environnement",
+      "fr": "planter",
+      "en": "to plant",
+      "zh_tw": "種植",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u12-v032",
+      "category": "La géographie et l’environnement",
+      "fr": "menacé",
+      "en": "threatened",
+      "zh_tw": "受威脅的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u12-v033",
+      "category": "Les animaux",
+      "fr": "le mammifère",
+      "en": "mammal",
+      "zh_tw": "哺乳類",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u12-v034",
+      "category": "Les animaux",
+      "fr": "l’oiseau",
+      "en": "bird",
+      "zh_tw": "鳥",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u12-v035",
+      "category": "Les animaux",
+      "fr": "le reptile",
+      "en": "reptile",
+      "zh_tw": "爬蟲類",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u12-v036",
+      "category": "Les animaux",
+      "fr": "le chien",
+      "en": "dog",
+      "zh_tw": "狗",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u12-v037",
+      "category": "Les animaux",
+      "fr": "le chat",
+      "en": "cat",
+      "zh_tw": "貓",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u12-v038",
+      "category": "Les animaux",
+      "fr": "le lapin",
+      "en": "rabbit",
+      "zh_tw": "兔子",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u12-v039",
+      "category": "Les animaux",
+      "fr": "le mouton",
+      "en": "sheep",
+      "zh_tw": "綿羊",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u12-v040",
+      "category": "Les animaux",
+      "fr": "la vache",
+      "en": "cow",
+      "zh_tw": "母牛",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u12-v041",
+      "category": "Les animaux",
+      "fr": "le cheval",
+      "en": "horse",
+      "zh_tw": "馬",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u12-v042",
+      "category": "Les animaux",
+      "fr": "la poule",
+      "en": "hen",
+      "zh_tw": "母雞",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u12-v043",
+      "category": "Les animaux",
+      "fr": "l’escargot",
+      "en": "snail",
+      "zh_tw": "蝸牛",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u12-v044",
+      "category": "Les animaux",
+      "fr": "l’araignée",
+      "en": "spider",
+      "zh_tw": "蜘蛛",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u12-v045",
+      "category": "Les animaux",
+      "fr": "le serpent",
+      "en": "snake",
+      "zh_tw": "蛇",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u12-v046",
+      "category": "Les animaux",
+      "fr": "le caméléon",
+      "en": "chameleon",
+      "zh_tw": "變色龍",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u12-v047",
+      "category": "Les animaux",
+      "fr": "le tigre",
+      "en": "tiger",
+      "zh_tw": "老虎",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u12-v048",
+      "category": "Les animaux",
+      "fr": "la panthère",
+      "en": "panther",
+      "zh_tw": "豹",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u12-v049",
+      "category": "Les animaux",
+      "fr": "l’hippopotame",
+      "en": "hippopotamus",
+      "zh_tw": "河馬",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u12-v050",
+      "category": "Les animaux",
+      "fr": "le dauphin",
+      "en": "dolphin",
+      "zh_tw": "海豚",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u12-v051",
+      "category": "Les animaux",
+      "fr": "l’aigle",
+      "en": "eagle",
+      "zh_tw": "老鷹",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u12-v052",
+      "category": "Les animaux",
+      "fr": "la chouette",
+      "en": "owl",
+      "zh_tw": "貓頭鷹",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u12-v053",
+      "category": "Les animaux",
+      "fr": "la plume",
+      "en": "feather",
+      "zh_tw": "羽毛",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u12-v054",
+      "category": "Les animaux",
+      "fr": "la laine",
+      "en": "wool",
+      "zh_tw": "羊毛",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u12-v055",
+      "category": "Les animaux",
+      "fr": "la queue",
+      "en": "tail",
+      "zh_tw": "尾巴",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u12-v056",
+      "category": "Les animaux",
+      "fr": "sauvage",
+      "en": "wild",
+      "zh_tw": "野生的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u12-v057",
+      "category": "Les animaux",
+      "fr": "domestique",
+      "en": "domestic",
+      "zh_tw": "家養的",
+      "part_of_speech": "adjective",
+      "gender": null
+    }
+  ],
+  "expressions": [
+    {
+      "id": "u12-e001",
+      "fr": "avoir peur de",
+      "en": "to be afraid of",
+      "zh_tw": "害怕",
+      "example": {
+        "fr": "J’ai peur de la pollution.",
+        "en": "I’m afraid of pollution.",
+        "zh_tw": "我擔心污染。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u12-e002",
+      "fr": "s’inquiéter de",
+      "en": "to worry about",
+      "zh_tw": "擔心",
+      "example": {
+        "fr": "On s’inquiète de l’avenir de la planète.",
+        "en": "We worry about the planet’s future.",
+        "zh_tw": "我們擔心地球的未來。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u12-e003",
+      "fr": "prendre ses responsabilités",
+      "en": "to take responsibility",
+      "zh_tw": "承擔責任",
+      "example": {
+        "fr": "Il faut prendre nos responsabilités.",
+        "en": "We must take responsibility.",
+        "zh_tw": "我們必須負起責任。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u12-e004",
+      "fr": "à son échelle",
+      "en": "at one’s own level",
+      "zh_tw": "在自身能力範圍內",
+      "example": {
+        "fr": "Chacun peut agir à son échelle.",
+        "en": "Everyone can act at their own level.",
+        "zh_tw": "每個人都可以在自己的能力範圍內行動。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u12-e005",
+      "fr": "avoir un rôle à jouer",
+      "en": "to have a role to play",
+      "zh_tw": "有責任／角色",
+      "example": {
+        "fr": "Chacun a un rôle à jouer.",
+        "en": "Everyone has a role to play.",
+        "zh_tw": "每個人都有自己的角色。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u12-e006",
+      "fr": "être capable de",
+      "en": "to be able to",
+      "zh_tw": "有能力",
+      "example": {
+        "fr": "Nous sommes capables d’agir.",
+        "en": "We are able to act.",
+        "zh_tw": "我們有能力採取行動。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u12-e007",
+      "fr": "être d’accord avec",
+      "en": "to agree with",
+      "zh_tw": "贊同",
+      "example": {
+        "fr": "Je suis d’accord avec toi.",
+        "en": "I agree with you.",
+        "zh_tw": "我同意你。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u12-e008",
+      "fr": "reprendre son souffle",
+      "en": "to catch one’s breath",
+      "zh_tw": "恢復呼吸",
+      "example": {
+        "fr": "Il remonte pour reprendre son souffle.",
+        "en": "He comes back up to catch his breath.",
+        "zh_tw": "牠浮上來換氣。"
+      },
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "communication": [
+    {
+      "id": "u12-c01",
+      "function_fr": "Exprimer la peur, l’inquiétude",
+      "function_zh_tw": "表達恐懼與擔心",
+      "patterns": [
+        {
+          "fr": "Je suis inquiet/inquiète pour la planète.",
+          "en": "I’m worried about the planet.",
+          "zh_tw": "我擔心地球。"
+        },
+        {
+          "fr": "Ça me fait peur.",
+          "en": "That scares me.",
+          "zh_tw": "這讓我害怕。"
+        }
+      ]
+    },
+    {
+      "id": "u12-c02",
+      "function_fr": "Exprimer sa capacité de faire quelque chose",
+      "function_zh_tw": "表達能力",
+      "patterns": [
+        {
+          "fr": "Nous sommes capables d’agir.",
+          "en": "We are able to act.",
+          "zh_tw": "我們有能力採取行動。"
+        },
+        {
+          "fr": "Chacun peut aider à préserver la biodiversité.",
+          "en": "Everyone can help preserve biodiversity.",
+          "zh_tw": "每個人都能幫助保護生物多樣性。"
+        }
+      ]
+    },
+    {
+      "id": "u12-c03",
+      "function_fr": "Exprimer son approbation",
+      "function_zh_tw": "表達贊同",
+      "patterns": [
+        {
+          "fr": "Je suis pour !",
+          "en": "I’m in favour!",
+          "zh_tw": "我支持！"
+        },
+        {
+          "fr": "Je suis tout à fait d’accord.",
+          "en": "I completely agree.",
+          "zh_tw": "我完全同意。"
+        }
+      ]
+    },
+    {
+      "id": "u12-c04",
+      "function_fr": "Protester",
+      "function_zh_tw": "提出抗議",
+      "patterns": [
+        {
+          "fr": "Je ne suis pas d’accord !",
+          "en": "I don’t agree!",
+          "zh_tw": "我不同意！"
+        },
+        {
+          "fr": "Ce n’est pas acceptable.",
+          "en": "That’s unacceptable.",
+          "zh_tw": "這不能接受。"
+        }
+      ]
+    },
+    {
+      "id": "u12-c05",
+      "function_fr": "Dire ce qu’on sait faire",
+      "function_zh_tw": "說明會做的事",
+      "patterns": [
+        {
+          "fr": "Je sais jardiner.",
+          "en": "I know how to garden.",
+          "zh_tw": "我會園藝。"
+        },
+        {
+          "fr": "Je suis bon(ne) en informatique.",
+          "en": "I’m good at computing.",
+          "zh_tw": "我擅長資訊科技。"
+        }
+      ]
+    }
+  ]
+}

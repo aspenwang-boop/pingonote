@@ -1,0 +1,4637 @@
+{
+  "unit": {
+    "id": "unit_34",
+    "title_fr": "Les pronoms et les formes verbales",
+    "title_zh_TW": "代名詞與動詞表達形式",
+    "level": "A2",
+    "topics_zh_TW": [
+      "疑問限定詞",
+      "疑問代名詞",
+      "指示代名詞",
+      "關係代名詞",
+      "現在分詞",
+      "副動詞",
+      "進行式",
+      "近期未來式"
+    ],
+    "source_unit_id": "pronouns_and_verb_forms",
+    "vocabulary": [
+      {
+        "id": "pronouns_and_verb_forms_v_001",
+        "french": "quel / quelle / quels / quelles",
+        "chinese": "哪個、什麼",
+        "english": "which / what",
+        "part_of_speech": "疑問限定詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "teacher",
+          "textbook"
+        ],
+        "fr": "quel / quelle / quels / quelles",
+        "zh_TW": "哪個、什麼",
+        "en": "which / what",
+        "pos": "疑問限定詞",
+        "example_zh_TW": null,
+        "source_id": "pronouns_and_verb_forms_v_001",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_v_001",
+              "french": "quel / quelle / quels / quelles",
+              "chinese": "哪個、什麼",
+              "english": "which / what",
+              "part_of_speech": "疑問限定詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "teacher",
+                "textbook"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_v_002",
+        "french": "lequel / laquelle / lesquels / lesquelles",
+        "chinese": "哪一個、哪些",
+        "english": "which one(s)",
+        "part_of_speech": "疑問代名詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "teacher",
+          "textbook"
+        ],
+        "fr": "lequel / laquelle / lesquels / lesquelles",
+        "zh_TW": "哪一個、哪些",
+        "en": "which one(s)",
+        "pos": "疑問代名詞",
+        "example_zh_TW": null,
+        "source_id": "pronouns_and_verb_forms_v_002",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_v_002",
+              "french": "lequel / laquelle / lesquels / lesquelles",
+              "chinese": "哪一個、哪些",
+              "english": "which one(s)",
+              "part_of_speech": "疑問代名詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "teacher",
+                "textbook"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_v_003",
+        "french": "auquel / auxquels / auxquelles",
+        "chinese": "對哪個、向哪些",
+        "english": "to which",
+        "part_of_speech": "代名詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "auquel / auxquels / auxquelles",
+        "zh_TW": "對哪個、向哪些",
+        "en": "to which",
+        "pos": "代名詞",
+        "example_zh_TW": null,
+        "source_id": "pronouns_and_verb_forms_v_003",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_v_003",
+              "french": "auquel / auxquels / auxquelles",
+              "chinese": "對哪個、向哪些",
+              "english": "to which",
+              "part_of_speech": "代名詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_v_004",
+        "french": "à laquelle",
+        "chinese": "對哪個（陰性）",
+        "english": "to which",
+        "part_of_speech": "代名詞",
+        "gender": "f",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "à laquelle",
+        "zh_TW": "對哪個（陰性）",
+        "en": "to which",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "pronouns_and_verb_forms_v_004",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_v_004",
+              "french": "à laquelle",
+              "chinese": "對哪個（陰性）",
+              "english": "to which",
+              "part_of_speech": "代名詞",
+              "gender": "f",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_v_005",
+        "french": "duquel / desquels / desquelles",
+        "chinese": "哪個的、從哪個",
+        "english": "of / from which",
+        "part_of_speech": "代名詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "duquel / desquels / desquelles",
+        "zh_TW": "哪個的、從哪個",
+        "en": "of / from which",
+        "pos": "代名詞",
+        "example_zh_TW": null,
+        "source_id": "pronouns_and_verb_forms_v_005",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_v_005",
+              "french": "duquel / desquels / desquelles",
+              "chinese": "哪個的、從哪個",
+              "english": "of / from which",
+              "part_of_speech": "代名詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_v_006",
+        "french": "de laquelle",
+        "chinese": "哪個的（陰性）",
+        "english": "of which",
+        "part_of_speech": "代名詞",
+        "gender": "f",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "de laquelle",
+        "zh_TW": "哪個的（陰性）",
+        "en": "of which",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "pronouns_and_verb_forms_v_006",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_v_006",
+              "french": "de laquelle",
+              "chinese": "哪個的（陰性）",
+              "english": "of which",
+              "part_of_speech": "代名詞",
+              "gender": "f",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_v_007",
+        "french": "celui / celle / ceux / celles",
+        "chinese": "那個、那些",
+        "english": "the one(s)",
+        "part_of_speech": "指示代名詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "teacher",
+          "assistant"
+        ],
+        "fr": "celui / celle / ceux / celles",
+        "zh_TW": "那個、那些",
+        "en": "the one(s)",
+        "pos": "指示代名詞",
+        "example_zh_TW": null,
+        "source_id": "pronouns_and_verb_forms_v_007",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_v_007",
+              "french": "celui / celle / ceux / celles",
+              "chinese": "那個、那些",
+              "english": "the one(s)",
+              "part_of_speech": "指示代名詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_v_008",
+        "french": "celui-ci / celui-là",
+        "chinese": "這個／那個",
+        "english": "this one / that one",
+        "part_of_speech": "指示代名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "celui-ci / celui-là",
+        "zh_TW": "這個／那個",
+        "en": "this one / that one",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "pronouns_and_verb_forms_v_008",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_v_008",
+              "french": "celui-ci / celui-là",
+              "chinese": "這個／那個",
+              "english": "this one / that one",
+              "part_of_speech": "指示代名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_v_009",
+        "french": "qui",
+        "chinese": "關係子句主詞",
+        "english": "who / which",
+        "part_of_speech": "關係代名詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "qui",
+        "zh_TW": "關係子句主詞",
+        "en": "who / which",
+        "pos": "關係代名詞",
+        "example_zh_TW": null,
+        "source_id": "pronouns_and_verb_forms_v_009",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_v_009",
+              "french": "qui",
+              "chinese": "關係子句主詞",
+              "english": "who / which",
+              "part_of_speech": "關係代名詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_v_010",
+        "french": "que",
+        "chinese": "關係子句直接受詞",
+        "english": "whom / which",
+        "part_of_speech": "關係代名詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "que",
+        "zh_TW": "關係子句直接受詞",
+        "en": "whom / which",
+        "pos": "關係代名詞",
+        "example_zh_TW": null,
+        "source_id": "pronouns_and_verb_forms_v_010",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_v_010",
+              "french": "que",
+              "chinese": "關係子句直接受詞",
+              "english": "whom / which",
+              "part_of_speech": "關係代名詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_v_011",
+        "french": "préférer",
+        "chinese": "偏好",
+        "english": "prefer",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "préférer",
+        "zh_TW": "偏好",
+        "en": "prefer",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "pronouns_and_verb_forms_v_011",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_v_011",
+              "french": "préférer",
+              "chinese": "偏好",
+              "english": "prefer",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_v_013",
+        "french": "conseiller",
+        "chinese": "推薦、建議",
+        "english": "recommend",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "conseiller",
+        "zh_TW": "推薦、建議",
+        "en": "recommend",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "pronouns_and_verb_forms_v_013",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_v_013",
+              "french": "conseiller",
+              "chinese": "推薦、建議",
+              "english": "recommend",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_v_014",
+        "french": "essayer",
+        "chinese": "試穿、嘗試",
+        "english": "try",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "essayer",
+        "zh_TW": "試穿、嘗試",
+        "en": "try",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "pronouns_and_verb_forms_v_014",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_v_014",
+              "french": "essayer",
+              "chinese": "試穿、嘗試",
+              "english": "try",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_v_015",
+        "french": "porter",
+        "chinese": "穿戴",
+        "english": "wear",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "porter",
+        "zh_TW": "穿戴",
+        "en": "wear",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "pronouns_and_verb_forms_v_015",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_v_015",
+              "french": "porter",
+              "chinese": "穿戴",
+              "english": "wear",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_v_016",
+        "french": "penser à",
+        "chinese": "想到",
+        "english": "think of",
+        "part_of_speech": "動詞搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "penser à",
+        "zh_TW": "想到",
+        "en": "think of",
+        "pos": "動詞搭配",
+        "example_zh_TW": null,
+        "source_id": "pronouns_and_verb_forms_v_016",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_v_016",
+              "french": "penser à",
+              "chinese": "想到",
+              "english": "think of",
+              "part_of_speech": "動詞搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_v_020",
+        "french": "un restaurant",
+        "chinese": "餐廳",
+        "english": "restaurant",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "restaurants",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "un restaurant",
+        "zh_TW": "餐廳",
+        "en": "restaurant",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "pronouns_and_verb_forms_v_020",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_v_020",
+              "french": "un restaurant",
+              "chinese": "餐廳",
+              "english": "restaurant",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "restaurants",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_v_022",
+        "french": "un projet",
+        "chinese": "專案",
+        "english": "project",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "projets",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "un projet",
+        "zh_TW": "專案",
+        "en": "project",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "pronouns_and_verb_forms_v_022",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_v_022",
+              "french": "un projet",
+              "chinese": "專案",
+              "english": "project",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "projets",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_v_025",
+        "french": "une paire de chaussures",
+        "chinese": "一雙鞋",
+        "english": "pair of shoes",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "une paire de chaussures",
+        "zh_TW": "一雙鞋",
+        "en": "pair of shoes",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "pronouns_and_verb_forms_v_025",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_v_025",
+              "french": "une paire de chaussures",
+              "chinese": "一雙鞋",
+              "english": "pair of shoes",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_v_026",
+        "french": "une langue",
+        "chinese": "語言",
+        "english": "language",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "langues",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "une langue",
+        "zh_TW": "語言",
+        "en": "language",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "pronouns_and_verb_forms_v_026",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_v_026",
+              "french": "une langue",
+              "chinese": "語言",
+              "english": "language",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "langues",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_v_027",
+        "french": "un sport",
+        "chinese": "運動",
+        "english": "sport",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "sports",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "un sport",
+        "zh_TW": "運動",
+        "en": "sport",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "pronouns_and_verb_forms_v_027",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_v_027",
+              "french": "un sport",
+              "chinese": "運動",
+              "english": "sport",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "sports",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_v_028",
+        "french": "une heure",
+        "chinese": "小時、時間",
+        "english": "hour",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "heures",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "teacher"
+        ],
+        "fr": "une heure",
+        "zh_TW": "小時、時間",
+        "en": "hour",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "pronouns_and_verb_forms_v_028",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_v_028",
+              "french": "une heure",
+              "chinese": "小時、時間",
+              "english": "hour",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "heures",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "teacher"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_v_029",
+        "french": "un âge",
+        "chinese": "年齡",
+        "english": "age",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "âges",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "un âge",
+        "zh_TW": "年齡",
+        "en": "age",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "pronouns_and_verb_forms_v_029",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_v_029",
+              "french": "un âge",
+              "chinese": "年齡",
+              "english": "age",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "âges",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_v_031",
+        "french": "être en train de",
+        "chinese": "正在做",
+        "english": "be doing",
+        "part_of_speech": "動詞搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "être en train de",
+        "zh_TW": "正在做",
+        "en": "be doing",
+        "pos": "動詞搭配",
+        "example_zh_TW": null,
+        "source_id": "pronouns_and_verb_forms_v_031",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_v_031",
+              "french": "être en train de",
+              "chinese": "正在做",
+              "english": "be doing",
+              "part_of_speech": "動詞搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_v_032",
+        "french": "être",
+        "chinese": "是、處於",
+        "english": "be",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "nous_present": "nous sommes",
+          "participe_present": "étant"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "être",
+        "zh_TW": "是、處於",
+        "en": "be",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "pronouns_and_verb_forms_v_032",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_v_032",
+              "french": "être",
+              "chinese": "是、處於",
+              "english": "be",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "nous_present": "nous sommes",
+                "participe_present": "étant"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_v_036",
+        "french": "parler",
+        "chinese": "說話",
+        "english": "speak",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "nous_present": "nous parlons",
+          "participe_present": "parlant"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "parler",
+        "zh_TW": "說話",
+        "en": "speak",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "pronouns_and_verb_forms_v_036",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_v_036",
+              "french": "parler",
+              "chinese": "說話",
+              "english": "speak",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "nous_present": "nous parlons",
+                "participe_present": "parlant"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_v_040",
+        "french": "finir",
+        "chinese": "完成",
+        "english": "finish",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "nous_present": "nous finissons",
+          "participe_present": "finissant"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "finir",
+        "zh_TW": "完成",
+        "en": "finish",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "pronouns_and_verb_forms_v_040",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_v_040",
+              "french": "finir",
+              "chinese": "完成",
+              "english": "finish",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "nous_present": "nous finissons",
+                "participe_present": "finissant"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_v_041",
+        "french": "prendre",
+        "chinese": "拿取",
+        "english": "take",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "nous_present": "nous prenons",
+          "participe_present": "prenant"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "prendre",
+        "zh_TW": "拿取",
+        "en": "take",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "pronouns_and_verb_forms_v_041",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_v_041",
+              "french": "prendre",
+              "chinese": "拿取",
+              "english": "take",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "nous_present": "nous prenons",
+                "participe_present": "prenant"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_v_043",
+        "french": "connaître",
+        "chinese": "熟悉",
+        "english": "know",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "nous_present": "nous connaissons",
+          "participe_present": "connaissant"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "connaître",
+        "zh_TW": "熟悉",
+        "en": "know",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "pronouns_and_verb_forms_v_043",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_v_043",
+              "french": "connaître",
+              "chinese": "熟悉",
+              "english": "know",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "nous_present": "nous connaissons",
+                "participe_present": "connaissant"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_v_046",
+        "french": "courir",
+        "chinese": "跑",
+        "english": "run",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "nous_present": "nous courons",
+          "participe_present": "courant"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "courir",
+        "zh_TW": "跑",
+        "en": "run",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "pronouns_and_verb_forms_v_046",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_v_046",
+              "french": "courir",
+              "chinese": "跑",
+              "english": "run",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "nous_present": "nous courons",
+                "participe_present": "courant"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_v_047",
+        "french": "cuisiner",
+        "chinese": "煮飯",
+        "english": "cook",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": {
+          "nous_present": "nous cuisinons",
+          "participe_present": "cuisinant"
+        },
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "cuisiner",
+        "zh_TW": "煮飯",
+        "en": "cook",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "pronouns_and_verb_forms_v_047",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_v_047",
+              "french": "cuisiner",
+              "chinese": "煮飯",
+              "english": "cook",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": {
+                "nous_present": "nous cuisinons",
+                "participe_present": "cuisinant"
+              },
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "vocabulary_refs": [
+      {
+        "unit_id": "unit_31",
+        "entry_id": "past_tenses_and_experiences_vocabulary_044",
+        "source": {
+          "file": "french_unit_pronouns_and_verb_forms.json",
+          "level": "A2",
+          "source_unit_id": "pronouns_and_verb_forms",
+          "record": {
+            "id": "pronouns_and_verb_forms_v_012",
+            "french": "choisir",
+            "chinese": "選擇",
+            "english": "choose",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": null,
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": [
+              "assistant"
+            ]
+          }
+        }
+      },
+      {
+        "unit_id": "unit_15",
+        "entry_id": "U15-V102",
+        "source": {
+          "file": "french_unit_pronouns_and_verb_forms.json",
+          "level": "A2",
+          "source_unit_id": "pronouns_and_verb_forms",
+          "record": {
+            "id": "pronouns_and_verb_forms_v_017",
+            "french": "un livre",
+            "chinese": "書",
+            "english": "book",
+            "part_of_speech": "名詞",
+            "gender": "m",
+            "plural": "livres",
+            "conjugation": null,
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": [
+              "assistant"
+            ]
+          }
+        }
+      },
+      {
+        "unit_id": "unit_21",
+        "entry_id": "travel_and_mobility_vocabulary_020",
+        "source": {
+          "file": "french_unit_pronouns_and_verb_forms.json",
+          "level": "A2",
+          "source_unit_id": "pronouns_and_verb_forms",
+          "record": {
+            "id": "pronouns_and_verb_forms_v_018",
+            "french": "un sac",
+            "chinese": "包包",
+            "english": "bag",
+            "part_of_speech": "名詞",
+            "gender": "m",
+            "plural": "sacs",
+            "conjugation": null,
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": [
+              "assistant"
+            ]
+          }
+        }
+      },
+      {
+        "unit_id": "unit_19",
+        "entry_id": "clothing_cuts_and_patterns_vocabulary_021",
+        "source": {
+          "file": "french_unit_pronouns_and_verb_forms.json",
+          "level": "A2",
+          "source_unit_id": "pronouns_and_verb_forms",
+          "record": {
+            "id": "pronouns_and_verb_forms_v_019",
+            "french": "une robe",
+            "chinese": "洋裝",
+            "english": "dress",
+            "part_of_speech": "名詞",
+            "gender": "f",
+            "plural": "robes",
+            "conjugation": null,
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": [
+              "assistant"
+            ]
+          }
+        }
+      },
+      {
+        "unit_id": "unit_19",
+        "entry_id": "clothing_cuts_and_patterns_vocabulary_002",
+        "source": {
+          "file": "french_unit_pronouns_and_verb_forms.json",
+          "level": "A2",
+          "source_unit_id": "pronouns_and_verb_forms",
+          "record": {
+            "id": "pronouns_and_verb_forms_v_021",
+            "french": "une chemise",
+            "chinese": "襯衫",
+            "english": "shirt",
+            "part_of_speech": "名詞",
+            "gender": "f",
+            "plural": "chemises",
+            "conjugation": null,
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": [
+              "assistant"
+            ]
+          }
+        }
+      },
+      {
+        "unit_id": "unit_20",
+        "entry_id": "personality_habits_and_memories_vocabulary_012",
+        "source": {
+          "file": "french_unit_pronouns_and_verb_forms.json",
+          "level": "A2",
+          "source_unit_id": "pronouns_and_verb_forms",
+          "record": {
+            "id": "pronouns_and_verb_forms_v_023",
+            "french": "un chat",
+            "chinese": "貓",
+            "english": "cat",
+            "part_of_speech": "名詞",
+            "gender": "m",
+            "plural": "chats",
+            "conjugation": null,
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": [
+              "teacher"
+            ]
+          }
+        }
+      },
+      {
+        "unit_id": "unit_19",
+        "entry_id": "clothing_cuts_and_patterns_vocabulary_047",
+        "source": {
+          "file": "french_unit_pronouns_and_verb_forms.json",
+          "level": "A2",
+          "source_unit_id": "pronouns_and_verb_forms",
+          "record": {
+            "id": "pronouns_and_verb_forms_v_024",
+            "french": "une chaussure",
+            "chinese": "鞋子",
+            "english": "shoe",
+            "part_of_speech": "名詞",
+            "gender": "f",
+            "plural": "chaussures",
+            "conjugation": null,
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": [
+              "assistant"
+            ]
+          }
+        }
+      },
+      {
+        "unit_id": "unit_19",
+        "entry_id": "clothing_cuts_and_patterns_vocabulary_118",
+        "source": {
+          "file": "french_unit_pronouns_and_verb_forms.json",
+          "level": "A2",
+          "source_unit_id": "pronouns_and_verb_forms",
+          "record": {
+            "id": "pronouns_and_verb_forms_v_030",
+            "french": "une taille",
+            "chinese": "尺寸",
+            "english": "size",
+            "part_of_speech": "名詞",
+            "gender": "f",
+            "plural": "tailles",
+            "conjugation": null,
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": [
+              "assistant"
+            ]
+          }
+        }
+      },
+      {
+        "unit_id": "unit_23",
+        "entry_id": "travel_leisure_and_future_plans_vocabulary_079",
+        "source": {
+          "file": "french_unit_pronouns_and_verb_forms.json",
+          "level": "A2",
+          "source_unit_id": "pronouns_and_verb_forms",
+          "record": {
+            "id": "pronouns_and_verb_forms_v_033",
+            "french": "avoir",
+            "chinese": "有",
+            "english": "have",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": {
+              "nous_present": "nous avons",
+              "participe_present": "ayant"
+            },
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": [
+              "assistant"
+            ]
+          }
+        }
+      },
+      {
+        "unit_id": "unit_31",
+        "entry_id": "past_tenses_and_experiences_vocabulary_070",
+        "source": {
+          "file": "french_unit_pronouns_and_verb_forms.json",
+          "level": "A2",
+          "source_unit_id": "pronouns_and_verb_forms",
+          "record": {
+            "id": "pronouns_and_verb_forms_v_034",
+            "french": "savoir",
+            "chinese": "知道",
+            "english": "know",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": {
+              "nous_present": "nous savons",
+              "participe_present": "sachant"
+            },
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": [
+              "assistant"
+            ]
+          }
+        }
+      },
+      {
+        "unit_id": "unit_31",
+        "entry_id": "past_tenses_and_experiences_vocabulary_052",
+        "source": {
+          "file": "french_unit_pronouns_and_verb_forms.json",
+          "level": "A2",
+          "source_unit_id": "pronouns_and_verb_forms",
+          "record": {
+            "id": "pronouns_and_verb_forms_v_035",
+            "french": "faire",
+            "chinese": "做",
+            "english": "do",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": {
+              "nous_present": "nous faisons",
+              "participe_present": "faisant",
+              "il_passe_compose": "il a fait"
+            },
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": [
+              "assistant"
+            ]
+          }
+        }
+      },
+      {
+        "unit_id": "unit_27",
+        "entry_id": "health_and_daily_habits_vocabulary_122",
+        "source": {
+          "file": "french_unit_pronouns_and_verb_forms.json",
+          "level": "A2",
+          "source_unit_id": "pronouns_and_verb_forms",
+          "record": {
+            "id": "pronouns_and_verb_forms_v_037",
+            "french": "travailler",
+            "chinese": "工作",
+            "english": "work",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": {
+              "nous_present": "nous travaillons",
+              "participe_present": "travaillant"
+            },
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": [
+              "assistant"
+            ]
+          }
+        }
+      },
+      {
+        "unit_id": "unit_32",
+        "entry_id": "first_aid_and_health_v_058",
+        "source": {
+          "file": "french_unit_pronouns_and_verb_forms.json",
+          "level": "A2",
+          "source_unit_id": "pronouns_and_verb_forms",
+          "record": {
+            "id": "pronouns_and_verb_forms_v_038",
+            "french": "douter",
+            "chinese": "懷疑",
+            "english": "doubt",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": {
+              "nous_present": "nous doutons",
+              "participe_present": "doutant"
+            },
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": [
+              "assistant"
+            ]
+          }
+        }
+      },
+      {
+        "unit_id": "unit_24",
+        "entry_id": "consumption_barter_and_diy_vocabulary_018",
+        "source": {
+          "file": "french_unit_pronouns_and_verb_forms.json",
+          "level": "A2",
+          "source_unit_id": "pronouns_and_verb_forms",
+          "record": {
+            "id": "pronouns_and_verb_forms_v_039",
+            "french": "apprendre",
+            "chinese": "學習",
+            "english": "learn",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": {
+              "nous_present": "nous apprenons",
+              "participe_present": "apprenant"
+            },
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": [
+              "assistant"
+            ]
+          }
+        }
+      },
+      {
+        "unit_id": "unit_30",
+        "entry_id": "opinions_preferences_and_impressions_vocabulary_045",
+        "source": {
+          "file": "french_unit_pronouns_and_verb_forms.json",
+          "level": "A2",
+          "source_unit_id": "pronouns_and_verb_forms",
+          "record": {
+            "id": "pronouns_and_verb_forms_v_042",
+            "french": "manger",
+            "chinese": "吃",
+            "english": "eat",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": {
+              "nous_present": "nous mangeons",
+              "participe_present": "mangeant"
+            },
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": [
+              "assistant"
+            ]
+          }
+        }
+      },
+      {
+        "unit_id": "unit_30",
+        "entry_id": "opinions_preferences_and_impressions_vocabulary_042",
+        "source": {
+          "file": "french_unit_pronouns_and_verb_forms.json",
+          "level": "A2",
+          "source_unit_id": "pronouns_and_verb_forms",
+          "record": {
+            "id": "pronouns_and_verb_forms_v_044",
+            "french": "regarder",
+            "chinese": "觀看",
+            "english": "watch",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": {
+              "nous_present": "nous regardons",
+              "participe_present": "regardant"
+            },
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": [
+              "assistant"
+            ]
+          }
+        }
+      },
+      {
+        "unit_id": "unit_25",
+        "entry_id": "languages_writing_and_evolution_vocabulary_049",
+        "source": {
+          "file": "french_unit_pronouns_and_verb_forms.json",
+          "level": "A2",
+          "source_unit_id": "pronouns_and_verb_forms",
+          "record": {
+            "id": "pronouns_and_verb_forms_v_045",
+            "french": "lire",
+            "chinese": "閱讀",
+            "english": "read",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": {
+              "nous_present": "nous lisons",
+              "participe_present": "lisant"
+            },
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": [
+              "assistant"
+            ]
+          }
+        }
+      },
+      {
+        "unit_id": "unit_31",
+        "entry_id": "past_tenses_and_experiences_vocabulary_005",
+        "source": {
+          "file": "french_unit_pronouns_and_verb_forms.json",
+          "level": "A2",
+          "source_unit_id": "pronouns_and_verb_forms",
+          "record": {
+            "id": "pronouns_and_verb_forms_v_048",
+            "french": "habiter",
+            "chinese": "居住",
+            "english": "live",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": {
+              "nous_present": "nous habitons",
+              "participe_present": "habitant"
+            },
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": [
+              "assistant"
+            ]
+          }
+        }
+      },
+      {
+        "unit_id": "unit_26",
+        "entry_id": "education_and_learning_vocabulary_012",
+        "source": {
+          "file": "french_unit_pronouns_and_verb_forms.json",
+          "level": "A2",
+          "source_unit_id": "pronouns_and_verb_forms",
+          "record": {
+            "id": "pronouns_and_verb_forms_v_049",
+            "french": "étudier",
+            "chinese": "學習",
+            "english": "study",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": {
+              "nous_present": "nous étudions",
+              "participe_present": "étudiant"
+            },
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": [
+              "assistant"
+            ]
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "pronouns_and_verb_forms_g_001",
+        "title_fr": "Les adjectifs interrogatifs",
+        "title_zh": "疑問限定詞",
+        "level": "A2",
+        "explanation_zh": "quel 搭配名詞，依名詞性數變化；也可作表語如 Quelle est votre adresse ?（此為規則澄清，非原課堂例句）。",
+        "formation": "quel / quelle / quels / quelles + nom",
+        "usage": "quel 搭配名詞，依名詞性數變化；也可作表語如 Quelle est votre adresse ?（此為規則澄清，非原課堂例句）。",
+        "conjugation_tables": [
+          {
+            "masculin_singulier": "quel",
+            "feminin_singulier": "quelle",
+            "masculin_pluriel": "quels",
+            "feminin_pluriel": "quelles"
+          }
+        ],
+        "examples": [
+          {
+            "fr": "Quelle heure est-il ?",
+            "zh_TW": "現在幾點？",
+            "en": "What time is it?",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Quelle"
+              }
+            ]
+          },
+          {
+            "fr": "Quel âge as-tu ?",
+            "zh_TW": "你幾歲？",
+            "en": "How old are you?",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Quel"
+              }
+            ]
+          },
+          {
+            "fr": "Quels sports pratiques-tu ?",
+            "zh_TW": "你做哪些運動？",
+            "en": "Which sports do you play?",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Quels"
+              }
+            ]
+          },
+          {
+            "fr": "Quelles langues parles-tu ?",
+            "zh_TW": "你會說哪些語言？",
+            "en": "Which languages do you speak?",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Quelles"
+              }
+            ]
+          },
+          {
+            "fr": "Quel livre tu préfères ?",
+            "zh_TW": "你比較喜歡哪本書？",
+            "en": "Which book do you prefer?",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Quel"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": [
+          "teacher",
+          "assistant"
+        ],
+        "name": "Les adjectifs interrogatifs",
+        "source_id": "pronouns_and_verb_forms_g_001",
+        "explanation_zh_TW": "quel 搭配名詞，依名詞性數變化；也可作表語如 Quelle est votre adresse ?（此為規則澄清，非原課堂例句）。",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_g_001",
+              "title_fr": "Les adjectifs interrogatifs",
+              "title_zh": "疑問限定詞",
+              "level": "A2",
+              "explanation_zh": "quel 搭配名詞，依名詞性數變化；也可作表語如 Quelle est votre adresse ?（此為規則澄清，非原課堂例句）。",
+              "formation": "quel / quelle / quels / quelles + nom",
+              "usage": "quel 搭配名詞，依名詞性數變化；也可作表語如 Quelle est votre adresse ?（此為規則澄清，非原課堂例句）。",
+              "conjugation_tables": [
+                {
+                  "masculin_singulier": "quel",
+                  "feminin_singulier": "quelle",
+                  "masculin_pluriel": "quels",
+                  "feminin_pluriel": "quelles"
+                }
+              ],
+              "examples": [
+                {
+                  "french": "Quelle heure est-il ?",
+                  "chinese": "現在幾點？"
+                },
+                {
+                  "french": "Quel âge as-tu ?",
+                  "chinese": "你幾歲？"
+                },
+                {
+                  "french": "Quels sports pratiques-tu ?",
+                  "chinese": "你做哪些運動？"
+                },
+                {
+                  "french": "Quelles langues parles-tu ?",
+                  "chinese": "你會說哪些語言？"
+                },
+                {
+                  "french": "Quel livre tu préfères ?",
+                  "chinese": "你比較喜歡哪本書？"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_g_002",
+        "title_fr": "Les pronoms interrogatifs",
+        "title_zh": "疑問代名詞",
+        "level": "A2",
+        "explanation_zh": "lequel 取代已知名詞，依所選對象的性數變化。前文複數不代表必須用複數，選一個仍用單數。",
+        "formation": "lequel / laquelle / lesquels / lesquelles",
+        "usage": "lequel 取代已知名詞，依所選對象的性數變化。前文複數不代表必須用複數，選一個仍用單數。",
+        "conjugation_tables": [
+          {
+            "masculin_singulier": "lequel",
+            "feminin_singulier": "laquelle",
+            "masculin_pluriel": "lesquels",
+            "feminin_pluriel": "lesquelles"
+          }
+        ],
+        "examples": [
+          {
+            "fr": "J’ai trois chats. Lequel s’appelle Naya ? — Le noir.",
+            "zh_TW": "我有三隻貓。哪隻叫 Naya？黑色那隻。",
+            "en": "I have three cats. Which one is called Naya? — The black one.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Lequel"
+              }
+            ]
+          },
+          {
+            "fr": "J’ai deux robes. Laquelle tu préfères ?",
+            "zh_TW": "我有兩件洋裝。你喜歡哪件？",
+            "en": "I have two dresses. Which one do you prefer?",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Laquelle"
+              }
+            ]
+          },
+          {
+            "fr": "Il y a trois restaurants. Lequel on choisit ?",
+            "zh_TW": "有三間餐廳。我們選哪間？",
+            "en": "There are three restaurants. Which one shall we choose?",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Lequel"
+              }
+            ]
+          },
+          {
+            "fr": "Tu as plusieurs paires de chaussures. Lesquelles tu veux porter ?",
+            "zh_TW": "你有好幾雙鞋。你想穿哪幾雙？",
+            "en": "You have several pairs of shoes. Which ones do you want to wear?",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Lesquelles"
+              }
+            ]
+          },
+          {
+            "fr": "Lequel préfères-tu ?",
+            "zh_TW": "你偏好哪個？",
+            "en": "Which one do you prefer?",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Lequel"
+              }
+            ]
+          }
+        ],
+        "comparisons": [
+          "quel 搭配名詞；lequel 取代名詞。"
+        ],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": [
+          "teacher",
+          "assistant"
+        ],
+        "name": "Les pronoms interrogatifs",
+        "source_id": "pronouns_and_verb_forms_g_002",
+        "explanation_zh_TW": "lequel 取代已知名詞，依所選對象的性數變化。前文複數不代表必須用複數，選一個仍用單數。",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_g_002",
+              "title_fr": "Les pronoms interrogatifs",
+              "title_zh": "疑問代名詞",
+              "level": "A2",
+              "explanation_zh": "lequel 取代已知名詞，依所選對象的性數變化。前文複數不代表必須用複數，選一個仍用單數。",
+              "formation": "lequel / laquelle / lesquels / lesquelles",
+              "usage": "lequel 取代已知名詞，依所選對象的性數變化。前文複數不代表必須用複數，選一個仍用單數。",
+              "conjugation_tables": [
+                {
+                  "masculin_singulier": "lequel",
+                  "feminin_singulier": "laquelle",
+                  "masculin_pluriel": "lesquels",
+                  "feminin_pluriel": "lesquelles"
+                }
+              ],
+              "examples": [
+                {
+                  "french": "J’ai trois chats. Lequel s’appelle Naya ? — Le noir.",
+                  "chinese": "我有三隻貓。哪隻叫 Naya？黑色那隻。"
+                },
+                {
+                  "french": "J’ai deux robes. Laquelle tu préfères ?",
+                  "chinese": "我有兩件洋裝。你喜歡哪件？"
+                },
+                {
+                  "french": "Il y a trois restaurants. Lequel on choisit ?",
+                  "chinese": "有三間餐廳。我們選哪間？"
+                },
+                {
+                  "french": "Tu as plusieurs paires de chaussures. Lesquelles tu veux porter ?",
+                  "chinese": "你有好幾雙鞋。你想穿哪幾雙？"
+                },
+                {
+                  "french": "Lequel préfères-tu ?",
+                  "chinese": "你偏好哪個？"
+                }
+              ],
+              "comparisons": [
+                "quel 搭配名詞；lequel 取代名詞。"
+              ],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_g_003",
+        "title_fr": "Les formes contractées",
+        "title_zh": "介系詞縮合",
+        "level": "A2–B1",
+        "explanation_zh": "à + lequel = auquel；à + lesquels = auxquels；à + lesquelles = auxquelles；de + lequel = duquel；de + lesquels = desquels；de + lesquelles = desquelles。陰性單數不縮合。",
+        "formation": "à laquelle / de laquelle",
+        "usage": "à + lequel = auquel；à + lesquels = auxquels；à + lesquelles = auxquelles；de + lequel = duquel；de + lesquels = desquels；de + lesquelles = desquelles。陰性單數不縮合。",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "Tu penses à quel projet ?",
+            "zh_TW": "你在想哪個專案？",
+            "en": "Which project are you thinking about?",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "à quel"
+              }
+            ]
+          },
+          {
+            "fr": "Auquel tu penses ?",
+            "zh_TW": "你在想哪一個？",
+            "en": "Which one are you thinking about?",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Auquel"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": [
+          "assistant"
+        ],
+        "name": "Les formes contractées",
+        "source_id": "pronouns_and_verb_forms_g_003",
+        "explanation_zh_TW": "à + lequel = auquel；à + lesquels = auxquels；à + lesquelles = auxquelles；de + lequel = duquel；de + lesquels = desquels；de + lesquelles = desquelles。陰性單數不縮合。",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2–B1",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_g_003",
+              "title_fr": "Les formes contractées",
+              "title_zh": "介系詞縮合",
+              "level": "A2–B1",
+              "explanation_zh": "à + lequel = auquel；à + lesquels = auxquels；à + lesquelles = auxquelles；de + lequel = duquel；de + lesquels = desquels；de + lesquelles = desquelles。陰性單數不縮合。",
+              "formation": "à laquelle / de laquelle",
+              "usage": "à + lequel = auquel；à + lesquels = auxquels；à + lesquelles = auxquelles；de + lequel = duquel；de + lesquels = desquels；de + lesquelles = desquelles。陰性單數不縮合。",
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "Tu penses à quel projet ?",
+                  "chinese": "你在想哪個專案？"
+                },
+                {
+                  "french": "Auquel tu penses ?",
+                  "chinese": "你在想哪一個？"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_g_004",
+        "title_fr": "Les pronoms démonstratifs",
+        "title_zh": "指示代名詞",
+        "level": "A2",
+        "explanation_zh": "celui、celle、ceux、celles 依所指名詞性數變化，可接關係子句或 -ci/-là；也能指物，不限於人。",
+        "formation": "celui / celle / ceux / celles + qui / que",
+        "usage": "celui、celle、ceux、celles 依所指名詞性數變化，可接關係子句或 -ci/-là；也能指物，不限於人。",
+        "conjugation_tables": [
+          {
+            "masculin_singulier": "celui",
+            "feminin_singulier": "celle",
+            "masculin_pluriel": "ceux",
+            "feminin_pluriel": "celles"
+          }
+        ],
+        "examples": [
+          {
+            "fr": "Le formateur est celui qui forme.",
+            "zh_TW": "培訓講師就是培訓別人的人。",
+            "en": "The trainer is the person who trains others.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "celui qui"
+              }
+            ]
+          },
+          {
+            "fr": "C’est celui qui m’aide.",
+            "zh_TW": "就是幫我的那個人。",
+            "en": "It is the person who helps me.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "celui qui"
+              }
+            ]
+          },
+          {
+            "fr": "C’est celle qui travaille avec moi.",
+            "zh_TW": "就是跟我一起工作的那個人。",
+            "en": "It is the woman who works with me.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "celle qui"
+              }
+            ]
+          },
+          {
+            "fr": "Ceux qui veulent apprendre le français peuvent venir.",
+            "zh_TW": "想學法文的人可以來。",
+            "en": "Those who want to learn French can come.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Ceux qui"
+              }
+            ]
+          },
+          {
+            "fr": "Celles qui sont arrivées en premier peuvent entrer.",
+            "zh_TW": "最先抵達的那些女性可以進去。",
+            "en": "The women who arrived first may come in.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Celles qui"
+              }
+            ]
+          },
+          {
+            "fr": "Celui qui porte des lunettes.",
+            "zh_TW": "戴眼鏡的那個人。",
+            "en": "The one who wears glasses.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Celui qui"
+              }
+            ]
+          },
+          {
+            "fr": "Celui que je préfère.",
+            "zh_TW": "我偏好的那個。",
+            "en": "The one I prefer.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Celui que"
+              }
+            ]
+          }
+        ],
+        "comparisons": [
+          "lequel 用於提問；celui qui 指出對象。"
+        ],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": [
+          "teacher",
+          "assistant"
+        ],
+        "name": "Les pronoms démonstratifs",
+        "source_id": "pronouns_and_verb_forms_g_004",
+        "explanation_zh_TW": "celui、celle、ceux、celles 依所指名詞性數變化，可接關係子句或 -ci/-là；也能指物，不限於人。",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_g_004",
+              "title_fr": "Les pronoms démonstratifs",
+              "title_zh": "指示代名詞",
+              "level": "A2",
+              "explanation_zh": "celui、celle、ceux、celles 依所指名詞性數變化，可接關係子句或 -ci/-là；也能指物，不限於人。",
+              "formation": "celui / celle / ceux / celles + qui / que",
+              "usage": "celui、celle、ceux、celles 依所指名詞性數變化，可接關係子句或 -ci/-là；也能指物，不限於人。",
+              "conjugation_tables": [
+                {
+                  "masculin_singulier": "celui",
+                  "feminin_singulier": "celle",
+                  "masculin_pluriel": "ceux",
+                  "feminin_pluriel": "celles"
+                }
+              ],
+              "examples": [
+                {
+                  "french": "Le formateur est celui qui forme.",
+                  "chinese": "培訓講師就是培訓別人的人。"
+                },
+                {
+                  "french": "C’est celui qui m’aide.",
+                  "chinese": "就是幫我的那個人。"
+                },
+                {
+                  "french": "C’est celle qui travaille avec moi.",
+                  "chinese": "就是跟我一起工作的那個人。"
+                },
+                {
+                  "french": "Ceux qui veulent apprendre le français peuvent venir.",
+                  "chinese": "想學法文的人可以來。"
+                },
+                {
+                  "french": "Celles qui sont arrivées en premier peuvent entrer.",
+                  "chinese": "最先抵達的那些女性可以進去。"
+                },
+                {
+                  "french": "Celui qui porte des lunettes.",
+                  "chinese": "戴眼鏡的那個人。"
+                },
+                {
+                  "french": "Celui que je préfère.",
+                  "chinese": "我偏好的那個。"
+                }
+              ],
+              "comparisons": [
+                "lequel 用於提問；celui qui 指出對象。"
+              ],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": [
+                "teacher",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_g_005",
+        "title_fr": "Qui et que",
+        "title_zh": "關係代名詞",
+        "level": "A2",
+        "explanation_zh": "qui 在關係子句作主詞；que 作直接受詞。",
+        "formation": "antécédent + qui / que + proposition",
+        "usage": "qui 在關係子句作主詞；que 作直接受詞。",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "Un secouriste est une personne qui aide les autres en cas d’urgence.",
+            "zh_TW": "急救人員是在緊急情況下幫助別人的人。",
+            "en": "A first aider is someone who helps others in an emergency.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "qui"
+              }
+            ]
+          },
+          {
+            "fr": "Celui que je préfère.",
+            "zh_TW": "我偏好的那個。",
+            "en": "The one I prefer.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "que"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": [
+          "assistant"
+        ],
+        "name": "Qui et que",
+        "source_id": "pronouns_and_verb_forms_g_005",
+        "explanation_zh_TW": "qui 在關係子句作主詞；que 作直接受詞。",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_g_005",
+              "title_fr": "Qui et que",
+              "title_zh": "關係代名詞",
+              "level": "A2",
+              "explanation_zh": "qui 在關係子句作主詞；que 作直接受詞。",
+              "formation": "antécédent + qui / que + proposition",
+              "usage": "qui 在關係子句作主詞；que 作直接受詞。",
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "Un secouriste est une personne qui aide les autres en cas d’urgence.",
+                  "chinese": "急救人員是在緊急情況下幫助別人的人。"
+                },
+                {
+                  "french": "Celui que je préfère.",
+                  "chinese": "我偏好的那個。"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_g_006",
+        "title_fr": "La mise en relief",
+        "title_zh": "強調句型",
+        "level": "A2–B1",
+        "explanation_zh": "C’est… qui 強調主詞；qui 後動詞與被強調主詞配合。",
+        "formation": "C’est + sujet + qui + verbe",
+        "usage": "C’est… qui 強調主詞；qui 後動詞與被強調主詞配合。",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "C’est ce gamin qui va me soigner ?",
+            "zh_TW": "就是這個小鬼要幫我治療？",
+            "en": "Is this kid the one who is going to treat me?",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "C’est"
+              },
+              {
+                "kind": "structure",
+                "text": "qui"
+              }
+            ]
+          },
+          {
+            "fr": "C’est Paul qui travaille ici.",
+            "zh_TW": "是 Paul 在這工作。",
+            "en": "Paul is the one who works here.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "C’est Paul qui"
+              }
+            ]
+          },
+          {
+            "fr": "C’est moi qui ai raison.",
+            "zh_TW": "我才是對的。",
+            "en": "I am the one who is right.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "C’est moi qui"
+              },
+              {
+                "kind": "structure",
+                "text": "ai"
+              }
+            ]
+          },
+          {
+            "fr": "C’est elle qui m’a aidé.",
+            "zh_TW": "是她幫了我。",
+            "en": "She is the one who helped me.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "C’est elle qui"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": [
+          "textbook",
+          "assistant"
+        ],
+        "name": "La mise en relief",
+        "source_id": "pronouns_and_verb_forms_g_006",
+        "explanation_zh_TW": "C’est… qui 強調主詞；qui 後動詞與被強調主詞配合。",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2–B1",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_g_006",
+              "title_fr": "La mise en relief",
+              "title_zh": "強調句型",
+              "level": "A2–B1",
+              "explanation_zh": "C’est… qui 強調主詞；qui 後動詞與被強調主詞配合。",
+              "formation": "C’est + sujet + qui + verbe",
+              "usage": "C’est… qui 強調主詞；qui 後動詞與被強調主詞配合。",
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "C’est ce gamin qui va me soigner ?",
+                  "chinese": "就是這個小鬼要幫我治療？"
+                },
+                {
+                  "french": "C’est Paul qui travaille ici.",
+                  "chinese": "是 Paul 在這工作。"
+                },
+                {
+                  "french": "C’est moi qui ai raison.",
+                  "chinese": "我才是對的。"
+                },
+                {
+                  "french": "C’est elle qui m’a aidé.",
+                  "chinese": "是她幫了我。"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": [
+                "textbook",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_g_007",
+        "title_fr": "Le participe présent",
+        "title_zh": "現在分詞",
+        "level": "B1",
+        "explanation_zh": "通常用 nous 現在式去掉 -ons 加 -ant。être、avoir、savoir 不規則。可補充原因、狀態、同時動作或修飾名詞；作動詞形式時不性數配合，不能獨立充當限定動詞。偏書面。",
+        "formation": "nous présent − ons + ant",
+        "usage": "通常用 nous 現在式去掉 -ons 加 -ant。être、avoir、savoir 不規則。可補充原因、狀態、同時動作或修飾名詞；作動詞形式時不性數配合，不能獨立充當限定動詞。偏書面。",
+        "conjugation_tables": [
+          {
+            "verb": "être",
+            "forms": {
+              "nous": "nous sommes",
+              "participe présent": "étant"
+            }
+          },
+          {
+            "verb": "avoir",
+            "forms": {
+              "nous": "nous avons",
+              "participe présent": "ayant"
+            }
+          },
+          {
+            "verb": "savoir",
+            "forms": {
+              "nous": "nous savons",
+              "participe présent": "sachant"
+            }
+          },
+          {
+            "verb": "faire",
+            "forms": {
+              "nous": "nous faisons",
+              "participe présent": "faisant"
+            }
+          },
+          {
+            "verb": "parler",
+            "forms": {
+              "nous": "nous parlons",
+              "participe présent": "parlant"
+            }
+          },
+          {
+            "verb": "travailler",
+            "forms": {
+              "nous": "nous travaillons",
+              "participe présent": "travaillant"
+            }
+          },
+          {
+            "verb": "douter",
+            "forms": {
+              "nous": "nous doutons",
+              "participe présent": "doutant"
+            }
+          },
+          {
+            "verb": "apprendre",
+            "forms": {
+              "nous": "nous apprenons",
+              "participe présent": "apprenant"
+            }
+          },
+          {
+            "verb": "finir",
+            "forms": {
+              "nous": "nous finissons",
+              "participe présent": "finissant"
+            }
+          },
+          {
+            "verb": "prendre",
+            "forms": {
+              "nous": "nous prenons",
+              "participe présent": "prenant"
+            }
+          },
+          {
+            "verb": "manger",
+            "forms": {
+              "nous": "nous mangeons",
+              "participe présent": "mangeant"
+            }
+          },
+          {
+            "verb": "connaître",
+            "forms": {
+              "nous": "nous connaissons",
+              "participe présent": "connaissant"
+            }
+          },
+          {
+            "verb": "regarder",
+            "forms": {
+              "nous": "nous regardons",
+              "participe présent": "regardant"
+            }
+          },
+          {
+            "verb": "lire",
+            "forms": {
+              "nous": "nous lisons",
+              "participe présent": "lisant"
+            }
+          },
+          {
+            "verb": "courir",
+            "forms": {
+              "nous": "nous courons",
+              "participe présent": "courant"
+            }
+          },
+          {
+            "verb": "cuisiner",
+            "forms": {
+              "nous": "nous cuisinons",
+              "participe présent": "cuisinant"
+            }
+          },
+          {
+            "verb": "habiter",
+            "forms": {
+              "nous": "nous habitons",
+              "participe présent": "habitant"
+            }
+          },
+          {
+            "verb": "étudier",
+            "forms": {
+              "nous": "nous étudions",
+              "participe présent": "étudiant"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "fr": "Étant un peu renard et doutant encore de ma technique, je « placeboïse » mes patients.",
+            "zh_TW": "因為有點狡猾且仍對醫術沒信心，我讓病人產生安慰劑效應。",
+            "en": "Being somewhat cunning and still doubting my skills, I “placebo” my patients.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "Étant"
+              },
+              {
+                "kind": "form",
+                "text": "doutant"
+              }
+            ]
+          },
+          {
+            "fr": "Ne sachant pas quoi faire, j’ai appelé mon professeur.",
+            "zh_TW": "因為不知道怎麼辦，我打給老師。",
+            "en": "Not knowing what to do, I called my teacher.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Ne"
+              },
+              {
+                "kind": "form",
+                "text": "sachant"
+              }
+            ]
+          },
+          {
+            "fr": "Étant malade, je suis resté chez moi.",
+            "zh_TW": "因為生病，我待在家。",
+            "en": "Being ill, I stayed at home.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "Étant"
+              }
+            ]
+          },
+          {
+            "fr": "Habitant à Paris, j’apprends le français.",
+            "zh_TW": "因為住巴黎，我學法文。",
+            "en": "Living in Paris, I am learning French.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "Habitant"
+              }
+            ]
+          },
+          {
+            "fr": "Ne connaissant pas Paris, j’ai demandé mon chemin.",
+            "zh_TW": "因為不熟巴黎，我問路。",
+            "en": "Not knowing Paris, I asked for directions.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Ne"
+              },
+              {
+                "kind": "form",
+                "text": "connaissant"
+              }
+            ]
+          },
+          {
+            "fr": "Comme je ne connaissais pas Paris, j’ai demandé mon chemin.",
+            "zh_TW": "因為不熟巴黎，我問路。",
+            "en": "As I did not know Paris, I asked for directions.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Comme"
+              },
+              {
+                "kind": "form",
+                "text": "connaissais"
+              }
+            ]
+          },
+          {
+            "fr": "Travaillant beaucoup, je suis souvent fatigué.",
+            "zh_TW": "因為工作多，我常累。",
+            "en": "Working a lot, I am often tired.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "Travaillant"
+              }
+            ]
+          }
+        ],
+        "comparisons": [
+          "可用 comme 或 parce que 改寫原因；不是英文 be + -ing。"
+        ],
+        "common_mistakes": [],
+        "exceptions": [
+          "être → étant",
+          "avoir → ayant",
+          "savoir → sachant"
+        ],
+        "source_type": [
+          "assistant"
+        ],
+        "name": "Le participe présent",
+        "source_id": "pronouns_and_verb_forms_g_007",
+        "explanation_zh_TW": "通常用 nous 現在式去掉 -ons 加 -ant。être、avoir、savoir 不規則。可補充原因、狀態、同時動作或修飾名詞；作動詞形式時不性數配合，不能獨立充當限定動詞。偏書面。",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "B1",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_g_007",
+              "title_fr": "Le participe présent",
+              "title_zh": "現在分詞",
+              "level": "B1",
+              "explanation_zh": "通常用 nous 現在式去掉 -ons 加 -ant。être、avoir、savoir 不規則。可補充原因、狀態、同時動作或修飾名詞；作動詞形式時不性數配合，不能獨立充當限定動詞。偏書面。",
+              "formation": "nous présent − ons + ant",
+              "usage": "通常用 nous 現在式去掉 -ons 加 -ant。être、avoir、savoir 不規則。可補充原因、狀態、同時動作或修飾名詞；作動詞形式時不性數配合，不能獨立充當限定動詞。偏書面。",
+              "conjugation_tables": [
+                {
+                  "infinitive": "être",
+                  "nous": "nous sommes",
+                  "participe_present": "étant"
+                },
+                {
+                  "infinitive": "avoir",
+                  "nous": "nous avons",
+                  "participe_present": "ayant"
+                },
+                {
+                  "infinitive": "savoir",
+                  "nous": "nous savons",
+                  "participe_present": "sachant"
+                },
+                {
+                  "infinitive": "faire",
+                  "nous": "nous faisons",
+                  "participe_present": "faisant"
+                },
+                {
+                  "infinitive": "parler",
+                  "nous": "nous parlons",
+                  "participe_present": "parlant"
+                },
+                {
+                  "infinitive": "travailler",
+                  "nous": "nous travaillons",
+                  "participe_present": "travaillant"
+                },
+                {
+                  "infinitive": "douter",
+                  "nous": "nous doutons",
+                  "participe_present": "doutant"
+                },
+                {
+                  "infinitive": "apprendre",
+                  "nous": "nous apprenons",
+                  "participe_present": "apprenant"
+                },
+                {
+                  "infinitive": "finir",
+                  "nous": "nous finissons",
+                  "participe_present": "finissant"
+                },
+                {
+                  "infinitive": "prendre",
+                  "nous": "nous prenons",
+                  "participe_present": "prenant"
+                },
+                {
+                  "infinitive": "manger",
+                  "nous": "nous mangeons",
+                  "participe_present": "mangeant"
+                },
+                {
+                  "infinitive": "connaître",
+                  "nous": "nous connaissons",
+                  "participe_present": "connaissant"
+                },
+                {
+                  "infinitive": "regarder",
+                  "nous": "nous regardons",
+                  "participe_present": "regardant"
+                },
+                {
+                  "infinitive": "lire",
+                  "nous": "nous lisons",
+                  "participe_present": "lisant"
+                },
+                {
+                  "infinitive": "courir",
+                  "nous": "nous courons",
+                  "participe_present": "courant"
+                },
+                {
+                  "infinitive": "cuisiner",
+                  "nous": "nous cuisinons",
+                  "participe_present": "cuisinant"
+                },
+                {
+                  "infinitive": "habiter",
+                  "nous": "nous habitons",
+                  "participe_present": "habitant"
+                },
+                {
+                  "infinitive": "étudier",
+                  "nous": "nous étudions",
+                  "participe_present": "étudiant"
+                }
+              ],
+              "examples": [
+                {
+                  "french": "Étant un peu renard et doutant encore de ma technique, je « placeboïse » mes patients.",
+                  "chinese": "因為有點狡猾且仍對醫術沒信心，我讓病人產生安慰劑效應。"
+                },
+                {
+                  "french": "Ne sachant pas quoi faire, j’ai appelé mon professeur.",
+                  "chinese": "因為不知道怎麼辦，我打給老師。"
+                },
+                {
+                  "french": "Étant malade, je suis resté chez moi.",
+                  "chinese": "因為生病，我待在家。"
+                },
+                {
+                  "french": "Habitant à Paris, j’apprends le français.",
+                  "chinese": "因為住巴黎，我學法文。"
+                },
+                {
+                  "french": "Ne connaissant pas Paris, j’ai demandé mon chemin.",
+                  "chinese": "因為不熟巴黎，我問路。"
+                },
+                {
+                  "french": "Comme je ne connaissais pas Paris, j’ai demandé mon chemin.",
+                  "chinese": "因為不熟巴黎，我問路。"
+                },
+                {
+                  "french": "Travaillant beaucoup, je suis souvent fatigué.",
+                  "chinese": "因為工作多，我常累。"
+                }
+              ],
+              "comparisons": [
+                "可用 comme 或 parce que 改寫原因；不是英文 be + -ing。"
+              ],
+              "common_mistakes": [],
+              "exceptions": [
+                "être → étant",
+                "avoir → ayant",
+                "savoir → sachant"
+              ],
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_g_008",
+        "title_fr": "Le gérondif",
+        "title_zh": "副動詞",
+        "level": "A2–B1",
+        "explanation_zh": "en 加現在分詞，通常與主句主詞相同，表示同時動作、方式、手段，也可表條件或原因。不性數配合。",
+        "formation": "en + participe présent",
+        "usage": "en 加現在分詞，通常與主句主詞相同，表示同時動作、方式、手段，也可表條件或原因。不性數配合。",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "J’écoute de la musique en travaillant.",
+            "zh_TW": "我一邊工作一邊聽音樂。",
+            "en": "I listen to music while working.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "en"
+              },
+              {
+                "kind": "form",
+                "text": "travaillant"
+              }
+            ]
+          },
+          {
+            "fr": "J’apprends le français en regardant des films.",
+            "zh_TW": "我透過看電影學法文。",
+            "en": "I learn French by watching films.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": " en"
+              },
+              {
+                "kind": "form",
+                "text": "regardant"
+              }
+            ]
+          },
+          {
+            "fr": "Elle est tombée en courant.",
+            "zh_TW": "她跑步時跌倒。",
+            "en": "She fell while running.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "en"
+              },
+              {
+                "kind": "form",
+                "text": "courant"
+              }
+            ]
+          },
+          {
+            "fr": "J’apprends le français en parlant avec mes amis.",
+            "zh_TW": "我透過跟朋友聊天學法文。",
+            "en": "I learn French by talking with my friends.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": " en"
+              },
+              {
+                "kind": "form",
+                "text": "parlant"
+              }
+            ]
+          },
+          {
+            "fr": "Je mange en regardant Netflix.",
+            "zh_TW": "我一邊吃飯一邊看 Netflix。",
+            "en": "I eat while watching Netflix.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "en"
+              },
+              {
+                "kind": "form",
+                "text": "regardant"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": [
+          "assistant"
+        ],
+        "name": "Le gérondif",
+        "source_id": "pronouns_and_verb_forms_g_008",
+        "explanation_zh_TW": "en 加現在分詞，通常與主句主詞相同，表示同時動作、方式、手段，也可表條件或原因。不性數配合。",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2–B1",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_g_008",
+              "title_fr": "Le gérondif",
+              "title_zh": "副動詞",
+              "level": "A2–B1",
+              "explanation_zh": "en 加現在分詞，通常與主句主詞相同，表示同時動作、方式、手段，也可表條件或原因。不性數配合。",
+              "formation": "en + participe présent",
+              "usage": "en 加現在分詞，通常與主句主詞相同，表示同時動作、方式、手段，也可表條件或原因。不性數配合。",
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "J’écoute de la musique en travaillant.",
+                  "chinese": "我一邊工作一邊聽音樂。"
+                },
+                {
+                  "french": "J’apprends le français en regardant des films.",
+                  "chinese": "我透過看電影學法文。"
+                },
+                {
+                  "french": "Elle est tombée en courant.",
+                  "chinese": "她跑步時跌倒。"
+                },
+                {
+                  "french": "J’apprends le français en parlant avec mes amis.",
+                  "chinese": "我透過跟朋友聊天學法文。"
+                },
+                {
+                  "french": "Je mange en regardant Netflix.",
+                  "chinese": "我一邊吃飯一邊看 Netflix。"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_g_009",
+        "title_fr": "Être en train de",
+        "title_zh": "正在進行",
+        "level": "A2",
+        "explanation_zh": "être 依主詞與時態變位，後接 en train de + 原形，強調動作正在進行；法文一般現在式也可表示進行。",
+        "formation": "être + en train de + infinitif",
+        "usage": "être 依主詞與時態變位，後接 en train de + 原形，強調動作正在進行；法文一般現在式也可表示進行。",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "Je suis en train de manger.",
+            "zh_TW": "我正在吃飯。",
+            "en": "I am eating right now.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "suis en train de"
+              },
+              {
+                "kind": "form",
+                "text": "manger"
+              }
+            ]
+          },
+          {
+            "fr": "Je mange.",
+            "zh_TW": "我吃飯／正在吃飯。",
+            "en": "I eat / I am eating.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "mange"
+              }
+            ]
+          },
+          {
+            "fr": "Je suis en train d’étudier.",
+            "zh_TW": "我正在讀書。",
+            "en": "I am studying right now.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "suis en train d’"
+              },
+              {
+                "kind": "form",
+                "text": "étudier"
+              }
+            ]
+          },
+          {
+            "fr": "Elle est en train de dormir.",
+            "zh_TW": "她正在睡覺。",
+            "en": "She is sleeping right now.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "est en train de"
+              },
+              {
+                "kind": "form",
+                "text": "dormir"
+              }
+            ]
+          },
+          {
+            "fr": "Nous sommes en train de regarder un film.",
+            "zh_TW": "我們正在看電影。",
+            "en": "We are watching a film right now.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "sommes en train de"
+              },
+              {
+                "kind": "form",
+                "text": "regarder"
+              }
+            ]
+          },
+          {
+            "fr": "Je suis en train de travailler.",
+            "zh_TW": "我正在工作。",
+            "en": "I am working right now.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "suis en train de"
+              },
+              {
+                "kind": "form",
+                "text": "travailler"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": [
+          "assistant"
+        ],
+        "name": "Être en train de",
+        "source_id": "pronouns_and_verb_forms_g_009",
+        "explanation_zh_TW": "être 依主詞與時態變位，後接 en train de + 原形，強調動作正在進行；法文一般現在式也可表示進行。",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_g_009",
+              "title_fr": "Être en train de",
+              "title_zh": "正在進行",
+              "level": "A2",
+              "explanation_zh": "être 依主詞與時態變位，後接 en train de + 原形，強調動作正在進行；法文一般現在式也可表示進行。",
+              "formation": "être + en train de + infinitif",
+              "usage": "être 依主詞與時態變位，後接 en train de + 原形，強調動作正在進行；法文一般現在式也可表示進行。",
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "Je suis en train de manger.",
+                  "chinese": "我正在吃飯。"
+                },
+                {
+                  "french": "Je mange.",
+                  "chinese": "我吃飯／正在吃飯。"
+                },
+                {
+                  "french": "Je suis en train d’étudier.",
+                  "chinese": "我正在讀書。"
+                },
+                {
+                  "french": "Elle est en train de dormir.",
+                  "chinese": "她正在睡覺。"
+                },
+                {
+                  "french": "Nous sommes en train de regarder un film.",
+                  "chinese": "我們正在看電影。"
+                },
+                {
+                  "french": "Je suis en train de travailler.",
+                  "chinese": "我正在工作。"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_g_010",
+        "title_fr": "Comparaison des formes verbales",
+        "title_zh": "三種動詞形式比較",
+        "level": "A2–B1",
+        "explanation_zh": "en train de 強調進行；現在分詞補充描述或原因；gérondif 表同時或方式。三者不可機械對應英文 -ing。",
+        "formation": "être en train de + infinitif / participe présent / en + participe présent",
+        "usage": "en train de 強調進行；現在分詞補充描述或原因；gérondif 表同時或方式。三者不可機械對應英文 -ing。",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "Je suis en train de travailler.",
+            "zh_TW": "我正在工作。",
+            "en": "I am working right now.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "suis en train de"
+              },
+              {
+                "kind": "form",
+                "text": "travailler"
+              }
+            ]
+          },
+          {
+            "fr": "Travaillant beaucoup, je suis souvent fatigué.",
+            "zh_TW": "因為工作多，我常累。",
+            "en": "Working a lot, I am often tired.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "Travaillant"
+              }
+            ]
+          },
+          {
+            "fr": "J’écoute de la musique en travaillant.",
+            "zh_TW": "我一邊工作一邊聽音樂。",
+            "en": "I listen to music while working.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "en"
+              },
+              {
+                "kind": "form",
+                "text": "travaillant"
+              }
+            ]
+          },
+          {
+            "fr": "J’étudie le français.",
+            "zh_TW": "我學法文。",
+            "en": "I study French.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "étudie"
+              }
+            ]
+          },
+          {
+            "fr": "Je suis en train d’étudier le français.",
+            "zh_TW": "我正在學法文。",
+            "en": "I am studying French right now.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "suis en train d’"
+              },
+              {
+                "kind": "form",
+                "text": "étudier"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [
+          {
+            "wrong": "Je suis étudiant le français.",
+            "correct": "Je suis en train d’étudier le français.",
+            "why_zh": "不能用 être + 現在分詞直接構成進行式。"
+          }
+        ],
+        "exceptions": [],
+        "source_type": [
+          "assistant"
+        ],
+        "name": "Comparaison des formes verbales",
+        "source_id": "pronouns_and_verb_forms_g_010",
+        "explanation_zh_TW": "en train de 強調進行；現在分詞補充描述或原因；gérondif 表同時或方式。三者不可機械對應英文 -ing。",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2–B1",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_g_010",
+              "title_fr": "Comparaison des formes verbales",
+              "title_zh": "三種動詞形式比較",
+              "level": "A2–B1",
+              "explanation_zh": "en train de 強調進行；現在分詞補充描述或原因；gérondif 表同時或方式。三者不可機械對應英文 -ing。",
+              "formation": "être en train de + infinitif / participe présent / en + participe présent",
+              "usage": "en train de 強調進行；現在分詞補充描述或原因；gérondif 表同時或方式。三者不可機械對應英文 -ing。",
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "Je suis en train de travailler.",
+                  "chinese": "我正在工作。"
+                },
+                {
+                  "french": "Travaillant beaucoup, je suis souvent fatigué.",
+                  "chinese": "因為工作多，我常累。"
+                },
+                {
+                  "french": "J’écoute de la musique en travaillant.",
+                  "chinese": "我一邊工作一邊聽音樂。"
+                },
+                {
+                  "french": "J’étudie le français.",
+                  "chinese": "我學法文。"
+                },
+                {
+                  "french": "Je suis en train d’étudier le français.",
+                  "chinese": "我正在學法文。"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [
+                {
+                  "original": "Je suis étudiant le français.",
+                  "corrected": "Je suis en train d’étudier le français.",
+                  "explanation_zh": "不能用 être + 現在分詞直接構成進行式。"
+                }
+              ],
+              "exceptions": [],
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_g_011",
+        "title_fr": "Le futur proche",
+        "title_zh": "近期未來式",
+        "level": "A1–A2",
+        "explanation_zh": "aller 現在式加原形；受詞代名詞放在其所屬原形動詞之前。",
+        "formation": "aller + infinitif",
+        "usage": "aller 現在式加原形；受詞代名詞放在其所屬原形動詞之前。",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "Je vais partir.",
+            "zh_TW": "我要離開。",
+            "en": "I am going to leave.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "vais"
+              },
+              {
+                "kind": "form",
+                "text": "partir"
+              }
+            ]
+          },
+          {
+            "fr": "Tu vas comprendre.",
+            "zh_TW": "你會理解。",
+            "en": "You are going to understand.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "vas"
+              },
+              {
+                "kind": "form",
+                "text": "comprendre"
+              }
+            ]
+          },
+          {
+            "fr": "Il va m’aider.",
+            "zh_TW": "他要幫我。",
+            "en": "He is going to help me.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "va"
+              },
+              {
+                "kind": "structure",
+                "text": "m’"
+              },
+              {
+                "kind": "form",
+                "text": "aider"
+              }
+            ]
+          },
+          {
+            "fr": "Nous allons commencer.",
+            "zh_TW": "我們要開始。",
+            "en": "We are going to start.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "allons"
+              },
+              {
+                "kind": "form",
+                "text": "commencer"
+              }
+            ]
+          },
+          {
+            "fr": "Il va me soigner.",
+            "zh_TW": "他要治療我。",
+            "en": "He is going to treat me.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "va"
+              },
+              {
+                "kind": "structure",
+                "text": "me"
+              },
+              {
+                "kind": "form",
+                "text": "soigner"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": [
+          "textbook",
+          "assistant"
+        ],
+        "name": "Le futur proche",
+        "source_id": "pronouns_and_verb_forms_g_011",
+        "explanation_zh_TW": "aller 現在式加原形；受詞代名詞放在其所屬原形動詞之前。",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A1–A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_g_011",
+              "title_fr": "Le futur proche",
+              "title_zh": "近期未來式",
+              "level": "A1–A2",
+              "explanation_zh": "aller 現在式加原形；受詞代名詞放在其所屬原形動詞之前。",
+              "formation": "aller + infinitif",
+              "usage": "aller 現在式加原形；受詞代名詞放在其所屬原形動詞之前。",
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "Je vais partir.",
+                  "chinese": "我要離開。"
+                },
+                {
+                  "french": "Tu vas comprendre.",
+                  "chinese": "你會理解。"
+                },
+                {
+                  "french": "Il va m’aider.",
+                  "chinese": "他要幫我。"
+                },
+                {
+                  "french": "Nous allons commencer.",
+                  "chinese": "我們要開始。"
+                },
+                {
+                  "french": "Il va me soigner.",
+                  "chinese": "他要治療我。"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": [
+                "textbook",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_g_012",
+        "title_fr": "L’interrogation et l’inversion",
+        "title_zh": "疑問句與倒裝",
+        "level": "A2",
+        "explanation_zh": "口語可使用疑問詞加一般語序；正式語域可倒裝。puis-je 是 pouvoir 的特殊倒裝形式。",
+        "formation": "mot interrogatif + verbe-sujet",
+        "usage": "口語可使用疑問詞加一般語序；正式語域可倒裝。puis-je 是 pouvoir 的特殊倒裝形式。",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "Lequel tu préfères ?",
+            "zh_TW": "你偏好哪個？",
+            "en": "Which one do you prefer?",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Lequel"
+              },
+              {
+                "kind": "structure",
+                "text": "tu"
+              },
+              {
+                "kind": "form",
+                "text": "préfères"
+              }
+            ]
+          },
+          {
+            "fr": "Lequel préfères-tu ?",
+            "zh_TW": "你偏好哪個？",
+            "en": "Which one do you prefer?",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Lequel"
+              },
+              {
+                "kind": "form",
+                "text": "préfères"
+              },
+              {
+                "kind": "structure",
+                "text": "tu"
+              }
+            ]
+          },
+          {
+            "fr": "Que puis-je pour vous ?",
+            "zh_TW": "有什麼我可以幫您的？",
+            "en": "How can I help you?",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "puis-je"
+              }
+            ]
+          },
+          {
+            "fr": "Que puis-je faire pour vous ?",
+            "zh_TW": "有什麼我可以幫您的？",
+            "en": "What can I do for you?",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "puis-je"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": [
+          "assistant"
+        ],
+        "name": "L’interrogation et l’inversion",
+        "source_id": "pronouns_and_verb_forms_g_012",
+        "explanation_zh_TW": "口語可使用疑問詞加一般語序；正式語域可倒裝。puis-je 是 pouvoir 的特殊倒裝形式。",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_g_012",
+              "title_fr": "L’interrogation et l’inversion",
+              "title_zh": "疑問句與倒裝",
+              "level": "A2",
+              "explanation_zh": "口語可使用疑問詞加一般語序；正式語域可倒裝。puis-je 是 pouvoir 的特殊倒裝形式。",
+              "formation": "mot interrogatif + verbe-sujet",
+              "usage": "口語可使用疑問詞加一般語序；正式語域可倒裝。puis-je 是 pouvoir 的特殊倒裝形式。",
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "Lequel tu préfères ?",
+                  "chinese": "你偏好哪個？"
+                },
+                {
+                  "french": "Lequel préfères-tu ?",
+                  "chinese": "你偏好哪個？"
+                },
+                {
+                  "french": "Que puis-je pour vous ?",
+                  "chinese": "有什麼我可以幫您的？"
+                },
+                {
+                  "french": "Que puis-je faire pour vous ?",
+                  "chinese": "有什麼我可以幫您的？"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "expressions": [
+      {
+        "id": "pronouns_and_verb_forms_e_001",
+        "french": "Quelle heure est-il ?",
+        "chinese": "現在幾點？",
+        "english": "What time is it?",
+        "context": "代名詞與動詞表達形式",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": [
+          "teacher"
+        ],
+        "fr": "Quelle heure est-il ?",
+        "zh_TW": "現在幾點？",
+        "en": "What time is it?",
+        "source_id": "pronouns_and_verb_forms_e_001",
+        "context_zh_TW": "代名詞與動詞表達形式",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_e_001",
+              "french": "Quelle heure est-il ?",
+              "chinese": "現在幾點？",
+              "english": "What time is it?",
+              "context": "代名詞與動詞表達形式",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": [
+                "teacher"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_e_002",
+        "french": "Quel âge as-tu ?",
+        "chinese": "你幾歲？",
+        "english": "How old are you?",
+        "context": "代名詞與動詞表達形式",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "Quel âge as-tu ?",
+        "zh_TW": "你幾歲？",
+        "en": "How old are you?",
+        "source_id": "pronouns_and_verb_forms_e_002",
+        "context_zh_TW": "代名詞與動詞表達形式",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_e_002",
+              "french": "Quel âge as-tu ?",
+              "chinese": "你幾歲？",
+              "english": "How old are you?",
+              "context": "代名詞與動詞表達形式",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_e_003",
+        "french": "Quelles langues parles-tu ?",
+        "chinese": "你會說哪些語言？",
+        "english": "What languages do you speak?",
+        "context": "代名詞與動詞表達形式",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "Quelles langues parles-tu ?",
+        "zh_TW": "你會說哪些語言？",
+        "en": "What languages do you speak?",
+        "source_id": "pronouns_and_verb_forms_e_003",
+        "context_zh_TW": "代名詞與動詞表達形式",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_e_003",
+              "french": "Quelles langues parles-tu ?",
+              "chinese": "你會說哪些語言？",
+              "english": "What languages do you speak?",
+              "context": "代名詞與動詞表達形式",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_e_004",
+        "french": "Lequel tu préfères ?",
+        "chinese": "你偏好哪個？",
+        "english": "Which one do you prefer?",
+        "context": "代名詞與動詞表達形式",
+        "pattern": null,
+        "register": "口語",
+        "alternatives": [],
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "Lequel tu préfères ?",
+        "zh_TW": "你偏好哪個？",
+        "en": "Which one do you prefer?",
+        "source_id": "pronouns_and_verb_forms_e_004",
+        "context_zh_TW": "代名詞與動詞表達形式",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_e_004",
+              "french": "Lequel tu préfères ?",
+              "chinese": "你偏好哪個？",
+              "english": "Which one do you prefer?",
+              "context": "代名詞與動詞表達形式",
+              "pattern": null,
+              "register": "口語",
+              "alternatives": [],
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_e_005",
+        "french": "Lequel préfères-tu ?",
+        "chinese": "你偏好哪個？",
+        "english": "Which one do you prefer?",
+        "context": "代名詞與動詞表達形式",
+        "pattern": null,
+        "register": "較正式",
+        "alternatives": [],
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "Lequel préfères-tu ?",
+        "zh_TW": "你偏好哪個？",
+        "en": "Which one do you prefer?",
+        "source_id": "pronouns_and_verb_forms_e_005",
+        "context_zh_TW": "代名詞與動詞表達形式",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_e_005",
+              "french": "Lequel préfères-tu ?",
+              "chinese": "你偏好哪個？",
+              "english": "Which one do you prefer?",
+              "context": "代名詞與動詞表達形式",
+              "pattern": null,
+              "register": "較正式",
+              "alternatives": [],
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_e_006",
+        "french": "Lequel on choisit ?",
+        "chinese": "我們選哪個？",
+        "english": "Which one should we choose?",
+        "context": "代名詞與動詞表達形式",
+        "pattern": null,
+        "register": "口語",
+        "alternatives": [],
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "Lequel on choisit ?",
+        "zh_TW": "我們選哪個？",
+        "en": "Which one should we choose?",
+        "source_id": "pronouns_and_verb_forms_e_006",
+        "context_zh_TW": "代名詞與動詞表達形式",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_e_006",
+              "french": "Lequel on choisit ?",
+              "chinese": "我們選哪個？",
+              "english": "Which one should we choose?",
+              "context": "代名詞與動詞表達形式",
+              "pattern": null,
+              "register": "口語",
+              "alternatives": [],
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_e_007",
+        "french": "Lequel tu me conseilles ?",
+        "chinese": "你推薦哪個？",
+        "english": "Which one do you recommend?",
+        "context": "代名詞與動詞表達形式",
+        "pattern": null,
+        "register": "口語",
+        "alternatives": [],
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "Lequel tu me conseilles ?",
+        "zh_TW": "你推薦哪個？",
+        "en": "Which one do you recommend?",
+        "source_id": "pronouns_and_verb_forms_e_007",
+        "context_zh_TW": "代名詞與動詞表達形式",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_e_007",
+              "french": "Lequel tu me conseilles ?",
+              "chinese": "你推薦哪個？",
+              "english": "Which one do you recommend?",
+              "context": "代名詞與動詞表達形式",
+              "pattern": null,
+              "register": "口語",
+              "alternatives": [],
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_e_008",
+        "french": "Auquel tu penses ?",
+        "chinese": "你在想哪個？",
+        "english": "Which one are you thinking of?",
+        "context": "代名詞與動詞表達形式",
+        "pattern": null,
+        "register": "口語",
+        "alternatives": [],
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "Auquel tu penses ?",
+        "zh_TW": "你在想哪個？",
+        "en": "Which one are you thinking of?",
+        "source_id": "pronouns_and_verb_forms_e_008",
+        "context_zh_TW": "代名詞與動詞表達形式",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_e_008",
+              "french": "Auquel tu penses ?",
+              "chinese": "你在想哪個？",
+              "english": "Which one are you thinking of?",
+              "context": "代名詞與動詞表達形式",
+              "pattern": null,
+              "register": "口語",
+              "alternatives": [],
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_e_009",
+        "french": "Celui qui porte des lunettes.",
+        "chinese": "戴眼鏡的那個人。",
+        "english": "The one who wears glasses.",
+        "context": "代名詞與動詞表達形式",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "Celui qui porte des lunettes.",
+        "zh_TW": "戴眼鏡的那個人。",
+        "en": "The one who wears glasses.",
+        "source_id": "pronouns_and_verb_forms_e_009",
+        "context_zh_TW": "代名詞與動詞表達形式",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_e_009",
+              "french": "Celui qui porte des lunettes.",
+              "chinese": "戴眼鏡的那個人。",
+              "english": "The one who wears glasses.",
+              "context": "代名詞與動詞表達形式",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_e_010",
+        "french": "Celui que je préfère.",
+        "chinese": "我偏好的那個。",
+        "english": "The one I prefer.",
+        "context": "代名詞與動詞表達形式",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "Celui que je préfère.",
+        "zh_TW": "我偏好的那個。",
+        "en": "The one I prefer.",
+        "source_id": "pronouns_and_verb_forms_e_010",
+        "context_zh_TW": "代名詞與動詞表達形式",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_e_010",
+              "french": "Celui que je préfère.",
+              "chinese": "我偏好的那個。",
+              "english": "The one I prefer.",
+              "context": "代名詞與動詞表達形式",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_e_011",
+        "french": "C’est moi qui ai raison.",
+        "chinese": "我才是對的。",
+        "english": "I’m the one who’s right.",
+        "context": "代名詞與動詞表達形式",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "C’est moi qui ai raison.",
+        "zh_TW": "我才是對的。",
+        "en": "I’m the one who’s right.",
+        "source_id": "pronouns_and_verb_forms_e_011",
+        "context_zh_TW": "代名詞與動詞表達形式",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_e_011",
+              "french": "C’est moi qui ai raison.",
+              "chinese": "我才是對的。",
+              "english": "I’m the one who’s right.",
+              "context": "代名詞與動詞表達形式",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_e_012",
+        "french": "Je suis en train de travailler.",
+        "chinese": "我正在工作。",
+        "english": "I’m working.",
+        "context": "代名詞與動詞表達形式",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "Je suis en train de travailler.",
+        "zh_TW": "我正在工作。",
+        "en": "I’m working.",
+        "source_id": "pronouns_and_verb_forms_e_012",
+        "context_zh_TW": "代名詞與動詞表達形式",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_e_012",
+              "french": "Je suis en train de travailler.",
+              "chinese": "我正在工作。",
+              "english": "I’m working.",
+              "context": "代名詞與動詞表達形式",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_e_013",
+        "french": "J’écoute de la musique en travaillant.",
+        "chinese": "我一邊工作一邊聽音樂。",
+        "english": "I listen to music while working.",
+        "context": "代名詞與動詞表達形式",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "J’écoute de la musique en travaillant.",
+        "zh_TW": "我一邊工作一邊聽音樂。",
+        "en": "I listen to music while working.",
+        "source_id": "pronouns_and_verb_forms_e_013",
+        "context_zh_TW": "代名詞與動詞表達形式",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_e_013",
+              "french": "J’écoute de la musique en travaillant.",
+              "chinese": "我一邊工作一邊聽音樂。",
+              "english": "I listen to music while working.",
+              "context": "代名詞與動詞表達形式",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_e_014",
+        "french": "J’apprends le français en parlant avec mes amis.",
+        "chinese": "我透過跟朋友聊天學法文。",
+        "english": "I learn French by talking with my friends.",
+        "context": "代名詞與動詞表達形式",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "J’apprends le français en parlant avec mes amis.",
+        "zh_TW": "我透過跟朋友聊天學法文。",
+        "en": "I learn French by talking with my friends.",
+        "source_id": "pronouns_and_verb_forms_e_014",
+        "context_zh_TW": "代名詞與動詞表達形式",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_e_014",
+              "french": "J’apprends le français en parlant avec mes amis.",
+              "chinese": "我透過跟朋友聊天學法文。",
+              "english": "I learn French by talking with my friends.",
+              "context": "代名詞與動詞表達形式",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_e_015",
+        "french": "Ne sachant pas quoi faire…",
+        "chinese": "因為不知道怎麼辦……",
+        "english": "Not knowing what to do…",
+        "context": "代名詞與動詞表達形式",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "Ne sachant pas quoi faire…",
+        "zh_TW": "因為不知道怎麼辦……",
+        "en": "Not knowing what to do…",
+        "source_id": "pronouns_and_verb_forms_e_015",
+        "context_zh_TW": "代名詞與動詞表達形式",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_e_015",
+              "french": "Ne sachant pas quoi faire…",
+              "chinese": "因為不知道怎麼辦……",
+              "english": "Not knowing what to do…",
+              "context": "代名詞與動詞表達形式",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_e_016",
+        "french": "Étant malade…",
+        "chinese": "因為生病……",
+        "english": "Being sick…",
+        "context": "代名詞與動詞表達形式",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "Étant malade…",
+        "zh_TW": "因為生病……",
+        "en": "Being sick…",
+        "source_id": "pronouns_and_verb_forms_e_016",
+        "context_zh_TW": "代名詞與動詞表達形式",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_e_016",
+              "french": "Étant malade…",
+              "chinese": "因為生病……",
+              "english": "Being sick…",
+              "context": "代名詞與動詞表達形式",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_e_017",
+        "french": "Que puis-je faire pour vous ?",
+        "chinese": "有什麼我可以幫您的？",
+        "english": "What can I do for you?",
+        "context": "代名詞與動詞表達形式",
+        "pattern": null,
+        "register": "較正式",
+        "alternatives": [],
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "Que puis-je faire pour vous ?",
+        "zh_TW": "有什麼我可以幫您的？",
+        "en": "What can I do for you?",
+        "source_id": "pronouns_and_verb_forms_e_017",
+        "context_zh_TW": "代名詞與動詞表達形式",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_e_017",
+              "french": "Que puis-je faire pour vous ?",
+              "chinese": "有什麼我可以幫您的？",
+              "english": "What can I do for you?",
+              "context": "代名詞與動詞表達形式",
+              "pattern": null,
+              "register": "較正式",
+              "alternatives": [],
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_e_018",
+        "french": "Quelle taille faites-vous ?",
+        "chinese": "您穿什麼尺寸？",
+        "english": "What size do you wear?",
+        "context": "代名詞與動詞表達形式",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "Quelle taille faites-vous ?",
+        "zh_TW": "您穿什麼尺寸？",
+        "en": "What size do you wear?",
+        "source_id": "pronouns_and_verb_forms_e_018",
+        "context_zh_TW": "代名詞與動詞表達形式",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_e_018",
+              "french": "Quelle taille faites-vous ?",
+              "chinese": "您穿什麼尺寸？",
+              "english": "What size do you wear?",
+              "context": "代名詞與動詞表達形式",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_e_019",
+        "french": "Je fais du M.",
+        "chinese": "我穿 M。",
+        "english": "I wear medium.",
+        "context": "代名詞與動詞表達形式",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "Je fais du M.",
+        "zh_TW": "我穿 M。",
+        "en": "I wear medium.",
+        "source_id": "pronouns_and_verb_forms_e_019",
+        "context_zh_TW": "代名詞與動詞表達形式",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_e_019",
+              "french": "Je fais du M.",
+              "chinese": "我穿 M。",
+              "english": "I wear medium.",
+              "context": "代名詞與動詞表達形式",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "pronouns_and_verb_forms_e_020",
+        "french": "Quel café tu veux ?",
+        "chinese": "你想喝哪種咖啡？",
+        "english": "Which coffee do you want?",
+        "context": "代名詞與動詞表達形式",
+        "pattern": null,
+        "register": "口語",
+        "alternatives": [],
+        "source_type": [
+          "assistant"
+        ],
+        "fr": "Quel café tu veux ?",
+        "zh_TW": "你想喝哪種咖啡？",
+        "en": "Which coffee do you want?",
+        "source_id": "pronouns_and_verb_forms_e_020",
+        "context_zh_TW": "代名詞與動詞表達形式",
+        "sources": [
+          {
+            "file": "french_unit_pronouns_and_verb_forms.json",
+            "level": "A2",
+            "source_unit_id": "pronouns_and_verb_forms",
+            "record": {
+              "id": "pronouns_and_verb_forms_e_020",
+              "french": "Quel café tu veux ?",
+              "chinese": "你想喝哪種咖啡？",
+              "english": "Which coffee do you want?",
+              "context": "代名詞與動詞表達形式",
+              "pattern": null,
+              "register": "口語",
+              "alternatives": [],
+              "source_type": [
+                "assistant"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "corrections": [],
+    "learning_notes": [
+      {
+        "file": "french_unit_pronouns_and_verb_forms.json",
+        "level": "A2",
+        "source_unit_id": "pronouns_and_verb_forms",
+        "record": {
+          "id": "pronouns_and_verb_forms_n_001",
+          "title": "性數",
+          "content_zh": "quel/lequel 依所指名詞而非說話者性別變化。",
+          "examples": [],
+          "source_type": [
+            "teacher",
+            "assistant"
+          ]
+        }
+      },
+      {
+        "file": "french_unit_pronouns_and_verb_forms.json",
+        "level": "A2",
+        "source_unit_id": "pronouns_and_verb_forms",
+        "record": {
+          "id": "pronouns_and_verb_forms_n_002",
+          "title": "單複數選擇",
+          "content_zh": "trois chats 中選一隻用 lequel。",
+          "examples": [],
+          "source_type": [
+            "teacher",
+            "assistant"
+          ]
+        }
+      },
+      {
+        "file": "french_unit_pronouns_and_verb_forms.json",
+        "level": "A2",
+        "source_unit_id": "pronouns_and_verb_forms",
+        "record": {
+          "id": "pronouns_and_verb_forms_n_003",
+          "title": "語域",
+          "content_zh": "Lequel tu préfères ? 為口語；Lequel préfères-tu ? 為倒裝。",
+          "examples": [],
+          "source_type": [
+            "assistant"
+          ]
+        }
+      },
+      {
+        "file": "french_unit_pronouns_and_verb_forms.json",
+        "level": "A2",
+        "source_unit_id": "pronouns_and_verb_forms",
+        "record": {
+          "id": "pronouns_and_verb_forms_n_004",
+          "title": "英文 -ing",
+          "content_zh": "法文 -ant 不能直接替代英文現在進行式。",
+          "examples": [],
+          "source_type": [
+            "assistant"
+          ]
+        }
+      },
+      {
+        "file": "french_unit_pronouns_and_verb_forms.json",
+        "level": "A2",
+        "source_unit_id": "pronouns_and_verb_forms",
+        "record": {
+          "id": "pronouns_and_verb_forms_n_005",
+          "title": "Étudiant",
+          "content_zh": "可作現在分詞或名詞學生。",
+          "examples": [],
+          "source_type": [
+            "assistant"
+          ]
+        }
+      },
+      {
+        "file": "french_unit_pronouns_and_verb_forms.json",
+        "level": "A2",
+        "source_unit_id": "pronouns_and_verb_forms",
+        "record": {
+          "id": "pronouns_and_verb_forms_n_006",
+          "title": "時態訂正",
+          "content_zh": "先前改寫 Ne connaissant pas Paris 使用 connais；過去敘事通常用 connaissais。",
+          "examples": [],
+          "source_type": [
+            "assistant"
+          ]
+        }
+      },
+      {
+        "file": "french_unit_pronouns_and_verb_forms.json",
+        "level": "A2",
+        "source_unit_id": "pronouns_and_verb_forms",
+        "record": {
+          "id": "pronouns_and_verb_forms_n_007",
+          "title": "鞋子例句訂正",
+          "content_zh": "plusieurs chaussures 是多隻鞋，不一定多雙；多雙用 plusieurs paires de chaussures。",
+          "examples": [],
+          "source_type": [
+            "assistant"
+          ]
+        }
+      }
+    ]
+  },
+  "activity": {
+    "title_zh": "代名詞與動詞表達形式",
+    "grammar": {}
+  },
+  "import_metadata": {
+    "source_file": "french_unit_pronouns_and_verb_forms.json",
+    "source_unit_id": "pronouns_and_verb_forms",
+    "description_zh": "2026 年 11 月 5 日課堂及本對話學習內容",
+    "reading_status": "No reading passage supplied; no new text or exercises generated.",
+    "original_source": "sources/french_unit_pronouns_and_verb_forms.json"
+  }
+}

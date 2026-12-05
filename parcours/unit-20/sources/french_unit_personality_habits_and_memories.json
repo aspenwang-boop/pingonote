@@ -1,0 +1,1622 @@
+{
+  "schema_version": "1.0",
+  "document_type": "french_learning_unit",
+  "unit_id": "personality_habits_and_memories",
+  "title_fr": "Décrire la personnalité, les habitudes et les souvenirs",
+  "title_zh": "描述個性、日常習慣與回憶",
+  "description_zh": "描述個性、日常習慣與回憶；整理本對話實際學習的詞彙、文法、表達及訂正。",
+  "level": "A2–B1",
+  "source_conversation": "current_conversation_only",
+  "lesson_date": "2026-11-20",
+  "topics": [
+    "personnalité",
+    "animaux",
+    "habitudes",
+    "imparfait",
+    "passé composé",
+    "relatifs"
+  ],
+  "tags": [
+    "personnalité",
+    "animaux",
+    "habitudes",
+    "imparfait",
+    "passé composé",
+    "relatifs",
+    "vocabulaire",
+    "grammaire",
+    "expressions"
+  ],
+  "vocabulary": [
+    {
+      "id": "personality_habits_and_memories_vocabulary_001",
+      "french": "une personnalité",
+      "chinese": "個性",
+      "english": "personality",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "personnalités",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_002",
+      "french": "une qualité",
+      "chinese": "優點",
+      "english": "quality",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "qualités",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_003",
+      "french": "un défaut",
+      "chinese": "缺點",
+      "english": "flaw",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "défauts",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_004",
+      "french": "paresseux",
+      "chinese": "懶散的",
+      "english": "lazy",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": "陰性 paresseuse",
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_005",
+      "french": "insouciant",
+      "chinese": "無憂無慮的",
+      "english": "carefree",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": "陰性 insouciante",
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_006",
+      "french": "décontracté",
+      "chinese": "悠閒的",
+      "english": "laid-back",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": "陰性 décontractée",
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_007",
+      "french": "curieux",
+      "chinese": "好奇的",
+      "english": "curious",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": "陰性 curieuse",
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_008",
+      "french": "actif",
+      "chinese": "好動的",
+      "english": "active",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": "陰性 active",
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_009",
+      "french": "bavard",
+      "chinese": "話多的",
+      "english": "talkative",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": "陰性 bavarde",
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_010",
+      "french": "gentil",
+      "chinese": "善良的",
+      "english": "kind",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": "陰性 gentille",
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_011",
+      "french": "sage",
+      "chinese": "乖巧的",
+      "english": "well-behaved",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_012",
+      "french": "un chat",
+      "chinese": "貓",
+      "english": "cat",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "chats",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_013",
+      "french": "un chien",
+      "chinese": "狗",
+      "english": "dog",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "chiens",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_014",
+      "french": "roux",
+      "chinese": "橘紅色的",
+      "english": "ginger",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "L’un est roux et l’autre est gris.",
+      "example_zh": "一隻是橘色另一隻是灰色。",
+      "usage_notes": "陰性 rousse；複數 roux/rousses",
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_015",
+      "french": "gris",
+      "chinese": "灰色的",
+      "english": "grey",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "L’un est roux et l’autre est gris.",
+      "example_zh": "一隻是橘色另一隻是灰色。",
+      "usage_notes": "陰性 grise",
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_016",
+      "french": "les cheveux",
+      "chinese": "頭髮",
+      "english": "hair",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "cheveux",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_017",
+      "french": "le gingembre",
+      "chinese": "薑",
+      "english": "ginger",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_018",
+      "french": "dormir",
+      "chinese": "睡覺",
+      "english": "sleep",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Il adore dormir.",
+      "example_zh": "牠很愛睡覺。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_019",
+      "french": "miauler",
+      "chinese": "喵喵叫",
+      "english": "meow",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_020",
+      "french": "courir partout",
+      "chinese": "到處跑",
+      "english": "run around",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_021",
+      "french": "s’allonger",
+      "chinese": "躺下",
+      "english": "lie down",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_022",
+      "french": "rester",
+      "chinese": "待著",
+      "english": "stay",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Ils adorent rester au soleil toute la journée.",
+      "example_zh": "牠們喜歡整天待在陽光下。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_023",
+      "french": "se comporter",
+      "chinese": "表現",
+      "english": "behave",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_024",
+      "french": "changer de place",
+      "chinese": "換地方",
+      "english": "change places",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_025",
+      "french": "continuer à dormir",
+      "chinese": "繼續睡",
+      "english": "keep sleeping",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_026",
+      "french": "une balle",
+      "chinese": "球",
+      "english": "ball",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "balles",
+      "conjugation": null,
+      "example_fr": "Quand je lui lance une balle, il court la chercher.",
+      "example_zh": "我丟球時牠跑去撿。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_027",
+      "french": "lancer",
+      "chinese": "丟",
+      "english": "throw",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_028",
+      "french": "rapporter",
+      "chinese": "帶回",
+      "english": "bring back",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Il adore jouer à rapporter la balle.",
+      "example_zh": "牠很愛玩撿球遊戲。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_029",
+      "french": "une odeur",
+      "chinese": "氣味",
+      "english": "smell",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "odeurs",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_030",
+      "french": "sentir bon",
+      "chinese": "聞起來香",
+      "english": "smell good",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_031",
+      "french": "un jardin",
+      "chinese": "花園",
+      "english": "garden",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "jardins",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_032",
+      "french": "une maison",
+      "chinese": "房子",
+      "english": "house",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "maisons",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_033",
+      "french": "un lit",
+      "chinese": "床",
+      "english": "bed",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "lits",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_034",
+      "french": "un canapé",
+      "chinese": "沙發",
+      "english": "sofa",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "canapés",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_035",
+      "french": "une fenêtre",
+      "chinese": "窗戶",
+      "english": "window",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "fenêtres",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_036",
+      "french": "un souvenir",
+      "chinese": "回憶",
+      "english": "memory",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "souvenirs",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_037",
+      "french": "une situation",
+      "chinese": "情況",
+      "english": "situation",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "situations",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_038",
+      "french": "tout à coup",
+      "chinese": "突然",
+      "english": "suddenly",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_039",
+      "french": "ensuite",
+      "chinese": "接著",
+      "english": "then",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_040",
+      "french": "finalement",
+      "chinese": "最後",
+      "english": "finally",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_041",
+      "french": "glisser",
+      "chinese": "滑倒",
+      "english": "slip",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_042",
+      "french": "tomber",
+      "chinese": "掉落",
+      "english": "fall",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_043",
+      "french": "aider",
+      "chinese": "幫助",
+      "english": "help",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_044",
+      "french": "se relever",
+      "chinese": "重新站起",
+      "english": "get back up",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_045",
+      "french": "se retourner",
+      "chinese": "轉身",
+      "english": "turn around",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_046",
+      "french": "se faire des amis",
+      "chinese": "交朋友",
+      "english": "make friends",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_047",
+      "french": "une position bizarre",
+      "chinese": "奇怪的姿勢",
+      "english": "strange position",
+      "part_of_speech": "搭配",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_048",
+      "french": "profondément",
+      "chinese": "深沉地",
+      "english": "deeply",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_049",
+      "french": "au soleil",
+      "chinese": "在陽光下",
+      "english": "in the sun",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Ils passent toute la journée allongés au soleil.",
+      "example_zh": "牠們整天躺著曬太陽。",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_050",
+      "french": "profiter de",
+      "chinese": "享受、利用",
+      "english": "enjoy",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_051",
+      "french": "dehors",
+      "chinese": "在外面",
+      "english": "outside",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_052",
+      "french": "avoir faim",
+      "chinese": "餓",
+      "english": "be hungry",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_053",
+      "french": "donner à manger",
+      "chinese": "餵食",
+      "english": "feed",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_vocabulary_054",
+      "french": "un morceau de poulet",
+      "chinese": "一塊雞肉",
+      "english": "a piece of chicken",
+      "part_of_speech": "搭配",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "personality_habits_and_memories_grammar_001",
+      "title_fr": "Présent, imparfait et passé composé",
+      "title_zh": "現在式、未完成過去式與複合過去式",
+      "level": "A2–B1",
+      "explanation_zh": "現在式描述習慣；imparfait 描述過去背景、持續狀態或習慣；passé composé 描述已完成事件及故事進展。",
+      "formation": "imparfait：nous 現在式去 -ons 加 ais, ais, ait, ions, iez, aient（être 字根 ét-）；passé composé：avoir/être 現在式 + 過去分詞",
+      "usage": [
+        "背景與事件搭配"
+      ],
+      "conjugation_tables": [
+        {
+          "verb": "dormir",
+          "forms": {
+            "je": "dormais",
+            "tu": "dormais",
+            "il/elle": "dormait",
+            "nous": "dormions",
+            "vous": "dormiez",
+            "ils/elles": "dormaient"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "french": "Mon chat roux dort souvent dans des positions très bizarres.",
+          "chinese": "橘貓經常用奇怪姿勢睡覺。"
+        },
+        {
+          "french": "Nous étions au marché et il pleuvait.",
+          "chinese": "我們當時在市場，正在下雨。"
+        },
+        {
+          "french": "Tout à coup, mon amie a glissé.",
+          "chinese": "突然朋友滑倒了。"
+        },
+        {
+          "french": "Mon chat roux dormait sur mon lit. Tout à coup, il est tombé du lit !",
+          "chinese": "橘貓正在床上睡覺，突然掉下床！"
+        },
+        {
+          "french": "Il a changé de place et a continué à dormir.",
+          "chinese": "牠換了地方繼續睡。"
+        }
+      ],
+      "comparisons": [
+        "先前 AI 第一個貓咪故事版本實為現在式，並非過去式"
+      ],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_grammar_002",
+      "title_fr": "L’accord des adjectifs",
+      "title_zh": "形容詞性數配合",
+      "level": "A2–B1",
+      "explanation_zh": "形容詞與被修飾名詞配合，而非所有者性別。",
+      "formation": "陽性/陰性、單數/複數依形容詞變化",
+      "usage": [],
+      "conjugation_tables": [
+        {
+          "verb": null,
+          "adjective": "roux",
+          "forms": {
+            "masculin_singulier": "roux",
+            "féminin_singulier": "rousse",
+            "masculin_pluriel": "roux",
+            "féminin_pluriel": "rousses"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "french": "Elle a les cheveux roux.",
+          "chinese": "她有紅髮。"
+        },
+        {
+          "french": "Elle est rousse.",
+          "chinese": "她是紅髮女生。"
+        },
+        {
+          "french": "Une grande maison.",
+          "chinese": "一間大房子。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "personality_habits_and_memories_grammar_003",
+      "title_fr": "Les relatifs qui, que, où",
+      "title_zh": "關係代名詞",
+      "level": "A2–B1",
+      "explanation_zh": "qui 代替從句主詞；que 代替直接受詞；où 代替地點或時間。ou 無重音表示或者。",
+      "formation": "先行詞 + qui/que/où + 從句",
+      "usage": [],
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "J’aurai un jardin où mes chats pourront jouer.",
+          "chinese": "我會有一個花園，貓可以在那裡玩。"
+        },
+        {
+          "french": "J’aurai un jardin qui sera très grand.",
+          "chinese": "我會有一個很大的花園。"
+        },
+        {
+          "french": "Une personne qui compte pour moi.",
+          "chinese": "一個對我重要的人。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "personality_habits_and_memories_grammar_004",
+      "title_fr": "Le comparatif",
+      "title_zh": "比較級",
+      "level": "A2–B1",
+      "explanation_zh": "plus 加形容詞表示更……；形容詞仍需性數配合。",
+      "formation": "plus + adjectif",
+      "usage": [],
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Il est plus curieux, plus actif et très bavard.",
+          "chinese": "牠更好奇、更好動，也很愛講話。"
+        },
+        {
+          "french": "Un plus grand jardin.",
+          "chinese": "一個更大的花園。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "personality_habits_and_memories_grammar_005",
+      "title_fr": "Les verbes pronominaux",
+      "title_zh": "反身動詞",
+      "level": "A2–B1",
+      "explanation_zh": "反身代名詞須與主詞一致；在 pouvoir 等動詞後接原形時，反身代名詞放在原形前。",
+      "formation": "me/te/se/nous/vous/se + verbe",
+      "usage": [],
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Je pourrai m’allonger avec eux.",
+          "chinese": "我將能和牠們一起躺下。"
+        },
+        {
+          "french": "Il se comporte comme tous les chats roux.",
+          "chinese": "牠的行為像其他橘貓。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "personality_habits_and_memories_grammar_006",
+      "title_fr": "Les constructions verbales",
+      "title_zh": "動詞固定搭配",
+      "level": "A2–B1",
+      "explanation_zh": "profiter de 表享受；continuer à 接原形；sentir bon 表聞起來香；se sentir bien 表感覺良好。",
+      "formation": "profiter de + nom ; continuer à + infinitif",
+      "usage": [],
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Ils sentent très bon.",
+          "chinese": "牠們聞起來很香。"
+        },
+        {
+          "french": "Je profite du beau temps.",
+          "chinese": "我享受好天氣。"
+        },
+        {
+          "french": "Il continue à dormir.",
+          "chinese": "牠繼續睡。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "personality_habits_and_memories_grammar_007",
+      "title_fr": "De devant un adjectif pluriel",
+      "title_zh": "複數形容詞前的 de",
+      "level": "A2–B1",
+      "explanation_zh": "標準法文中，不定冠詞 des 在前置複數形容詞前通常變為 de。",
+      "formation": "des + adjectif + nom → de + adjectif + nom",
+      "usage": [],
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Ils pourront se faire de nouveaux amis.",
+          "chinese": "牠們可以交新朋友。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "personality_habits_and_memories_grammar_008",
+      "title_fr": "Tellement… que…",
+      "title_zh": "程度與結果",
+      "level": "A2–B1",
+      "explanation_zh": "tellement 修飾動作或形容詞，que 引出結果。",
+      "formation": "tellement + adjectif/adverbe + que；verbe + tellement + que",
+      "usage": [],
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Il dort tellement profondément qu’il tombe du lit !",
+          "chinese": "牠睡得太熟以至於掉下床。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "personality_habits_and_memories_grammar_009",
+      "title_fr": "Après avoir + participe passé",
+      "title_zh": "完成某動作之後",
+      "level": "A2–B1",
+      "explanation_zh": "用過去不定式表達先完成的動作，通常與主句主詞相同。",
+      "formation": "après + avoir/être à l’infinitif + participe passé",
+      "usage": [],
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Après avoir passé du temps au soleil, ils sentent très bon.",
+          "chinese": "曬過太陽後牠們聞起來很香。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "personality_habits_and_memories_grammar_010",
+      "title_fr": "L’accord du participe passé avec avoir",
+      "title_zh": "avoir 過去分詞配合",
+      "level": "A2–B1",
+      "explanation_zh": "直接受詞在 avoir 前時，過去分詞與該受詞性數配合。",
+      "formation": "COD antéposé + avoir + participe passé accordé",
+      "usage": [],
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Je l’ai aidée à se relever.",
+          "chinese": "我幫她站起來。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_grammar_011",
+      "title_fr": "L’un… l’autre… et les pronoms toniques",
+      "title_zh": "一個、另一個與重讀代名詞",
+      "level": "A2–B1",
+      "explanation_zh": "l’un… l’autre… 用於區分兩個對象；介系詞 avec 後使用重讀代名詞 eux 等。",
+      "formation": "l’un… l’autre… ; avec + pronom tonique",
+      "usage": [],
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "L’un est roux et l’autre est gris.",
+          "chinese": "一隻是橘色另一隻是灰色。"
+        },
+        {
+          "french": "Avec eux.",
+          "chinese": "和牠們一起。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "personality_habits_and_memories_expressions_001",
+      "french": "Une personne qui compte pour moi.",
+      "chinese": "一個對我重要的人。",
+      "english": "Someone who means a lot to me.",
+      "context": "描述個性、日常習慣與回憶",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_expressions_002",
+      "french": "L’un est roux et l’autre est gris.",
+      "chinese": "一隻是橘色另一隻是灰色。",
+      "english": "One is ginger and the other is grey.",
+      "context": "描述個性、日常習慣與回憶",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_expressions_003",
+      "french": "Ils ont des personnalités très différentes.",
+      "chinese": "牠們個性很不同。",
+      "english": "They have very different personalities.",
+      "context": "描述個性、日常習慣與回憶",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_expressions_004",
+      "french": "Leur défaut commun, c’est que…",
+      "chinese": "牠們共同的缺點就是……",
+      "english": "Their shared flaw is that…",
+      "context": "描述個性、日常習慣與回憶",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_expressions_005",
+      "french": "Ils passent toute la journée allongés au soleil.",
+      "chinese": "牠們整天躺著曬太陽。",
+      "english": "They spend all day lying in the sun.",
+      "context": "描述個性、日常習慣與回憶",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_expressions_006",
+      "french": "Ils adorent rester au soleil toute la journée.",
+      "chinese": "牠們喜歡整天待在陽光下。",
+      "english": "They love staying in the sun all day.",
+      "context": "描述個性、日常習慣與回憶",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_expressions_007",
+      "french": "Ils sentent très bon.",
+      "chinese": "牠們聞起來很香。",
+      "english": "They smell very good.",
+      "context": "描述個性、日常習慣與回憶",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_expressions_008",
+      "french": "Il se comporte comme…",
+      "chinese": "牠的行為就像……",
+      "english": "He behaves like…",
+      "context": "描述個性、日常習慣與回憶",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_expressions_009",
+      "french": "Il adore dormir.",
+      "chinese": "牠很愛睡覺。",
+      "english": "He loves sleeping.",
+      "context": "描述個性、日常習慣與回憶",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_expressions_010",
+      "french": "Il dort dans des positions très bizarres.",
+      "chinese": "牠睡姿很奇怪。",
+      "english": "He sleeps in very strange positions.",
+      "context": "描述個性、日常習慣與回憶",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_expressions_011",
+      "french": "Il tombe du lit.",
+      "chinese": "牠從床上掉下來。",
+      "english": "He falls off the bed.",
+      "context": "描述個性、日常習慣與回憶",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_expressions_012",
+      "french": "Il change de place et continue à dormir.",
+      "chinese": "牠換個地方繼續睡。",
+      "english": "He changes places and keeps sleeping.",
+      "context": "描述個性、日常習慣與回憶",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_expressions_013",
+      "french": "Il me rapporte la balle.",
+      "chinese": "牠把球帶回給我。",
+      "english": "He brings the ball back to me.",
+      "context": "描述個性、日常習慣與回憶",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_expressions_014",
+      "french": "Il adore jouer à rapporter la balle.",
+      "chinese": "牠很愛玩撿球遊戲。",
+      "english": "He loves playing fetch.",
+      "context": "描述個性、日常習慣與回憶",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_expressions_015",
+      "french": "Quand je lui lance une balle, il court la chercher.",
+      "chinese": "我丟球時牠跑去撿。",
+      "english": "When I throw a ball, he runs to get it.",
+      "context": "描述個性、日常習慣與回憶",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_expressions_016",
+      "french": "Profiter du soleil.",
+      "chinese": "享受陽光。",
+      "english": "Enjoy the sun.",
+      "context": "描述個性、日常習慣與回憶",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_expressions_017",
+      "french": "Se faire de nouveaux amis.",
+      "chinese": "交新朋友。",
+      "english": "Make new friends.",
+      "context": "描述個性、日常習慣與回憶",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_expressions_018",
+      "french": "Ce jour-là…",
+      "chinese": "那一天……",
+      "english": "That day…",
+      "context": "描述個性、日常習慣與回憶",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_expressions_019",
+      "french": "Tout à coup…",
+      "chinese": "突然……",
+      "english": "Suddenly…",
+      "context": "描述個性、日常習慣與回憶",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "personality_habits_and_memories_expressions_020",
+      "french": "Je pensais qu’il avait faim.",
+      "chinese": "我以為牠餓了。",
+      "english": "I thought he was hungry.",
+      "context": "描述個性、日常習慣與回憶",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "id": "personality_habits_and_memories_corrections_001",
+      "original": "un grand maison",
+      "corrected": "une grande maison",
+      "chinese": "一間大房子",
+      "explanation_zh": "maison 陰性",
+      "error_type": "gender",
+      "grammar_id": "personality_habits_and_memories_grammar_002",
+      "correction_type": "actual_error"
+    },
+    {
+      "id": "personality_habits_and_memories_corrections_002",
+      "original": "avec plus grand jardin",
+      "corrected": "avec un plus grand jardin",
+      "chinese": "有更大的花園",
+      "explanation_zh": "缺不定冠詞",
+      "error_type": "article",
+      "grammar_id": "personality_habits_and_memories_grammar_004",
+      "correction_type": "actual_error"
+    },
+    {
+      "id": "personality_habits_and_memories_corrections_003",
+      "original": "profiter au soleil",
+      "corrected": "profiter du soleil",
+      "chinese": "享受陽光",
+      "explanation_zh": "profiter de；de + le = du",
+      "error_type": "preposition",
+      "grammar_id": "personality_habits_and_memories_grammar_006",
+      "correction_type": "actual_error"
+    },
+    {
+      "id": "personality_habits_and_memories_corrections_004",
+      "original": "pourrai allonger avec eux",
+      "corrected": "pourrai m’allonger avec eux",
+      "chinese": "可以和牠們躺下",
+      "explanation_zh": "s’allonger 需要反身代名詞",
+      "error_type": "pronoun",
+      "grammar_id": "personality_habits_and_memories_grammar_005",
+      "correction_type": "actual_error"
+    },
+    {
+      "id": "personality_habits_and_memories_corrections_005",
+      "original": "se faire nouveaux amis",
+      "corrected": "se faire de nouveaux amis",
+      "chinese": "交新朋友",
+      "explanation_zh": "前置複數形容詞前用 de",
+      "error_type": "article",
+      "grammar_id": "personality_habits_and_memories_grammar_007",
+      "correction_type": "actual_error"
+    }
+  ],
+  "learning_notes": [
+    {
+      "id": "personality_habits_and_memories_learning_notes_001",
+      "title": "Ginger 的兩種意思",
+      "content_zh": "英文 ginger 可指薑或橘紅色毛髮；法文分別是 le gingembre 與 roux/rousse。les cheveux rouges 常指染成鮮紅色，les cheveux roux 指橘紅色。",
+      "examples": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "personality_habits_and_memories_learning_notes_002",
+      "title": "passer toute la journée 的結構",
+      "content_zh": "passer toute la journée à dormir 是動作；passer toute la journée allongés au soleil 是狀態描述。",
+      "examples": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "personality_habits_and_memories_learning_notes_003",
+      "title": "先前 AI 表達修正",
+      "content_zh": "de nouveaux amis chats 不夠自然；可說 de nouveaux amis 或 se lier d’amitié avec d’autres chats。",
+      "examples": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "personality_habits_and_memories_learning_notes_004",
+      "title": "講義日期",
+      "content_zh": "人物描述講義印有 2026-11-19；本對話筆記標題為 11/20。",
+      "examples": [],
+      "source_type": "textbook"
+    }
+  ],
+  "unverified_content": []
+}

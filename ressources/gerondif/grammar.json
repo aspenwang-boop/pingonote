@@ -1,0 +1,201 @@
+{
+  "title_fr": "Le gérondif",
+  "title_zh_TW": "副動詞",
+  "level": "A2",
+  "presentation": "expanded",
+  "reference_table": {
+    "formula": "en + participe présent",
+    "formation": "en + nous 現在式去掉 -ons + -ant",
+    "example": {
+      "fr": "parler → nous parlons → en parlant",
+      "highlights": [
+        {
+          "kind": "structure",
+          "text": "en"
+        },
+        {
+          "kind": "form",
+          "text": "parlant"
+        }
+      ]
+    },
+    "rows": [
+      {
+        "prompt": "a. Elle a décoré sa maison...",
+        "answer": {
+          "fr": "en peignant les murs.",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "en"
+            },
+            {
+              "kind": "form",
+              "text": "peignant"
+            }
+          ]
+        },
+        "zh_TW": "她透過粉刷牆壁裝飾房子。",
+        "en": "She decorated her house by painting the walls."
+      },
+      {
+        "prompt": "b. Il a amélioré son français...",
+        "answer": {
+          "fr": "en regardant des films français.",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "en"
+            },
+            {
+              "kind": "form",
+              "text": "regardant"
+            }
+          ]
+        },
+        "zh_TW": "他透過看法國電影提升法文。",
+        "en": "He improved his French by watching French films."
+      },
+      {
+        "prompt": "c. Nous avons appris à coudre...",
+        "answer": {
+          "fr": "en regardant des tutoriels.",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "en"
+            },
+            {
+              "kind": "form",
+              "text": "regardant"
+            }
+          ]
+        },
+        "zh_TW": "我們透過看教學影片學會縫紉。",
+        "en": "We learned to sew by watching tutorials."
+      },
+      {
+        "prompt": "d. Vous pouvez gagner de l’argent...",
+        "answer": {
+          "fr": "en vendant vos vêtements.",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "en"
+            },
+            {
+              "kind": "form",
+              "text": "vendant"
+            }
+          ]
+        },
+        "zh_TW": "你們可以透過賣衣服賺錢。",
+        "en": "You can earn money by selling your clothes."
+      },
+      {
+        "prompt": "e. J’ai réparé mon frigo...",
+        "answer": {
+          "fr": "en suivant un tutoriel.",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "en"
+            },
+            {
+              "kind": "form",
+              "text": "suivant"
+            }
+          ]
+        },
+        "zh_TW": "我透過跟著教學影片修好冰箱。",
+        "en": "I fixed my fridge by following a tutorial."
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "R-GER-G01",
+      "name": "表示方法",
+      "explanation_zh_TW": "透過做某件事。",
+      "examples": [
+        {
+          "fr": "J’apprends le français en parlant avec mes amis.",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "en"
+            },
+            {
+              "kind": "form",
+              "text": "parlant"
+            }
+          ],
+          "zh_TW": "我透過跟朋友聊天學法文。",
+          "en": "I learn French by talking with my friends."
+        }
+      ],
+      "reference": {
+        "file": "截圖 2026-11-18 上午10.25.18.png",
+        "section": "表示方法"
+      }
+    },
+    {
+      "id": "R-GER-G02",
+      "name": "表示同時發生",
+      "explanation_zh_TW": "一邊做某件事，一邊做另一件事。",
+      "examples": [
+        {
+          "fr": "J’écoute de la musique en cuisinant.",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "en"
+            },
+            {
+              "kind": "form",
+              "text": "cuisinant"
+            }
+          ],
+          "zh_TW": "我一邊煮飯一邊聽音樂。",
+          "en": "I listen to music while cooking."
+        }
+      ],
+      "reference": {
+        "file": "截圖 2026-11-18 上午10.25.18.png",
+        "section": "表示同時發生"
+      }
+    },
+    {
+      "id": "R-GER-G03",
+      "name": "表示條件",
+      "explanation_zh_TW": "只要符合某個條件，就會有某個結果。",
+      "examples": [
+        {
+          "fr": "En travaillant régulièrement, tu progresseras.",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "En"
+            },
+            {
+              "kind": "form",
+              "text": "travaillant"
+            }
+          ],
+          "zh_TW": "只要規律練習，你就會進步。",
+          "en": "If you practice regularly, you’ll make progress."
+        }
+      ],
+      "reference": {
+        "file": "截圖 2026-11-18 上午10.25.18.png",
+        "section": "表示條件"
+      }
+    }
+  ],
+  "import_sources": [
+    {
+      "file": "截圖 2026-11-18 上午10.25.18.png",
+      "type": "user_screenshot"
+    }
+  ]
+}

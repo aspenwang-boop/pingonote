@@ -1,0 +1,2345 @@
+{
+  "schema_version": "1.0",
+  "document_type": "french_learning_unit",
+  "unit_id": "first_aid_and_health",
+  "title_fr": "Les premiers secours et la santé",
+  "title_zh": "急救、醫療與健康",
+  "description_zh": "2026 年 11 月 5 日課堂及本對話學習內容",
+  "level": "A2",
+  "source_conversation": "current_conversation_only",
+  "lesson_date": "2026-11-05",
+  "topics": [
+    "急救",
+    "醫療",
+    "身體感受",
+    "培訓",
+    "表達觀點"
+  ],
+  "tags": [
+    "急救",
+    "醫療",
+    "身體感受",
+    "培訓",
+    "表達觀點"
+  ],
+  "vocabulary": [
+    {
+      "id": "first_aid_and_health_v_001",
+      "french": "une situation",
+      "chinese": "情況",
+      "english": "situation",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "situations",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_002",
+      "french": "une urgence",
+      "chinese": "緊急狀況",
+      "english": "emergency",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "urgences",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_003",
+      "french": "urgent / urgente",
+      "chinese": "緊急的",
+      "english": "urgent",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_004",
+      "french": "un geste",
+      "chinese": "動作、措施",
+      "english": "gesture",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "gestes",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_005",
+      "french": "les premiers secours",
+      "chinese": "急救",
+      "english": "first aid",
+      "part_of_speech": "名詞片語",
+      "gender": "m",
+      "plural": "les premiers secours",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_006",
+      "french": "les secours",
+      "chinese": "救援人員、救援服務",
+      "english": "emergency services",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_007",
+      "french": "secourir",
+      "chinese": "救助",
+      "english": "rescue",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": "與 porter secours à 搭配比較。",
+      "source_type": [
+        "teacher",
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_008",
+      "french": "protéger",
+      "chinese": "保護",
+      "english": "protect",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_009",
+      "french": "alerter",
+      "chinese": "通報",
+      "english": "alert",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_010",
+      "french": "un accident corporel",
+      "chinese": "人身傷害事故",
+      "english": "accident involving injury",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_011",
+      "french": "un accident de la circulation",
+      "chinese": "交通事故",
+      "english": "traffic accident",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_012",
+      "french": "une brûlure",
+      "chinese": "燒燙傷",
+      "english": "burn",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "brûlures",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_013",
+      "french": "un malaise",
+      "chinese": "突然身體不適",
+      "english": "medical episode",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "malaises",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_014",
+      "french": "une douleur",
+      "chinese": "疼痛",
+      "english": "pain",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "douleurs",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_015",
+      "french": "la douceur",
+      "chinese": "輕柔",
+      "english": "gentleness",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_016",
+      "french": "la poitrine",
+      "chinese": "胸口",
+      "english": "chest",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_017",
+      "french": "la tête",
+      "chinese": "頭",
+      "english": "head",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_018",
+      "french": "le ventre",
+      "chinese": "腹部",
+      "english": "belly",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_019",
+      "french": "la jambe",
+      "chinese": "腿",
+      "english": "leg",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_020",
+      "french": "le cœur",
+      "chinese": "心臟",
+      "english": "heart",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_021",
+      "french": "inconscient / inconsciente",
+      "chinese": "失去意識的",
+      "english": "unconscious",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_022",
+      "french": "la conscience",
+      "chinese": "意識",
+      "english": "consciousness",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_023",
+      "french": "fragile",
+      "chinese": "脆弱的",
+      "english": "fragile",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_024",
+      "french": "respirer",
+      "chinese": "呼吸",
+      "english": "breathe",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_025",
+      "french": "se soulever",
+      "chinese": "抬起、起伏",
+      "english": "rise",
+      "part_of_speech": "代名動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_026",
+      "french": "tourner",
+      "chinese": "轉動",
+      "english": "turn",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_027",
+      "french": "un massage cardiaque",
+      "chinese": "胸外按壓",
+      "english": "chest compressions",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_028",
+      "french": "le bouche-à-bouche",
+      "chinese": "口對口人工呼吸",
+      "english": "mouth-to-mouth",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_029",
+      "french": "un secouriste",
+      "chinese": "急救人員",
+      "english": "first-aid responder",
+      "part_of_speech": "名詞",
+      "gender": "m/f",
+      "plural": "secouristes",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_030",
+      "french": "les pompiers",
+      "chinese": "消防救援人員",
+      "english": "firefighters",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_031",
+      "french": "la police",
+      "chinese": "警察",
+      "english": "police",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_032",
+      "french": "un médecin",
+      "chinese": "醫生",
+      "english": "doctor",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "médecins",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_033",
+      "french": "un soignant",
+      "chinese": "醫護人員",
+      "english": "healthcare professional",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "soignants",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_034",
+      "french": "un infirmier",
+      "chinese": "護理師",
+      "english": "nurse",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "infirmiers",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_035",
+      "french": "un interne",
+      "chinese": "住院醫師、醫學訓練後期醫師",
+      "english": "junior doctor",
+      "part_of_speech": "名詞",
+      "gender": "m/f",
+      "plural": "internes",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_036",
+      "french": "un patient",
+      "chinese": "病人",
+      "english": "patient",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "patients",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_037",
+      "french": "une victime",
+      "chinese": "傷者、受害者",
+      "english": "victim",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "victimes",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_038",
+      "french": "une ambulance",
+      "chinese": "救護車",
+      "english": "ambulance",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "ambulances",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_039",
+      "french": "la guérison",
+      "chinese": "康復",
+      "english": "recovery",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_040",
+      "french": "soigner",
+      "chinese": "治療、照護",
+      "english": "treat",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_041",
+      "french": "un stéthoscope",
+      "chinese": "聽診器",
+      "english": "stethoscope",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "stéthoscopes",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_042",
+      "french": "un stétho",
+      "chinese": "聽診器（口語）",
+      "english": "stethoscope",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "stéthos",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_043",
+      "french": "former",
+      "chinese": "培訓",
+      "english": "train",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_044",
+      "french": "un formateur",
+      "chinese": "培訓講師",
+      "english": "trainer",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "formateurs",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_045",
+      "french": "une formatrice",
+      "chinese": "女性培訓講師",
+      "english": "trainer",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "formatrices",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_046",
+      "french": "une formation",
+      "chinese": "培訓課程",
+      "english": "training",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "formations",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher",
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_047",
+      "french": "enseigner",
+      "chinese": "教授",
+      "english": "teach",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_048",
+      "french": "apprendre",
+      "chinese": "學習、教會",
+      "english": "learn / teach",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_049",
+      "french": "suivre",
+      "chinese": "跟隨、參加課程",
+      "english": "follow / take",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": {
+        "je_present": "je suis"
+      },
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_050",
+      "french": "une allure",
+      "chinese": "外表、樣子",
+      "english": "appearance",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "allures",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_051",
+      "french": "une barbe naissante",
+      "chinese": "剛長出的鬍子",
+      "english": "emerging beard",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_052",
+      "french": "une monture",
+      "chinese": "眼鏡框",
+      "english": "frame",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "montures",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_053",
+      "french": "une chemise",
+      "chinese": "襯衫",
+      "english": "shirt",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "chemises",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_054",
+      "french": "une technique",
+      "chinese": "技術",
+      "english": "technique",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "techniques",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_055",
+      "french": "les compétences",
+      "chinese": "能力",
+      "english": "skills",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_056",
+      "french": "l’expérience",
+      "chinese": "經驗",
+      "english": "experience",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_057",
+      "french": "la confiance",
+      "chinese": "信任",
+      "english": "confidence",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_058",
+      "french": "douter",
+      "chinese": "懷疑",
+      "english": "doubt",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_059",
+      "french": "se sentir",
+      "chinese": "感覺",
+      "english": "feel",
+      "part_of_speech": "代名動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": {
+        "je_present": "je me sens"
+      },
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_060",
+      "french": "l’effet placebo",
+      "chinese": "安慰劑效應",
+      "english": "placebo effect",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_061",
+      "french": "malin",
+      "chinese": "機靈的",
+      "english": "clever",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_062",
+      "french": "un renard",
+      "chinese": "狐狸；比喻狡猾的人",
+      "english": "fox",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "renards",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_063",
+      "french": "suffisant",
+      "chinese": "足夠的",
+      "english": "sufficient",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_064",
+      "french": "assez",
+      "chinese": "足夠、相當",
+      "english": "enough",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_065",
+      "french": "nombreux",
+      "chinese": "眾多的",
+      "english": "numerous",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_066",
+      "french": "seulement",
+      "chinese": "只有",
+      "english": "only",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_067",
+      "french": "encore",
+      "chinese": "仍然",
+      "english": "still",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_068",
+      "french": "déjà",
+      "chinese": "已經",
+      "english": "already",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_069",
+      "french": "vérifier",
+      "chinese": "確認",
+      "english": "check",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_070",
+      "french": "faciliter",
+      "chinese": "使容易",
+      "english": "facilitate",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_071",
+      "french": "indiquer",
+      "chinese": "告知、指出",
+      "english": "indicate",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_072",
+      "french": "laisser",
+      "chinese": "留下",
+      "english": "leave",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_073",
+      "french": "envoyer",
+      "chinese": "派遣",
+      "english": "send",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_074",
+      "french": "proposer",
+      "chinese": "提出",
+      "english": "offer",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_075",
+      "french": "un gamin",
+      "chinese": "小鬼、小孩",
+      "english": "kid",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "gamins",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_076",
+      "french": "la poche",
+      "chinese": "口袋",
+      "english": "pocket",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_077",
+      "french": "prêt / prête",
+      "chinese": "準備好的",
+      "english": "ready",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_078",
+      "french": "une adresse",
+      "chinese": "地址",
+      "english": "address",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "adresses",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_079",
+      "french": "un lieu",
+      "chinese": "地點",
+      "english": "place",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "lieus",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_080",
+      "french": "gratuit / gratuite",
+      "chinese": "免費的",
+      "english": "free",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_081",
+      "french": "accessible",
+      "chinese": "可參與的、可取得的",
+      "english": "accessible",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_082",
+      "french": "sauver",
+      "chinese": "拯救",
+      "english": "save",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_083",
+      "french": "un numéro d’urgence",
+      "chinese": "緊急電話號碼",
+      "english": "emergency number",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_084",
+      "french": "l’arrivée",
+      "chinese": "抵達",
+      "english": "arrival",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_085",
+      "french": "une action",
+      "chinese": "行動",
+      "english": "action",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "actions",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_086",
+      "french": "utile",
+      "chinese": "有用的",
+      "english": "useful",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_087",
+      "french": "pratiquer",
+      "chinese": "進行",
+      "english": "perform",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_088",
+      "french": "appliquer",
+      "chinese": "施行",
+      "english": "apply",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_089",
+      "french": "une aide",
+      "chinese": "幫助",
+      "english": "help",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "aides",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "teacher"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_v_090",
+      "french": "un professeur de médecine",
+      "chinese": "醫學教授",
+      "english": "professor of medicine",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "first_aid_and_health_g_001",
+      "title_fr": "Avoir mal à",
+      "title_zh": "身體疼痛",
+      "level": "A1–A2",
+      "explanation_zh": "用 avoir mal 加身體部位；à + le = au，à + les = aux，à la 不縮合。",
+      "formation": "avoir mal à + nom",
+      "usage": "用 avoir mal 加身體部位；à + le = au，à + les = aux，à la 不縮合。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "J’ai mal à la tête.",
+          "chinese": "我頭痛。"
+        },
+        {
+          "french": "J’ai mal au ventre.",
+          "chinese": "我肚子痛。"
+        },
+        {
+          "french": "J’ai mal aux jambes.",
+          "chinese": "我腿痛。"
+        },
+        {
+          "french": "J’ai mal à la poitrine.",
+          "chinese": "我胸口痛。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_g_002",
+      "title_fr": "Faire un malaise",
+      "title_zh": "突然身體不適",
+      "level": "A2",
+      "explanation_zh": "faire un malaise 不必然失去意識；過去式 il a fait。",
+      "formation": "faire + un malaise",
+      "usage": "faire un malaise 不必然失去意識；過去式 il a fait。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Il a fait un malaise dans le métro.",
+          "chinese": "他在地鐵突然身體不適。"
+        }
+      ],
+      "comparisons": [
+        "avoir mal 指疼痛；faire un malaise 指突發不適。"
+      ],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_g_003",
+      "title_fr": "Il faut / devoir",
+      "title_zh": "必要性與建議",
+      "level": "A2–B1",
+      "explanation_zh": "il faut 是無人稱結構；devrait、devraient 是 devoir 條件式，語氣較委婉。疑問倒裝 faut-il、doit-on。",
+      "formation": "il faut / devrait + infinitif",
+      "usage": "il faut 是無人稱結構；devrait、devraient 是 devoir 條件式，語氣較委婉。疑問倒裝 faut-il、doit-on。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Il faut appeler les secours.",
+          "chinese": "必須呼叫救援。"
+        },
+        {
+          "french": "Tout le monde devrait apprendre les premiers secours.",
+          "chinese": "每個人都應該學急救。"
+        },
+        {
+          "french": "Que faut-il faire ?",
+          "chinese": "應該做什麼？"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_g_004",
+      "title_fr": "En cas de",
+      "title_zh": "在某情況下",
+      "level": "A2",
+      "explanation_zh": "接名詞，母音前 de 省音。",
+      "formation": "en cas de + nom",
+      "usage": "接名詞，母音前 de 省音。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "En cas d’urgence",
+          "chinese": "緊急情況下"
+        },
+        {
+          "french": "En cas de problème",
+          "chinese": "發生問題時"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_g_005",
+      "title_fr": "Si",
+      "title_zh": "是否與條件",
+      "level": "A2",
+      "explanation_zh": "regarder、vérifier、savoir 後的 si 可表示是否；也可引導條件。",
+      "formation": "si + proposition",
+      "usage": "regarder、vérifier、savoir 後的 si 可表示是否；也可引導條件。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Je regarde si elle respire.",
+          "chinese": "我看看她是否呼吸。"
+        },
+        {
+          "french": "Je vérifie si la porte est fermée.",
+          "chinese": "我確認門是否關上。"
+        },
+        {
+          "french": "Je ne sais pas s’il est malade.",
+          "chinese": "我不知道他是否生病。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_g_006",
+      "title_fr": "Pour + infinitif",
+      "title_zh": "目的",
+      "level": "A2",
+      "explanation_zh": "表示為了做某事。",
+      "formation": "pour + infinitif",
+      "usage": "表示為了做某事。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "J’apprends le français pour travailler en France.",
+          "chinese": "我學法文是為了在法國工作。"
+        },
+        {
+          "french": "Pour faciliter l’arrivée des secours",
+          "chinese": "為了讓救援人員順利抵達"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_g_007",
+      "title_fr": "Assez",
+      "title_zh": "足夠與數量",
+      "level": "A2",
+      "explanation_zh": "assez 修飾形容詞；接名詞用 assez de。",
+      "formation": "pas assez + adjectif / pas assez de + nom",
+      "usage": "assez 修飾形容詞；接名詞用 assez de。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Les formations ne sont pas assez nombreuses.",
+          "chinese": "培訓課程數量不足。"
+        },
+        {
+          "french": "Il n’y a pas assez de formations.",
+          "chinese": "培訓課程不夠多。"
+        },
+        {
+          "french": "Il y a beaucoup de formations.",
+          "chinese": "有很多培訓課程。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_g_008",
+      "title_fr": "Avoir l’impression",
+      "title_zh": "感覺、印象",
+      "level": "A2–B1",
+      "explanation_zh": "同一主詞可接 de + 原形；que 後接完整子句。",
+      "formation": "avoir l’impression de / que",
+      "usage": "同一主詞可接 de + 原形；que 後接完整子句。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "J’ai l’impression d’être malade.",
+          "chinese": "我感覺生病了。"
+        },
+        {
+          "french": "J’ai l’impression de perdre mon temps.",
+          "chinese": "我覺得在浪費時間。"
+        },
+        {
+          "french": "J’ai l’impression que tu es fatigué.",
+          "chinese": "我覺得你很累。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_g_009",
+      "title_fr": "Douter de",
+      "title_zh": "懷疑",
+      "level": "A2–B1",
+      "explanation_zh": "douter de 接名詞；表達對自己能力沒信心也可用 ne pas être sûr de。",
+      "formation": "douter de + nom",
+      "usage": "douter de 接名詞；表達對自己能力沒信心也可用 ne pas être sûr de。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Je doute de mes capacités.",
+          "chinese": "我懷疑自己的能力。"
+        },
+        {
+          "french": "Il doute de sa décision.",
+          "chinese": "他懷疑自己的決定。"
+        },
+        {
+          "french": "Je ne suis pas encore sûre de mon niveau de français.",
+          "chinese": "我對自己的法文程度還沒信心。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_g_010",
+      "title_fr": "Se sentir / mieux / meilleur",
+      "title_zh": "感受與比較級",
+      "level": "A2",
+      "explanation_zh": "se sentir 可接形容詞或 bien、mal、mieux 等副詞。mieux 是 bien 的比較級；meilleur 是 bon 的比較級，須性數配合。",
+      "formation": "se sentir + adjectif/adverbe",
+      "usage": "se sentir 可接形容詞或 bien、mal、mieux 等副詞。mieux 是 bien 的比較級；meilleur 是 bon 的比較級，須性數配合。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Je me sens bien.",
+          "chinese": "我感覺很好。"
+        },
+        {
+          "french": "Je me sens mal.",
+          "chinese": "我不舒服。"
+        },
+        {
+          "french": "Je me sens mieux.",
+          "chinese": "我感覺好多了。"
+        },
+        {
+          "french": "Je me sens fatigué(e).",
+          "chinese": "我覺得累。"
+        },
+        {
+          "french": "Je me sens stressé(e).",
+          "chinese": "我覺得有壓力。"
+        },
+        {
+          "french": "Ce médecin est meilleur.",
+          "chinese": "這位醫生比較好。"
+        }
+      ],
+      "comparisons": [
+        "meilleur 在最後一句是主詞補語，不是直接修飾名詞。"
+      ],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_g_011",
+      "title_fr": "Apprendre / enseigner / former",
+      "title_zh": "學習、教學與培訓",
+      "level": "A2",
+      "explanation_zh": "apprendre 可指學習，也可指教會某人；enseigner 指教授，former 指培訓。",
+      "formation": "apprendre quelque chose à quelqu’un",
+      "usage": "apprendre 可指學習，也可指教會某人；enseigner 指教授，former 指培訓。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "J’apprends le français.",
+          "chinese": "我學法文。"
+        },
+        {
+          "french": "Mon professeur m’apprend le français.",
+          "chinese": "老師教我法文。"
+        },
+        {
+          "french": "Le formateur enseigne.",
+          "chinese": "講師教學。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_g_012",
+      "title_fr": "Suivre une formation",
+      "title_zh": "參加培訓",
+      "level": "A2",
+      "explanation_zh": "je suis 可為 suivre 或 être 的現在式，依上下文判斷。",
+      "formation": "suivre + une formation",
+      "usage": "je suis 可為 suivre 或 être 的現在式，依上下文判斷。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Je suis une formation de français.",
+          "chinese": "我正在參加法文培訓。"
+        },
+        {
+          "french": "Je voudrais suivre une formation aux premiers secours.",
+          "chinese": "我想參加急救培訓。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_g_013",
+      "title_fr": "Exprimer son point de vue",
+      "title_zh": "表達觀點",
+      "level": "A2",
+      "explanation_zh": "用觀點引導語或 que 子句表達意見。",
+      "formation": "à mon avis / selon moi / pour moi / penser, croire, trouver que",
+      "usage": "用觀點引導語或 que 子句表達意見。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "À mon avis, il faut appeler les secours.",
+          "chinese": "我認為應呼叫救援。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_g_014",
+      "title_fr": "Plus… que",
+      "title_zh": "比較",
+      "level": "A2",
+      "explanation_zh": "比較形容詞程度。",
+      "formation": "plus + adjectif + que",
+      "usage": "比較形容詞程度。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Son expérience et ses compétences sont plus importantes que son apparence.",
+          "chinese": "他的經驗和能力比外表重要。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "assistant"
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "first_aid_and_health_e_001",
+      "french": "Au secours !",
+      "chinese": "救命！",
+      "english": "Help!",
+      "context": "急救、醫療與健康",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_e_002",
+      "french": "Appelez les secours !",
+      "chinese": "呼叫救援！",
+      "english": "Call emergency services!",
+      "context": "急救、醫療與健康",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_e_003",
+      "french": "Porter secours à quelqu’un.",
+      "chinese": "救助某人。",
+      "english": "Help someone in danger.",
+      "context": "急救、醫療與健康",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_e_004",
+      "french": "J’ai besoin d’aide.",
+      "chinese": "我需要幫忙。",
+      "english": "I need help.",
+      "context": "急救、醫療與健康",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_e_005",
+      "french": "Vous allez bien ?",
+      "chinese": "你還好嗎？",
+      "english": "Are you okay?",
+      "context": "急救、醫療與健康",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_e_006",
+      "french": "Il a perdu connaissance.",
+      "chinese": "他失去意識了。",
+      "english": "He lost consciousness.",
+      "context": "急救、醫療與健康",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_e_007",
+      "french": "Il a fait un malaise dans le métro.",
+      "chinese": "他在地鐵突然身體不適。",
+      "english": "He had a medical episode on the metro.",
+      "context": "急救、醫療與健康",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_e_008",
+      "french": "En raison d’un malaise voyageur, le trafic est interrompu.",
+      "chinese": "因乘客身體不適，交通中斷。",
+      "english": "Due to a passenger medical emergency, service is suspended.",
+      "context": "急救、醫療與健康",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_e_009",
+      "french": "J’ai la tête qui tourne.",
+      "chinese": "我頭暈。",
+      "english": "I feel dizzy.",
+      "context": "急救、醫療與健康",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_e_010",
+      "french": "Je me sens déjà mieux, docteur.",
+      "chinese": "醫生，我已經好多了。",
+      "english": "I already feel better, doctor.",
+      "context": "急救、醫療與健康",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_e_011",
+      "french": "Garder son calme.",
+      "chinese": "保持冷靜。",
+      "english": "Stay calm.",
+      "context": "急救、醫療與健康",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_e_012",
+      "french": "Aller à la rencontre de l’ambulance.",
+      "chinese": "前去迎接救護車。",
+      "english": "Go to meet the ambulance.",
+      "context": "急救、醫療與健康",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_e_013",
+      "french": "En douceur.",
+      "chinese": "輕柔地。",
+      "english": "Gently.",
+      "context": "急救、醫療與健康",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "teacher",
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_e_014",
+      "french": "À tout moment.",
+      "chinese": "隨時。",
+      "english": "At any time.",
+      "context": "急救、醫療與健康",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_e_015",
+      "french": "Sauver des vies.",
+      "chinese": "拯救生命。",
+      "english": "Save lives.",
+      "context": "急救、醫療與健康",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_e_016",
+      "french": "Être accessible à tous.",
+      "chinese": "所有人都能參與。",
+      "english": "Be accessible to everyone.",
+      "context": "急救、醫療與健康",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_e_017",
+      "french": "Suivre une formation.",
+      "chinese": "參加培訓。",
+      "english": "Take a training course.",
+      "context": "急救、醫療與健康",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_e_018",
+      "french": "J’apprends les gestes de premiers secours.",
+      "chinese": "我正在學習基本急救。",
+      "english": "I’m learning first aid.",
+      "context": "急救、醫療與健康",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_e_019",
+      "french": "Je suis prêt.",
+      "chinese": "我準備好了。",
+      "english": "I’m ready.",
+      "context": "急救、醫療與健康",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_e_020",
+      "french": "À votre avis.",
+      "chinese": "依您看。",
+      "english": "In your opinion.",
+      "context": "急救、醫療與健康",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_e_021",
+      "french": "Selon moi.",
+      "chinese": "依我看。",
+      "english": "In my opinion.",
+      "context": "急救、醫療與健康",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_e_022",
+      "french": "Pour moi.",
+      "chinese": "對我來說。",
+      "english": "For me.",
+      "context": "急救、醫療與健康",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_e_023",
+      "french": "Je pense que…",
+      "chinese": "我認為……",
+      "english": "I think that…",
+      "context": "急救、醫療與健康",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_e_024",
+      "french": "Je crois que…",
+      "chinese": "我相信……",
+      "english": "I believe that…",
+      "context": "急救、醫療與健康",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_e_025",
+      "french": "Je trouve que…",
+      "chinese": "我覺得……",
+      "english": "I find that…",
+      "context": "急救、醫療與健康",
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": [
+        "textbook"
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "id": "first_aid_and_health_c_001",
+      "original": "Gestes de premièrs sevours",
+      "corrected": "Les gestes de premiers secours",
+      "chinese": "基本急救措施",
+      "explanation_zh": "premiers 不加重音；secours 拼字錯誤。標題可省略 les，非必然冠詞錯誤。",
+      "error_type": "spelling",
+      "grammar_id": null,
+      "correction_type": "actual_error"
+    }
+  ],
+  "learning_notes": [
+    {
+      "id": "first_aid_and_health_n_001",
+      "title": "緊急電話",
+      "content_zh": "課本：15 為法國 SAMU，18 為消防救援，112 為歐盟通用緊急電話。此為語言與文化筆記，不是完整急救指引。",
+      "examples": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_n_002",
+      "title": "Malaise voyageur",
+      "content_zh": "巴黎地鐵常見用語，指乘客身體不適，不一定昏迷。",
+      "examples": [],
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_n_003",
+      "title": "Secours",
+      "content_zh": "單複數拼法相同；les premiers secours 指急救，les secours 可指救援服務。",
+      "examples": [],
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_n_004",
+      "title": "發音",
+      "content_zh": "les gestes de premiers secours：/le ʒɛst də pʁəmje səkuʁ/。",
+      "examples": [],
+      "source_type": [
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_n_005",
+      "title": "白板辨識訂正",
+      "content_zh": "白板寫 tourner en douceur，不是頭暈；douceur 是輕柔，douleur 是疼痛。頭暈與疼痛例句屬 AI 補充。",
+      "examples": [],
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_n_006",
+      "title": "漫畫語言",
+      "content_zh": "placeboïser 是漫畫幽默創造性用字；stétho 是 stéthoscope 的口語簡稱。漫畫百分比不是可靠醫療統計。",
+      "examples": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_n_007",
+      "title": "培訓詞族",
+      "content_zh": "former → formateur / formatrice → formation；un cours de français 指法文課，une formation de français 指培訓課程。",
+      "examples": [],
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_n_008",
+      "title": "課本統計",
+      "content_zh": "課本稱 20% 法國人接受急救訓練，未核實是否仍適用。",
+      "examples": [],
+      "source_type": [
+        "textbook"
+      ]
+    },
+    {
+      "id": "first_aid_and_health_n_009",
+      "title": "漫畫構圖",
+      "content_zh": "最後一格是鏡像構圖，先前 AI 將角色標為病人與醫生的解釋不可靠，不採用。",
+      "examples": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    }
+  ],
+  "unverified_content": [
+    {
+      "content": "漫畫開頭手寫百分比",
+      "reason": "圖像模糊，先前辨識為 50%，不作確定數字。"
+    },
+    {
+      "content": "Voix « Uncle Ben’s »",
+      "reason": "文化典故未確認，保留原文。"
+    },
+    {
+      "content": "白板裁切文字與課本模糊手寫註記",
+      "reason": "無法可靠辨識。"
+    }
+  ]
+}

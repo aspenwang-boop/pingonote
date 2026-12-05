@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="以互動時間軸快速複習法文時態、動詞變化與常見例外。為 A2–B1 學習者設計的本機文法工具。">
+  <meta name="theme-color" content="#f8f9f6">
+  <title>(in)tense français</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%233e6255'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='serif' font-size='42' fill='white'%3Et%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../../assets/unit-navigation.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-mode="focus">
+  <a class="skip-link" href="#timeline-nodes" lang="fr">Aller à la grammaire</a>
+  <nav class="notebook-return" aria-label="筆記本">
+    <a href="../../index.html" aria-label="返回筆記本首頁" title="筆記本首頁"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m7-7-7 7 7 7"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h5v-7h4v7h5V9"/></svg></a>
+  </nav>
+  <header class="mode-header wrap">
+    <div class="mode-toggle" role="group" aria-label="Mode">
+      <button type="button" data-mode-choice="explore" aria-pressed="false">Explore</button>
+      <button type="button" data-mode-choice="focus" aria-pressed="true">Focus</button>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="intro" aria-labelledby="page-title">
+      <h1 id="page-title" lang="fr"><span>(in)</span><strong>tense&nbsp;</strong>français</h1>
+    </section>
+
+    <section class="timeline-section" aria-labelledby="timeline-title">
+      <div class="section-heading"><h2 id="timeline-title">Les temps</h2></div>
+      <div class="timeline-scroll" role="region" aria-label="Chronologie des temps français" tabindex="0">
+        <div class="timeline">
+          <div class="era-labels" aria-hidden="true"><span class="past">PASSÉ</span><span class="present">PRÉSENT</span><span class="future">FUTUR</span></div>
+          <div class="timeline-track" id="timeline-nodes" tabindex="-1" aria-label="Choisir un temps"></div>
+        </div>
+      </div>
+      <p class="timeline-note"><span aria-hidden="true">↳</span> Imparfait 與 passé composé 是不同的敘事觀點，並非固定的先後順序；plus-que-parfait 表示先於另一個過去參照點。</p>
+      <div class="advanced-row"><label class="advanced-toggle"><input type="checkbox" id="show-literary"><span class="switch" aria-hidden="true"></span>文學時態</label><button type="button" id="literary-node" class="literary-node" hidden aria-controls="tense-card" aria-pressed="false" lang="fr">Passé simple <span>文學敘事 ↗</span></button></div>
+    </section>
+
+    <p class="sr-only" role="status" id="selection-status" aria-live="polite"></p>
+    <article hidden id="tense-card" class="grammar-card" tabindex="-1" aria-label="Grammaire des temps"></article>
+
+    <section hidden class="other-section" aria-labelledby="other-title">
+      <div class="section-heading"><h2 id="other-title" lang="en">Other Verb Forms</h2></div>
+      <div id="form-buttons" class="form-buttons" aria-label="Choisir une forme verbale"></div>
+      <article id="form-card" class="grammar-card form-detail" aria-label="Grammaire des autres formes verbales"></article>
+    </section>
+  </main>
+  <noscript lang="fr">Activez JavaScript pour consulter la grammaire.</noscript>
+</body>
+</html>

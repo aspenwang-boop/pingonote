@@ -1,0 +1,1040 @@
+{
+  "schema_version": "1.0.0",
+  "unit_id": "08",
+  "title_fr": "Dans les médias",
+  "level": "A2",
+  "learning_objectives": [
+    "表達偏好",
+    "表達興趣",
+    "提出正面或負面評論"
+  ],
+  "grammar": [
+    {
+      "id": "u08-g01",
+      "title_fr": "La cause et la conséquence",
+      "title_en": "Cause and consequence",
+      "title_zh_tw": "原因與結果",
+      "explanation_zh_tw": "說明事件為什麼發生，以及帶來何種結果。",
+      "rules": [
+        {
+          "pattern": "parce que / car + proposition",
+          "explanation_zh_tw": "引出原因。"
+        },
+        {
+          "pattern": "à cause de + nom",
+          "explanation_zh_tw": "通常偏負面原因。"
+        },
+        {
+          "pattern": "grâce à + nom",
+          "explanation_zh_tw": "通常偏正面原因。"
+        },
+        {
+          "pattern": "donc / c’est pourquoi + proposition",
+          "explanation_zh_tw": "引出結果。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Je lis ce journal parce qu’il est intéressant.",
+          "en": "I read this newspaper because it is interesting.",
+          "zh_tw": "我看這份報紙，因為它有趣。"
+        },
+        {
+          "fr": "Grâce à Internet, on s’informe facilement.",
+          "en": "Thanks to the Internet, people can stay informed easily.",
+          "zh_tw": "多虧網路，人們可以輕鬆獲得資訊。"
+        },
+        {
+          "fr": "Il est malade, donc il reste chez lui.",
+          "en": "He is ill, so he stays home.",
+          "zh_tw": "他生病了，所以待在家。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Grâce à il est gentil.",
+          "correct": "Grâce à sa gentillesse. / Parce qu’il est gentil.",
+          "why_zh_tw": "grâce à 後接名詞。"
+        }
+      ],
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u08-g02",
+      "title_fr": "Le subjonctif (nécessité, opinion)",
+      "title_en": "The subjunctive",
+      "title_zh_tw": "虛擬式（必要性、評價）",
+      "explanation_zh_tw": "當主句表示必要性、評價、感受等，而從句用 que 連接時，常使用現在虛擬式。",
+      "rules": [
+        {
+          "pattern": "il faut que / il est important que + subjonctif",
+          "explanation_zh_tw": "表達必要性。"
+        },
+        {
+          "pattern": "c’est bien que / je trouve dommage que + subjonctif",
+          "explanation_zh_tw": "表達評價、感受。"
+        },
+        {
+          "pattern": "ils au présent sans -ent + e, es, e, ions, iez, ent",
+          "explanation_zh_tw": "基本形成方式；nous/vous 有時用另一字幹。"
+        },
+        {
+          "pattern": "être : sois, sois, soit, soyons, soyez, soient",
+          "explanation_zh_tw": "不規則變位。"
+        },
+        {
+          "pattern": "avoir : aie, aies, ait, ayons, ayez, aient",
+          "explanation_zh_tw": "不規則變位。"
+        },
+        {
+          "pattern": "penser que affirmatif + indicatif",
+          "explanation_zh_tw": "肯定的事實性看法通常用直陳式，不是所有 que 都用虛擬式。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Il faut que tu sois prudent.",
+          "en": "You need to be careful.",
+          "zh_tw": "你必須謹慎。"
+        },
+        {
+          "fr": "Il est important que nous vérifiions les informations.",
+          "en": "It is important that we check the information.",
+          "zh_tw": "我們核實資訊很重要。"
+        },
+        {
+          "fr": "C’est bien que vous écoutiez des podcasts.",
+          "en": "It’s good that you listen to podcasts.",
+          "zh_tw": "你們聽 Podcast 很好。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Il faut que tu es prudent.",
+          "correct": "Il faut que tu sois prudent.",
+          "why_zh_tw": "il faut que 後用虛擬式。"
+        }
+      ],
+      "conjugations": {
+        "être": [
+          "sois",
+          "sois",
+          "soit",
+          "soyons",
+          "soyez",
+          "soient"
+        ],
+        "avoir": [
+          "aie",
+          "aies",
+          "ait",
+          "ayons",
+          "ayez",
+          "aient"
+        ],
+        "faire": [
+          "fasse",
+          "fasses",
+          "fasse",
+          "fassions",
+          "fassiez",
+          "fassent"
+        ],
+        "aller": [
+          "aille",
+          "ailles",
+          "aille",
+          "allions",
+          "alliez",
+          "aillent"
+        ]
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u08-g03",
+      "title_fr": "La place des pronoms COD et COI",
+      "title_en": "Object pronoun placement",
+      "title_zh_tw": "受詞代名詞位置",
+      "explanation_zh_tw": "依變位動詞、助動詞、不定詞決定代名詞位置。",
+      "rules": [
+        {
+          "pattern": "pronom + verbe conjugué",
+          "explanation_zh_tw": "現在式或簡單時態。"
+        },
+        {
+          "pattern": "pronom + auxiliaire + participe passé",
+          "explanation_zh_tw": "複合過去式。"
+        },
+        {
+          "pattern": "verbe conjugué + pronom + infinitif",
+          "explanation_zh_tw": "不定詞是受詞所屬動詞時。"
+        },
+        {
+          "pattern": "ne + pronom + verbe/auxiliaire + pas",
+          "explanation_zh_tw": "否定句。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Je les écoute tous les jours.",
+          "en": "I listen to them every day.",
+          "zh_tw": "我每天聽它們。"
+        },
+        {
+          "fr": "Je lui ai envoyé un message.",
+          "en": "I sent her/him a message.",
+          "zh_tw": "我傳訊息給對方。"
+        },
+        {
+          "fr": "Je vais le regarder ce soir.",
+          "en": "I’ll watch it tonight.",
+          "zh_tw": "我今晚要看它。"
+        },
+        {
+          "fr": "Je ne leur parle pas.",
+          "en": "I don’t talk to them.",
+          "zh_tw": "我不跟他們說話。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Je vais regarder le.",
+          "correct": "Je vais le regarder.",
+          "why_zh_tw": "代名詞放在不定詞之前。"
+        }
+      ],
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "readings": [
+    {
+      "id": "u08-a",
+      "document_label": "A",
+      "title_fr": "L’actualité en BD",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "L’actualité en bande dessinée. Tous les trois mois ; en librairie ou sur abonnement ; 18 € / 228 pages d’enquêtes et de reportages ; réalisée en équipe par des dessinateurs et des journalistes.",
+          "en": "Current affairs in comic strips. Every three months; in bookshops or by subscription; €18 / 228 pages of investigations and reports; produced jointly by illustrators and journalists.",
+          "zh_tw": "雜誌廣告的資訊；sur abonnement 訂閱方式。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "La Revue Dessinée raconte l’actualité en bande dessinée. Elle propose une information critique et engagée, grâce à des enquêtes, des reportages et des documentaires réalisés en équipe par des dessinateurs et des journalistes.",
+          "en": "La Revue Dessinée tells current news through comic strips. It offers critical and socially engaged information through investigations, reports and documentaries produced jointly by illustrators and journalists.",
+          "zh_tw": "grâce à 表正向原因；en équipe 是團隊合作。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "La Revue Dessinée est une revue trimestrielle de 228 pages, parce qu’elle prend le temps de mener des enquêtes pour offrir un autre regard sur la réalité.",
+          "en": "La Revue Dessinée is a 228-page quarterly magazine because it takes the time to conduct investigations in order to offer another perspective on reality.",
+          "zh_tw": "prendre le temps de 是花時間做……；mener une enquête 進行調查。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Nous donnons une grande importance à la diversité des points de vue et des formes. C’est pourquoi vous découvrirez dans nos pages toutes sortes de sujets, de l’économie à l’écologie, sans oublier la politique, la société, la musique, le cinéma, les guerres et les utopies.",
+          "en": "We attach great importance to the diversity of viewpoints and formats. That is why you will discover all kinds of subjects in our pages, from economics to ecology, not forgetting politics, society, music, cinema, wars and utopias.",
+          "zh_tw": "c’est pourquoi 表結果；toutes sortes de 各式各樣。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "médias"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u08-b",
+      "document_label": "B",
+      "title_fr": "Comment s’informent les jeunes ?",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Le document s’intéresse aux supports utilisés par les jeunes pour suivre l’actualité, notamment la presse en ligne.",
+          "en": "The document explores how young people follow current affairs, including online news.",
+          "zh_tw": "調查年輕人取得新聞的媒介，包含線上媒體。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "préférence"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u08-c",
+      "document_label": "C",
+      "title_fr": "Le succès de Twitch",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Dans le domaine du journalisme numérique, la nouvelle tendance, c’est Twitch : une plateforme de diffusion de vidéos en direct (streaming).",
+          "en": "In digital journalism, the new trend is Twitch: a live video broadcasting platform (streaming).",
+          "zh_tw": "en direct 直播；diffusion 播送。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Au début, seuls les joueurs de jeux vidéo (gamers) utilisaient cette plateforme. Ils filmaient et commentaient leurs parties en direct à travers le tchat. Aujourd’hui, les gamers ne sont plus seuls sur Twitch. Tout le monde peut créer sa chaîne pour parler de cuisine, de musique, de sport, de bricolage ou d’actualité.",
+          "en": "At first, only video game players used this platform. They filmed and commented on their games live through the chat. Today gamers are no longer alone on Twitch. Anyone can create a channel to talk about cooking, music, sport, DIY or current affairs.",
+          "zh_tw": "seuls 表只有；ne… plus 不再；créer sa chaîne 建立自己的頻道。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Grâce à Twitch, les médias classiques (la radio, la télévision et la presse) essaient de toucher un public plus jeune et plus connecté. C’est pour cela que le magazine Sciences & Avenir et le journal régional Ouest France proposent chacun une émission sur la plateforme.",
+          "en": "Thanks to Twitch, traditional media (radio, television and the press) are trying to reach a younger, more connected audience. That is why Sciences & Avenir magazine and the regional newspaper Ouest France each offer a programme on the platform.",
+          "zh_tw": "toucher un public 是接觸某群受眾；c’est pour cela que 表結果。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Des journalistes indépendants font aussi des revues de presse quotidiennes interactives, car c’est bien l’interaction qui séduit le public actuel. Le succès de Twitch n’a donc rien d’étonnant.",
+          "en": "Independent journalists also produce interactive daily press reviews, because interaction is precisely what appeals to today's audience. Twitch's success is therefore not surprising at all.",
+          "zh_tw": "car 說明原因；donc 表結果；n’avoir rien d’étonnant 毫不令人意外。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "cause et conséquence"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u08-d",
+      "document_label": "D",
+      "title_fr": "Les séniors sur les réseaux",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Le reportage parle des silver surfers, des personnes de plus de soixante ans qui utilisent les réseaux sociaux.",
+          "en": "The report discusses silver surfers, people over sixty who use social media.",
+          "zh_tw": "介紹六十歲以上使用社群媒體的銀髮網路族。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "intérêt"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u08-e",
+      "document_label": "E",
+      "title_fr": "Sciences et réseaux sociaux",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Twitter, Facebook, Instagram, Snapchat, YouTube… Sont-ils seulement des passe-temps ? Ou peuvent-ils aussi être des dispositifs de communication scientifique ?",
+          "en": "Twitter, Facebook, Instagram, Snapchat, YouTube… Are they only pastimes? Or can they also be tools for scientific communication?",
+          "zh_tw": "passe-temps 是消遣；dispositif 是工具或機制。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Lutter contre les « infox ». Nous entendons beaucoup parler d’« Infox » aujourd’hui. Mais les scientifiques peuvent passer par les réseaux sociaux pour faire barrage à ces fausses nouvelles. Pour cela, il faut utiliser les mêmes codes et outils pour sensibiliser les internautes et leur apprendre à se méfier.",
+          "en": "Fighting fake news. We hear a lot about fake news today. But scientists can use social networks to counter these false stories. To do so, they need to use the same conventions and tools to raise internet users’ awareness and teach them to be wary.",
+          "zh_tw": "lutter contre 對抗；sensibiliser à 提高意識；se méfier de 提防。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Un véritable intérêt pour la communication scientifique. Les réseaux sociaux permettent aux participants de congrès de collaborer. Ils facilitent les façons de commenter ou de compléter une présentation à distance.",
+          "en": "A genuine benefit for scientific communication. Social networks allow conference participants to collaborate. They make it easier to comment on or add to a presentation remotely.",
+          "zh_tw": "permettre à quelqu’un de；à distance 遠端。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Aussi, ils sont un bon moyen pour montrer la science « en train de se faire ». Sur le compte Twitter @EnDirectDuLabo, chaque semaine, un nouveau scientifique présente ses travaux et sa façon de travailler.",
+          "en": "They are also a good way to show science “in the making”. On the Twitter account @EnDirectDuLabo, a new scientist presents their work and working methods each week.",
+          "zh_tw": "être en train de 正在做……。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Donc oui, les réseaux sociaux sont un outil puissant pour la communication scientifique. Mais, il est important qu’ils s’adaptent aux différents publics. Il faut aussi qu’on accompagne ces publics pour qu’ils gardent un esprit critique.",
+          "en": "So yes, social networks are a powerful tool for scientific communication. But it is important that they adapt to different audiences. We also need to support these audiences so that they maintain a critical mindset.",
+          "zh_tw": "il est important que、il faut que、pour que 後使用 subjonctif。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "subjonctif"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u08-f",
+      "document_label": "F",
+      "title_fr": "La maison de la Radio",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Pendant un an, Charlie Zanello a tenté de faire le tour de la « maison ronde ». Rouge, jaune, bleu, rose, violet, noir ou bordeaux, il est passé par toutes les couleurs des chaînes de Radio France au risque de s’y perdre !",
+          "en": "For a year, Charlie Zanello tried to explore the “round house” from end to end. Red, yellow, blue, pink, purple, black or burgundy, he went through all the colours of Radio France’s channels, at the risk of getting lost there!",
+          "zh_tw": "faire le tour de 是走遍；au risque de 冒著……的風險。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "À la fois monument architectural, haut lieu du journalisme, de la culture et de la musique, la « maison ronde » est en perpétuel mouvement, mue par les 4 000 professionnels passionnés qui y travaillent. Avec finesse et humour, le bd reporter livre une enquête passionnante entre et hors les murs d’une véritable institution.",
+          "en": "Both an architectural landmark and a major centre for journalism, culture and music, the “round house” is in constant motion, driven by the 4,000 passionate professionals working there. With subtlety and humour, the comic-strip reporter delivers a fascinating investigation inside and outside the walls of a true institution.",
+          "zh_tw": "à la fois 同時；en perpétuel mouvement 不斷運轉。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "La radio cultive ce rapport intime avec l’auditeur. À l’inverse de la vidéo qui nécessite une autre attention, plus passive. Elle l’accompagne dans ses tâches quotidiennes.",
+          "en": "Radio fosters this intimate relationship with the listener. Unlike video, which requires a different, more passive kind of attention. It accompanies the listener in their everyday tasks.",
+          "zh_tw": "漫畫三格文字；à l’inverse de 與……相反；accompagner 陪伴。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "médias audios"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u08-g",
+      "document_label": "G",
+      "title_fr": "Le succès des podcasts",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Le reportage présente la popularité croissante des podcasts et les habitudes d’écoute.",
+          "en": "The report presents the growing popularity of podcasts and listening habits.",
+          "zh_tw": "介紹 Podcast 的流行與收聽習慣。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "écouter"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u08-h",
+      "document_label": "H",
+      "title_fr": "Critiques du film Eiffel",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Résumé. Paris, 1886. Gustave Eiffel (Romain Duris) rentre de New York où il a construit la structure métallique de la Statue de la Liberté. Il retrouve Adrienne Bourgès (Emma Mackey), son amour de jeunesse. Il propose alors de construire la plus haute tour de son époque pour l’exposition universelle de 1889.",
+          "en": "Synopsis. Paris, 1886. Gustave Eiffel (Romain Duris) returns from New York, where he built the metal structure of the Statue of Liberty. He meets Adrienne Bourgès (Emma Mackey), his youthful love, again. He then proposes building the tallest tower of his time for the 1889 World’s Fair.",
+          "zh_tw": "電影簡介；retrouver 是再次見到；la plus haute 為最高級。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Seb_32 : Ce film est une bonne surprise, je le conseille à tous les fans de Romain Duris. Le rôle de Gustave Eiffel lui va très bien ! Et si vous ne connaissez pas l’actrice Emma Mackey, c’est l’occasion de la découvrir : vous allez l’adorer ! C’est aussi l’occasion de découvrir comment le projet de la Tour Eiffel est né et comment il s’est concrétisé. C’est passionnant !",
+          "en": "Seb_32: This film is a pleasant surprise; I recommend it to all Romain Duris fans. The role of Gustave Eiffel suits him very well! And if you don’t know actress Emma Mackey, this is a chance to discover her: you’ll love her! It’s also a chance to discover how the Eiffel Tower project began and how it became reality. It’s fascinating!",
+          "zh_tw": "le、la 為 COD；lui 為 COI；se concrétiser 實現。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Caro F. : Les vues du Paris de l’époque et les images de la construction de la tour Eiffel sont magnifiques. C’est très bien filmé, mais le scénario est mauvais. L’histoire d’amour entre Gustave Eiffel et Adrienne Bourgès prend beaucoup trop de place.",
+          "en": "Caro F.: The views of Paris at the time and the images of the Eiffel Tower’s construction are magnificent. It is very well filmed, but the screenplay is bad. The love story between Gustave Eiffel and Adrienne Bourgès takes up far too much space.",
+          "zh_tw": "prendre trop de place 佔太多篇幅。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Charles B. : Je n’ai pas du tout aimé. Ce film n’est pas réaliste. L’âge des acteurs ne correspond pas. L’héroïne, Adrienne Bourgès, avait 46 ans en 1886 : vingt ans de plus qu’Emma Mackey. Et le film ne parle pas assez de Claire Eiffel, la fille de Gustave qui l’assistait au quotidien. Je pensais voir un bon film historique, mais il est très ennuyeux !",
+          "en": "Charles B.: I didn’t like it at all. The film is not realistic. The actors’ ages don’t match. The heroine, Adrienne Bourgès, was 46 in 1886: twenty years older than Emma Mackey. And the film does not talk enough about Claire Eiffel, Gustave’s daughter, who assisted him every day. I thought I would see a good historical film, but it is very boring!",
+          "zh_tw": "pas du tout 完全不；au quotidien 日常地。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Cinéphilou : Les avis négatifs sur ce film m’étonnent, car je le trouve intéressant. C’est un film grand public, très sympa. Et, pour une fois, le héros n’est pas un politique ou un écrivain mais un ingénieur !",
+          "en": "Cinéphilou: The negative opinions about this film surprise me, because I find it interesting. It is a very enjoyable mainstream film. And for once, the hero is not a politician or a writer but an engineer!",
+          "zh_tw": "pour une fois 難得有一次；grand public 大眾向。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Nath T. : Les premières scènes, je les ai trouvées nulles. Mais ensuite, j’ai bien aimé. Mes enfants aussi ; le film leur a beaucoup plu !",
+          "en": "Nath T.: I thought the first scenes were terrible. But then I quite liked it. My children did too; they really enjoyed the film!",
+          "zh_tw": "les 放於助動詞前，trouvées 配合 scènes；plaire à → leur。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "critique"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u08-i",
+      "document_label": "I",
+      "title_fr": "La tour Eiffel grandit !",
+      "type": "video_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Le reportage explique qu’une nouvelle antenne augmente la hauteur de la tour Eiffel.",
+          "en": "The report explains that a new antenna increases the height of the Eiffel Tower.",
+          "zh_tw": "報導說明新天線讓艾菲爾鐵塔增高。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "pronoms COD/COI"
+      ],
+      "translation_status": "summary_only"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "u08-v001",
+      "category": "L’info, la presse, la télé",
+      "fr": "l’information",
+      "en": "information, news",
+      "zh_tw": "資訊、新聞",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u08-v002",
+      "category": "L’info, la presse, la télé",
+      "fr": "l’actualité",
+      "en": "current affairs",
+      "zh_tw": "時事",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u08-v003",
+      "category": "L’info, la presse, la télé",
+      "fr": "le journal",
+      "en": "newspaper",
+      "zh_tw": "報紙",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u08-v004",
+      "category": "L’info, la presse, la télé",
+      "fr": "la revue",
+      "en": "magazine",
+      "zh_tw": "雜誌",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u08-v005",
+      "category": "L’info, la presse, la télé",
+      "fr": "le magazine",
+      "en": "magazine",
+      "zh_tw": "雜誌",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u08-v006",
+      "category": "L’info, la presse, la télé",
+      "fr": "l’article",
+      "en": "article",
+      "zh_tw": "文章",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u08-v007",
+      "category": "L’info, la presse, la télé",
+      "fr": "le titre",
+      "en": "headline, title",
+      "zh_tw": "標題",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u08-v008",
+      "category": "L’info, la presse, la télé",
+      "fr": "le numéro",
+      "en": "issue",
+      "zh_tw": "期號",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u08-v009",
+      "category": "L’info, la presse, la télé",
+      "fr": "la rubrique",
+      "en": "section",
+      "zh_tw": "欄目",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u08-v010",
+      "category": "L’info, la presse, la télé",
+      "fr": "la presse écrite",
+      "en": "print media",
+      "zh_tw": "平面媒體",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u08-v011",
+      "category": "L’info, la presse, la télé",
+      "fr": "le journaliste, la journaliste",
+      "en": "journalist",
+      "zh_tw": "記者",
+      "part_of_speech": "noun",
+      "gender": "masculine/feminine"
+    },
+    {
+      "id": "u08-v012",
+      "category": "L’info, la presse, la télé",
+      "fr": "le reportage",
+      "en": "report",
+      "zh_tw": "報導",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u08-v013",
+      "category": "L’info, la presse, la télé",
+      "fr": "l’émission",
+      "en": "programme",
+      "zh_tw": "節目",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u08-v014",
+      "category": "L’info, la presse, la télé",
+      "fr": "la chaîne",
+      "en": "channel",
+      "zh_tw": "頻道",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u08-v015",
+      "category": "L’info, la presse, la télé",
+      "fr": "le téléviseur",
+      "en": "television set",
+      "zh_tw": "電視機",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u08-v016",
+      "category": "L’info, la presse, la télé",
+      "fr": "la politique",
+      "en": "politics",
+      "zh_tw": "政治",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u08-v017",
+      "category": "L’info, la presse, la télé",
+      "fr": "l’économie",
+      "en": "economy",
+      "zh_tw": "經濟",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u08-v018",
+      "category": "L’info, la presse, la télé",
+      "fr": "la société",
+      "en": "society",
+      "zh_tw": "社會",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u08-v019",
+      "category": "L’info, la presse, la télé",
+      "fr": "la culture",
+      "en": "culture",
+      "zh_tw": "文化",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u08-v020",
+      "category": "L’info, la presse, la télé",
+      "fr": "publier",
+      "en": "to publish",
+      "zh_tw": "發布",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u08-v021",
+      "category": "L’info, la presse, la télé",
+      "fr": "s’informer",
+      "en": "to stay informed",
+      "zh_tw": "取得資訊",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u08-v022",
+      "category": "L’info, la presse, la télé",
+      "fr": "s’abonner",
+      "en": "to subscribe",
+      "zh_tw": "訂閱",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u08-v023",
+      "category": "L’info, la presse, la télé",
+      "fr": "national",
+      "en": "national",
+      "zh_tw": "全國的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u08-v024",
+      "category": "L’info, la presse, la télé",
+      "fr": "régional",
+      "en": "regional",
+      "zh_tw": "區域的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u08-v025",
+      "category": "L’info, la presse, la télé",
+      "fr": "international",
+      "en": "international",
+      "zh_tw": "國際的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u08-v026",
+      "category": "Les médias audios et les réseaux sociaux",
+      "fr": "l’auditeur, l’auditrice",
+      "en": "listener",
+      "zh_tw": "聽眾",
+      "part_of_speech": "noun",
+      "gender": "masculine/feminine"
+    },
+    {
+      "id": "u08-v027",
+      "category": "Les médias audios et les réseaux sociaux",
+      "fr": "le contenu sonore",
+      "en": "audio content",
+      "zh_tw": "聲音內容",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u08-v028",
+      "category": "Les médias audios et les réseaux sociaux",
+      "fr": "l’écoute",
+      "en": "listening",
+      "zh_tw": "收聽",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u08-v029",
+      "category": "Les médias audios et les réseaux sociaux",
+      "fr": "le podcast",
+      "en": "podcast",
+      "zh_tw": "播客",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u08-v030",
+      "category": "Les médias audios et les réseaux sociaux",
+      "fr": "l’épisode",
+      "en": "episode",
+      "zh_tw": "單集",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u08-v031",
+      "category": "Les médias audios et les réseaux sociaux",
+      "fr": "la voix",
+      "en": "voice",
+      "zh_tw": "聲音",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u08-v032",
+      "category": "Les médias audios et les réseaux sociaux",
+      "fr": "la radio",
+      "en": "radio",
+      "zh_tw": "廣播",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u08-v033",
+      "category": "Les médias audios et les réseaux sociaux",
+      "fr": "diffuser",
+      "en": "to broadcast",
+      "zh_tw": "傳播",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u08-v034",
+      "category": "Les médias audios et les réseaux sociaux",
+      "fr": "transmettre",
+      "en": "to convey",
+      "zh_tw": "傳遞",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u08-v035",
+      "category": "Les médias audios et les réseaux sociaux",
+      "fr": "sensibiliser",
+      "en": "to raise awareness",
+      "zh_tw": "提高意識",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u08-v036",
+      "category": "Les médias audios et les réseaux sociaux",
+      "fr": "le réseau social",
+      "en": "social network",
+      "zh_tw": "社群媒體",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u08-v037",
+      "category": "Les médias audios et les réseaux sociaux",
+      "fr": "l’internaute",
+      "en": "internet user",
+      "zh_tw": "網友",
+      "part_of_speech": "noun",
+      "gender": "masculine/feminine"
+    },
+    {
+      "id": "u08-v038",
+      "category": "Les médias audios et les réseaux sociaux",
+      "fr": "les infox",
+      "en": "fake news",
+      "zh_tw": "假消息",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u08-v039",
+      "category": "Les médias audios et les réseaux sociaux",
+      "fr": "commenter",
+      "en": "to comment",
+      "zh_tw": "留言",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u08-v040",
+      "category": "Les médias audios et les réseaux sociaux",
+      "fr": "poster",
+      "en": "to post",
+      "zh_tw": "發文",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u08-v041",
+      "category": "Les médias audios et les réseaux sociaux",
+      "fr": "suivre",
+      "en": "to follow",
+      "zh_tw": "追蹤",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u08-v042",
+      "category": "Les médias audios et les réseaux sociaux",
+      "fr": "le compte",
+      "en": "account",
+      "zh_tw": "帳號",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u08-v043",
+      "category": "Les médias audios et les réseaux sociaux",
+      "fr": "s’inscrire",
+      "en": "to sign up",
+      "zh_tw": "註冊",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u08-v044",
+      "category": "Les médias audios et les réseaux sociaux",
+      "fr": "le moyen",
+      "en": "means",
+      "zh_tw": "方式",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u08-v045",
+      "category": "Les médias audios et les réseaux sociaux",
+      "fr": "la critique",
+      "en": "review, criticism",
+      "zh_tw": "評論",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u08-v046",
+      "category": "Les médias audios et les réseaux sociaux",
+      "fr": "passionnant",
+      "en": "fascinating",
+      "zh_tw": "精彩的",
+      "part_of_speech": "adjective",
+      "gender": null
+    }
+  ],
+  "expressions": [
+    {
+      "id": "u08-e001",
+      "fr": "suivre l’actualité",
+      "en": "to keep up with the news",
+      "zh_tw": "關注時事",
+      "example": {
+        "fr": "Je suis l’actualité en ligne.",
+        "en": "I follow the news online.",
+        "zh_tw": "我在網路上關注時事。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u08-e002",
+      "fr": "s’abonner à",
+      "en": "to subscribe to",
+      "zh_tw": "訂閱",
+      "example": {
+        "fr": "Je me suis abonnée à ce podcast.",
+        "en": "I subscribed to this podcast.",
+        "zh_tw": "我訂閱了這個 Podcast。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u08-e003",
+      "fr": "se méfier de",
+      "en": "to be wary of",
+      "zh_tw": "提防",
+      "example": {
+        "fr": "Il faut se méfier des infox.",
+        "en": "Be wary of fake news.",
+        "zh_tw": "必須提防假消息。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u08-e004",
+      "fr": "être en contact avec",
+      "en": "to be in touch with",
+      "zh_tw": "與…聯繫",
+      "example": {
+        "fr": "Je suis en contact avec mes amis.",
+        "en": "I am in touch with my friends.",
+        "zh_tw": "我與朋友保持聯繫。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u08-e005",
+      "fr": "être connecté",
+      "en": "to be connected",
+      "zh_tw": "保持連線",
+      "example": {
+        "fr": "Je ne veux pas être connectée tout le temps.",
+        "en": "I don’t want to be connected all the time.",
+        "zh_tw": "我不想一直連線。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u08-e006",
+      "fr": "sensibiliser à",
+      "en": "to raise awareness of",
+      "zh_tw": "提高對…意識",
+      "example": {
+        "fr": "Ce média sensibilise aux problèmes sociaux.",
+        "en": "This media outlet raises awareness of social issues.",
+        "zh_tw": "此媒體提高社會議題意識。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u08-e007",
+      "fr": "jouer le rôle de",
+      "en": "to play the role of",
+      "zh_tw": "扮演",
+      "example": {
+        "fr": "Il joue le rôle du père.",
+        "en": "He plays the father.",
+        "zh_tw": "他飾演父親。"
+      },
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "communication": [
+    {
+      "id": "u08-c01",
+      "function_fr": "Exprimer sa préférence",
+      "function_zh_tw": "表達偏好",
+      "patterns": [
+        {
+          "fr": "J’aime mieux lire la presse en ligne.",
+          "en": "I prefer reading online news.",
+          "zh_tw": "我比較喜歡看線上新聞。"
+        },
+        {
+          "fr": "Je préfère écouter la radio.",
+          "en": "I prefer listening to the radio.",
+          "zh_tw": "我比較喜歡聽廣播。"
+        }
+      ]
+    },
+    {
+      "id": "u08-c02",
+      "function_fr": "Exprimer son intérêt",
+      "function_zh_tw": "表達興趣",
+      "patterns": [
+        {
+          "fr": "Ça m’intéresse !",
+          "en": "That interests me!",
+          "zh_tw": "我有興趣！"
+        },
+        {
+          "fr": "C’est passionnant !",
+          "en": "It’s fascinating!",
+          "zh_tw": "太精彩了！"
+        }
+      ]
+    },
+    {
+      "id": "u08-c03",
+      "function_fr": "Faire une critique",
+      "function_zh_tw": "提出評論",
+      "patterns": [
+        {
+          "fr": "J’ai trouvé ce film très intéressant.",
+          "en": "I found this film very interesting.",
+          "zh_tw": "我覺得這部片很有趣。"
+        },
+        {
+          "fr": "L’histoire est difficile à suivre.",
+          "en": "The story is hard to follow.",
+          "zh_tw": "故事很難理解。"
+        }
+      ]
+    }
+  ]
+}

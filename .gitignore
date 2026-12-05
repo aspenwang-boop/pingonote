@@ -1,0 +1,10 @@
+# Local backups and generated caches
+/backups/
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Local secrets
+.env
+.env.*
+!.env.example

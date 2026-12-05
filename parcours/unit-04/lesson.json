@@ -1,0 +1,1894 @@
+{
+  "unit": {
+    "id": "unit_04",
+    "title_fr": "Tous pareils, tous différents",
+    "title_zh_TW": "我們不一樣，但相處得很好。",
+    "topics_zh_TW": [
+      "外貌",
+      "個性",
+      "人際關係",
+      "相似與差異"
+    ],
+    "vocabulary": [
+      {
+        "id": "U04-V001",
+        "fr": "gentil / gentille",
+        "zh_TW": "親切的",
+        "en": "kind",
+        "pos": "adjectif",
+        "example_fr": "Ma collègue est gentille.",
+        "example_zh_TW": "我的女同事很親切。"
+      },
+      {
+        "id": "U04-V002",
+        "fr": "timide",
+        "zh_TW": "害羞的",
+        "en": "shy",
+        "pos": "adjectif",
+        "example_fr": "Il est un peu timide.",
+        "example_zh_TW": "他有點害羞。",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_013",
+              "french": "timide",
+              "chinese": "害羞的",
+              "english": "shy",
+              "part_of_speech": "adjectif",
+              "example_fr": "Vous êtes d'un naturel timide ?",
+              "example_zh": "你天性害羞嗎？",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U04-V003",
+        "fr": "sociable",
+        "zh_TW": "善於社交的",
+        "en": "sociable",
+        "pos": "adjectif",
+        "example_fr": "Elle est très sociable.",
+        "example_zh_TW": "她很外向。",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_010",
+              "french": "sociable",
+              "chinese": "善於社交的",
+              "english": "sociable",
+              "part_of_speech": "adjectif",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U04-V004",
+        "fr": "drôle",
+        "zh_TW": "有趣的；好笑的",
+        "en": "funny",
+        "pos": "adjectif",
+        "example_fr": "Mon ami est drôle.",
+        "example_zh_TW": "我的朋友很好笑。"
+      },
+      {
+        "id": "U04-V005",
+        "fr": "sérieux / sérieuse",
+        "zh_TW": "認真的",
+        "en": "serious",
+        "pos": "adjectif",
+        "example_fr": "Il est sérieux au travail.",
+        "example_zh_TW": "他工作時很認真。",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_024",
+              "french": "sérieux / sérieuse",
+              "chinese": "認真的、嚴謹的",
+              "english": "serious; conscientious",
+              "part_of_speech": "adjectif",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U04-V006",
+        "fr": "patient / patiente",
+        "zh_TW": "有耐心的",
+        "en": "patient",
+        "pos": "adjectif",
+        "example_fr": "Elle est patiente.",
+        "example_zh_TW": "她很有耐心。"
+      },
+      {
+        "id": "U04-V007",
+        "fr": "généreux / généreuse",
+        "zh_TW": "慷慨的",
+        "en": "generous",
+        "pos": "adjectif",
+        "example_fr": "Il est généreux.",
+        "example_zh_TW": "他很慷慨。"
+      },
+      {
+        "id": "U04-V008",
+        "fr": "curieux / curieuse",
+        "zh_TW": "好奇的",
+        "en": "curious",
+        "pos": "adjectif",
+        "example_fr": "Je suis curieuse.",
+        "example_zh_TW": "我很好奇。"
+      },
+      {
+        "id": "U04-V009",
+        "fr": "ressembler à",
+        "zh_TW": "長得像；相似",
+        "en": "to resemble",
+        "pos": "verbe",
+        "example_fr": "Je ressemble à ma mère.",
+        "example_zh_TW": "我長得像我媽媽。"
+      },
+      {
+        "id": "U04-V010",
+        "fr": "différent / différente",
+        "zh_TW": "不同的",
+        "en": "different",
+        "pos": "adjectif",
+        "example_fr": "Nous sommes différents.",
+        "example_zh_TW": "我們不一樣。"
+      },
+      {
+        "id": "U04-V011",
+        "fr": "pareil / pareille",
+        "zh_TW": "一樣的",
+        "en": "similar / same",
+        "pos": "adjectif",
+        "example_fr": "On a des idées pareilles.",
+        "example_zh_TW": "我們有類似的想法。"
+      },
+      {
+        "id": "U04-V012",
+        "fr": "un caractère",
+        "zh_TW": "個性",
+        "en": "personality",
+        "pos": "nom masculin",
+        "example_fr": "Elle a un caractère calme.",
+        "example_zh_TW": "她的個性很沉穩。"
+      },
+      {
+        "id": "U04-V013",
+        "fr": "une qualité",
+        "zh_TW": "優點",
+        "en": "quality",
+        "pos": "nom féminin",
+        "example_fr": "La patience est une qualité.",
+        "example_zh_TW": "耐心是一個優點。",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_001",
+              "french": "une qualité",
+              "chinese": "優點、好的特質",
+              "english": "strength; positive quality",
+              "part_of_speech": "nom féminin",
+              "example_fr": "Nous avons tous des qualités et des défauts.",
+              "example_zh": "我們都有優點和缺點。",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U04-V014",
+        "fr": "un défaut",
+        "zh_TW": "缺點",
+        "en": "flaw",
+        "pos": "nom masculin",
+        "example_fr": "Tout le monde a des défauts.",
+        "example_zh_TW": "每個人都有缺點。",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_002",
+              "french": "un défaut",
+              "chinese": "缺點、瑕疵",
+              "english": "flaw; weakness",
+              "part_of_speech": "nom masculin",
+              "example_fr": "Un défaut peut aussi être une qualité.",
+              "example_zh": "缺點也可能是優點。",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "U04-V015",
+        "fr": "un point commun",
+        "zh_TW": "共同點",
+        "en": "common point",
+        "pos": "nom masculin",
+        "example_fr": "Nous avons beaucoup de points communs.",
+        "example_zh_TW": "我們有很多共同點。"
+      },
+      {
+        "id": "U04-V016",
+        "fr": "un trait de caractère",
+        "zh_TW": "性格特質",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_003",
+              "french": "un trait de caractère",
+              "chinese": "性格特質",
+              "english": "personality trait",
+              "part_of_speech": "locution nominale",
+              "example_fr": "Presque tous les traits de caractère peuvent être utiles.",
+              "example_zh": "幾乎所有性格特質都有可能派上用場。",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "personality trait",
+        "pos": "locution nominale",
+        "example_fr": "Presque tous les traits de caractère peuvent être utiles.",
+        "example_zh_TW": "幾乎所有性格特質都有可能派上用場。"
+      },
+      {
+        "id": "U04-V017",
+        "fr": "un point faible",
+        "zh_TW": "弱點",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_004",
+              "french": "un point faible",
+              "chinese": "弱點",
+              "english": "weak point",
+              "part_of_speech": "nom masculin",
+              "example_fr": "Chaque point faible peut être vu comme une qualité.",
+              "example_zh": "每個弱點也可視為優點。",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "weak point",
+        "pos": "nom masculin",
+        "example_fr": "Chaque point faible peut être vu comme une qualité.",
+        "example_zh_TW": "每個弱點也可視為優點。"
+      },
+      {
+        "id": "U04-V018",
+        "fr": "un point fort",
+        "zh_TW": "強項",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_005",
+              "french": "un point fort",
+              "chinese": "強項",
+              "english": "strong point",
+              "part_of_speech": "nom masculin",
+              "example_fr": "Chaque point faible peut être un point fort.",
+              "example_zh": "每個弱點也可能成為強項。",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "strong point",
+        "pos": "nom masculin",
+        "example_fr": "Chaque point faible peut être un point fort.",
+        "example_zh_TW": "每個弱點也可能成為強項。"
+      },
+      {
+        "id": "U04-V019",
+        "fr": "extraverti(e)",
+        "zh_TW": "外向的",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_006",
+              "french": "extraverti(e)",
+              "chinese": "外向的",
+              "english": "extroverted",
+              "part_of_speech": "adjectif",
+              "example_fr": "Vous êtes du genre extraverti ?",
+              "example_zh": "你是外向型的人嗎？",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "extroverted",
+        "pos": "adjectif",
+        "example_fr": "Vous êtes du genre extraverti ?",
+        "example_zh_TW": "你是外向型的人嗎？"
+      },
+      {
+        "id": "U04-V020",
+        "fr": "bavard(e)",
+        "zh_TW": "話多的",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_007",
+              "french": "bavard(e)",
+              "chinese": "話多的",
+              "english": "talkative",
+              "part_of_speech": "adjectif",
+              "example_fr": "Vous vous trouvez bavard(e) ?",
+              "example_zh": "你覺得自己話多嗎？",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "talkative",
+        "pos": "adjectif",
+        "example_fr": "Vous vous trouvez bavard(e) ?",
+        "example_zh_TW": "你覺得自己話多嗎？"
+      },
+      {
+        "id": "U04-V021",
+        "fr": "sans gêne",
+        "zh_TW": "不顧他人感受的、厚臉皮的",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_009",
+              "french": "sans gêne",
+              "chinese": "不顧他人感受的、厚臉皮的",
+              "english": "inconsiderate; shameless",
+              "part_of_speech": "locution adjectivale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "inconsiderate; shameless",
+        "pos": "locution adjectivale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U04-V022",
+        "fr": "chaleureux / chaleureuse",
+        "zh_TW": "熱情的、溫暖的",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_011",
+              "french": "chaleureux / chaleureuse",
+              "chinese": "熱情的、溫暖的",
+              "english": "warm",
+              "part_of_speech": "adjectif",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "warm",
+        "pos": "adjectif",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U04-V023",
+        "fr": "spontané(e)",
+        "zh_TW": "率性的、自然的",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_012",
+              "french": "spontané(e)",
+              "chinese": "率性的、自然的",
+              "english": "spontaneous",
+              "part_of_speech": "adjectif",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "spontaneous",
+        "pos": "adjectif",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U04-V024",
+        "fr": "discret / discrète",
+        "zh_TW": "低調的、不張揚的",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_014",
+              "french": "discret / discrète",
+              "chinese": "低調的、不張揚的",
+              "english": "discreet",
+              "part_of_speech": "adjectif",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "discreet",
+        "pos": "adjectif",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U04-V025",
+        "fr": "réfléchi(e)",
+        "zh_TW": "深思熟慮的",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_015",
+              "french": "réfléchi(e)",
+              "chinese": "深思熟慮的",
+              "english": "thoughtful",
+              "part_of_speech": "adjectif",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "thoughtful",
+        "pos": "adjectif",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U04-V026",
+        "fr": "prudent(e)",
+        "zh_TW": "謹慎的",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_016",
+              "french": "prudent(e)",
+              "chinese": "謹慎的",
+              "english": "cautious",
+              "part_of_speech": "adjectif",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "cautious",
+        "pos": "adjectif",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U04-V027",
+        "fr": "le tact",
+        "zh_TW": "處事得體、分寸感",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_017",
+              "french": "le tact",
+              "chinese": "處事得體、分寸感",
+              "english": "tact",
+              "part_of_speech": "nom masculin",
+              "example_fr": "On peut compter sur votre prudence et votre tact.",
+              "example_zh": "大家可以信賴你的謹慎與得體。",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "tact",
+        "pos": "nom masculin",
+        "example_fr": "On peut compter sur votre prudence et votre tact.",
+        "example_zh_TW": "大家可以信賴你的謹慎與得體。"
+      },
+      {
+        "id": "U04-V028",
+        "fr": "maniaque",
+        "zh_TW": "潔癖、過度講究整潔的",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_018",
+              "french": "maniaque",
+              "chinese": "潔癖、過度講究整潔的",
+              "english": "obsessively tidy; neat freak",
+              "part_of_speech": "adjectif / nom",
+              "example_fr": "Je suis un peu maniaque.",
+              "example_zh": "我有點潔癖。",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "obsessively tidy; neat freak",
+        "pos": "adjectif / nom",
+        "example_fr": "Je suis un peu maniaque.",
+        "example_zh_TW": "我有點潔癖。"
+      },
+      {
+        "id": "U04-V029",
+        "fr": "ordonné(e)",
+        "zh_TW": "整齊有條理的",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_019",
+              "french": "ordonné(e)",
+              "chinese": "整齊有條理的",
+              "english": "organized; orderly",
+              "part_of_speech": "adjectif",
+              "example_fr": "Vous êtes ordonné, vous êtes sérieux.",
+              "example_zh": "你做事有條理且認真。",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "organized; orderly",
+        "pos": "adjectif",
+        "example_fr": "Vous êtes ordonné, vous êtes sérieux.",
+        "example_zh_TW": "你做事有條理且認真。"
+      },
+      {
+        "id": "U04-V030",
+        "fr": "désordonné(e)",
+        "zh_TW": "凌亂、沒條理的",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_020",
+              "french": "désordonné(e)",
+              "chinese": "凌亂、沒條理的",
+              "english": "messy; disorganized",
+              "part_of_speech": "adjectif",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "messy; disorganized",
+        "pos": "adjectif",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U04-V031",
+        "fr": "propre",
+        "zh_TW": "乾淨的",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_021",
+              "french": "propre",
+              "chinese": "乾淨的",
+              "english": "clean",
+              "part_of_speech": "adjectif",
+              "example_fr": "Ma chambre est propre.",
+              "example_zh": "我的房間很乾淨。",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "clean",
+        "pos": "adjectif",
+        "example_fr": "Ma chambre est propre.",
+        "example_zh_TW": "我的房間很乾淨。"
+      },
+      {
+        "id": "U04-V032",
+        "fr": "rangé(e)",
+        "zh_TW": "收拾整齊的",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_022",
+              "french": "rangé(e)",
+              "chinese": "收拾整齊的",
+              "english": "tidy; put away",
+              "part_of_speech": "adjectif",
+              "example_fr": "Ma chambre est bien rangée.",
+              "example_zh": "我的房間整理得很整齊。",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "tidy; put away",
+        "pos": "adjectif",
+        "example_fr": "Ma chambre est bien rangée.",
+        "example_zh_TW": "我的房間整理得很整齊。"
+      },
+      {
+        "id": "U04-V033",
+        "fr": "rigoureux / rigoureuse",
+        "zh_TW": "嚴謹的、一絲不苟的",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_023",
+              "french": "rigoureux / rigoureuse",
+              "chinese": "嚴謹的、一絲不苟的",
+              "english": "rigorous; meticulous",
+              "part_of_speech": "adjectif",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "rigorous; meticulous",
+        "pos": "adjectif",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U04-V034",
+        "fr": "tolérant(e)",
+        "zh_TW": "包容的、寬容的",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_025",
+              "french": "tolérant(e)",
+              "chinese": "包容的、寬容的",
+              "english": "tolerant",
+              "part_of_speech": "adjectif",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "tolerant",
+        "pos": "adjectif",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U04-V035",
+        "fr": "une faiblesse",
+        "zh_TW": "弱點",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_026",
+              "french": "une faiblesse",
+              "chinese": "弱點",
+              "english": "weakness",
+              "part_of_speech": "nom féminin",
+              "example_fr": "Chaque faiblesse est aussi une force.",
+              "example_zh": "每個弱點也是一種力量。",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "weakness",
+        "pos": "nom féminin",
+        "example_fr": "Chaque faiblesse est aussi une force.",
+        "example_zh_TW": "每個弱點也是一種力量。"
+      },
+      {
+        "id": "U04-V036",
+        "fr": "une force",
+        "zh_TW": "力量、強項",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_027",
+              "french": "une force",
+              "chinese": "力量、強項",
+              "english": "strength",
+              "part_of_speech": "nom féminin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "strength",
+        "pos": "nom féminin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U04-V037",
+        "fr": "le désordre",
+        "zh_TW": "雜亂",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_028",
+              "french": "le désordre",
+              "chinese": "雜亂",
+              "english": "mess; disorder",
+              "part_of_speech": "nom masculin",
+              "example_fr": "Le désordre vous énerve ?",
+              "example_zh": "雜亂會讓你煩躁嗎？",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "mess; disorder",
+        "pos": "nom masculin",
+        "example_fr": "Le désordre vous énerve ?",
+        "example_zh_TW": "雜亂會讓你煩躁嗎？"
+      },
+      {
+        "id": "U04-V038",
+        "fr": "le bazar",
+        "zh_TW": "亂七八糟的狀態",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_029",
+              "french": "le bazar",
+              "chinese": "亂七八糟的狀態",
+              "english": "mess; clutter",
+              "part_of_speech": "nom masculin",
+              "example_fr": "Vous ne supportez pas le bazar ?",
+              "example_zh": "你無法忍受亂糟糟的環境嗎？",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "mess; clutter",
+        "pos": "nom masculin",
+        "example_fr": "Vous ne supportez pas le bazar ?",
+        "example_zh_TW": "你無法忍受亂糟糟的環境嗎？"
+      },
+      {
+        "id": "U04-V039",
+        "fr": "supporter",
+        "zh_TW": "忍受、承受",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_030",
+              "french": "supporter",
+              "chinese": "忍受、承受",
+              "english": "stand; tolerate",
+              "part_of_speech": "verbe",
+              "example_fr": "Je ne supporte pas le désordre.",
+              "example_zh": "我無法忍受雜亂。",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "stand; tolerate",
+        "pos": "verbe",
+        "example_fr": "Je ne supporte pas le désordre.",
+        "example_zh_TW": "我無法忍受雜亂。"
+      },
+      {
+        "id": "U04-V040",
+        "fr": "énerver",
+        "zh_TW": "使煩躁、生氣",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_031",
+              "french": "énerver",
+              "chinese": "使煩躁、生氣",
+              "english": "annoy; irritate",
+              "part_of_speech": "verbe",
+              "example_fr": "Le désordre vous énerve ?",
+              "example_zh": "雜亂會使你煩躁嗎？",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "annoy; irritate",
+        "pos": "verbe",
+        "example_fr": "Le désordre vous énerve ?",
+        "example_zh_TW": "雜亂會使你煩躁嗎？"
+      },
+      {
+        "id": "U04-V041",
+        "fr": "déranger",
+        "zh_TW": "打擾",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_032",
+              "french": "déranger",
+              "chinese": "打擾",
+              "english": "disturb; bother",
+              "part_of_speech": "verbe",
+              "example_fr": "Vous ne dérangez jamais les autres.",
+              "example_zh": "你從不打擾他人。",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "disturb; bother",
+        "pos": "verbe",
+        "example_fr": "Vous ne dérangez jamais les autres.",
+        "example_zh_TW": "你從不打擾他人。"
+      },
+      {
+        "id": "U04-V042",
+        "fr": "engager la conversation",
+        "zh_TW": "主動開始交談",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_033",
+              "french": "engager la conversation",
+              "chinese": "主動開始交談",
+              "english": "start a conversation",
+              "part_of_speech": "locution verbale",
+              "example_fr": "Vous n'aimez pas engager la conversation.",
+              "example_zh": "你不喜歡主動開啟對話。",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "start a conversation",
+        "pos": "locution verbale",
+        "example_fr": "Vous n'aimez pas engager la conversation.",
+        "example_zh_TW": "你不喜歡主動開啟對話。"
+      },
+      {
+        "id": "U04-V043",
+        "fr": "la communication",
+        "zh_TW": "溝通",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_034",
+              "french": "la communication",
+              "chinese": "溝通",
+              "english": "communication",
+              "part_of_speech": "nom féminin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "communication",
+        "pos": "nom féminin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U04-V044",
+        "fr": "une situation",
+        "zh_TW": "情況",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_035",
+              "french": "une situation",
+              "chinese": "情況",
+              "english": "situation",
+              "part_of_speech": "nom féminin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "situation",
+        "pos": "nom féminin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U04-V045",
+        "fr": "un TOC (trouble obsessionnel compulsif)",
+        "zh_TW": "強迫症、強迫症狀",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_036",
+              "french": "un TOC (trouble obsessionnel compulsif)",
+              "chinese": "強迫症、強迫症狀",
+              "english": "OCD; obsessive-compulsive disorder",
+              "part_of_speech": "nom masculin",
+              "example_fr": "Il souffre de TOC.",
+              "example_zh": "他患有強迫症。",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "OCD; obsessive-compulsive disorder",
+        "pos": "nom masculin",
+        "example_fr": "Il souffre de TOC.",
+        "example_zh_TW": "他患有強迫症。"
+      },
+      {
+        "id": "U04-V046",
+        "fr": "perfectionniste",
+        "zh_TW": "完美主義的、完美主義者",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_037",
+              "french": "perfectionniste",
+              "chinese": "完美主義的、完美主義者",
+              "english": "perfectionist",
+              "part_of_speech": "adjectif / nom",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "perfectionist",
+        "pos": "adjectif / nom",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U04-V047",
+        "fr": "un stress",
+        "zh_TW": "壓力、緊張",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_038",
+              "french": "un stress",
+              "chinese": "壓力、緊張",
+              "english": "stress",
+              "part_of_speech": "nom masculin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "stress",
+        "pos": "nom masculin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U04-V048",
+        "fr": "générer du stress",
+        "zh_TW": "造成壓力",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_039",
+              "french": "générer du stress",
+              "chinese": "造成壓力",
+              "english": "cause stress",
+              "part_of_speech": "locution verbale",
+              "example_fr": "Tout ce qui peut générer du stress, tu essayes de le résoudre avant.",
+              "example_zh": "任何可能造成壓力的事，你都先試著解決。",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "cause stress",
+        "pos": "locution verbale",
+        "example_fr": "Tout ce qui peut générer du stress, tu essayes de le résoudre avant.",
+        "example_zh_TW": "任何可能造成壓力的事，你都先試著解決。"
+      },
+      {
+        "id": "U04-V049",
+        "fr": "résoudre",
+        "zh_TW": "解決（問題）",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_040",
+              "french": "résoudre",
+              "chinese": "解決（問題）",
+              "english": "solve; resolve",
+              "part_of_speech": "verbe",
+              "example_fr": "Tu essayes de le résoudre avant.",
+              "example_zh": "你試著提前解決它。",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "solve; resolve",
+        "pos": "verbe",
+        "example_fr": "Tu essayes de le résoudre avant.",
+        "example_zh_TW": "你試著提前解決它。"
+      },
+      {
+        "id": "U04-V050",
+        "fr": "anticiper",
+        "zh_TW": "預先設想、提前應對",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_041",
+              "french": "anticiper",
+              "chinese": "預先設想、提前應對",
+              "english": "anticipate",
+              "part_of_speech": "verbe",
+              "example_fr": "J'essaie d'anticiper les problèmes pour éviter le stress.",
+              "example_zh": "我試著提前應對問題以避免壓力。",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "anticipate",
+        "pos": "verbe",
+        "example_fr": "J'essaie d'anticiper les problèmes pour éviter le stress.",
+        "example_zh_TW": "我試著提前應對問題以避免壓力。"
+      },
+      {
+        "id": "U04-V051",
+        "fr": "potentiellement",
+        "zh_TW": "可能地、潛在地",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_042",
+              "french": "potentiellement",
+              "chinese": "可能地、潛在地",
+              "english": "potentially",
+              "part_of_speech": "adverbe",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "potentially",
+        "pos": "adverbe",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U04-V052",
+        "fr": "une solution",
+        "zh_TW": "解決辦法",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_043",
+              "french": "une solution",
+              "chinese": "解決辦法",
+              "english": "solution",
+              "part_of_speech": "nom féminin",
+              "example_fr": "Il faut trouver une solution à ce problème.",
+              "example_zh": "必須找出這個問題的解決方案。",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "solution",
+        "pos": "nom féminin",
+        "example_fr": "Il faut trouver une solution à ce problème.",
+        "example_zh_TW": "必須找出這個問題的解決方案。"
+      },
+      {
+        "id": "U04-V053",
+        "fr": "une intensité",
+        "zh_TW": "強度",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_044",
+              "french": "une intensité",
+              "chinese": "強度",
+              "english": "intensity",
+              "part_of_speech": "nom féminin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "intensity",
+        "pos": "nom féminin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U04-V054",
+        "fr": "modérer",
+        "zh_TW": "調整強度、緩和",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_045",
+              "french": "modérer",
+              "chinese": "調整強度、緩和",
+              "english": "moderate; tone down",
+              "part_of_speech": "verbe",
+              "example_fr": "On peut modérer tout ça.",
+              "example_zh": "我們可以調整這些說法的程度。",
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "moderate; tone down",
+        "pos": "verbe",
+        "example_fr": "On peut modérer tout ça.",
+        "example_zh_TW": "我們可以調整這些說法的程度。"
+      },
+      {
+        "id": "U04-V055",
+        "fr": "un adverbe",
+        "zh_TW": "副詞",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_046",
+              "french": "un adverbe",
+              "chinese": "副詞",
+              "english": "adverb",
+              "part_of_speech": "nom masculin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_01",
+              "source_type": "textbook"
+            }
+          }
+        ],
+        "en": "adverb",
+        "pos": "nom masculin",
+        "example_fr": null,
+        "example_zh_TW": null
+      }
+    ],
+    "grammar": [
+      {
+        "id": "U04-G01",
+        "name": "Égalité : aussi + adjectif / adverbe + que",
+        "explanation_zh_TW": "比較特徵或方式相同：aussi + 形容詞／副詞 + que。",
+        "examples": [
+          {
+            "fr": "Elle est aussi grande que moi.",
+            "zh_TW": "她和我一樣高。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "aussi"
+              },
+              {
+                "kind": "structure",
+                "text": "que"
+              }
+            ]
+          },
+          {
+            "fr": "Il parle aussi vite que son frère.",
+            "zh_TW": "他和哥哥說話一樣快。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "aussi"
+              },
+              {
+                "kind": "structure",
+                "text": "que"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "錯：autant grande que。對：aussi grande que。"
+      },
+      {
+        "id": "U04-G02",
+        "name": "Égalité : autant de + nom + que",
+        "explanation_zh_TW": "比較名詞數量相同：autant de + 名詞 + que；比較動作程度可用動詞 + autant que。",
+        "examples": [
+          {
+            "fr": "Elle a autant d’amis que moi.",
+            "zh_TW": "她的朋友和我一樣多。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "autant d’"
+              },
+              {
+                "kind": "structure",
+                "text": "que"
+              }
+            ]
+          },
+          {
+            "fr": "Je travaille autant que lui.",
+            "zh_TW": "我和他工作一樣多。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "autant que"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "錯：aussi d’amis que。對：autant d’amis que。"
+      },
+      {
+        "id": "U04-G03",
+        "name": "Même / mêmes",
+        "explanation_zh_TW": "le/la/les même(s) + 名詞表示相同；même 必須與名詞性數配合。",
+        "examples": [
+          {
+            "fr": "Nous avons les mêmes goûts.",
+            "zh_TW": "我們有相同的喜好。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "les mêmes"
+              }
+            ]
+          },
+          {
+            "fr": "On habite dans le même quartier.",
+            "zh_TW": "我們住在同一個街區。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "le même"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "錯：les même goûts。對：les mêmes goûts。"
+      },
+      {
+        "id": "U04-G04",
+        "name": "Chaque / tout / toute / tous / toutes",
+        "explanation_zh_TW": "chaque + 單數名詞；tout 依修飾的名詞性數變化：tout、toute、tous、toutes。",
+        "examples": [
+          {
+            "fr": "Chaque personne est différente.",
+            "zh_TW": "每個人都不同。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "Chaque"
+              }
+            ]
+          },
+          {
+            "fr": "Tous mes amis sont ici.",
+            "zh_TW": "我的朋友都在這裡。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "Tous"
+              }
+            ]
+          },
+          {
+            "fr": "Je travaille tous les jours.",
+            "zh_TW": "我每天工作。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "tous"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "錯：chaque personnes。對：chaque personne。"
+      },
+      {
+        "id": "U04-G05",
+        "name": "Pronoms possessifs",
+        "explanation_zh_TW": "所有格代名詞取代名詞，依被取代事物的性數選擇：le mien、la mienne、les miens、les miennes；其他人稱亦同。",
+        "examples": [
+          {
+            "fr": "Ce livre est le mien.",
+            "zh_TW": "這本書是我的。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "le mien"
+              }
+            ]
+          },
+          {
+            "fr": "Ta voiture est rouge ; la mienne est bleue.",
+            "zh_TW": "你的車是紅色的，我的是藍色的。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "la mienne"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "所有格代名詞的性數取決於物品，不是物主的性別。"
+      }
+    ],
+    "expressions": [
+      {
+        "id": "U04-E01",
+        "fr": "Nous avons beaucoup de points communs.",
+        "zh_TW": "我們有很多共同點。",
+        "context_zh_TW": "人際關係"
+      },
+      {
+        "id": "U04-E02",
+        "fr": "Elle est aussi sociable que moi.",
+        "zh_TW": "她和我一樣外向。",
+        "context_zh_TW": "比較"
+      },
+      {
+        "id": "U04-E03",
+        "fr": "Nous avons les mêmes goûts.",
+        "zh_TW": "我們喜好相同。",
+        "context_zh_TW": "共同點"
+      },
+      {
+        "id": "U04-E04",
+        "fr": "Je ressemble beaucoup à ma mère.",
+        "zh_TW": "我長得很像媽媽。",
+        "context_zh_TW": "外貌"
+      },
+      {
+        "id": "U04-E05",
+        "fr": "Il est plutôt calme, mais très drôle.",
+        "zh_TW": "他比較安靜，但很幽默。",
+        "context_zh_TW": "個性"
+      },
+      {
+        "id": "U04-E06",
+        "fr": "Chaque personne a son caractère.",
+        "zh_TW": "每個人都有自己的個性。",
+        "context_zh_TW": "個性"
+      },
+      {
+        "id": "U04-E07",
+        "fr": "Ce sac est le mien.",
+        "zh_TW": "這個包包是我的。",
+        "context_zh_TW": "所有權"
+      },
+      {
+        "id": "U04-E08",
+        "fr": "On est différents, mais on s’entend bien.",
+        "zh_TW": "我們不一樣，但相處得很好。",
+        "context_zh_TW": "人際關係"
+      },
+      {
+        "id": "U04-E09",
+        "fr": "Je suis un peu maniaque.",
+        "zh_TW": "我有一點潔癖。",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "exp_001",
+              "french": "Je suis un peu maniaque.",
+              "chinese": "我有一點潔癖。",
+              "context": "描述個性",
+              "pattern": "être un peu + adjectif",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "context_zh_TW": "描述個性",
+        "pattern": "être un peu + adjectif"
+      },
+      {
+        "id": "U04-E10",
+        "fr": "Je suis maniaque du rangement.",
+        "zh_TW": "我很講究整理收納。",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "exp_002",
+              "french": "Je suis maniaque du rangement.",
+              "chinese": "我很講究整理收納。",
+              "context": "描述生活習慣",
+              "pattern": "être maniaque de + nom",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "context_zh_TW": "描述生活習慣",
+        "pattern": "être maniaque de + nom"
+      },
+      {
+        "id": "U04-E11",
+        "fr": "Je ne supporte pas le désordre.",
+        "zh_TW": "我無法忍受雜亂。",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "exp_003",
+              "french": "Je ne supporte pas le désordre.",
+              "chinese": "我無法忍受雜亂。",
+              "context": "表達無法忍受",
+              "pattern": "ne pas supporter + nom",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "context_zh_TW": "表達無法忍受",
+        "pattern": "ne pas supporter + nom"
+      },
+      {
+        "id": "U04-E12",
+        "fr": "Ça me fait gagner du temps.",
+        "zh_TW": "這幫我節省時間。",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "exp_004",
+              "french": "Ça me fait gagner du temps.",
+              "chinese": "這幫我節省時間。",
+              "context": "談方法的效率",
+              "pattern": "ça + COI + fait gagner du temps",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "context_zh_TW": "談方法的效率",
+        "pattern": "ça + COI + fait gagner du temps"
+      },
+      {
+        "id": "U04-E13",
+        "fr": "Ça ne marche pas toujours.",
+        "zh_TW": "這不一定每次都有效。",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "exp_005",
+              "french": "Ça ne marche pas toujours.",
+              "chinese": "這不一定每次都有效。",
+              "context": "評估方法是否有效",
+              "pattern": "ça (ne) marche (pas)",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "context_zh_TW": "評估方法是否有效",
+        "pattern": "ça (ne) marche (pas)"
+      },
+      {
+        "id": "U04-E14",
+        "fr": "J’essaie d’anticiper les problèmes pour éviter le stress.",
+        "zh_TW": "我試著預先應對問題以避免壓力。",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "exp_006",
+              "french": "J’essaie d’anticiper les problèmes pour éviter le stress.",
+              "chinese": "我試著預先應對問題以避免壓力。",
+              "context": "說明壓力管理",
+              "pattern": "essayer de + infinitif",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "context_zh_TW": "說明壓力管理",
+        "pattern": "essayer de + infinitif"
+      },
+      {
+        "id": "U04-E15",
+        "fr": "Je suis douée pour la communication.",
+        "zh_TW": "我擅長溝通。",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "exp_007",
+              "french": "Je suis douée pour la communication.",
+              "chinese": "我擅長溝通。",
+              "context": "自我介紹、能力",
+              "pattern": "être doué(e) pour + nom",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "context_zh_TW": "自我介紹、能力",
+        "pattern": "être doué(e) pour + nom"
+      },
+      {
+        "id": "U04-E16",
+        "fr": "J’ai des difficultés à parler en public.",
+        "zh_TW": "我不擅長公開發言。",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "exp_008",
+              "french": "J’ai des difficultés à parler en public.",
+              "chinese": "我不擅長公開發言。",
+              "context": "說明困難",
+              "pattern": "avoir des difficultés à + infinitif",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "context_zh_TW": "說明困難",
+        "pattern": "avoir des difficultés à + infinitif"
+      },
+      {
+        "id": "U04-E17",
+        "fr": "Ça ajoute un côté mystérieux.",
+        "zh_TW": "這增添了一種神秘感。",
+        "sources": [
+          {
+            "file": "french_notes_unit_01_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "exp_009",
+              "french": "Ça ajoute un côté mystérieux.",
+              "chinese": "這增添了一種神秘感。",
+              "context": "形容藝術風格",
+              "pattern": "ajouter un côté + adjectif",
+              "unit_id": "unit_01",
+              "source_type": "assistant"
+            }
+          }
+        ],
+        "context_zh_TW": "形容藝術風格",
+        "pattern": "ajouter un côté + adjectif"
+      }
+    ],
+    "vocabulary_refs": [
+      {
+        "unit_id": "unit_03",
+        "entry_id": "U03-V011",
+        "source": {
+          "file": "french_notes_unit_01_undated.json",
+          "level": "A2",
+          "record": {
+            "id": "voc_008",
+            "french": "bruyant(e)",
+            "chinese": "吵鬧的",
+            "english": "noisy",
+            "part_of_speech": "adjectif",
+            "example_fr": null,
+            "example_zh": null,
+            "unit_id": "unit_01",
+            "source_type": "textbook"
+          }
+        }
+      }
+    ],
+    "learning_notes": [
+      {
+        "file": "french_notes_unit_01_undated.json",
+        "level": "A2",
+        "record": {
+          "id": "note_001",
+          "title": "課文：Les qualités de vos défauts",
+          "content_zh": "課文核心：每個人都有 qualités 與 défauts；個性特質在不同情境下可能成為優點。外向／話多可轉為善於溝通；害羞可轉為細心低調；maniaque 可轉為有條理。這是課文觀點，不等於所有強迫行為都有正面效果。",
+          "examples": [
+            "Personne n’est parfait, tout le monde le sait.",
+            "Chaque faiblesse est aussi une force."
+          ],
+          "unit_id": "unit_01",
+          "source_type": "textbook"
+        }
+      },
+      {
+        "file": "french_notes_unit_01_undated.json",
+        "level": "A2",
+        "record": {
+          "id": "note_002",
+          "title": "maniaque、propre、rangé、ordonné、TOC 的不同",
+          "content_zh": "maniaque 是日常形容特別講究整潔，可能帶輕微負面意味；propre 是乾淨無髒污；rangé 是收拾整齊；ordonné 是有條理；TOC 是 trouble obsessionnel compulsif（OCD）的法文縮寫，屬醫學概念，不應把愛乾淨直接等同強迫症。",
+          "examples": [
+            "Je suis un peu maniaque.",
+            "Ma chambre est propre.",
+            "Ma chambre est bien rangée."
+          ],
+          "unit_id": "unit_01",
+          "source_type": "user"
+        }
+      }
+    ],
+    "import_sources": [
+      {
+        "file": "french_notes_unit_01_undated.json",
+        "level": "A2",
+        "unit": {
+          "unit_id": "unit_01",
+          "title": "Personnalité, qualités, défauts et stress",
+          "scope": "性格、個性優缺點、整理習慣、壓力管理與課文 Les qualités de vos défauts"
+        },
+        "lesson_date": null
+      }
+    ]
+  },
+  "activity": {
+    "title_zh": "相同又不同",
+    "reading": {
+      "title": "Deux amies, deux caractères",
+      "pairs": [
+        [
+          "Ma meilleure amie, Mei, est très sociable.",
+          "My best friend, Mei, is very outgoing."
+        ],
+        [
+          "Moi, je suis plus timide,",
+          "I’m shyer,"
+        ],
+        [
+          "mais je suis aussi curieuse qu’elle.",
+          "but I’m just as curious as she is."
+        ],
+        [
+          "Nous avons les mêmes goûts en musique",
+          "We have the same taste in music,"
+        ],
+        [
+          "et nous aimons toutes les deux cuisiner.",
+          "and we both like cooking."
+        ],
+        [
+          "Parfois, on prend le même bus.",
+          "Sometimes we take the same bus."
+        ],
+        [
+          "Nos sacs se ressemblent :",
+          "Our bags look alike:"
+        ],
+        [
+          "le mien est noir",
+          "mine is black,"
+        ],
+        [
+          "et le sien est gris.",
+          "and hers is gray."
+        ],
+        [
+          "On est différentes,",
+          "We’re different,"
+        ],
+        [
+          "mais on s’entend bien.",
+          "but we get along well."
+        ]
+      ],
+      "title_en": "Two Friends, Two Personalities",
+      "zh": "我最好的朋友 Mei 很外向。我比較害羞，但和她一樣好奇。我們的音樂喜好相同，也都喜歡做菜。有時我們搭同一班公車。我們的包包很像，我的是黑色，她的是灰色。我們個性不同，但相處得很好。"
+    },
+    "grammar": {
+      "U04-G01": [
+        "Mei est ___ curieuse que moi.",
+        [
+          "autant",
+          "aussi",
+          "autant de"
+        ],
+        1
+      ],
+      "U04-G02": [
+        "Elle a ___ livres que son frère.（一樣多）",
+        [
+          "aussi",
+          "les mêmes",
+          "autant de"
+        ],
+        2
+      ],
+      "U04-G03": [
+        "Nous écoutons ___ chansons.（同樣的歌）",
+        [
+          "les mêmes",
+          "les même",
+          "la même"
+        ],
+        0
+      ],
+      "U04-G04": [
+        "___ personne a ses qualités.",
+        [
+          "Tous",
+          "Chaque",
+          "Toutes"
+        ],
+        1
+      ],
+      "U04-G05": [
+        "C’est ma veste. Cette veste est ___.",
+        [
+          "le mien",
+          "les miennes",
+          "la mienne"
+        ],
+        2
+      ]
+    },
+    "context": "你正在介紹一位好友，描述你們的共同點和個性差異。",
+    "quiz": [
+      [
+        "哪一個形容詞表示「善於社交的」？",
+        [
+          "sociable",
+          "timide",
+          "sérieux"
+        ],
+        0
+      ],
+      [
+        "Nous avons ___ goûts.（相同的喜好）",
+        [
+          "le même",
+          "les mêmes",
+          "les même"
+        ],
+        1
+      ],
+      [
+        "你想說「我們不一樣，但相處得很好」。哪一句合適？",
+        [
+          "Je ressemble beaucoup à ma mère.",
+          "Chaque personne a son caractère.",
+          "On est différents, mais on s’entend bien."
+        ],
+        2
+      ],
+      [
+        "C’est mon sac. Ce sac est ___.",
+        [
+          "le mien",
+          "la mienne",
+          "les miens"
+        ],
+        0
+      ]
+    ],
+    "practice": "用法文介紹一位朋友或家人。描述一個共同點和一個差異，試著用 aussi…que、les mêmes 或 autant de…que。"
+  }
+}

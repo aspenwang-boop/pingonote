@@ -1,0 +1,568 @@
+{
+  "unit": {
+    "id": "unit_02",
+    "title_fr": "Je me souviens",
+    "title_zh_TW": "有一天，我決定離開。",
+    "topics_zh_TW": [
+      "童年回憶",
+      "過去習慣",
+      "旅行",
+      "過去與現在"
+    ],
+    "vocabulary": [
+      {
+        "id": "U02-V001",
+        "fr": "un souvenir",
+        "zh_TW": "回憶",
+        "en": "memory",
+        "pos": "nom masculin",
+        "example_fr": "C’est un beau souvenir.",
+        "example_zh_TW": "這是一段美好的回憶。"
+      },
+      {
+        "id": "U02-V002",
+        "fr": "l’enfance",
+        "zh_TW": "童年",
+        "en": "childhood",
+        "pos": "nom féminin",
+        "example_fr": "Je parle de mon enfance.",
+        "example_zh_TW": "我談我的童年。"
+      },
+      {
+        "id": "U02-V003",
+        "fr": "autrefois",
+        "zh_TW": "從前",
+        "en": "in the past",
+        "pos": "adverbe",
+        "example_fr": "Autrefois, je vivais à la campagne.",
+        "example_zh_TW": "以前我住在鄉下。"
+      },
+      {
+        "id": "U02-V004",
+        "fr": "avant",
+        "zh_TW": "以前",
+        "en": "before",
+        "pos": "adverbe",
+        "example_fr": "Avant, je faisais du surf.",
+        "example_zh_TW": "以前我會衝浪。"
+      },
+      {
+        "id": "U02-V005",
+        "fr": "souvent",
+        "zh_TW": "經常",
+        "en": "often",
+        "pos": "adverbe",
+        "example_fr": "On allait souvent à la plage.",
+        "example_zh_TW": "我們以前常去海邊。"
+      },
+      {
+        "id": "U02-V006",
+        "fr": "d’habitude",
+        "zh_TW": "通常",
+        "en": "usually",
+        "pos": "locution",
+        "example_fr": "D’habitude, je prenais le bus.",
+        "example_zh_TW": "我以前通常搭公車。"
+      },
+      {
+        "id": "U02-V007",
+        "fr": "se souvenir de",
+        "zh_TW": "記得",
+        "en": "to remember",
+        "pos": "verbe pronominal",
+        "example_fr": "Je me souviens de cette journée.",
+        "example_zh_TW": "我記得那一天。"
+      },
+      {
+        "id": "U02-V008",
+        "fr": "raconter",
+        "zh_TW": "敘述",
+        "en": "to tell",
+        "pos": "verbe",
+        "example_fr": "Elle racontait des histoires.",
+        "example_zh_TW": "她以前會說故事。"
+      },
+      {
+        "id": "U02-V009",
+        "fr": "jouer",
+        "zh_TW": "玩",
+        "en": "to play",
+        "pos": "verbe",
+        "example_fr": "Je jouais dehors.",
+        "example_zh_TW": "我以前在外面玩。"
+      },
+      {
+        "id": "U02-V010",
+        "fr": "passer du temps",
+        "zh_TW": "花時間",
+        "en": "to spend time",
+        "pos": "locution verbale",
+        "example_fr": "Je passais du temps avec mes amis.",
+        "example_zh_TW": "我以前和朋友共度時光。"
+      },
+      {
+        "id": "U02-V011",
+        "fr": "la campagne",
+        "zh_TW": "鄉下",
+        "en": "countryside",
+        "pos": "nom féminin",
+        "example_fr": "Nous habitions à la campagne.",
+        "example_zh_TW": "我們以前住在鄉下。"
+      },
+      {
+        "id": "U02-V012",
+        "fr": "un voyage",
+        "zh_TW": "旅行",
+        "en": "trip",
+        "pos": "nom masculin",
+        "example_fr": "Ce voyage était magnifique.",
+        "example_zh_TW": "這趟旅行很棒。"
+      },
+      {
+        "id": "U02-V013",
+        "fr": "soudain",
+        "zh_TW": "突然",
+        "en": "suddenly",
+        "pos": "adverbe",
+        "example_fr": "Soudain, il a commencé à pleuvoir.",
+        "example_zh_TW": "突然下起雨來。"
+      },
+      {
+        "id": "U02-V014",
+        "fr": "pendant que",
+        "zh_TW": "當……的時候",
+        "en": "while",
+        "pos": "conjonction",
+        "example_fr": "Je lisais pendant qu’il cuisinait.",
+        "example_zh_TW": "他煮飯時我在看書。"
+      },
+      {
+        "id": "U02-V015",
+        "fr": "à cette époque",
+        "zh_TW": "在那個時候",
+        "en": "at that time",
+        "pos": "locution",
+        "example_fr": "À cette époque, j’étais étudiante.",
+        "example_zh_TW": "那時我是學生。"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "U02-G01",
+        "name": "Formation de l’imparfait",
+        "explanation_zh_TW": "取 nous 現在式字根，去掉 -ons，加 -ais、-ais、-ait、-ions、-iez、-aient；être 例外：ét-。",
+        "examples": [
+          {
+            "fr": "Nous faisions du sport.",
+            "zh_TW": "我們以前會運動。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "fais"
+              },
+              {
+                "kind": "form",
+                "text": "ions"
+              }
+            ]
+          },
+          {
+            "fr": "J’étais timide.",
+            "zh_TW": "我以前很害羞。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "ét"
+              },
+              {
+                "kind": "form",
+                "text": "ais"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "錯：je faisais 用 je fais- 直接加字尾。正確字根來自 nous faisons → fais-。"
+      },
+      {
+        "id": "U02-G02",
+        "name": "Imparfait : habitudes et descriptions",
+        "explanation_zh_TW": "imparfait 用於過去反覆習慣、背景、天氣、年齡、感受與持續狀態。",
+        "examples": [
+          {
+            "fr": "Quand j’étais petite, je lisais beaucoup.",
+            "zh_TW": "小時候我常看書。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Quand"
+              },
+              {
+                "kind": "form",
+                "text": "étais"
+              },
+              {
+                "kind": "form",
+                "text": "lisais"
+              }
+            ]
+          },
+          {
+            "fr": "Il faisait froid.",
+            "zh_TW": "當時天氣很冷。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "faisait"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "不要只因為句中有 hier 就一律使用 passé composé。"
+      },
+      {
+        "id": "U02-G03",
+        "name": "Passé composé vs imparfait",
+        "explanation_zh_TW": "passé composé 表示已完成的事件；imparfait 描述當時背景、持續動作或習慣。",
+        "examples": [
+          {
+            "fr": "Je dormais quand le téléphone a sonné.",
+            "zh_TW": "電話響時我正在睡覺。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "dormais"
+              },
+              {
+                "kind": "structure",
+                "text": "a "
+              },
+              {
+                "kind": "form",
+                "text": "sonné"
+              }
+            ]
+          },
+          {
+            "fr": "Hier, j’ai visité un musée.",
+            "zh_TW": "昨天我參觀了一間博物館。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "ai"
+              },
+              {
+                "kind": "form",
+                "text": "visité"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "背景與打斷事件要分開判斷，不能只依句子長短選時態。"
+      },
+      {
+        "id": "U02-G04",
+        "name": "Pronom y",
+        "explanation_zh_TW": "y 通常取代地點或 à + 事物，不取代 à + 人。放在變位動詞前；複合過去式放助動詞前。",
+        "examples": [
+          {
+            "fr": "Tu vas à Paris ? Oui, j’y vais.",
+            "zh_TW": "你去巴黎嗎？對，我要去。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "à Paris"
+              },
+              {
+                "kind": "structure",
+                "text": "y"
+              }
+            ]
+          },
+          {
+            "fr": "J’y ai habité.",
+            "zh_TW": "我以前住過那裡。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "y"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "錯：Je vais y（一般陳述句）。對：J’y vais。"
+      },
+      {
+        "id": "U02-G05",
+        "name": "Pronom en",
+        "explanation_zh_TW": "en 常取代 de + 事物或數量補語；有明確數字時數字通常保留。",
+        "examples": [
+          {
+            "fr": "Tu veux du pain ? Oui, j’en veux.",
+            "zh_TW": "你要麵包嗎？要。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "du pain"
+              },
+              {
+                "kind": "structure",
+                "text": "en"
+              }
+            ]
+          },
+          {
+            "fr": "J’en ai acheté deux.",
+            "zh_TW": "我買了兩個。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "en"
+              },
+              {
+                "kind": "structure",
+                "text": "deux"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "錯：J’ai deux（代替前述可數物品）。對：J’en ai deux。"
+      },
+      {
+        "id": "U02-G06",
+        "name": "Position des adjectifs",
+        "explanation_zh_TW": "多數描述性形容詞放名詞後；常見短形容詞如 petit、grand、beau、jeune 常放前面，部分位置會影響意思。",
+        "examples": [
+          {
+            "fr": "C’était une belle journée.",
+            "zh_TW": "那是美好的一天。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "belle"
+              },
+              {
+                "kind": "structure",
+                "text": "journée"
+              }
+            ]
+          },
+          {
+            "fr": "J’habitais dans une maison ancienne.",
+            "zh_TW": "我以前住在一棟老房子裡。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "maison"
+              },
+              {
+                "kind": "form",
+                "text": "ancienne"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "不能把所有形容詞一律放名詞前。"
+      }
+    ],
+    "expressions": [
+      {
+        "id": "U02-E01",
+        "fr": "Quand j’étais petite, je vivais à Taïwan.",
+        "zh_TW": "我小時候住在台灣。",
+        "context_zh_TW": "童年"
+      },
+      {
+        "id": "U02-E02",
+        "fr": "Avant, je faisais du surf chaque semaine.",
+        "zh_TW": "以前我每週都會衝浪。",
+        "context_zh_TW": "過去習慣"
+      },
+      {
+        "id": "U02-E03",
+        "fr": "On allait à la plage vers cinq heures du matin.",
+        "zh_TW": "我們以前早上五點左右去海邊。",
+        "context_zh_TW": "過去習慣"
+      },
+      {
+        "id": "U02-E04",
+        "fr": "À cette époque, je n’avais pas de voiture.",
+        "zh_TW": "那時我沒有車。",
+        "context_zh_TW": "過去狀態"
+      },
+      {
+        "id": "U02-E05",
+        "fr": "Je me souviens très bien de ce jour.",
+        "zh_TW": "我很清楚記得那一天。",
+        "context_zh_TW": "回憶"
+      },
+      {
+        "id": "U02-E06",
+        "fr": "Il faisait beau, alors nous sommes sortis.",
+        "zh_TW": "那時天氣很好，所以我們出門了。",
+        "context_zh_TW": "背景與事件"
+      },
+      {
+        "id": "U02-E07",
+        "fr": "C’était très différent d’aujourd’hui.",
+        "zh_TW": "那和現在非常不同。",
+        "context_zh_TW": "比較"
+      },
+      {
+        "id": "U02-E08",
+        "fr": "Un jour, j’ai décidé de partir.",
+        "zh_TW": "有一天，我決定離開。",
+        "context_zh_TW": "過去事件"
+      }
+    ]
+  },
+  "activity": {
+    "title_zh": "我記得",
+    "reading": {
+      "title": "Les matins à la plage",
+      "pairs": [
+        [
+          "Quand j’étais petite,",
+          "When I was little,"
+        ],
+        [
+          "je vivais à Taïwan.",
+          "I lived in Taiwan."
+        ],
+        [
+          "Avant,",
+          "Back then,"
+        ],
+        [
+          "on allait à la plage très tôt le dimanche.",
+          "we used to go to the beach very early on Sundays."
+        ],
+        [
+          "D’habitude, je jouais dans l’eau",
+          "I usually played in the water"
+        ],
+        [
+          "pendant que mon frère cherchait des coquillages.",
+          "while my brother looked for seashells."
+        ],
+        [
+          "Un jour,",
+          "One day,"
+        ],
+        [
+          "il faisait beau,",
+          "the weather was nice,"
+        ],
+        [
+          "mais il a commencé à pleuvoir d’un coup.",
+          "but all of a sudden it started to rain."
+        ],
+        [
+          "Nous sommes rentrés en courant.",
+          "We ran back home."
+        ],
+        [
+          "Je me souviens très bien de ce jour.",
+          "I remember that day very well."
+        ]
+      ],
+      "title_en": "Mornings at the Beach",
+      "zh": "我小時候住在台灣。以前我們星期天一大早就會去海邊。通常我在水裡玩，弟弟則在找貝殼。有一天本來天氣很好，卻突然下雨了。我們跑回家。我很清楚記得那一天。"
+    },
+    "grammar": {
+      "U02-G01": [
+        "Quand nous étions enfants, nous ___ du vélo.",
+        [
+          "faisait",
+          "faisions",
+          "faisiez"
+        ],
+        1
+      ],
+      "U02-G02": [
+        "哪一句最自然地表達「我以前每週日都去海邊」這個習慣？",
+        [
+          "Je suis allée à la plage dimanche dernier.",
+          "Je vais à la plage chaque dimanche.",
+          "J’allais à la plage chaque dimanche."
+        ],
+        2
+      ],
+      "U02-G03": [
+        "Je ___ un film quand mon ami m’a appelée.",
+        [
+          "regardais",
+          "regarde",
+          "regarderai"
+        ],
+        0
+      ],
+      "U02-G04": [
+        "Tu vas à la plage ? — Oui, ___.",
+        [
+          "j’en vais",
+          "j’y vais",
+          "je vais y"
+        ],
+        1
+      ],
+      "U02-G05": [
+        "Tu as deux photos de ce voyage ? — Oui, ___.",
+        [
+          "j’y ai deux",
+          "j’ai en deux",
+          "j’en ai deux"
+        ],
+        2
+      ],
+      "U02-G06": [
+        "哪個名詞詞組最自然地表示「一座紅色的小房子」？",
+        [
+          "une petite maison rouge",
+          "une petite rouge maison",
+          "une maison petites rouge"
+        ],
+        0
+      ]
+    },
+    "context": "你正在翻看童年照片，準備和朋友分享一段海邊回憶。",
+    "quiz": [
+      [
+        "要說「突然」，可以用哪個詞？",
+        [
+          "souvent",
+          "soudain",
+          "d’habitude"
+        ],
+        1
+      ],
+      [
+        "Il ___ beau quand la pluie a commencé.",
+        [
+          "fait",
+          "fera",
+          "faisait"
+        ],
+        2
+      ],
+      [
+        "你想說「我很清楚記得那一天」。哪一句合適？",
+        [
+          "Je me souviens très bien de ce jour.",
+          "On allait à la plage vers cinq heures.",
+          "C’était très différent d’aujourd’hui."
+        ],
+        0
+      ],
+      [
+        "Tu retournes parfois à cette plage ? — Oui, je ___ retourne en été.",
+        [
+          "en",
+          "y",
+          "lui"
+        ],
+        1
+      ]
+    ],
+    "practice": "用法文描述一個童年習慣，再描述一次打斷原本行程的事件。用 imparfait 交代背景或習慣，用 passé composé 說明發生的事。"
+  }
+}

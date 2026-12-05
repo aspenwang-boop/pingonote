@@ -1,0 +1,2190 @@
+{
+  "schema_version": "1.0",
+  "document_type": "french_learning_unit",
+  "unit_id": "interests_and_opinions",
+  "title_fr": "Exprimer ses intérêts et donner son avis",
+  "title_zh": "表達興趣、感受與個人評價",
+  "description_zh": "表達興趣、感受與個人評價：2026-11-12 課堂及對話知識整理",
+  "level": "A2–B1",
+  "source_conversation": "current_conversation_only",
+  "lesson_date": "2026-11-12",
+  "topics": [
+    "social_media",
+    "cinema",
+    "opinions",
+    "prepositions",
+    "subjonctif",
+    "pronouns"
+  ],
+  "tags": [
+    "social_media",
+    "cinema",
+    "opinions",
+    "prepositions",
+    "subjonctif",
+    "pronouns"
+  ],
+  "vocabulary": [
+    {
+      "id": "interests_and_opinions_vocabulary_001",
+      "french": "les réseaux sociaux",
+      "chinese": "社群媒體",
+      "english": "social media",
+      "part_of_speech": "名詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_002",
+      "french": "une personne âgée",
+      "chinese": "年長者",
+      "english": "older person",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "des personnes âgées",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_003",
+      "french": "un senior / une senior",
+      "chinese": "年長者",
+      "english": "senior",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher"
+      ]
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_004",
+      "french": "les silver surfers",
+      "chinese": "銀髮網路族",
+      "english": "silver surfers",
+      "part_of_speech": "名詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_005",
+      "french": "un compte",
+      "chinese": "帳號",
+      "english": "account",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "des comptes",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_006",
+      "french": "s'inscrire",
+      "chinese": "註冊",
+      "english": "sign up",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": {
+        "passé_composé": "je me suis inscrite"
+      },
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_007",
+      "french": "suivre",
+      "chinese": "追蹤",
+      "english": "follow",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_008",
+      "french": "poster",
+      "chinese": "發布",
+      "english": "post",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_009",
+      "french": "fonctionner",
+      "chinese": "運作",
+      "english": "function",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": {
+        "imparfait": "fonctionnait"
+      },
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_010",
+      "french": "les petits-enfants",
+      "chinese": "孫子女",
+      "english": "grandchildren",
+      "part_of_speech": "名詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_011",
+      "french": "les grands-parents",
+      "chinese": "祖父母",
+      "english": "grandparents",
+      "part_of_speech": "名詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_012",
+      "french": "une génération",
+      "chinese": "世代",
+      "english": "generation",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_013",
+      "french": "un moyen de communication",
+      "chinese": "溝通方式",
+      "english": "means of communication",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_014",
+      "french": "en ligne",
+      "chinese": "在線上",
+      "english": "online",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_015",
+      "french": "un univers",
+      "chinese": "世界",
+      "english": "world",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_016",
+      "french": "nombreux",
+      "chinese": "數量多的",
+      "english": "numerous",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_017",
+      "french": "une petite-fille",
+      "chinese": "孫女",
+      "english": "granddaughter",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_018",
+      "french": "une tante",
+      "chinese": "阿姨",
+      "english": "aunt",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_019",
+      "french": "un fils",
+      "chinese": "兒子",
+      "english": "son",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_020",
+      "french": "superbe",
+      "chinese": "很棒的",
+      "english": "wonderful",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_021",
+      "french": "curieux / curieuse",
+      "chinese": "好奇的",
+      "english": "curious",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher"
+      ]
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_022",
+      "french": "s'intéresser à",
+      "chinese": "對…感興趣",
+      "english": "be interested in",
+      "part_of_speech": "動詞搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher"
+      ]
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_023",
+      "french": "intéresser",
+      "chinese": "使感興趣",
+      "english": "interest",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_024",
+      "french": "passionner",
+      "chinese": "使著迷",
+      "english": "fascinate",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_025",
+      "french": "passionnant(e)",
+      "chinese": "引人入勝的",
+      "english": "engaging",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher"
+      ]
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_026",
+      "french": "fascinant(e)",
+      "chinese": "令人著迷的",
+      "english": "fascinating",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "teacher"
+      ]
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_027",
+      "french": "une bande-annonce",
+      "chinese": "預告片",
+      "english": "trailer",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "des bandes-annonces",
+      "conjugation": null,
+      "example_fr": "Tu as vu la bande-annonce ?",
+      "example_zh": "你看過預告片嗎？",
+      "usage_notes": null,
+      "source_type": [
+        "textbook",
+        "user",
+        "assistant"
+      ]
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_028",
+      "french": "les effets spéciaux",
+      "chinese": "特效",
+      "english": "special effects",
+      "part_of_speech": "名詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Les effets spéciaux rendent le film plus réaliste.",
+      "example_zh": "特效讓電影更逼真。",
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_029",
+      "french": "un avis",
+      "chinese": "意見、評價",
+      "english": "opinion / review",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "des avis",
+      "conjugation": null,
+      "example_fr": "Quel est ton avis sur ce film ?",
+      "example_zh": "你對電影有什麼看法？",
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_030",
+      "french": "une critique",
+      "chinese": "評論、批評或女性評論家",
+      "english": "review / criticism / critic",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "des critiques",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_031",
+      "french": "un critique",
+      "chinese": "男性評論家",
+      "english": "critic",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "des critiques",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_032",
+      "french": "un scénario",
+      "chinese": "劇本",
+      "english": "screenplay",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "des scénarios",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_033",
+      "french": "un réalisateur",
+      "chinese": "導演",
+      "english": "director",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_034",
+      "french": "un acteur",
+      "chinese": "演員",
+      "english": "actor",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_035",
+      "french": "une ambiance",
+      "chinese": "氛圍",
+      "english": "atmosphere",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_036",
+      "french": "une scène d'action",
+      "chinese": "動作場面",
+      "english": "action scene",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_037",
+      "french": "un spectateur",
+      "chinese": "觀眾",
+      "english": "viewer",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_038",
+      "french": "captivant(e)",
+      "chinese": "引人入勝的",
+      "english": "captivating",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_039",
+      "french": "magnifique",
+      "chinese": "極美的",
+      "english": "magnificent",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_040",
+      "french": "formidable",
+      "chinese": "很棒的",
+      "english": "wonderful",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_041",
+      "french": "réaliste",
+      "chinese": "逼真的",
+      "english": "realistic",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Selon moi, ce film n'est pas réaliste.",
+      "example_zh": "依我看電影不夠逼真。",
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_042",
+      "french": "ennuyeux / ennuyeuse",
+      "chinese": "無聊的",
+      "english": "boring",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Ça a l'air ennuyeux.",
+      "example_zh": "看起來很無聊。",
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_043",
+      "french": "nul / nulle",
+      "chinese": "很爛的",
+      "english": "terrible",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Je l'ai trouvé nul.",
+      "example_zh": "我覺得它很爛。",
+      "usage_notes": "口語",
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_044",
+      "french": "mauvais(e)",
+      "chinese": "糟糕的",
+      "english": "bad",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_045",
+      "french": "déçu(e)",
+      "chinese": "失望的",
+      "english": "disappointed",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_046",
+      "french": "sans intérêt",
+      "chinese": "沒意思的",
+      "english": "uninteresting",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_047",
+      "french": "conseiller",
+      "chinese": "建議、推薦",
+      "english": "recommend",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_048",
+      "french": "recommander",
+      "chinese": "推薦",
+      "english": "recommend",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_049",
+      "french": "plaire",
+      "chinese": "使喜歡",
+      "english": "please",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": {
+        "participe_passé": "plu"
+      },
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_050",
+      "french": "bref",
+      "chinese": "總之",
+      "english": "in short",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_051",
+      "french": "surtout",
+      "chinese": "尤其",
+      "english": "especially",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_052",
+      "french": "finalement",
+      "chinese": "最後、結果",
+      "english": "in the end",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_053",
+      "french": "un synopsis",
+      "chinese": "劇情簡介",
+      "english": "synopsis",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_054",
+      "french": "le casting",
+      "chinese": "演員陣容",
+      "english": "cast",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_055",
+      "french": "une sortie",
+      "chinese": "上映",
+      "english": "release",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_056",
+      "french": "la science-fiction",
+      "chinese": "科幻",
+      "english": "science fiction",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_057",
+      "french": "une aventure",
+      "chinese": "冒險",
+      "english": "adventure",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "des aventures",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_058",
+      "french": "indispensable",
+      "chinese": "不可或缺的",
+      "english": "essential",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Ce n'est pas indispensable.",
+      "example_zh": "這不是非有不可的。",
+      "usage_notes": null,
+      "source_type": [
+        "assistant",
+        "teacher"
+      ]
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_059",
+      "french": "nécessaire",
+      "chinese": "必要的",
+      "english": "necessary",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "C'est nécessaire.",
+      "example_zh": "這是必要的。",
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_060",
+      "french": "obligatoire",
+      "chinese": "強制的",
+      "english": "mandatory",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Ce n'est pas obligatoire.",
+      "example_zh": "這不是強制的。",
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_061",
+      "french": "utile",
+      "chinese": "實用的",
+      "english": "useful",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_062",
+      "french": "intéressant(e)",
+      "chinese": "有趣的",
+      "english": "interesting",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_063",
+      "french": "passionné(e)",
+      "chinese": "充滿熱情的",
+      "english": "passionate",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_064",
+      "french": "fasciné(e)",
+      "chinese": "被吸引的",
+      "english": "fascinated",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_065",
+      "french": "intéressé(e)",
+      "chinese": "感興趣的",
+      "english": "interested",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Je suis intéressé(e) par ce projet.",
+      "example_zh": "我對這個專案有興趣。",
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_066",
+      "french": "fasciner",
+      "chinese": "使著迷",
+      "english": "fascinate",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_067",
+      "french": "impressionnant(e)",
+      "chinese": "令人震撼的",
+      "english": "impressive",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_068",
+      "french": "spectaculaire",
+      "chinese": "壯觀的",
+      "english": "spectacular",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_069",
+      "french": "décevant(e)",
+      "chinese": "令人失望的",
+      "english": "disappointing",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_070",
+      "french": "irréaliste",
+      "chinese": "不真實的",
+      "english": "unrealistic",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_071",
+      "french": "critiquer",
+      "chinese": "批評",
+      "english": "criticize",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_072",
+      "french": "un esprit critique",
+      "chinese": "批判精神",
+      "english": "critical thinking",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_073",
+      "french": "un puriste / une puriste",
+      "chinese": "純粹主義者",
+      "english": "purist",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "user",
+        "assistant"
+      ]
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_074",
+      "french": "un perfectionniste / une perfectionniste",
+      "chinese": "完美主義者",
+      "english": "perfectionist",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_075",
+      "french": "pur",
+      "chinese": "純粹的",
+      "english": "pure",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_076",
+      "french": "les bâtiments haussmanniens",
+      "chinese": "奧斯曼式建築",
+      "english": "Haussmannian buildings",
+      "part_of_speech": "名詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": [
+        "assistant",
+        "teacher"
+      ]
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_077",
+      "french": "l'architecture parisienne",
+      "chinese": "巴黎建築",
+      "english": "Parisian architecture",
+      "part_of_speech": "名詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_078",
+      "french": "les effets visuels",
+      "chinese": "視覺特效",
+      "english": "visual effects",
+      "part_of_speech": "名詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_079",
+      "french": "une réalisatrice",
+      "chinese": "女性導演",
+      "english": "director",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_080",
+      "french": "une actrice",
+      "chinese": "女演員",
+      "english": "actress",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_081",
+      "french": "une séance",
+      "chinese": "電影場次",
+      "english": "screening",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "des séances",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_082",
+      "french": "une note",
+      "chinese": "評分",
+      "english": "rating",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_083",
+      "french": "les fausses informations",
+      "chinese": "假資訊",
+      "english": "false information",
+      "part_of_speech": "名詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Il faut faire attention aux fausses informations.",
+      "example_zh": "必須注意假資訊。",
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_084",
+      "french": "mieux",
+      "chinese": "更好地",
+      "english": "better",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_085",
+      "french": "être en contact avec",
+      "chinese": "與…保持聯繫",
+      "english": "be in touch with",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_086",
+      "french": "faire attention à",
+      "chinese": "注意",
+      "english": "pay attention to",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_087",
+      "french": "permettre à quelqu'un de",
+      "chinese": "讓某人能夠",
+      "english": "allow someone to",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_088",
+      "french": "avoir l'air",
+      "chinese": "看起來",
+      "english": "look / seem",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_089",
+      "french": "donner envie de",
+      "chinese": "讓人想要",
+      "english": "make someone want to",
+      "part_of_speech": "搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_090",
+      "french": "un film",
+      "chinese": "電影",
+      "english": "film",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "des films",
+      "conjugation": null,
+      "example_fr": "Quel est ton avis sur ce film ?",
+      "example_zh": "你對電影有什麼看法？",
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_vocabulary_091",
+      "french": "un film de science-fiction",
+      "chinese": "科幻電影",
+      "english": "science-fiction film",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "interests_and_opinions_grammar_001",
+      "title_fr": "Les prépositions à et de",
+      "title_zh": "固定介系詞搭配",
+      "level": "A2",
+      "explanation_zh": "介系詞由前面的詞及其結構決定，不能逐字套用英文。",
+      "formation": "s’intéresser à + nom; être curieux de + infinitif; essayer de; apprendre à; vouloir/pouvoir + infinitif",
+      "usage": "介系詞由前面的詞及其結構決定，不能逐字套用英文。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "J’essaie d’apprendre à parler français.",
+          "chinese": "我嘗試學說法文。"
+        },
+        {
+          "french": "Je suis curieuse de découvrir cette ville.",
+          "chinese": "我好奇想探索這座城市。"
+        }
+      ],
+      "comparisons": [
+        "à：apprendre, commencer, réussir；de：avoir besoin, avoir envie, essayer, arrêter, être content；無介系詞：vouloir, pouvoir"
+      ],
+      "common_mistakes": [
+        "de nature 是獨立搭配，並非 curieux de + 名詞的例證。",
+        "Je peux parler français 表示能夠或有可能說法文；已習得能力可用 savoir parler。"
+      ],
+      "exceptions": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_grammar_002",
+      "title_fr": "Intéresser et s’intéresser",
+      "title_zh": "使感興趣與對…感興趣",
+      "level": "A2",
+      "explanation_zh": "前者以事物為主詞，人為直接受詞；後者以人為主詞。",
+      "formation": "chose + intéresser + COD / personne + s’intéresser à + chose",
+      "usage": "前者以事物為主詞，人為直接受詞；後者以人為主詞。",
+      "conjugation_tables": [
+        {
+          "sujet": "ça",
+          "formes": [
+            "m’intéresse",
+            "t’intéresse",
+            "l’intéresse",
+            "nous intéresse",
+            "vous intéresse",
+            "les intéresse"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "french": "La photographie m’intéresse.",
+          "chinese": "攝影讓我感興趣。"
+        },
+        {
+          "french": "Je m’intéresse à la photographie.",
+          "chinese": "我對攝影感興趣。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_grammar_003",
+      "title_fr": "Adjectifs et sentiments",
+      "title_zh": "感受形容詞及動詞",
+      "level": "A2–B1",
+      "explanation_zh": "-ant 描述引發感受的事物；-é 描述感受到的人。形容詞配合所描述名詞。",
+      "formation": "être + adjectif / chose + COD + verbe",
+      "usage": "-ant 描述引發感受的事物；-é 描述感受到的人。形容詞配合所描述名詞。",
+      "conjugation_tables": [
+        {
+          "adjectif": "passionnant",
+          "formes": [
+            "passionnant",
+            "passionnante",
+            "passionnants",
+            "passionnantes"
+          ]
+        },
+        {
+          "adjectif": "fascinant",
+          "formes": [
+            "fascinant",
+            "fascinante",
+            "fascinants",
+            "fascinantes"
+          ]
+        },
+        {
+          "adjectif": "spécial",
+          "formes": [
+            "spécial",
+            "spéciale",
+            "spéciaux",
+            "spéciales"
+          ]
+        },
+        {
+          "adjectif": "curieux",
+          "formes": [
+            "curieux",
+            "curieuse",
+            "curieux",
+            "curieuses"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "french": "Les voyages sont passionnants.",
+          "chinese": "旅行很精彩。"
+        },
+        {
+          "french": "Les voyages me passionnent.",
+          "chinese": "旅行讓我著迷。"
+        },
+        {
+          "french": "Cette histoire est fascinante.",
+          "chinese": "故事令人著迷。"
+        }
+      ],
+      "comparisons": [
+        "passionnant 強調投入；fascinant 強調吸引與驚奇，兩者可重疊"
+      ],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_grammar_004",
+      "title_fr": "Donner son avis",
+      "title_zh": "評價句型",
+      "level": "A2",
+      "explanation_zh": "trouver 後接受詞與描述該受詞的形容詞；avoir l’air 表示看起來。",
+      "formation": "trouver + COD + adjectif; avoir l’air + adjectif; donner envie à quelqu’un de + infinitif",
+      "usage": "trouver 後接受詞與描述該受詞的形容詞；avoir l’air 表示看起來。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Je trouve les bâtiments haussmanniens fascinants.",
+          "chinese": "我覺得奧斯曼建築迷人。"
+        },
+        {
+          "french": "Cette bande-annonce me donne envie de voir le film.",
+          "chinese": "預告片讓我想看電影。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_grammar_005",
+      "title_fr": "Pronoms COD, COI et en",
+      "title_zh": "直接、間接受詞及 en",
+      "level": "A2–B1",
+      "explanation_zh": "COD 直接代替受詞，COI 可代替 à + 人；en 可代替 de + 事物。",
+      "formation": "me/te/le/la/nous/vous/les; lui/leur; en",
+      "usage": "COD 直接代替受詞，COI 可代替 à + 人；en 可代替 de + 事物。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Je la comprends mieux.",
+          "chinese": "我更理解她。"
+        },
+        {
+          "french": "On peut en parler.",
+          "chinese": "我們可以談論那些影片。"
+        },
+        {
+          "french": "La musique lui donne une ambiance unique.",
+          "chinese": "配樂給電影獨特氛圍。"
+        },
+        {
+          "french": "Le réalisateur nous les présente très bien.",
+          "chinese": "導演把他們呈現給我們。"
+        },
+        {
+          "french": "Ne leur répondez pas.",
+          "chinese": "不要回覆他們。"
+        }
+      ],
+      "comparisons": [
+        "plaire à quelqu’un：Ce film m’a beaucoup plu，電影是主詞。"
+      ],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "interests_and_opinions_grammar_006",
+      "title_fr": "Les pronoms possessifs",
+      "title_zh": "物主代名詞",
+      "level": "B1",
+      "explanation_zh": "les miens 在文章中代替 mes petits-enfants，避免重複。",
+      "formation": "les miens",
+      "usage": "les miens 在文章中代替 mes petits-enfants，避免重複。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Les miens sont sur Facebook.",
+          "chinese": "我的孫子女在 Facebook 上。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_grammar_007",
+      "title_fr": "Le subjonctif présent",
+      "title_zh": "現在虛擬式",
+      "level": "B1",
+      "explanation_zh": "必要性及主觀評價常要求虛擬式；肯定的 c’est vrai que 通常接直陳式。",
+      "formation": "Il faut que / C’est normal que / C’est très bien que + sujet + subjonctif",
+      "usage": "必要性及主觀評價常要求虛擬式；肯定的 c’est vrai que 通常接直陳式。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "C’est normal qu’on soit sur les réseaux sociaux.",
+          "chinese": "使用社群媒體很正常。"
+        },
+        {
+          "french": "Il faut que les grands-parents connaissent l’univers de leurs petits-enfants.",
+          "chinese": "祖父母需要了解孫子女的世界。"
+        },
+        {
+          "french": "C’est très bien que les personnes âgées soient plus connectées.",
+          "chinese": "年長者更常使用網路是好事。"
+        },
+        {
+          "french": "Il faut que tu fasses attention.",
+          "chinese": "你必須小心。"
+        },
+        {
+          "french": "C’est important que tu sois là.",
+          "chinese": "你在場很重要。"
+        },
+        {
+          "french": "C’est vrai que c’est difficile.",
+          "chinese": "這確實很難。"
+        }
+      ],
+      "comparisons": [
+        "Il faut apprendre：一般必要性；Il faut que tu apprennes：指定主詞。"
+      ],
+      "common_mistakes": [
+        "connaissent 與直陳式拼法相同，但此處是虛擬式。"
+      ],
+      "exceptions": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_grammar_008",
+      "title_fr": "Quantité et degré",
+      "title_zh": "數量、年齡與程度",
+      "level": "A2",
+      "explanation_zh": "名詞後第一個 de 引入年齡描述；plus de / moins de 表示超過或少於。",
+      "formation": "nom + de + plus/moins de + nombre; de plus en plus + adjectif",
+      "usage": "名詞後第一個 de 引入年齡描述；plus de / moins de 表示超過或少於。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Les personnes de plus de 60 ans.",
+          "chinese": "超過六十歲的人。"
+        },
+        {
+          "french": "J’ai plus de 20 ans.",
+          "chinese": "我超過二十歲。"
+        },
+        {
+          "french": "Les enfants de 5 à 10 ans.",
+          "chinese": "五至十歲兒童。"
+        },
+        {
+          "french": "Ils sont de plus en plus nombreux.",
+          "chinese": "他們越來越多。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_grammar_009",
+      "title_fr": "La négation renforcée",
+      "title_zh": "強烈否定",
+      "level": "A2",
+      "explanation_zh": "pas du tout 比一般 pas 更強。",
+      "formation": "ne + auxiliaire/verbe + pas du tout",
+      "usage": "pas du tout 比一般 pas 更強。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Je n’ai pas du tout aimé.",
+          "chinese": "我完全不喜歡。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_grammar_010",
+      "title_fr": "La nécessité",
+      "title_zh": "必要性",
+      "level": "A2",
+      "explanation_zh": "nécessaire 表示必要；indispensable 表示不可或缺；obligatoire 表示強制。",
+      "formation": "C’est + adjectif; indispensable à + nom",
+      "usage": "nécessaire 表示必要；indispensable 表示不可或缺；obligatoire 表示強制。",
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "L’eau est indispensable à la vie.",
+          "chinese": "水對生命不可或缺。"
+        },
+        {
+          "french": "Un téléphone est utile, mais ce n’est pas indispensable.",
+          "chinese": "手機實用但非必需。"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": "assistant"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "interests_and_opinions_expressions_001",
+      "french": "Ça m'intéresse !",
+      "chinese": "我有興趣！",
+      "english": "I'm interested!",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_002",
+      "french": "Ça nous intéresse !",
+      "chinese": "我們有興趣！",
+      "english": "We're interested!",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_003",
+      "french": "Ça t'intéresse de venir avec nous ?",
+      "chinese": "你有興趣跟我們一起來嗎？",
+      "english": "Are you interested in coming with us?",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_004",
+      "french": "Je m'intéresse à la photographie.",
+      "chinese": "我對攝影感興趣。",
+      "english": "I'm interested in photography.",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_005",
+      "french": "Je suis curieuse de savoir comment ça fonctionne.",
+      "chinese": "我很好奇這怎麼運作。",
+      "english": "I'm curious to know how it works.",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_006",
+      "french": "Je suis intéressé(e) par ce projet.",
+      "chinese": "我對這個專案有興趣。",
+      "english": "I'm interested in this project.",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_007",
+      "french": "Je suis passionnée par l'art.",
+      "chinese": "我對藝術充滿熱情。",
+      "english": "I'm passionate about art.",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_008",
+      "french": "Je suis fascinée par cette œuvre.",
+      "chinese": "我被這件作品吸引。",
+      "english": "I'm fascinated by this artwork.",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_009",
+      "french": "Ça me passionne !",
+      "chinese": "這讓我著迷！",
+      "english": "I'm passionate about it!",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_010",
+      "french": "Ça me fascine !",
+      "chinese": "這讓我著迷！",
+      "english": "It fascinates me!",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_011",
+      "french": "C'est passionnant !",
+      "chinese": "這很精彩！",
+      "english": "It's engaging!",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_012",
+      "french": "C'est fascinant !",
+      "chinese": "這令人著迷！",
+      "english": "It's fascinating!",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_013",
+      "french": "C'est intéressant !",
+      "chinese": "這很有趣！",
+      "english": "It's interesting!",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_014",
+      "french": "Quel est ton avis sur ce film ?",
+      "chinese": "你對電影有什麼看法？",
+      "english": "What's your opinion of this film?",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_015",
+      "french": "Tu en penses quoi ?",
+      "chinese": "你覺得怎樣？",
+      "english": "What do you think?",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_016",
+      "french": "J'aimerais avoir ton avis.",
+      "chinese": "我想聽你的意見。",
+      "english": "I'd like your opinion.",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_017",
+      "french": "Selon moi, ce film n'est pas réaliste.",
+      "chinese": "依我看電影不夠逼真。",
+      "english": "In my opinion, this film isn't realistic.",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_018",
+      "french": "Je trouve ce film intéressant.",
+      "chinese": "我覺得電影有趣。",
+      "english": "I find this film interesting.",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_019",
+      "french": "Je l'ai trouvé nul.",
+      "chinese": "我覺得它很爛。",
+      "english": "I thought it was terrible.",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_020",
+      "french": "Ce film m'a beaucoup plu.",
+      "chinese": "我非常喜歡這部電影。",
+      "english": "I really enjoyed this film.",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_021",
+      "french": "Je le recommande à tout le monde.",
+      "chinese": "我推薦給所有人。",
+      "english": "I recommend it to everyone.",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_022",
+      "french": "Je n'ai pas du tout aimé.",
+      "chinese": "我完全不喜歡。",
+      "english": "I didn't like it at all.",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_023",
+      "french": "Ça a l'air intéressant !",
+      "chinese": "看起來很有趣！",
+      "english": "It looks interesting!",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_024",
+      "french": "Ça a l'air bizarre.",
+      "chinese": "看起來很奇怪。",
+      "english": "It looks strange.",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_025",
+      "french": "Ça a l'air ennuyeux.",
+      "chinese": "看起來很無聊。",
+      "english": "It looks boring.",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_026",
+      "french": "C'est une bonne surprise !",
+      "chinese": "真是驚喜！",
+      "english": "It's a pleasant surprise!",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_027",
+      "french": "C'est impressionnant !",
+      "chinese": "真震撼！",
+      "english": "It's impressive!",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_028",
+      "french": "C'est très bien filmé !",
+      "chinese": "拍得很好！",
+      "english": "It's beautifully filmed!",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_029",
+      "french": "C'est passionnant du début à la fin.",
+      "chinese": "從頭到尾都精彩。",
+      "english": "It's engaging from beginning to end.",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_030",
+      "french": "Ce n'est pas indispensable.",
+      "chinese": "這不是非有不可的。",
+      "english": "It's not essential.",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_031",
+      "french": "Ce n'est pas obligatoire.",
+      "chinese": "這不是強制的。",
+      "english": "It's not mandatory.",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_032",
+      "french": "C'est nécessaire.",
+      "chinese": "這是必要的。",
+      "english": "It's necessary.",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_033",
+      "french": "Il faut faire attention aux fausses informations.",
+      "chinese": "必須注意假資訊。",
+      "english": "We must watch out for false information.",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_034",
+      "french": "Ça me donne envie de voyager.",
+      "chinese": "這讓我想旅行。",
+      "english": "It makes me want to travel.",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_035",
+      "french": "Ça me donne envie de manger.",
+      "chinese": "這讓我想吃東西。",
+      "english": "It makes me want to eat.",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_036",
+      "french": "Ça me donne envie de pleurer.",
+      "chinese": "這讓我想哭。",
+      "english": "It makes me want to cry.",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_037",
+      "french": "Ça ne me donne pas envie.",
+      "chinese": "這不會讓我想嘗試。",
+      "english": "It doesn't make me want to.",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_038",
+      "french": "J'ai laissé un avis sur Google.",
+      "chinese": "我在 Google 留下評價。",
+      "english": "I left a review on Google.",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_039",
+      "french": "Tu as vu la bande-annonce ?",
+      "chinese": "你看過預告片嗎？",
+      "english": "Have you seen the trailer?",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_expressions_040",
+      "french": "Les effets spéciaux rendent le film plus réaliste.",
+      "chinese": "特效讓電影更逼真。",
+      "english": "Special effects make the film more realistic.",
+      "context": null,
+      "pattern": null,
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    }
+  ],
+  "corrections": [
+    {
+      "id": "interests_and_opinions_corrections_001",
+      "original": "Une bonde-annonce",
+      "corrected": "Une bande-annonce",
+      "chinese": "預告片",
+      "explanation_zh": "正確拼字為 bande-annonce。",
+      "error_type": "spelling",
+      "grammar_id": null,
+      "correction_type": "actual_error"
+    }
+  ],
+  "learning_notes": [
+    {
+      "id": "interests_and_opinions_learning_notes_001",
+      "title": "詞義比較",
+      "content_zh": "avis 是個人看法；critique 可為評論或批評，也可指評論家（un/une critique）；critiquer 是動詞。評論不必然負面。puriste 重視正統，perfectionniste 追求完美。",
+      "examples": [
+        "Il est critique de cinéma.",
+        "Elle est critique d’art.",
+        "Je suis un puriste du café."
+      ],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_learning_notes_002",
+      "title": "發音與文化",
+      "content_zh": "curieux /ky.ʁjø/、passionnant /pa.sjɔ.nɑ̃/、fascinant /fa.si.nɑ̃/、puriste /py.ʁist/、bande-annonce /bɑ̃.d‿a.nɔ̃s/；les effets spéciaux /le.z‿e.fɛ spe.sjo/ 有冠詞連音。奧斯曼式建築是巴黎建築詞彙。",
+      "examples": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "interests_and_opinions_learning_notes_003",
+      "title": "課文原句：社群媒體",
+      "content_zh": "保留閱讀材料中的句型，不收錄測驗。",
+      "examples": [
+        "Elle était curieuse de savoir comment tout ça fonctionnait.",
+        "Elle a ouvert un compte Facebook pour parler avec ses amies.",
+        "Elle veut savoir ce que font les jeunes et pourquoi ils passent tout leur temps sur ces réseaux.",
+        "Mon fils m’a montré comment ça marche.",
+        "Ça me passionne d’être en contact avec cette génération !"
+      ],
+      "source_type": "textbook"
+    },
+    {
+      "id": "interests_and_opinions_learning_notes_004",
+      "title": "課文原句：電影評價",
+      "content_zh": "保留影評語料，非真實電影資訊查證。",
+      "examples": [
+        "Les effets spéciaux sont magnifiques et la musique lui donne une ambiance unique.",
+        "Mes amis m’ont conseillé ce film, mais je n’ai pas du tout aimé.",
+        "Le scénario est mauvais et très difficile à comprendre.",
+        "Les acteurs sont formidables et le réalisateur nous les présente très bien.",
+        "Les scènes d’action sont trop longues et je les ai trouvées sans intérêt."
+      ],
+      "source_type": "textbook"
+    }
+  ],
+  "unverified_content": [
+    {
+      "content": "第一個 de 的原始指涉",
+      "reason": "沒有選取文字；先前 AI 假設是年齡句型。"
+    },
+    {
+      "content": "Le succès des podcasts / Sciences et réseaux sociaux",
+      "reason": "照片僅有開頭或裁切內容。"
+    },
+    {
+      "content": "白板右側",
+      "reason": "裁切，未補寫。"
+    }
+  ]
+}

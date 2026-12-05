@@ -1,0 +1,1670 @@
+{
+  "schema_version": "1.0.0",
+  "unit_id": "03",
+  "title_fr": "Comme à la maison",
+  "level": "A2",
+  "learning_objectives": [
+    "描述住處",
+    "租屋",
+    "表達失望",
+    "安慰他人"
+  ],
+  "grammar": [
+    {
+      "id": "u03-g01",
+      "title_fr": "Les pronoms relatifs qui, que, où",
+      "title_en": "Relative pronouns",
+      "title_zh_tw": "關係代名詞",
+      "explanation_zh_tw": "關係代名詞用來連接兩個子句，避免重複名詞。",
+      "rules": [
+        {
+          "pattern": "qui + verbe",
+          "explanation_zh_tw": "qui 是關係子句的主詞。"
+        },
+        {
+          "pattern": "que/qu’ + sujet + verbe",
+          "explanation_zh_tw": "que 是關係子句的直接受詞；母音前縮寫 qu’。"
+        },
+        {
+          "pattern": "où + sujet + verbe",
+          "explanation_zh_tw": "où 代換地點或時間。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Je cherche un appartement qui est lumineux.",
+          "en": "I’m looking for a flat that is bright.",
+          "zh_tw": "我在找採光好的公寓。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "qui"
+            }
+          ]
+        },
+        {
+          "fr": "Voici le logement que j’ai visité.",
+          "en": "Here is the accommodation I visited.",
+          "zh_tw": "這是我參觀過的住處。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "que"
+            }
+          ]
+        },
+        {
+          "fr": "C’est le quartier où j’habite.",
+          "en": "This is the neighbourhood where I live.",
+          "zh_tw": "這是我居住的街區。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "où"
+            }
+          ]
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Un appartement que est grand.",
+          "correct": "Un appartement qui est grand.",
+          "why_zh_tw": "關係代名詞作主詞用 qui。"
+        }
+      ],
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u03-g02",
+      "title_fr": "La comparaison",
+      "title_en": "Comparisons",
+      "title_zh_tw": "比較級",
+      "explanation_zh_tw": "比較形容詞、副詞、動詞和名詞的程度或數量。",
+      "rules": [
+        {
+          "pattern": "plus / moins + adjectif/adverbe + que",
+          "explanation_zh_tw": "比……更／較不……。"
+        },
+        {
+          "pattern": "verbe + plus / moins + que",
+          "explanation_zh_tw": "比較動作程度或頻率。"
+        },
+        {
+          "pattern": "plus de / moins de + nom + que",
+          "explanation_zh_tw": "比較數量，名詞前須加 de。"
+        },
+        {
+          "pattern": "bon → meilleur(e)(s) ; bien → mieux",
+          "explanation_zh_tw": "不規則比較級，meilleur 是形容詞，mieux 是副詞。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Ce studio est moins cher que l’autre.",
+          "en": "This studio is cheaper than the other one.",
+          "zh_tw": "這間套房比較便宜。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "moins"
+            },
+            {
+              "kind": "structure",
+              "text": "que"
+            }
+          ]
+        },
+        {
+          "fr": "Il y a plus de meubles ici que chez moi.",
+          "en": "There is more furniture here than at my place.",
+          "zh_tw": "這裡家具比我家多。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "plus de"
+            },
+            {
+              "kind": "structure",
+              "text": "que"
+            }
+          ]
+        },
+        {
+          "fr": "Elle cuisine mieux que moi.",
+          "en": "She cooks better than I do.",
+          "zh_tw": "她煮飯比我好。",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "mieux"
+            },
+            {
+              "kind": "structure",
+              "text": "que"
+            }
+          ]
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "C’est plus bon.",
+          "correct": "C’est meilleur.",
+          "why_zh_tw": "bon 的比較級為 meilleur。"
+        },
+        {
+          "incorrect": "J’ai plus livres que toi.",
+          "correct": "J’ai plus de livres que toi.",
+          "why_zh_tw": "名詞前加 de。"
+        }
+      ],
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u03-g03",
+      "title_fr": "La condition",
+      "title_en": "Expressing conditions",
+      "title_zh_tw": "條件表達",
+      "explanation_zh_tw": "以 si 引出條件，用於鄰居互助、租屋或日常建議。",
+      "rules": [
+        {
+          "pattern": "si + présent, présent",
+          "explanation_zh_tw": "描述一般條件和結果。"
+        },
+        {
+          "pattern": "si + présent, impératif",
+          "explanation_zh_tw": "提出具體指示或要求。"
+        },
+        {
+          "pattern": "si + présent, futur",
+          "explanation_zh_tw": "表示條件成立時的未來結果；Unit 5 深入。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Si tu vois mon chat, appelle-moi.",
+          "en": "If you see my cat, call me.",
+          "zh_tw": "如果看到我的貓，打給我。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Si"
+            },
+            {
+              "kind": "form",
+              "text": "vois"
+            },
+            {
+              "kind": "form",
+              "text": "appelle"
+            }
+          ]
+        },
+        {
+          "fr": "Si tu veux, on visite l’appartement ensemble.",
+          "en": "If you want, we can visit the flat together.",
+          "zh_tw": "如果你願意，我們一起看房。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Si"
+            },
+            {
+              "kind": "form",
+              "text": "veux"
+            },
+            {
+              "kind": "form",
+              "text": "visite"
+            }
+          ]
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Si tu verras mon chat, appelle-moi.",
+          "correct": "Si tu vois mon chat, appelle-moi.",
+          "why_zh_tw": "此類 si 條件子句用現在式。"
+        }
+      ],
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "readings": [
+    {
+      "id": "u03-a",
+      "document_label": "A",
+      "title_fr": "Étudiants : comment trouver un toit ?",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "33 % des étudiants habitent chez leurs parents, 33 % vivent en location (seuls ou en couple) et 12 % sont en résidence universitaire. Ce n’est pas toujours facile de chercher un logement, mais il existe des bons plans pour trouver une location bon marché. Vous pouvez, par exemple, regarder sur la plateforme web de votre université. Il y a souvent des offres intéressantes qui mettent en contact propriétaires et futurs locataires.",
+          "en": "Thirty-three percent of students live with their parents, 33% rent accommodation (alone or as a couple) and 12% live in university residences. Finding accommodation is not always easy, but there are good ways to find affordable rentals. You can, for example, look on your university’s online platform. There are often interesting offers that connect landlords and prospective tenants.",
+          "zh_tw": "學生住宿選擇；bon marché 是便宜的，mettre en contact 是讓雙方取得聯繫。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Vous pouvez partager un appartement avec un ou plusieurs colocataires. Ces colocataires peuvent être des amis ou des personnes que vous ne connaissez pas. Il y a beaucoup d’offres (voir, par exemple, le site Internet lacartedescolocs) et cela permet d’avoir un logement plus grand et moins cher. Une colocation qui se passe bien permet aussi de partager de bons moments.",
+          "en": "You can share an apartment with one or more flatmates. These flatmates may be friends or people you do not know. There are many listings (see, for example, the website lacartedescolocs), and this makes it possible to have bigger, cheaper accommodation. A shared living arrangement that goes well also allows you to share good times.",
+          "zh_tw": "合租可以降低租金、增加空間；que 是關係子句的受詞，qui 是主詞。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Une autre possibilité est de chercher à l’extérieur de la ville. À la campagne, les logements sont souvent moins chers. L’association d’agriculteurs Campus Vert propose des studios, T1 ou T2, de 20 à 40 mètres carrés, aménagés dans des fermes, donc en pleine nature.",
+          "en": "Another possibility is to look outside the city. In the countryside, accommodation is often cheaper. The farmers’ association Campus Vert offers studios and one- or two-main-room apartments of 20 to 40 square metres, fitted out on farms, right in the middle of nature.",
+          "zh_tw": "郊區、農場住宿通常較便宜。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Avec la cohabitation intergénérationnelle, une personne âgée vous propose une chambre gratuite ou à faible loyer, en échange de votre présence et de petits services comme s’occuper du courrier ou des plantes. C’est une solution pratique pour tout le monde.",
+          "en": "With intergenerational cohabitation, an older person offers you a free or low-rent room in exchange for your presence and small services such as taking care of the mail or plants. It is a practical solution for everyone.",
+          "zh_tw": "跨世代共居；en échange de 是以……作為交換。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Et enfin, il y a les foyers pour jeunes travailleurs, accessibles aux personnes de 16 à 30 ans. Ce sont des lieux très agréables où on trouve beaucoup de jeunes actifs, mais aussi des stagiaires et des étudiants étrangers. Les foyers sont de bons endroits pour se faire des amis.",
+          "en": "Finally, there are hostels for young workers, open to people aged 16 to 30. They are pleasant places where you find many young people in employment, as well as interns and international students. These residences are good places to make friends.",
+          "zh_tw": "青年工作者住宿；où 指地點，se faire des amis 是交朋友。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "qui / que / où",
+        "comparaison"
+      ],
+      "translation_status": "full_text_translated",
+      "pairs": [
+        [
+          "33 % des étudiants habitent chez leurs parents, 33 % vivent en location (seuls ou en couple) et 12 % sont en résidence universitaire. Ce n’est pas toujours facile de chercher un logement, mais il existe des bons plans pour trouver une location bon marché. Vous pouvez, par exemple, regarder sur la plateforme web de votre université. Il y a souvent des offres intéressantes qui mettent en contact propriétaires et futurs locataires.",
+          "Thirty-three percent of students live with their parents, 33% rent accommodation (alone or as a couple) and 12% live in university residences. Finding accommodation is not always easy, but there are good ways to find affordable rentals. You can, for example, look on your university’s online platform. There are often interesting offers that connect landlords and prospective tenants."
+        ],
+        [
+          "Vous pouvez partager un appartement avec un ou plusieurs colocataires. Ces colocataires peuvent être des amis ou des personnes que vous ne connaissez pas. Il y a beaucoup d’offres (voir, par exemple, le site Internet lacartedescolocs) et cela permet d’avoir un logement plus grand et moins cher. Une colocation qui se passe bien permet aussi de partager de bons moments.",
+          "You can share an apartment with one or more flatmates. These flatmates may be friends or people you do not know. There are many listings (see, for example, the website lacartedescolocs), and this makes it possible to have bigger, cheaper accommodation. A shared living arrangement that goes well also allows you to share good times."
+        ],
+        [
+          "Une autre possibilité est de chercher à l’extérieur de la ville. À la campagne, les logements sont souvent moins chers. L’association d’agriculteurs Campus Vert propose des studios, T1 ou T2, de 20 à 40 mètres carrés, aménagés dans des fermes, donc en pleine nature.",
+          "Another possibility is to look outside the city. In the countryside, accommodation is often cheaper. The farmers’ association Campus Vert offers studios and one- or two-main-room apartments of 20 to 40 square metres, fitted out on farms, right in the middle of nature."
+        ],
+        [
+          "Avec la cohabitation intergénérationnelle, une personne âgée vous propose une chambre gratuite ou à faible loyer, en échange de votre présence et de petits services comme s’occuper du courrier ou des plantes. C’est une solution pratique pour tout le monde.",
+          "With intergenerational cohabitation, an older person offers you a free or low-rent room in exchange for your presence and small services such as taking care of the mail or plants. It is a practical solution for everyone."
+        ],
+        [
+          "Et enfin, il y a les foyers pour jeunes travailleurs, accessibles aux personnes de 16 à 30 ans. Ce sont des lieux très agréables où on trouve beaucoup de jeunes actifs, mais aussi des stagiaires et des étudiants étrangers. Les foyers sont de bons endroits pour se faire des amis.",
+          "Finally, there are hostels for young workers, open to people aged 16 to 30. They are pleasant places where you find many young people in employment, as well as interns and international students. These residences are good places to make friends."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "33 % des étudiants habitent chez leurs parents, 33 % vivent en location (seuls ou en couple) et 12 % sont en résidence universitaire. ",
+            "Thirty-three percent of students live with their parents, 33% rent accommodation (alone or as a couple) and 12% live in university residences. "
+          ],
+          [
+            "Ce n’est pas toujours facile de chercher un logement, mais il existe des bons plans pour trouver une location bon marché. ",
+            "Finding accommodation is not always easy, but there are good ways to find affordable rentals. "
+          ],
+          [
+            "Vous pouvez, par exemple, regarder sur la plateforme web de votre université. ",
+            "You can, for example, look on your university’s online platform. "
+          ],
+          [
+            "Il y a souvent des offres intéressantes qui mettent en contact propriétaires et futurs locataires.",
+            "There are often interesting offers that connect landlords and prospective tenants."
+          ]
+        ],
+        [
+          [
+            "Vous pouvez partager un appartement avec un ou plusieurs colocataires. ",
+            "You can share an apartment with one or more flatmates. "
+          ],
+          [
+            "Ces colocataires peuvent être des amis ou des personnes que vous ne connaissez pas. ",
+            "These flatmates may be friends or people you do not know. "
+          ],
+          [
+            "Il y a beaucoup d’offres (voir, par exemple, le site Internet lacartedescolocs) et cela permet d’avoir un logement plus grand et moins cher. ",
+            "There are many listings (see, for example, the website lacartedescolocs), and this makes it possible to have bigger, cheaper accommodation. "
+          ],
+          [
+            "Une colocation qui se passe bien permet aussi de partager de bons moments.",
+            "A shared living arrangement that goes well also allows you to share good times."
+          ]
+        ],
+        [
+          [
+            "Une autre possibilité est de chercher à l’extérieur de la ville. ",
+            "Another possibility is to look outside the city. "
+          ],
+          [
+            "À la campagne, les logements sont souvent moins chers. ",
+            "In the countryside, accommodation is often cheaper. "
+          ],
+          [
+            "L’association d’agriculteurs Campus Vert propose des studios, T1 ou T2, de 20 à 40 mètres carrés, aménagés dans des fermes, donc en pleine nature.",
+            "The farmers’ association Campus Vert offers studios and one- or two-main-room apartments of 20 to 40 square metres, fitted out on farms, right in the middle of nature."
+          ]
+        ],
+        [
+          [
+            "Avec la cohabitation intergénérationnelle, une personne âgée vous propose une chambre gratuite ou à faible loyer, en échange de votre présence et de petits services comme s’occuper du courrier ou des plantes. ",
+            "With intergenerational cohabitation, an older person offers you a free or low-rent room in exchange for your presence and small services such as taking care of the mail or plants. "
+          ],
+          [
+            "C’est une solution pratique pour tout le monde.",
+            "It is a practical solution for everyone."
+          ]
+        ],
+        [
+          [
+            "Et enfin, il y a les foyers pour jeunes travailleurs, accessibles aux personnes de 16 à 30 ans. ",
+            "Finally, there are hostels for young workers, open to people aged 16 to 30. "
+          ],
+          [
+            "Ce sont des lieux très agréables où on trouve beaucoup de jeunes actifs, mais aussi des stagiaires et des étudiants étrangers. ",
+            "They are pleasant places where you find many young people in employment, as well as interns and international students. "
+          ],
+          [
+            "Les foyers sont de bons endroits pour se faire des amis.",
+            "These residences are good places to make friends."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "u03-b",
+      "document_label": "B",
+      "title_fr": "À louer",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Studio très clair. Studio de 33 m² à louer dans un quartier calme. Aménagé dans un ancien grenier, au quatrième étage sans ascenseur, très clair. Une grande pièce principale avec une cuisine américaine et une salle d’eau. 580 € par mois charges comprises.",
+          "en": "Very bright studio. A 33-square-metre studio for rent in a quiet neighbourhood. Converted from a former attic, on the fourth floor without a lift, very bright. A large main room with an open-plan kitchen and a shower room. €580 per month, charges included.",
+          "zh_tw": "租屋廣告；charges comprises 表示包含管理雜費。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Magnifique T2 rénové. Loue appartement deux pièces rénové dans un bel immeuble ancien du centre-ville, avec une cave. Il comprend une chambre avec un coin bureau, un séjour, une petite cuisine équipée, une salle de bain et un balcon. Loyer de 895 € par mois.",
+          "en": "Magnificent renovated two-room apartment. Renovated two-room apartment for rent in a beautiful old building in the city centre, with a cellar. It includes a bedroom with a desk area, a living room, a small fitted kitchen, a bathroom and a balcony. Rent of €895 per month.",
+          "zh_tw": "T2 是兩個主要房間；comprendre 在這裡指包含。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Coliving à Marseille. Située à proximité du port, cette maison neuve propose 18 chambres et studios meublés en location. Ses espaces communs sont : deux cuisines, un salon / salle à manger confortable, une véranda et une buanderie, un garage et un grand jardin. De 650 € à 1090 € par mois.",
+          "en": "Coliving in Marseille. Located near the port, this new house offers 18 furnished rooms and studios for rent. Its shared spaces are two kitchens, a comfortable living/dining room, a veranda and a laundry room, a garage and a large garden. From €650 to €1,090 per month.",
+          "zh_tw": "共居空間；meublé 是附家具的，à proximité de 是靠近。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "adjectifs",
+        "loyer"
+      ],
+      "translation_status": "full_text_translated",
+      "pairs": [
+        [
+          "Studio très clair. Studio de 33 m² à louer dans un quartier calme. Aménagé dans un ancien grenier, au quatrième étage sans ascenseur, très clair. Une grande pièce principale avec une cuisine américaine et une salle d’eau. 580 € par mois charges comprises.",
+          "Very bright studio. A 33-square-metre studio for rent in a quiet neighbourhood. Converted from a former attic, on the fourth floor without a lift, very bright. A large main room with an open-plan kitchen and a shower room. €580 per month, charges included."
+        ],
+        [
+          "Magnifique T2 rénové. Loue appartement deux pièces rénové dans un bel immeuble ancien du centre-ville, avec une cave. Il comprend une chambre avec un coin bureau, un séjour, une petite cuisine équipée, une salle de bain et un balcon. Loyer de 895 € par mois.",
+          "Magnificent renovated two-room apartment. Renovated two-room apartment for rent in a beautiful old building in the city centre, with a cellar. It includes a bedroom with a desk area, a living room, a small fitted kitchen, a bathroom and a balcony. Rent of €895 per month."
+        ],
+        [
+          "Coliving à Marseille. Située à proximité du port, cette maison neuve propose 18 chambres et studios meublés en location. Ses espaces communs sont : deux cuisines, un salon / salle à manger confortable, une véranda et une buanderie, un garage et un grand jardin. De 650 € à 1090 € par mois.",
+          "Coliving in Marseille. Located near the port, this new house offers 18 furnished rooms and studios for rent. Its shared spaces are two kitchens, a comfortable living/dining room, a veranda and a laundry room, a garage and a large garden. From €650 to €1,090 per month."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Studio très clair. ",
+            "Very bright studio. "
+          ],
+          [
+            "Studio de 33 m² à louer dans un quartier calme. ",
+            "A 33-square-metre studio for rent in a quiet neighbourhood. "
+          ],
+          [
+            "Aménagé dans un ancien grenier, au quatrième étage sans ascenseur, très clair. ",
+            "Converted from a former attic, on the fourth floor without a lift, very bright. "
+          ],
+          [
+            "Une grande pièce principale avec une cuisine américaine et une salle d’eau. ",
+            "A large main room with an open-plan kitchen and a shower room. "
+          ],
+          [
+            "580 € par mois charges comprises.",
+            "€580 per month, charges included."
+          ]
+        ],
+        [
+          [
+            "Magnifique T2 rénové. ",
+            "Magnificent renovated two-room apartment. "
+          ],
+          [
+            "Loue appartement deux pièces rénové dans un bel immeuble ancien du centre-ville, avec une cave. ",
+            "Renovated two-room apartment for rent in a beautiful old building in the city centre, with a cellar. "
+          ],
+          [
+            "Il comprend une chambre avec un coin bureau, un séjour, une petite cuisine équipée, une salle de bain et un balcon. ",
+            "It includes a bedroom with a desk area, a living room, a small fitted kitchen, a bathroom and a balcony. "
+          ],
+          [
+            "Loyer de 895 € par mois.",
+            "Rent of €895 per month."
+          ]
+        ],
+        [
+          [
+            "Coliving à Marseille. ",
+            "Coliving in Marseille. "
+          ],
+          [
+            "Située à proximité du port, cette maison neuve propose 18 chambres et studios meublés en location. ",
+            "Located near the port, this new house offers 18 furnished rooms and studios for rent. "
+          ],
+          [
+            "Ses espaces communs sont : deux cuisines, un salon / salle à manger confortable, une véranda et une buanderie, un garage et un grand jardin. ",
+            "Its shared spaces are two kitchens, a comfortable living/dining room, a veranda and a laundry room, a garage and a large garden. "
+          ],
+          [
+            "De 650 € à 1090 € par mois.",
+            "From €650 to €1,090 per month."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "u03-c",
+      "document_label": "C",
+      "title_fr": "Je suis intéressé par votre annonce",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Une personne contacte un interlocuteur au sujet d’une annonce immobilière et demande des informations sur le logement et la visite.",
+          "en": "Someone contacts another person about a property listing and asks about the accommodation and a viewing.",
+          "zh_tw": "詢問租屋廣告、房屋資訊與看房安排。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "interrogation",
+        "être intéressé par"
+      ],
+      "translation_status": "summary_only",
+      "pairs": [
+        [
+          "Une personne contacte un interlocuteur au sujet d’une annonce immobilière et demande des informations sur le logement et la visite.",
+          "Someone contacts another person about a property listing and asks about the accommodation and a viewing."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Une personne contacte un interlocuteur au sujet d’une annonce immobilière et demande des informations sur le logement et la visite.",
+            "Someone contacts another person about a property listing and asks about the accommodation and a viewing."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "u03-d",
+      "document_label": "D",
+      "title_fr": "Cent jours en bateau",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "À 40 ans, Marie part faire une croisière « Tour du monde » de 100 jours. Elle va traverser 7 mers, 5 continents et plus de 10 pays. Pendant ce voyage, elle va loger seule dans une cabine de bateau.",
+          "en": "At the age of 40, Marie sets off on a 100-day round-the-world cruise. She is going to cross seven seas, five continents and more than ten countries. During this trip, she will stay alone in a ship’s cabin.",
+          "zh_tw": "40 歲的 Marie 展開百日環球郵輪旅行。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "La cabine 578 est plus grande que les photos ne le laissaient paraître. Dès le premier coup d’œil, Marie décide qu’elle va s’y plaire. Un lit deux places recouvert d’une épaisse couette bleue, un bureau blanc et sa chaise, un sofa deux places, des placards, un téléviseur et son meuble, une table de chevet sur laquelle est posée une lampe, une salle d’eau, un petit réfrigérateur, une Tassimo et, luxe suprême : un balcon vitré meublé d’un transat, d’une table et deux chaises.",
+          "en": "Cabin 578 is bigger than the photographs suggested. At first glance, Marie decides she is going to like it there. A double bed covered with a thick blue duvet, a white desk and its chair, a two-seater sofa, cupboards, a television and its stand, a bedside table with a lamp on it, a shower room, a small refrigerator, a Tassimo coffee machine and, the ultimate luxury, a glass-fronted balcony furnished with a deckchair, a table and two chairs.",
+          "zh_tw": "比較級 plus grande que；dès le premier coup d’œil 是第一眼；s’y plaire 指喜歡待在那裡。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "comparaison"
+      ],
+      "translation_status": "full_text_translated",
+      "pairs": [
+        [
+          "À 40 ans, Marie part faire une croisière « Tour du monde » de 100 jours. Elle va traverser 7 mers, 5 continents et plus de 10 pays. Pendant ce voyage, elle va loger seule dans une cabine de bateau.",
+          "At the age of 40, Marie sets off on a 100-day round-the-world cruise. She is going to cross seven seas, five continents and more than ten countries. During this trip, she will stay alone in a ship’s cabin."
+        ],
+        [
+          "La cabine 578 est plus grande que les photos ne le laissaient paraître. Dès le premier coup d’œil, Marie décide qu’elle va s’y plaire. Un lit deux places recouvert d’une épaisse couette bleue, un bureau blanc et sa chaise, un sofa deux places, des placards, un téléviseur et son meuble, une table de chevet sur laquelle est posée une lampe, une salle d’eau, un petit réfrigérateur, une Tassimo et, luxe suprême : un balcon vitré meublé d’un transat, d’une table et deux chaises.",
+          "Cabin 578 is bigger than the photographs suggested. At first glance, Marie decides she is going to like it there. A double bed covered with a thick blue duvet, a white desk and its chair, a two-seater sofa, cupboards, a television and its stand, a bedside table with a lamp on it, a shower room, a small refrigerator, a Tassimo coffee machine and, the ultimate luxury, a glass-fronted balcony furnished with a deckchair, a table and two chairs."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "À 40 ans, Marie part faire une croisière « Tour du monde » de 100 jours. ",
+            "At the age of 40, Marie sets off on a 100-day round-the-world cruise. "
+          ],
+          [
+            "Elle va traverser 7 mers, 5 continents et plus de 10 pays. ",
+            "She is going to cross seven seas, five continents and more than ten countries. "
+          ],
+          [
+            "Pendant ce voyage, elle va loger seule dans une cabine de bateau.",
+            "During this trip, she will stay alone in a ship’s cabin."
+          ]
+        ],
+        [
+          [
+            "La cabine 578 est plus grande que les photos ne le laissaient paraître. ",
+            "Cabin 578 is bigger than the photographs suggested. "
+          ],
+          [
+            "Dès le premier coup d’œil, Marie décide qu’elle va s’y plaire. ",
+            "At first glance, Marie decides she is going to like it there. "
+          ],
+          [
+            "Un lit deux places recouvert d’une épaisse couette bleue, ",
+            "A double bed covered with a thick blue duvet, "
+          ],
+          [
+            "un bureau blanc et sa chaise, un sofa deux places, ",
+            "a white desk and its chair, a two-seater sofa, "
+          ],
+          [
+            "des placards, un téléviseur et son meuble, ",
+            "cupboards, a television and its stand, "
+          ],
+          [
+            "une table de chevet sur laquelle est posée une lampe, ",
+            "a bedside table with a lamp on it, "
+          ],
+          [
+            "une salle d’eau, un petit réfrigérateur, une Tassimo ",
+            "a shower room, a small refrigerator, a Tassimo coffee machine "
+          ],
+          [
+            "et, luxe suprême : un balcon vitré meublé d’un transat, d’une table et deux chaises.",
+            "and, the ultimate luxury, a glass-fronted balcony furnished with a deckchair, a table and two chairs."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "u03-e",
+      "document_label": "E",
+      "title_fr": "Vivre dans un bus",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Nina raconte qu’elle a quitté son appartement pour vivre avec son mari dans un bus aménagé. Elle décrit le confort et l’organisation de ce logement inhabituel.",
+          "en": "Nina explains that she left her flat to live in a converted bus with her husband. She describes the comfort and layout of this unusual home.",
+          "zh_tw": "Nina 分享與丈夫住在改裝巴士的生活與空間安排。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "comparaison",
+        "logement"
+      ],
+      "translation_status": "summary_only",
+      "pairs": [
+        [
+          "Nina raconte qu’elle a quitté son appartement pour vivre avec son mari dans un bus aménagé. Elle décrit le confort et l’organisation de ce logement inhabituel.",
+          "Nina explains that she left her flat to live in a converted bus with her husband. She describes the comfort and layout of this unusual home."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Nina raconte qu’elle a quitté son appartement pour vivre avec son mari dans un bus aménagé. ",
+            "Nina explains that she left her flat to live in a converted bus with her husband. "
+          ],
+          [
+            "Elle décrit le confort et l’organisation de ce logement inhabituel.",
+            "She describes the comfort and layout of this unusual home."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "u03-f",
+      "document_label": "F",
+      "title_fr": "L’architecture de Victor Horta",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "L’Art nouveau est un style artistique qu’on retrouve dans l’architecture et les arts décoratifs. Il s’inspire de la nature et il est souvent coloré. L’architecte Victor Horta a développé cet art en Belgique à la fin du 19e siècle et au début du 20e siècle. Visitez ses principales réalisations !",
+          "en": "Art Nouveau is an artistic style found in architecture and the decorative arts. It draws inspiration from nature and is often colourful. Architect Victor Horta developed this art in Belgium at the end of the 19th century and the beginning of the 20th century. Visit his main works!",
+          "zh_tw": "新藝術風格取材自然；s’inspirer de 是從……取得靈感。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "L’hôtel Tassel. La première grande œuvre de Victor Horta se situe dans un quartier populaire et vivant. On la considère comme l’œuvre fondatrice de l’Art nouveau à Bruxelles. Rue Paul-Émile Janson, 6.",
+          "en": "Hôtel Tassel. Victor Horta’s first major work is located in a lively working-class neighbourhood. It is considered the founding work of Art Nouveau in Brussels. 6 Rue Paul-Émile Janson.",
+          "zh_tw": "hôtel 在此是私人宅邸；considérer comme 是視為。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "L’hôtel Solvay. On peut admirer cette magnifique maison sur une avenue chic et commerçante. Depuis 2021, on peut aussi la visiter ! Avenue Louise, 224.",
+          "en": "Hôtel Solvay. You can admire this magnificent house on a stylish shopping avenue. Since 2021, it has also been possible to visit it! 224 Avenue Louise.",
+          "zh_tw": "描述地點與 depuis 的用法。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Le musée Horta. Dans une petite rue calme et tranquille, on peut découvrir la maison personnelle et l’atelier de Victor Horta. La maison a conservé une grande partie de sa décoration intérieure. Rue Américaine, 27.",
+          "en": "Horta Museum. In a small, peaceful street, you can discover Victor Horta’s own house and studio. The house has retained much of its interior decoration. 27 Rue Américaine.",
+          "zh_tw": "conserver 是保存；atelier 是工作室。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "L’hôtel Van Eetvelde. Ce superbe bâtiment se trouve au milieu d’espaces verts, près des immeubles de bureaux d’institutions européennes. Avenue Palmerston, 2-4.",
+          "en": "Hôtel Van Eetvelde. This superb building is surrounded by green spaces, near office buildings belonging to European institutions. 2–4 Avenue Palmerston.",
+          "zh_tw": "au milieu de 是在……中間。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Le Centre belge de la bande dessinée. On peut admirer ces grands magasins transformés en musée de la BD dans le centre historique de Bruxelles, dans un quartier ancien et animé. Rue des Sables, 20.",
+          "en": "Belgian Comic Strip Centre. You can admire these department stores converted into a comic strip museum in the historic centre of Brussels, in an old, lively neighbourhood. 20 Rue des Sables.",
+          "zh_tw": "transformé en 表示被改造成……。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "qui / où"
+      ],
+      "translation_status": "full_text_translated",
+      "pairs": [
+        [
+          "L’Art nouveau est un style artistique qu’on retrouve dans l’architecture et les arts décoratifs. Il s’inspire de la nature et il est souvent coloré. L’architecte Victor Horta a développé cet art en Belgique à la fin du 19e siècle et au début du 20e siècle. Visitez ses principales réalisations !",
+          "Art Nouveau is an artistic style found in architecture and the decorative arts. It draws inspiration from nature and is often colourful. Architect Victor Horta developed this art in Belgium at the end of the 19th century and the beginning of the 20th century. Visit his main works!"
+        ],
+        [
+          "L’hôtel Tassel. La première grande œuvre de Victor Horta se situe dans un quartier populaire et vivant. On la considère comme l’œuvre fondatrice de l’Art nouveau à Bruxelles. Rue Paul-Émile Janson, 6.",
+          "Hôtel Tassel. Victor Horta’s first major work is located in a lively working-class neighbourhood. It is considered the founding work of Art Nouveau in Brussels. 6 Rue Paul-Émile Janson."
+        ],
+        [
+          "L’hôtel Solvay. On peut admirer cette magnifique maison sur une avenue chic et commerçante. Depuis 2021, on peut aussi la visiter ! Avenue Louise, 224.",
+          "Hôtel Solvay. You can admire this magnificent house on a stylish shopping avenue. Since 2021, it has also been possible to visit it! 224 Avenue Louise."
+        ],
+        [
+          "Le musée Horta. Dans une petite rue calme et tranquille, on peut découvrir la maison personnelle et l’atelier de Victor Horta. La maison a conservé une grande partie de sa décoration intérieure. Rue Américaine, 27.",
+          "Horta Museum. In a small, peaceful street, you can discover Victor Horta’s own house and studio. The house has retained much of its interior decoration. 27 Rue Américaine."
+        ],
+        [
+          "L’hôtel Van Eetvelde. Ce superbe bâtiment se trouve au milieu d’espaces verts, près des immeubles de bureaux d’institutions européennes. Avenue Palmerston, 2-4.",
+          "Hôtel Van Eetvelde. This superb building is surrounded by green spaces, near office buildings belonging to European institutions. 2–4 Avenue Palmerston."
+        ],
+        [
+          "Le Centre belge de la bande dessinée. On peut admirer ces grands magasins transformés en musée de la BD dans le centre historique de Bruxelles, dans un quartier ancien et animé. Rue des Sables, 20.",
+          "Belgian Comic Strip Centre. You can admire these department stores converted into a comic strip museum in the historic centre of Brussels, in an old, lively neighbourhood. 20 Rue des Sables."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "L’Art nouveau est un style artistique qu’on retrouve dans l’architecture et les arts décoratifs. ",
+            "Art Nouveau is an artistic style found in architecture and the decorative arts. "
+          ],
+          [
+            "Il s’inspire de la nature et il est souvent coloré. ",
+            "It draws inspiration from nature and is often colourful. "
+          ],
+          [
+            "L’architecte Victor Horta a développé cet art en Belgique à la fin du 19e siècle et au début du 20e siècle. ",
+            "Architect Victor Horta developed this art in Belgium at the end of the 19th century and the beginning of the 20th century. "
+          ],
+          [
+            "Visitez ses principales réalisations !",
+            "Visit his main works!"
+          ]
+        ],
+        [
+          [
+            "L’hôtel Tassel. ",
+            "Hôtel Tassel. "
+          ],
+          [
+            "La première grande œuvre de Victor Horta se situe dans un quartier populaire et vivant. ",
+            "Victor Horta’s first major work is located in a lively working-class neighbourhood. "
+          ],
+          [
+            "On la considère comme l’œuvre fondatrice de l’Art nouveau à Bruxelles. ",
+            "It is considered the founding work of Art Nouveau in Brussels. "
+          ],
+          [
+            "Rue Paul-Émile Janson, 6.",
+            "6 Rue Paul-Émile Janson."
+          ]
+        ],
+        [
+          [
+            "L’hôtel Solvay. ",
+            "Hôtel Solvay. "
+          ],
+          [
+            "On peut admirer cette magnifique maison sur une avenue chic et commerçante. ",
+            "You can admire this magnificent house on a stylish shopping avenue. "
+          ],
+          [
+            "Depuis 2021, on peut aussi la visiter ! ",
+            "Since 2021, it has also been possible to visit it! "
+          ],
+          [
+            "Avenue Louise, 224.",
+            "224 Avenue Louise."
+          ]
+        ],
+        [
+          [
+            "Le musée Horta. ",
+            "Horta Museum. "
+          ],
+          [
+            "Dans une petite rue calme et tranquille, on peut découvrir la maison personnelle et l’atelier de Victor Horta. ",
+            "In a small, peaceful street, you can discover Victor Horta’s own house and studio. "
+          ],
+          [
+            "La maison a conservé une grande partie de sa décoration intérieure. ",
+            "The house has retained much of its interior decoration. "
+          ],
+          [
+            "Rue Américaine, 27.",
+            "27 Rue Américaine."
+          ]
+        ],
+        [
+          [
+            "L’hôtel Van Eetvelde. ",
+            "Hôtel Van Eetvelde. "
+          ],
+          [
+            "Ce superbe bâtiment se trouve au milieu d’espaces verts, près des immeubles de bureaux d’institutions européennes. ",
+            "This superb building is surrounded by green spaces, near office buildings belonging to European institutions. "
+          ],
+          [
+            "Avenue Palmerston, 2-4.",
+            "2–4 Avenue Palmerston."
+          ]
+        ],
+        [
+          [
+            "Le Centre belge de la bande dessinée. ",
+            "Belgian Comic Strip Centre. "
+          ],
+          [
+            "On peut admirer ces grands magasins transformés en musée de la BD dans le centre historique de Bruxelles, dans un quartier ancien et animé. ",
+            "You can admire these department stores converted into a comic strip museum in the historic centre of Brussels, in an old, lively neighbourhood. "
+          ],
+          [
+            "Rue des Sables, 20.",
+            "20 Rue des Sables."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "u03-g",
+      "document_label": "G",
+      "title_fr": "La ville du quart d’heure",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Le concept de Carlos Moreno consiste à rapprocher les services quotidiens des habitants afin de pouvoir les rejoindre à pied ou à vélo, sans voiture.",
+          "en": "Carlos Moreno’s concept brings everyday services closer to residents so they can reach them on foot or by bicycle, without a car.",
+          "zh_tw": "十五分鐘城市的概念是讓日常服務可步行或騎車抵達。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "comparaison",
+        "distance"
+      ],
+      "translation_status": "summary_only",
+      "pairs": [
+        [
+          "Le concept de Carlos Moreno consiste à rapprocher les services quotidiens des habitants afin de pouvoir les rejoindre à pied ou à vélo, sans voiture.",
+          "Carlos Moreno’s concept brings everyday services closer to residents so they can reach them on foot or by bicycle, without a car."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Le concept de Carlos Moreno consiste à rapprocher les services quotidiens des habitants afin de pouvoir les rejoindre à pied ou à vélo, sans voiture.",
+            "Carlos Moreno’s concept brings everyday services closer to residents so they can reach them on foot or by bicycle, without a car."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "u03-h",
+      "document_label": "H",
+      "title_fr": "Voisins solidaires",
+      "type": "video_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Le reportage présente la solidarité entre voisins et des moyens de s’entraider au quotidien.",
+          "en": "The report presents neighbourly solidarity and ways to help one another in everyday life.",
+          "zh_tw": "影片介紹鄰里互助。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "s’entraider"
+      ],
+      "translation_status": "summary_only",
+      "pairs": [
+        [
+          "Le reportage présente la solidarité entre voisins et des moyens de s’entraider au quotidien.",
+          "The report presents neighbourly solidarity and ways to help one another in everyday life."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Le reportage présente la solidarité entre voisins et des moyens de s’entraider au quotidien.",
+            "The report presents neighbourly solidarity and ways to help one another in everyday life."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "u03-i",
+      "document_label": "I",
+      "title_fr": "Entre voisins",
+      "type": "dialogue",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Léonie : J’ai perdu Minou… Si vous voyez un chat noir, contactez-moi s’il vous plaît ! Romain : Mince ! Je suis sûr qu’il va revenir, ne t’inquiète pas ! Khalid : Courage Léonie ! J’espère que tu vas le retrouver et que ça va aller !",
+          "en": "Léonie: I’ve lost Minou… If you see a black cat, please contact me! Romain: Oh no! I’m sure he’ll come back, don’t worry! Khalid: Hang in there, Léonie! I hope you find him and everything will be all right!",
+          "zh_tw": "鄰居安慰走失貓咪的 Léonie；si + 現在式 + 命令式。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Khalid : Je donne un fauteuil. Est-ce que ça vous intéresse ? Bruno : Ah zut ! J’ai acheté deux nouveaux fauteuils hier, c’est dommage. Lara : Ça m’intéresse ! Il est comment ? Merci ! Khalid : Il est gris. Si tu es disponible, tu peux passer le voir ce soir ! Lara : Ce soir, je ne suis pas là. Khalid : C’est pas grave. Tu peux passer ce week-end si ça t’arrange.",
+          "en": "Khalid: I’m giving away an armchair. Is anyone interested? Bruno: Oh, darn! I bought two new armchairs yesterday, what a shame. Lara: I’m interested! What is it like? Thanks! Khalid: It’s grey. If you’re free, you can come and see it tonight! Lara: I’m not around tonight. Khalid: No problem. You can come by this weekend if that suits you.",
+          "zh_tw": "贈送家具與約時間；si ça t’arrange 表示如果你方便。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "si + présent",
+        "réconforter"
+      ],
+      "translation_status": "full_text_translated",
+      "pairs": [
+        [
+          "Léonie : J’ai perdu Minou… Si vous voyez un chat noir, contactez-moi s’il vous plaît ! Romain : Mince ! Je suis sûr qu’il va revenir, ne t’inquiète pas ! Khalid : Courage Léonie ! J’espère que tu vas le retrouver et que ça va aller !",
+          "Léonie: I’ve lost Minou… If you see a black cat, please contact me! Romain: Oh no! I’m sure he’ll come back, don’t worry! Khalid: Hang in there, Léonie! I hope you find him and everything will be all right!"
+        ],
+        [
+          "Khalid : Je donne un fauteuil. Est-ce que ça vous intéresse ? Bruno : Ah zut ! J’ai acheté deux nouveaux fauteuils hier, c’est dommage. Lara : Ça m’intéresse ! Il est comment ? Merci ! Khalid : Il est gris. Si tu es disponible, tu peux passer le voir ce soir ! Lara : Ce soir, je ne suis pas là. Khalid : C’est pas grave. Tu peux passer ce week-end si ça t’arrange.",
+          "Khalid: I’m giving away an armchair. Is anyone interested? Bruno: Oh, darn! I bought two new armchairs yesterday, what a shame. Lara: I’m interested! What is it like? Thanks! Khalid: It’s grey. If you’re free, you can come and see it tonight! Lara: I’m not around tonight. Khalid: No problem. You can come by this weekend if that suits you."
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Léonie",
+          "Romain",
+          "Khalid",
+          "Bruno",
+          "Lara"
+        ],
+        "en": [
+          "Léonie",
+          "Romain",
+          "Khalid",
+          "Bruno",
+          "Lara"
+        ]
+      },
+      "focus_pairs": [
+        [
+          [
+            "Léonie : J’ai perdu Minou… ",
+            "Léonie: I’ve lost Minou… "
+          ],
+          [
+            "Si vous voyez un chat noir, ",
+            "If you see a black cat, "
+          ],
+          [
+            "contactez-moi s’il vous plaît ! ",
+            "please contact me! "
+          ],
+          [
+            "Romain : Mince ! ",
+            "Romain: Oh no! "
+          ],
+          [
+            "Je suis sûr qu’il va revenir, ne t’inquiète pas ! ",
+            "I’m sure he’ll come back, don’t worry! "
+          ],
+          [
+            "Khalid : Courage Léonie ! ",
+            "Khalid: Hang in there, Léonie! "
+          ],
+          [
+            "J’espère que tu vas le retrouver et que ça va aller !",
+            "I hope you find him and everything will be all right!"
+          ]
+        ],
+        [
+          [
+            "Khalid : Je donne un fauteuil. ",
+            "Khalid: I’m giving away an armchair. "
+          ],
+          [
+            "Est-ce que ça vous intéresse ? ",
+            "Is anyone interested? "
+          ],
+          [
+            "Bruno : Ah zut ! ",
+            "Bruno: Oh, darn! "
+          ],
+          [
+            "J’ai acheté deux nouveaux fauteuils hier, c’est dommage. ",
+            "I bought two new armchairs yesterday, what a shame. "
+          ],
+          [
+            "Lara : Ça m’intéresse ! ",
+            "Lara: I’m interested! "
+          ],
+          [
+            "Il est comment ? ",
+            "What is it like? "
+          ],
+          [
+            "Merci ! ",
+            "Thanks! "
+          ],
+          [
+            "Khalid : Il est gris. ",
+            "Khalid: It’s grey. "
+          ],
+          [
+            "Si tu es disponible, ",
+            "If you’re free, "
+          ],
+          [
+            "tu peux passer le voir ce soir ! ",
+            "you can come and see it tonight! "
+          ],
+          [
+            "Lara : Ce soir, je ne suis pas là. ",
+            "Lara: I’m not around tonight. "
+          ],
+          [
+            "Khalid : C’est pas grave. ",
+            "Khalid: No problem. "
+          ],
+          [
+            "Tu peux passer ce week-end si ça t’arrange.",
+            "You can come by this weekend if that suits you."
+          ]
+        ]
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "u03-v001",
+      "category": "Le logement et la location",
+      "fr": "le logement",
+      "en": "accommodation",
+      "zh_tw": "住處",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u03-v002",
+      "category": "Le logement et la location",
+      "fr": "le studio",
+      "en": "studio flat",
+      "zh_tw": "套房",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u03-v003",
+      "category": "Le logement et la location",
+      "fr": "l’appartement",
+      "en": "flat",
+      "zh_tw": "公寓",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u03-v004",
+      "category": "Le logement et la location",
+      "fr": "la maison",
+      "en": "house",
+      "zh_tw": "房子",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u03-v005",
+      "category": "Le logement et la location",
+      "fr": "la colocation",
+      "en": "flat-sharing",
+      "zh_tw": "合租",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u03-v006",
+      "category": "Le logement et la location",
+      "fr": "le colocataire, la colocataire",
+      "en": "flatmate",
+      "zh_tw": "室友",
+      "part_of_speech": "noun",
+      "gender": "masculine/feminine"
+    },
+    {
+      "id": "u03-v007",
+      "category": "Le logement et la location",
+      "fr": "le propriétaire, la propriétaire",
+      "en": "owner, landlord",
+      "zh_tw": "屋主",
+      "part_of_speech": "noun",
+      "gender": "masculine/feminine"
+    },
+    {
+      "id": "u03-v008",
+      "category": "Le logement et la location",
+      "fr": "le locataire, la locataire",
+      "en": "tenant",
+      "zh_tw": "房客",
+      "part_of_speech": "noun",
+      "gender": "masculine/feminine"
+    },
+    {
+      "id": "u03-v009",
+      "category": "Le logement et la location",
+      "fr": "le loyer",
+      "en": "rent",
+      "zh_tw": "房租",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u03-v010",
+      "category": "Le logement et la location",
+      "fr": "les charges",
+      "en": "service charges",
+      "zh_tw": "雜費",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u03-v011",
+      "category": "Le logement et la location",
+      "fr": "l’annonce immobilière",
+      "en": "property listing",
+      "zh_tw": "房屋廣告",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u03-v012",
+      "category": "Le logement et la location",
+      "fr": "l’agence immobilière",
+      "en": "estate agency",
+      "zh_tw": "房仲",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u03-v013",
+      "category": "Le logement et la location",
+      "fr": "l’étage",
+      "en": "floor",
+      "zh_tw": "樓層",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u03-v014",
+      "category": "Le logement et la location",
+      "fr": "l’ascenseur",
+      "en": "lift",
+      "zh_tw": "電梯",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u03-v015",
+      "category": "Le logement et la location",
+      "fr": "la cave",
+      "en": "cellar",
+      "zh_tw": "地下儲藏室",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u03-v016",
+      "category": "Le logement et la location",
+      "fr": "le grenier",
+      "en": "attic",
+      "zh_tw": "閣樓",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u03-v017",
+      "category": "Le logement et la location",
+      "fr": "le balcon",
+      "en": "balcony",
+      "zh_tw": "陽台",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u03-v018",
+      "category": "Le logement et la location",
+      "fr": "la buanderie",
+      "en": "laundry room",
+      "zh_tw": "洗衣間",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u03-v019",
+      "category": "Le logement et la location",
+      "fr": "la salle d’eau",
+      "en": "shower room",
+      "zh_tw": "淋浴間",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u03-v020",
+      "category": "Le logement et la location",
+      "fr": "la salle de bain",
+      "en": "bathroom",
+      "zh_tw": "浴室",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u03-v021",
+      "category": "Le logement et la location",
+      "fr": "la cuisine équipée",
+      "en": "fitted kitchen",
+      "zh_tw": "設備齊全的廚房",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u03-v022",
+      "category": "Le logement et la location",
+      "fr": "le séjour",
+      "en": "living room",
+      "zh_tw": "客廳",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u03-v023",
+      "category": "Le logement et la location",
+      "fr": "la chambre",
+      "en": "bedroom",
+      "zh_tw": "臥室",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u03-v024",
+      "category": "Le logement et la location",
+      "fr": "meublé",
+      "en": "furnished",
+      "zh_tw": "附家具的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u03-v025",
+      "category": "Le logement et la location",
+      "fr": "rénové",
+      "en": "renovated",
+      "zh_tw": "翻新的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u03-v026",
+      "category": "Le logement et la location",
+      "fr": "louer",
+      "en": "to rent",
+      "zh_tw": "租用、出租",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u03-v027",
+      "category": "Le logement et la location",
+      "fr": "le quartier",
+      "en": "neighbourhood",
+      "zh_tw": "街區",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u03-v028",
+      "category": "Le logement et la location",
+      "fr": "le mètre carré",
+      "en": "square metre",
+      "zh_tw": "平方公尺",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u03-v029",
+      "category": "Le mobilier et le cadre de vie",
+      "fr": "le canapé",
+      "en": "sofa",
+      "zh_tw": "沙發",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u03-v030",
+      "category": "Le mobilier et le cadre de vie",
+      "fr": "le fauteuil",
+      "en": "armchair",
+      "zh_tw": "扶手椅",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u03-v031",
+      "category": "Le mobilier et le cadre de vie",
+      "fr": "le lit",
+      "en": "bed",
+      "zh_tw": "床",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u03-v032",
+      "category": "Le mobilier et le cadre de vie",
+      "fr": "la couette",
+      "en": "duvet",
+      "zh_tw": "棉被",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u03-v033",
+      "category": "Le mobilier et le cadre de vie",
+      "fr": "le bureau",
+      "en": "desk",
+      "zh_tw": "書桌",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u03-v034",
+      "category": "Le mobilier et le cadre de vie",
+      "fr": "la table de chevet",
+      "en": "bedside table",
+      "zh_tw": "床頭櫃",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u03-v035",
+      "category": "Le mobilier et le cadre de vie",
+      "fr": "le placard",
+      "en": "cupboard",
+      "zh_tw": "櫥櫃",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u03-v036",
+      "category": "Le mobilier et le cadre de vie",
+      "fr": "la chaise",
+      "en": "chair",
+      "zh_tw": "椅子",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u03-v037",
+      "category": "Le mobilier et le cadre de vie",
+      "fr": "la lampe",
+      "en": "lamp",
+      "zh_tw": "燈",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u03-v038",
+      "category": "Le mobilier et le cadre de vie",
+      "fr": "le tapis",
+      "en": "rug",
+      "zh_tw": "地毯",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u03-v039",
+      "category": "Le mobilier et le cadre de vie",
+      "fr": "l’étagère",
+      "en": "shelf",
+      "zh_tw": "架子",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u03-v040",
+      "category": "Le mobilier et le cadre de vie",
+      "fr": "le réfrigérateur",
+      "en": "fridge",
+      "zh_tw": "冰箱",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u03-v041",
+      "category": "Le mobilier et le cadre de vie",
+      "fr": "le téléviseur",
+      "en": "television set",
+      "zh_tw": "電視機",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u03-v042",
+      "category": "Le mobilier et le cadre de vie",
+      "fr": "le rideau",
+      "en": "curtain",
+      "zh_tw": "窗簾",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u03-v043",
+      "category": "Le mobilier et le cadre de vie",
+      "fr": "la décoration",
+      "en": "decoration",
+      "zh_tw": "裝飾",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u03-v044",
+      "category": "Le mobilier et le cadre de vie",
+      "fr": "l’équipement",
+      "en": "equipment",
+      "zh_tw": "設備",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u03-v045",
+      "category": "Le mobilier et le cadre de vie",
+      "fr": "le centre-ville",
+      "en": "city centre",
+      "zh_tw": "市中心",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u03-v046",
+      "category": "Le mobilier et le cadre de vie",
+      "fr": "les espaces verts",
+      "en": "green spaces",
+      "zh_tw": "綠地",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u03-v047",
+      "category": "Le mobilier et le cadre de vie",
+      "fr": "lumineux, lumineuse",
+      "en": "bright",
+      "zh_tw": "採光好的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u03-v048",
+      "category": "Le mobilier et le cadre de vie",
+      "fr": "calme",
+      "en": "quiet",
+      "zh_tw": "安靜的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u03-v049",
+      "category": "Le mobilier et le cadre de vie",
+      "fr": "animé",
+      "en": "lively",
+      "zh_tw": "熱鬧的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u03-v050",
+      "category": "Le mobilier et le cadre de vie",
+      "fr": "confortable",
+      "en": "comfortable",
+      "zh_tw": "舒適的",
+      "part_of_speech": "adjective",
+      "gender": null
+    }
+  ],
+  "expressions": [
+    {
+      "id": "u03-e001",
+      "fr": "être intéressé par",
+      "en": "to be interested in",
+      "zh_tw": "對…感興趣",
+      "example": {
+        "fr": "Je suis intéressée par votre annonce.",
+        "en": "I am interested in your listing.",
+        "zh_tw": "我對您的廣告有興趣。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u03-e002",
+      "fr": "charges comprises",
+      "en": "charges included",
+      "zh_tw": "含雜費",
+      "example": {
+        "fr": "Le loyer est de 580 euros, charges comprises.",
+        "en": "The rent is 580 euros, charges included.",
+        "zh_tw": "租金580歐元，包含雜費。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u03-e003",
+      "fr": "à proximité de",
+      "en": "near",
+      "zh_tw": "靠近",
+      "example": {
+        "fr": "L’immeuble est à proximité du métro.",
+        "en": "The building is near the metro.",
+        "zh_tw": "這棟樓靠近地鐵。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u03-e004",
+      "fr": "faire une visite",
+      "en": "to arrange a viewing",
+      "zh_tw": "看房",
+      "example": {
+        "fr": "Je voudrais faire une visite.",
+        "en": "I would like to view the flat.",
+        "zh_tw": "我想看房。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u03-e005",
+      "fr": "bon marché",
+      "en": "inexpensive",
+      "zh_tw": "便宜",
+      "example": {
+        "fr": "Ce logement est bon marché.",
+        "en": "This accommodation is inexpensive.",
+        "zh_tw": "這個住處很便宜。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u03-e006",
+      "fr": "se faire des amis",
+      "en": "to make friends",
+      "zh_tw": "交朋友",
+      "example": {
+        "fr": "On peut s’y faire des amis.",
+        "en": "You can make friends there.",
+        "zh_tw": "在那裡可以交朋友。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u03-e007",
+      "fr": "dès le premier coup d’œil",
+      "en": "at first sight",
+      "zh_tw": "第一眼就",
+      "example": {
+        "fr": "Elle a aimé la chambre dès le premier coup d’œil.",
+        "en": "She liked the room at first sight.",
+        "zh_tw": "她第一眼就喜歡房間。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u03-e008",
+      "fr": "c’est dommage",
+      "en": "that’s a shame",
+      "zh_tw": "真可惜",
+      "example": {
+        "fr": "C’est dommage, il est déjà loué.",
+        "en": "That’s a shame, it’s already rented.",
+        "zh_tw": "真可惜，已經租出去了。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u03-e009",
+      "fr": "ne t’inquiète pas",
+      "en": "don’t worry",
+      "zh_tw": "別擔心",
+      "example": {
+        "fr": "Ne t’inquiète pas, on va le retrouver.",
+        "en": "Don’t worry, we will find it.",
+        "zh_tw": "別擔心，我們會找到它。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u03-e010",
+      "fr": "ça va aller",
+      "en": "it’ll be all right",
+      "zh_tw": "會沒事的",
+      "example": {
+        "fr": "Courage, ça va aller.",
+        "en": "Hang in there, it’ll be all right.",
+        "zh_tw": "加油，會沒事的。"
+      },
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "communication": [
+    {
+      "id": "u03-c01",
+      "function_fr": "Décrire un logement",
+      "function_zh_tw": "描述住處",
+      "patterns": [
+        {
+          "fr": "Il se compose de deux pièces.",
+          "en": "It consists of two rooms.",
+          "zh_tw": "它有兩個主要房間。"
+        },
+        {
+          "fr": "Il est situé au quatrième étage.",
+          "en": "It is on the fourth floor.",
+          "zh_tw": "它在四樓。"
+        },
+        {
+          "fr": "La cuisine est équipée.",
+          "en": "The kitchen is fully fitted.",
+          "zh_tw": "廚房設備齊全。"
+        }
+      ]
+    },
+    {
+      "id": "u03-c02",
+      "function_fr": "Louer un logement",
+      "function_zh_tw": "租屋",
+      "patterns": [
+        {
+          "fr": "Est-ce que les charges sont comprises ?",
+          "en": "Are charges included?",
+          "zh_tw": "包含雜費嗎？"
+        },
+        {
+          "fr": "Quand puis-je visiter le logement ?",
+          "en": "When can I view the property?",
+          "zh_tw": "什麼時候可以看房？"
+        }
+      ]
+    },
+    {
+      "id": "u03-c03",
+      "function_fr": "Exprimer sa déception",
+      "function_zh_tw": "表達失望",
+      "patterns": [
+        {
+          "fr": "C’est dommage !",
+          "en": "That’s a shame!",
+          "zh_tw": "真可惜！"
+        },
+        {
+          "fr": "Je suis déçu(e).",
+          "en": "I’m disappointed.",
+          "zh_tw": "我很失望。"
+        }
+      ]
+    },
+    {
+      "id": "u03-c04",
+      "function_fr": "Consoler, réconforter",
+      "function_zh_tw": "安慰",
+      "patterns": [
+        {
+          "fr": "Ne t’inquiète pas !",
+          "en": "Don’t worry!",
+          "zh_tw": "別擔心！"
+        },
+        {
+          "fr": "Courage ! J’espère que ça va aller.",
+          "en": "Hang in there! I hope things will be okay.",
+          "zh_tw": "加油，希望會好起來。"
+        }
+      ]
+    }
+  ]
+}

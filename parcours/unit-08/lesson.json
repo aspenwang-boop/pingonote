@@ -1,0 +1,2032 @@
+{
+  "unit": {
+    "id": "unit_08",
+    "title_fr": "Lieux, culture, histoire et société",
+    "title_zh_TW": "場所、文化、歷史與社會",
+    "level": "A2",
+    "topics_zh_TW": [
+      "巴黎墓園與場所",
+      "宗教文化與歷史",
+      "關稅與帝國"
+    ],
+    "vocabulary": [
+      {
+        "id": "U08-V001",
+        "fr": "un cimetière",
+        "zh_TW": "墓園、公墓",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_097",
+              "french": "un cimetière",
+              "chinese": "墓園、公墓",
+              "english": "cemetery",
+              "part_of_speech": "nom masculin",
+              "example_fr": "Le cimetière de Montmartre est très connu.",
+              "example_zh": "蒙馬特墓園非常有名。",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "cemetery",
+        "pos": "nom masculin",
+        "example_fr": "Le cimetière de Montmartre est très connu.",
+        "example_zh_TW": "蒙馬特墓園非常有名。"
+      },
+      {
+        "id": "U08-V002",
+        "fr": "une tombe",
+        "zh_TW": "墳墓",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_098",
+              "french": "une tombe",
+              "chinese": "墳墓",
+              "english": "grave",
+              "part_of_speech": "nom féminin",
+              "example_fr": "Devant les tombes des personnes connues.",
+              "example_zh": "在名人的墓前。",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "grave",
+        "pos": "nom féminin",
+        "example_fr": "Devant les tombes des personnes connues.",
+        "example_zh_TW": "在名人的墓前。"
+      },
+      {
+        "id": "U08-V003",
+        "fr": "une visite guidée",
+        "zh_TW": "有導覽員帶領的參觀",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_099",
+              "french": "une visite guidée",
+              "chinese": "有導覽員帶領的參觀",
+              "english": "guided tour",
+              "part_of_speech": "locution nominale",
+              "example_fr": "On peut faire des visites guidées.",
+              "example_zh": "可以參加導覽。",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "guided tour",
+        "pos": "locution nominale",
+        "example_fr": "On peut faire des visites guidées.",
+        "example_zh_TW": "可以參加導覽。"
+      },
+      {
+        "id": "U08-V004",
+        "fr": "une visite autoguidée",
+        "zh_TW": "自助導覽",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_100",
+              "french": "une visite autoguidée",
+              "chinese": "自助導覽",
+              "english": "self-guided tour",
+              "part_of_speech": "locution nominale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "self-guided tour",
+        "pos": "locution nominale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V005",
+        "fr": "une promenade",
+        "zh_TW": "散步、漫步",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_101",
+              "french": "une promenade",
+              "chinese": "散步、漫步",
+              "english": "walk; stroll",
+              "part_of_speech": "nom féminin",
+              "example_fr": "On peut faire une promenade dans le cimetière.",
+              "example_zh": "可以在墓園裡散步。",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "walk; stroll",
+        "pos": "nom féminin",
+        "example_fr": "On peut faire une promenade dans le cimetière.",
+        "example_zh_TW": "可以在墓園裡散步。"
+      },
+      {
+        "id": "U08-V006",
+        "fr": "se promener",
+        "zh_TW": "散步",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_102",
+              "french": "se promener",
+              "chinese": "散步",
+              "english": "take a walk; stroll",
+              "part_of_speech": "verbe pronominal",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "take a walk; stroll",
+        "pos": "verbe pronominal",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V007",
+        "fr": "touristique",
+        "zh_TW": "觀光化的、遊客多的",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_103",
+              "french": "touristique",
+              "chinese": "觀光化的、遊客多的",
+              "english": "touristy",
+              "part_of_speech": "adjectif",
+              "example_fr": "C'est un peu moins touristique que le Père-Lachaise.",
+              "example_zh": "那裡比拉雪茲墓園稍微沒那麼觀光化。",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "touristy",
+        "pos": "adjectif",
+        "example_fr": "C'est un peu moins touristique que le Père-Lachaise.",
+        "example_zh_TW": "那裡比拉雪茲墓園稍微沒那麼觀光化。"
+      },
+      {
+        "id": "U08-V008",
+        "fr": "intégré(e)",
+        "zh_TW": "被納入、融入的",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_104",
+              "french": "intégré(e)",
+              "chinese": "被納入、融入的",
+              "english": "integrated; incorporated",
+              "part_of_speech": "participe passé / adjectif",
+              "example_fr": "Ces villages ont été intégrés dans la ville.",
+              "example_zh": "這些村莊被納入城市。",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "integrated; incorporated",
+        "pos": "participe passé / adjectif",
+        "example_fr": "Ces villages ont été intégrés dans la ville.",
+        "example_zh_TW": "這些村莊被納入城市。"
+      },
+      {
+        "id": "U08-V009",
+        "fr": "un village",
+        "zh_TW": "村莊",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_106",
+              "french": "un village",
+              "chinese": "村莊",
+              "english": "village",
+              "part_of_speech": "nom masculin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "village",
+        "pos": "nom masculin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V010",
+        "fr": "parisien / parisienne",
+        "zh_TW": "巴黎的、巴黎人",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_107",
+              "french": "parisien / parisienne",
+              "chinese": "巴黎的、巴黎人",
+              "english": "Parisian",
+              "part_of_speech": "adjectif / nom",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "Parisian",
+        "pos": "adjectif / nom",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V011",
+        "fr": "un lieu / des lieux",
+        "zh_TW": "場所、地方",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_108",
+              "french": "un lieu / des lieux",
+              "chinese": "場所、地方",
+              "english": "place; venue",
+              "part_of_speech": "nom masculin",
+              "example_fr": "Les trois types de lieux.",
+              "example_zh": "三種場所類型。",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "place; venue",
+        "pos": "nom masculin",
+        "example_fr": "Les trois types de lieux.",
+        "example_zh_TW": "三種場所類型。"
+      },
+      {
+        "id": "U08-V012",
+        "fr": "un type de lieu",
+        "zh_TW": "場所類型",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_109",
+              "french": "un type de lieu",
+              "chinese": "場所類型",
+              "english": "type of place",
+              "part_of_speech": "locution nominale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "type of place",
+        "pos": "locution nominale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V013",
+        "fr": "un genre de lieu",
+        "zh_TW": "場所種類",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_110",
+              "french": "un genre de lieu",
+              "chinese": "場所種類",
+              "english": "kind of place",
+              "part_of_speech": "locution nominale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "kind of place",
+        "pos": "locution nominale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V014",
+        "fr": "un cabaret",
+        "zh_TW": "歌舞娛樂表演場所",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_111",
+              "french": "un cabaret",
+              "chinese": "歌舞娛樂表演場所",
+              "english": "cabaret",
+              "part_of_speech": "nom masculin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "cabaret",
+        "pos": "nom masculin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V015",
+        "fr": "un motif",
+        "zh_TW": "圖案、圖像元素",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_112",
+              "french": "un motif",
+              "chinese": "圖案、圖像元素",
+              "english": "pattern; motif",
+              "part_of_speech": "nom masculin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "pattern; motif",
+        "pos": "nom masculin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V016",
+        "fr": "exposé(e)",
+        "zh_TW": "展出的",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_113",
+              "french": "exposé(e)",
+              "chinese": "展出的",
+              "english": "displayed; exhibited",
+              "part_of_speech": "participe passé / adjectif",
+              "example_fr": "De grands motifs étaient exposés à l'intérieur de ces lieux.",
+              "example_zh": "大型圖案被展示在這些場所內。",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "displayed; exhibited",
+        "pos": "participe passé / adjectif",
+        "example_fr": "De grands motifs étaient exposés à l'intérieur de ces lieux.",
+        "example_zh_TW": "大型圖案被展示在這些場所內。"
+      },
+      {
+        "id": "U08-V017",
+        "fr": "l'intérieur",
+        "zh_TW": "內部",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_114",
+              "french": "l'intérieur",
+              "chinese": "內部",
+              "english": "inside; interior",
+              "part_of_speech": "nom masculin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "inside; interior",
+        "pos": "nom masculin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V018",
+        "fr": "un porte-bonheur",
+        "zh_TW": "幸運符、幸運物",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_115",
+              "french": "un porte-bonheur",
+              "chinese": "幸運符、幸運物",
+              "english": "lucky charm",
+              "part_of_speech": "nom masculin",
+              "example_fr": "Ce bracelet est mon porte-bonheur.",
+              "example_zh": "這條手鍊是我的幸運物。",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "lucky charm",
+        "pos": "nom masculin",
+        "example_fr": "Ce bracelet est mon porte-bonheur.",
+        "example_zh_TW": "這條手鍊是我的幸運物。"
+      },
+      {
+        "id": "U08-V019",
+        "fr": "porter bonheur",
+        "zh_TW": "帶來好運",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_116",
+              "french": "porter bonheur",
+              "chinese": "帶來好運",
+              "english": "bring good luck",
+              "part_of_speech": "locution verbale",
+              "example_fr": "Ce bracelet me porte bonheur.",
+              "example_zh": "這條手鍊帶給我好運。",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "bring good luck",
+        "pos": "locution verbale",
+        "example_fr": "Ce bracelet me porte bonheur.",
+        "example_zh_TW": "這條手鍊帶給我好運。"
+      },
+      {
+        "id": "U08-V020",
+        "fr": "donner de la chance",
+        "zh_TW": "帶來好運",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_117",
+              "french": "donner de la chance",
+              "chinese": "帶來好運",
+              "english": "bring luck",
+              "part_of_speech": "locution verbale",
+              "example_fr": "Ce bracelet me donne de la chance.",
+              "example_zh": "這條手鍊帶給我好運。",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "bring luck",
+        "pos": "locution verbale",
+        "example_fr": "Ce bracelet me donne de la chance.",
+        "example_zh_TW": "這條手鍊帶給我好運。"
+      },
+      {
+        "id": "U08-V021",
+        "fr": "la chance",
+        "zh_TW": "運氣、好運",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_118",
+              "french": "la chance",
+              "chinese": "運氣、好運",
+              "english": "luck",
+              "part_of_speech": "nom féminin",
+              "example_fr": "J'ai de la chance.",
+              "example_zh": "我很幸運。",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "luck",
+        "pos": "nom féminin",
+        "example_fr": "J'ai de la chance.",
+        "example_zh_TW": "我很幸運。"
+      },
+      {
+        "id": "U08-V022",
+        "fr": "le bilan",
+        "zh_TW": "整體評價、結果",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_119",
+              "french": "le bilan",
+              "chinese": "整體評價、結果",
+              "english": "overall assessment; outcome",
+              "part_of_speech": "nom masculin",
+              "example_fr": "Le bilan n'est pas uniquement négatif.",
+              "example_zh": "整體評價並非完全負面。",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "overall assessment; outcome",
+        "pos": "nom masculin",
+        "example_fr": "Le bilan n'est pas uniquement négatif.",
+        "example_zh_TW": "整體評價並非完全負面。"
+      },
+      {
+        "id": "U08-V023",
+        "fr": "se moquer de",
+        "zh_TW": "嘲笑",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_120",
+              "french": "se moquer de",
+              "chinese": "嘲笑",
+              "english": "make fun of",
+              "part_of_speech": "verbe pronominal",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "make fun of",
+        "pos": "verbe pronominal",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V024",
+        "fr": "la diffamation",
+        "zh_TW": "誹謗",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_121",
+              "french": "la diffamation",
+              "chinese": "誹謗",
+              "english": "defamation",
+              "part_of_speech": "nom féminin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "defamation",
+        "pos": "nom féminin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V025",
+        "fr": "diffamer",
+        "zh_TW": "誹謗",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_122",
+              "french": "diffamer",
+              "chinese": "誹謗",
+              "english": "defame",
+              "part_of_speech": "verbe",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "defame",
+        "pos": "verbe",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V026",
+        "fr": "ridiculiser",
+        "zh_TW": "使可笑、嘲弄",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_123",
+              "french": "ridiculiser",
+              "chinese": "使可笑、嘲弄",
+              "english": "ridicule",
+              "part_of_speech": "verbe",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "ridicule",
+        "pos": "verbe",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V027",
+        "fr": "un régime politique",
+        "zh_TW": "政治體制、政權",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_124",
+              "french": "un régime politique",
+              "chinese": "政治體制、政權",
+              "english": "political regime",
+              "part_of_speech": "locution nominale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "political regime",
+        "pos": "locution nominale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V028",
+        "fr": "un parti politique",
+        "zh_TW": "政黨",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_125",
+              "french": "un parti politique",
+              "chinese": "政黨",
+              "english": "political party",
+              "part_of_speech": "locution nominale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "political party",
+        "pos": "locution nominale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V029",
+        "fr": "la chute du mur de Berlin",
+        "zh_TW": "柏林圍牆倒塌",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_126",
+              "french": "la chute du mur de Berlin",
+              "chinese": "柏林圍牆倒塌",
+              "english": "fall of the Berlin Wall",
+              "part_of_speech": "locution nominale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "fall of the Berlin Wall",
+        "pos": "locution nominale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V030",
+        "fr": "un royaume",
+        "zh_TW": "王國",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_127",
+              "french": "un royaume",
+              "chinese": "王國",
+              "english": "kingdom",
+              "part_of_speech": "nom masculin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "kingdom",
+        "pos": "nom masculin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V031",
+        "fr": "une dynastie",
+        "zh_TW": "王朝",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_128",
+              "french": "une dynastie",
+              "chinese": "王朝",
+              "english": "dynasty",
+              "part_of_speech": "nom féminin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "dynasty",
+        "pos": "nom féminin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V032",
+        "fr": "islamique",
+        "zh_TW": "伊斯蘭的",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_129",
+              "french": "islamique",
+              "chinese": "伊斯蘭的",
+              "english": "Islamic",
+              "part_of_speech": "adjectif",
+              "example_fr": "Une dynastie islamique.",
+              "example_zh": "一個伊斯蘭王朝。",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "Islamic",
+        "pos": "adjectif",
+        "example_fr": "Une dynastie islamique.",
+        "example_zh_TW": "一個伊斯蘭王朝。"
+      },
+      {
+        "id": "U08-V033",
+        "fr": "un empire",
+        "zh_TW": "帝國",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_130",
+              "french": "un empire",
+              "chinese": "帝國",
+              "english": "empire",
+              "part_of_speech": "nom masculin",
+              "example_fr": "L'Empire moghol était plus ou moins étendu.",
+              "example_zh": "蒙兀兒帝國的疆域大小曾有變化。",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "empire",
+        "pos": "nom masculin",
+        "example_fr": "L'Empire moghol était plus ou moins étendu.",
+        "example_zh_TW": "蒙兀兒帝國的疆域大小曾有變化。"
+      },
+      {
+        "id": "U08-V034",
+        "fr": "un souverain",
+        "zh_TW": "君主、統治者",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_131",
+              "french": "un souverain",
+              "chinese": "君主、統治者",
+              "english": "sovereign; ruler",
+              "part_of_speech": "nom masculin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "sovereign; ruler",
+        "pos": "nom masculin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V035",
+        "fr": "un territoire",
+        "zh_TW": "領土",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_132",
+              "french": "un territoire",
+              "chinese": "領土",
+              "english": "territory",
+              "part_of_speech": "nom masculin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "territory",
+        "pos": "nom masculin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V036",
+        "fr": "étendu(e)",
+        "zh_TW": "廣大的、遼闊的",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_133",
+              "french": "étendu(e)",
+              "chinese": "廣大的、遼闊的",
+              "english": "extensive",
+              "part_of_speech": "adjectif",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "extensive",
+        "pos": "adjectif",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V037",
+        "fr": "uni(e)",
+        "zh_TW": "統一的",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_134",
+              "french": "uni(e)",
+              "chinese": "統一的",
+              "english": "united",
+              "part_of_speech": "adjectif",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "united",
+        "pos": "adjectif",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V038",
+        "fr": "conquérir",
+        "zh_TW": "征服",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_135",
+              "french": "conquérir",
+              "chinese": "征服",
+              "english": "conquer",
+              "part_of_speech": "verbe",
+              "example_fr": "Les Moghols ont conquis plusieurs régions.",
+              "example_zh": "蒙兀兒人征服了數個地區。",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "conquer",
+        "pos": "verbe",
+        "example_fr": "Les Moghols ont conquis plusieurs régions.",
+        "example_zh_TW": "蒙兀兒人征服了數個地區。"
+      },
+      {
+        "id": "U08-V039",
+        "fr": "la douane",
+        "zh_TW": "海關",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_136",
+              "french": "la douane",
+              "chinese": "海關",
+              "english": "customs",
+              "part_of_speech": "nom féminin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "customs",
+        "pos": "nom féminin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V040",
+        "fr": "les droits de douane",
+        "zh_TW": "關稅",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_137",
+              "french": "les droits de douane",
+              "chinese": "關稅",
+              "english": "customs duties; tariffs",
+              "part_of_speech": "locution nominale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "customs duties; tariffs",
+        "pos": "locution nominale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V041",
+        "fr": "importer",
+        "zh_TW": "進口",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_138",
+              "french": "importer",
+              "chinese": "進口",
+              "english": "import",
+              "part_of_speech": "verbe",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "import",
+        "pos": "verbe",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V042",
+        "fr": "une marchandise",
+        "zh_TW": "商品、貨物",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_139",
+              "french": "une marchandise",
+              "chinese": "商品、貨物",
+              "english": "goods; merchandise",
+              "part_of_speech": "nom féminin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "goods; merchandise",
+        "pos": "nom féminin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V043",
+        "fr": "une taxe",
+        "zh_TW": "稅",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_140",
+              "french": "une taxe",
+              "chinese": "稅",
+              "english": "tax",
+              "part_of_speech": "nom féminin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "tax",
+        "pos": "nom féminin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V044",
+        "fr": "un jour férié",
+        "zh_TW": "國定假日",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_141",
+              "french": "un jour férié",
+              "chinese": "國定假日",
+              "english": "public holiday",
+              "part_of_speech": "locution nominale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "public holiday",
+        "pos": "locution nominale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V045",
+        "fr": "un sondage",
+        "zh_TW": "民意調查、問卷調查",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_142",
+              "french": "un sondage",
+              "chinese": "民意調查、問卷調查",
+              "english": "survey; poll",
+              "part_of_speech": "nom masculin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "survey; poll",
+        "pos": "nom masculin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V046",
+        "fr": "la religion",
+        "zh_TW": "宗教",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_143",
+              "french": "la religion",
+              "chinese": "宗教",
+              "english": "religion",
+              "part_of_speech": "nom féminin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "religion",
+        "pos": "nom féminin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V047",
+        "fr": "le catholicisme",
+        "zh_TW": "天主教",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_144",
+              "french": "le catholicisme",
+              "chinese": "天主教",
+              "english": "Catholicism",
+              "part_of_speech": "nom masculin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "Catholicism",
+        "pos": "nom masculin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V048",
+        "fr": "le christianisme",
+        "zh_TW": "基督宗教",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_145",
+              "french": "le christianisme",
+              "chinese": "基督宗教",
+              "english": "Christianity",
+              "part_of_speech": "nom masculin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "Christianity",
+        "pos": "nom masculin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V049",
+        "fr": "un catholique / une catholique",
+        "zh_TW": "天主教徒",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_146",
+              "french": "un catholique / une catholique",
+              "chinese": "天主教徒",
+              "english": "Catholic",
+              "part_of_speech": "nom",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "Catholic",
+        "pos": "nom",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V050",
+        "fr": "un chrétien / une chrétienne",
+        "zh_TW": "基督徒",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_147",
+              "french": "un chrétien / une chrétienne",
+              "chinese": "基督徒",
+              "english": "Christian",
+              "part_of_speech": "nom",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "Christian",
+        "pos": "nom",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V051",
+        "fr": "un fidèle",
+        "zh_TW": "信徒",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_148",
+              "french": "un fidèle",
+              "chinese": "信徒",
+              "english": "believer; worshipper",
+              "part_of_speech": "nom",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "believer; worshipper",
+        "pos": "nom",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V052",
+        "fr": "un lieu de culte",
+        "zh_TW": "宗教禮拜場所",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_149",
+              "french": "un lieu de culte",
+              "chinese": "宗教禮拜場所",
+              "english": "place of worship",
+              "part_of_speech": "locution nominale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "place of worship",
+        "pos": "locution nominale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V053",
+        "fr": "une confession",
+        "zh_TW": "宗教派別、信仰",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_150",
+              "french": "une confession",
+              "chinese": "宗教派別、信仰",
+              "english": "denomination; faith",
+              "part_of_speech": "nom féminin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "denomination; faith",
+        "pos": "nom féminin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V054",
+        "fr": "un prénom",
+        "zh_TW": "名字",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_151",
+              "french": "un prénom",
+              "chinese": "名字",
+              "english": "first name",
+              "part_of_speech": "nom masculin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "first name",
+        "pos": "nom masculin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V055",
+        "fr": "un nom de famille",
+        "zh_TW": "姓氏",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_152",
+              "french": "un nom de famille",
+              "chinese": "姓氏",
+              "english": "surname",
+              "part_of_speech": "nom masculin",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "surname",
+        "pos": "nom masculin",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V056",
+        "fr": "une carte d'identité",
+        "zh_TW": "身分證",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_153",
+              "french": "une carte d'identité",
+              "chinese": "身分證",
+              "english": "identity card",
+              "part_of_speech": "locution nominale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "identity card",
+        "pos": "locution nominale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V057",
+        "fr": "intrusif / intrusive",
+        "zh_TW": "侵犯隱私的",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_154",
+              "french": "intrusif / intrusive",
+              "chinese": "侵犯隱私的",
+              "english": "intrusive",
+              "part_of_speech": "adjectif",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "intrusive",
+        "pos": "adjectif",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V058",
+        "fr": "impoli(e)",
+        "zh_TW": "不禮貌的",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_155",
+              "french": "impoli(e)",
+              "chinese": "不禮貌的",
+              "english": "rude; impolite",
+              "part_of_speech": "adjectif",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "rude; impolite",
+        "pos": "adjectif",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V059",
+        "fr": "agressif / agressive",
+        "zh_TW": "具攻擊性的",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_156",
+              "french": "agressif / agressive",
+              "chinese": "具攻擊性的",
+              "english": "aggressive",
+              "part_of_speech": "adjectif",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "aggressive",
+        "pos": "adjectif",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V060",
+        "fr": "absurde",
+        "zh_TW": "荒謬的",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_157",
+              "french": "absurde",
+              "chinese": "荒謬的",
+              "english": "absurd",
+              "part_of_speech": "adjectif",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "absurd",
+        "pos": "adjectif",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V061",
+        "fr": "connoté religieusement",
+        "zh_TW": "帶宗教色彩的",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_158",
+              "french": "connoté religieusement",
+              "chinese": "帶宗教色彩的",
+              "english": "religiously connoted",
+              "part_of_speech": "locution adjectivale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "religiously connoted",
+        "pos": "locution adjectivale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V062",
+        "fr": "une école publique",
+        "zh_TW": "公立學校",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_159",
+              "french": "une école publique",
+              "chinese": "公立學校",
+              "english": "state school; public school",
+              "part_of_speech": "locution nominale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "state school; public school",
+        "pos": "locution nominale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V063",
+        "fr": "une école privée",
+        "zh_TW": "私立學校",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_160",
+              "french": "une école privée",
+              "chinese": "私立學校",
+              "english": "private school",
+              "part_of_speech": "locution nominale",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "private school",
+        "pos": "locution nominale",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V064",
+        "fr": "anglophone",
+        "zh_TW": "英語使用者／使用英語的",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_161",
+              "french": "anglophone",
+              "chinese": "英語使用者／使用英語的",
+              "english": "English-speaking",
+              "part_of_speech": "adjectif / nom",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "English-speaking",
+        "pos": "adjectif / nom",
+        "example_fr": null,
+        "example_zh_TW": null
+      },
+      {
+        "id": "U08-V065",
+        "fr": "francophone",
+        "zh_TW": "法語使用者／使用法語的",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "voc_162",
+              "french": "francophone",
+              "chinese": "法語使用者／使用法語的",
+              "english": "French-speaking",
+              "part_of_speech": "adjectif / nom",
+              "example_fr": null,
+              "example_zh": null,
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "en": "French-speaking",
+        "pos": "adjectif / nom",
+        "example_fr": null,
+        "example_zh_TW": null
+      }
+    ],
+    "grammar": [],
+    "expressions": [
+      {
+        "id": "U08-E01",
+        "fr": "On peut faire une visite guidée.",
+        "zh_TW": "我們可以參加導覽。",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "exp_018",
+              "french": "On peut faire une visite guidée.",
+              "chinese": "我們可以參加導覽。",
+              "context": "觀光景點",
+              "pattern": "faire une visite guidée",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "context_zh_TW": "觀光景點",
+        "pattern": "faire une visite guidée"
+      },
+      {
+        "id": "U08-E02",
+        "fr": "Il y a pas mal de monde.",
+        "zh_TW": "人蠻多的。",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "exp_019",
+              "french": "Il y a pas mal de monde.",
+              "chinese": "人蠻多的。",
+              "context": "景點、餐廳人潮",
+              "pattern": "il y a pas mal de + nom",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "context_zh_TW": "景點、餐廳人潮",
+        "pattern": "il y a pas mal de + nom"
+      },
+      {
+        "id": "U08-E03",
+        "fr": "C’est un peu moins touristique que le Père-Lachaise.",
+        "zh_TW": "這裡比拉雪茲墓園稍微沒那麼觀光化。",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "exp_020",
+              "french": "C’est un peu moins touristique que le Père-Lachaise.",
+              "chinese": "這裡比拉雪茲墓園稍微沒那麼觀光化。",
+              "context": "比較景點",
+              "pattern": "moins + adjectif + que",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "context_zh_TW": "比較景點",
+        "pattern": "moins + adjectif + que"
+      },
+      {
+        "id": "U08-E04",
+        "fr": "Je ne demande pas le nom du lieu.",
+        "zh_TW": "我要的不是場所名稱。",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "exp_021",
+              "french": "Je ne demande pas le nom du lieu.",
+              "chinese": "我要的不是場所名稱。",
+              "context": "教師澄清指示",
+              "pattern": "ne pas demander le nom de",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "context_zh_TW": "教師澄清指示",
+        "pattern": "ne pas demander le nom de"
+      },
+      {
+        "id": "U08-E05",
+        "fr": "C’est quel genre de film ?",
+        "zh_TW": "這是哪種電影？",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "exp_022",
+              "french": "C’est quel genre de film ?",
+              "chinese": "這是哪種電影？",
+              "context": "詢問類型",
+              "pattern": "quel genre de + nom",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "context_zh_TW": "詢問類型",
+        "pattern": "quel genre de + nom"
+      },
+      {
+        "id": "U08-E06",
+        "fr": "Ce bracelet me porte bonheur.",
+        "zh_TW": "這條手鍊會帶給我好運。",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "exp_023",
+              "french": "Ce bracelet me porte bonheur.",
+              "chinese": "這條手鍊會帶給我好運。",
+              "context": "幸運物",
+              "pattern": "quelque chose + porte bonheur à + personne",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "context_zh_TW": "幸運物",
+        "pattern": "quelque chose + porte bonheur à + personne"
+      },
+      {
+        "id": "U08-E07",
+        "fr": "Ce bracelet est mon porte-bonheur.",
+        "zh_TW": "這手鍊是我的幸運物。",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "exp_024",
+              "french": "Ce bracelet est mon porte-bonheur.",
+              "chinese": "這手鍊是我的幸運物。",
+              "context": "描述物品",
+              "pattern": "être mon porte-bonheur",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "context_zh_TW": "描述物品",
+        "pattern": "être mon porte-bonheur"
+      },
+      {
+        "id": "U08-E08",
+        "fr": "Je ne me posais pas plus de questions que ça.",
+        "zh_TW": "我當時沒有多想。",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "exp_025",
+              "french": "Je ne me posais pas plus de questions que ça.",
+              "chinese": "我當時沒有多想。",
+              "context": "談過往經驗",
+              "pattern": "se poser des questions",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "context_zh_TW": "談過往經驗",
+        "pattern": "se poser des questions"
+      },
+      {
+        "id": "U08-E09",
+        "fr": "C’est quoi cette question ?",
+        "zh_TW": "這是什麼問題啊？",
+        "sources": [
+          {
+            "file": "french_notes_unit_03_undated.json",
+            "level": "A2",
+            "record": {
+              "id": "exp_026",
+              "french": "C’est quoi cette question ?",
+              "chinese": "這是什麼問題啊？",
+              "context": "驚訝、反問",
+              "pattern": "c’est quoi + nom ?",
+              "unit_id": "unit_03",
+              "source_type": "teacher"
+            }
+          }
+        ],
+        "context_zh_TW": "驚訝、反問",
+        "pattern": "c’est quoi + nom ?"
+      }
+    ],
+    "vocabulary_refs": [
+      {
+        "unit_id": "unit_01",
+        "entry_id": "U01-V009",
+        "source": {
+          "file": "french_notes_unit_03_undated.json",
+          "level": "A2",
+          "record": {
+            "id": "voc_105",
+            "french": "un quartier",
+            "chinese": "街區、社區",
+            "english": "neighbourhood",
+            "part_of_speech": "nom masculin",
+            "example_fr": null,
+            "example_zh": null,
+            "unit_id": "unit_03",
+            "source_type": "teacher"
+          }
+        }
+      }
+    ],
+    "learning_notes": [
+      {
+        "file": "french_notes_unit_03_undated.json",
+        "level": "A2",
+        "record": {
+          "id": "note_006",
+          "title": "巴黎墓園與都市擴張",
+          "content_zh": "老師說明墓園原本建在城外，後來隨巴黎都市擴張，蒙馬特、蒙帕納斯與拉雪茲等成為巴黎內的墓園；Montmartre 與 Montparnasse 相對較不觀光化。",
+          "examples": [
+            "Ces cimetières et ces villages ont été intégrés dans la ville."
+          ],
+          "unit_id": "unit_03",
+          "source_type": "teacher"
+        }
+      },
+      {
+        "file": "french_notes_unit_03_undated.json",
+        "level": "A2",
+        "record": {
+          "id": "note_007",
+          "title": "場所類型 vs 專有名稱",
+          "content_zh": "老師要求回答三種 type/genre de lieu，不是 Moulin Rouge、Chat Noir 這類名稱。cabaret 是類型。這不是要求特定三個答案。",
+          "examples": [
+            "Je ne demande pas le nom du lieu.",
+            "C’est plutôt des types, des genres de lieux."
+          ],
+          "unit_id": "unit_03",
+          "source_type": "teacher"
+        }
+      },
+      {
+        "file": "french_notes_unit_03_undated.json",
+        "level": "A2",
+        "record": {
+          "id": "note_008",
+          "title": "法國宗教與文化討論：慎辨課堂數字",
+          "content_zh": "老師提及法國宗教身分的自我宣稱與實際參與不一樣，並比較黎巴嫩日常問宗教的文化經驗。課堂所提百分比及黎巴嫩身分證制度未在本對話獨立核實，不當成當代確定事實。",
+          "examples": [
+            "Se déclarer catholique.",
+            "Pratiquer une religion."
+          ],
+          "unit_id": "unit_03",
+          "source_type": "teacher"
+        }
+      },
+      {
+        "file": "french_notes_unit_03_undated.json",
+        "level": "A2",
+        "record": {
+          "id": "note_009",
+          "title": "歷史敘述避免混淆",
+          "content_zh": "拿破崙一世死於流亡；老師提及墓中遺體真偽的說法是推測而非史實。柏林圍牆於 1989 年開放象徵歐洲東方集團變革，不表示全部共產制度於當天結束。「Napoléon le Petit」歷史上主要指拿破崙三世。",
+          "examples": [
+            "La chute du mur de Berlin.",
+            "Il est mort en exil."
+          ],
+          "unit_id": "unit_03",
+          "source_type": "teacher"
+        }
+      },
+      {
+        "file": "french_notes_unit_03_undated.json",
+        "level": "A2",
+        "record": {
+          "id": "note_010",
+          "title": "Islam 與 islamique 詞性",
+          "content_zh": "Islam 是伊斯蘭教名稱；修飾 dynastie 使用形容詞 islamique。具體王朝名稱如 Omeyyades 或 Abbassides，不能把 « dynastie Islam » 當單一專名。",
+          "examples": [
+            "Une dynastie islamique."
+          ],
+          "unit_id": "unit_03",
+          "source_type": "assistant"
+        }
+      }
+    ],
+    "corrections": [
+      {
+        "file": "french_notes_unit_03_undated.json",
+        "level": "A2",
+        "record": {
+          "id": "cor_001",
+          "original": "la dynastie islam",
+          "corrected": "une dynastie islamique",
+          "explanation_zh": "使用者曾提出「La dynastie islam, ça existe ?」；要表達伊斯蘭王朝，dynastie 後應使用形容詞 islamique，而不是宗教名稱 islam。這是詞性與搭配的修正，不代表存在一個專名叫 Islam 的王朝。",
+          "grammar_id": null,
+          "unit_id": "unit_03"
+        }
+      }
+    ],
+    "import_sources": [
+      {
+        "file": "french_notes_unit_03_undated.json",
+        "level": "A2",
+        "unit": {
+          "unit_id": "unit_03",
+          "title": "Lieux, culture, histoire et société",
+          "scope": "巴黎墓園與場所類型、歷史、宗教文化、關稅與帝國"
+        },
+        "lesson_date": null
+      }
+    ]
+  },
+  "activity": {
+    "title_zh": "場所、文化、歷史與社會",
+    "grammar": {}
+  }
+}

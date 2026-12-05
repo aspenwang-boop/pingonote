@@ -1,0 +1,630 @@
+{
+  "unit": {
+    "id": "unit_06",
+    "title_fr": "En cuisine",
+    "title_zh_TW": "我很喜歡台灣料理。",
+    "topics_zh_TW": [
+      "食材",
+      "購物",
+      "料理",
+      "生活規則"
+    ],
+    "vocabulary": [
+      {
+        "id": "U06-V001",
+        "fr": "un ingrédient",
+        "zh_TW": "食材",
+        "en": "ingredient",
+        "pos": "nom masculin",
+        "example_fr": "Il manque un ingrédient.",
+        "example_zh_TW": "少了一樣食材。"
+      },
+      {
+        "id": "U06-V002",
+        "fr": "une recette",
+        "zh_TW": "食譜",
+        "en": "recipe",
+        "pos": "nom féminin",
+        "example_fr": "Voici une recette simple.",
+        "example_zh_TW": "這是一份簡單食譜。"
+      },
+      {
+        "id": "U06-V003",
+        "fr": "la farine",
+        "zh_TW": "麵粉",
+        "en": "flour",
+        "pos": "nom féminin",
+        "example_fr": "Il faut de la farine.",
+        "example_zh_TW": "需要麵粉。"
+      },
+      {
+        "id": "U06-V004",
+        "fr": "le beurre",
+        "zh_TW": "奶油",
+        "en": "butter",
+        "pos": "nom masculin",
+        "example_fr": "Ajoute du beurre.",
+        "example_zh_TW": "加一些奶油。"
+      },
+      {
+        "id": "U06-V005",
+        "fr": "un œuf",
+        "zh_TW": "蛋",
+        "en": "egg",
+        "pos": "nom masculin",
+        "example_fr": "J’ai acheté trois œufs.",
+        "example_zh_TW": "我買了三顆蛋。"
+      },
+      {
+        "id": "U06-V006",
+        "fr": "le sucre",
+        "zh_TW": "糖",
+        "en": "sugar",
+        "pos": "nom masculin",
+        "example_fr": "Je ne veux pas de sucre.",
+        "example_zh_TW": "我不要糖。"
+      },
+      {
+        "id": "U06-V007",
+        "fr": "le sel",
+        "zh_TW": "鹽",
+        "en": "salt",
+        "pos": "nom masculin",
+        "example_fr": "Ajoutez un peu de sel.",
+        "example_zh_TW": "加一點鹽。"
+      },
+      {
+        "id": "U06-V008",
+        "fr": "l’huile",
+        "zh_TW": "油",
+        "en": "oil",
+        "pos": "nom féminin",
+        "example_fr": "Il faut de l’huile.",
+        "example_zh_TW": "需要油。"
+      },
+      {
+        "id": "U06-V009",
+        "fr": "couper",
+        "zh_TW": "切",
+        "en": "to cut",
+        "pos": "verbe",
+        "example_fr": "Coupez les légumes.",
+        "example_zh_TW": "把蔬菜切好。"
+      },
+      {
+        "id": "U06-V010",
+        "fr": "mélanger",
+        "zh_TW": "攪拌；混合",
+        "en": "to mix",
+        "pos": "verbe",
+        "example_fr": "Mélangez les ingrédients.",
+        "example_zh_TW": "把食材混合。"
+      },
+      {
+        "id": "U06-V011",
+        "fr": "ajouter",
+        "zh_TW": "加入",
+        "en": "to add",
+        "pos": "verbe",
+        "example_fr": "Ajoutez de l’eau.",
+        "example_zh_TW": "加一些水。"
+      },
+      {
+        "id": "U06-V012",
+        "fr": "faire cuire",
+        "zh_TW": "煮熟",
+        "en": "to cook",
+        "pos": "locution verbale",
+        "example_fr": "Faites cuire pendant dix minutes.",
+        "example_zh_TW": "煮十分鐘。"
+      },
+      {
+        "id": "U06-V013",
+        "fr": "nettoyer",
+        "zh_TW": "清潔",
+        "en": "to clean",
+        "pos": "verbe",
+        "example_fr": "Nettoyez la table.",
+        "example_zh_TW": "把桌子清乾淨。"
+      },
+      {
+        "id": "U06-V014",
+        "fr": "interdit",
+        "zh_TW": "禁止的",
+        "en": "forbidden",
+        "pos": "adjectif",
+        "example_fr": "C’est interdit ici.",
+        "example_zh_TW": "這裡禁止這樣做。"
+      },
+      {
+        "id": "U06-V015",
+        "fr": "une quantité",
+        "zh_TW": "數量",
+        "en": "quantity",
+        "pos": "nom féminin",
+        "example_fr": "Quelle quantité faut-il ?",
+        "example_zh_TW": "需要多少量？"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "U06-G01",
+        "name": "Articles partitifs",
+        "explanation_zh_TW": "表達未指定數量的不可數食物常用 du、de la、de l’；des 為不定冠詞複數，常與這些形式一起教學。",
+        "examples": [
+          {
+            "fr": "Il faut du beurre.",
+            "zh_TW": "需要一些奶油。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "du"
+              }
+            ]
+          },
+          {
+            "fr": "Je prends de la farine.",
+            "zh_TW": "我拿一些麵粉。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "de la"
+              }
+            ]
+          },
+          {
+            "fr": "Elle achète des tomates.",
+            "zh_TW": "她買一些番茄。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "des"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "錯：Il faut de beurre（一般肯定句）。對：Il faut du beurre。"
+      },
+      {
+        "id": "U06-G02",
+        "name": "Négation et quantité : de / d’",
+        "explanation_zh_TW": "否定的直接受詞通常變 de/d’；數量詞如 beaucoup de、un kilo de 後也用 de/d’。être 的否定句通常不依此規則改變冠詞。",
+        "examples": [
+          {
+            "fr": "Je n’ai pas de sucre.",
+            "zh_TW": "我沒有糖。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "n’ai pas"
+              },
+              {
+                "kind": "form",
+                "text": "de"
+              }
+            ]
+          },
+          {
+            "fr": "Il faut beaucoup de farine.",
+            "zh_TW": "需要很多麵粉。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "beaucoup"
+              },
+              {
+                "kind": "form",
+                "text": "de"
+              }
+            ]
+          },
+          {
+            "fr": "Ce n’est pas du fromage.",
+            "zh_TW": "這不是起司。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "n’est pas"
+              },
+              {
+                "kind": "form",
+                "text": "du"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "錯：Je n’ai pas du sucre（一般表示完全沒有）。對：Je n’ai pas de sucre。"
+      },
+      {
+        "id": "U06-G03",
+        "name": "Pronom en pour les aliments",
+        "explanation_zh_TW": "en 可取代部分冠詞或 de 引導的食物／數量；明確數量通常保留。",
+        "examples": [
+          {
+            "fr": "Tu veux du café ? Oui, j’en veux.",
+            "zh_TW": "你要咖啡嗎？要。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "du café"
+              },
+              {
+                "kind": "structure",
+                "text": "en"
+              }
+            ]
+          },
+          {
+            "fr": "Tu as des œufs ? Oui, j’en ai trois.",
+            "zh_TW": "你有蛋嗎？有三顆。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "des œufs"
+              },
+              {
+                "kind": "structure",
+                "text": "en"
+              },
+              {
+                "kind": "structure",
+                "text": "trois"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "錯：J’ai trois（省略前述蛋）。對：J’en ai trois。"
+      },
+      {
+        "id": "U06-G04",
+        "name": "Il faut / devoir / interdiction",
+        "explanation_zh_TW": "il faut + 原形動詞表一般義務；devoir 依主詞變位；il est interdit de + 原形動詞表禁止。il faut + 食物名詞時，冠詞規則不因此改變。",
+        "examples": [
+          {
+            "fr": "Il faut nettoyer la cuisine.",
+            "zh_TW": "必須清潔廚房。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Il faut"
+              },
+              {
+                "kind": "structure",
+                "text": "nettoyer"
+              }
+            ]
+          },
+          {
+            "fr": "Tu dois laver les assiettes.",
+            "zh_TW": "你必須洗盤子。",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "dois"
+              },
+              {
+                "kind": "structure",
+                "text": "laver"
+              }
+            ]
+          },
+          {
+            "fr": "Il est interdit de fumer.",
+            "zh_TW": "禁止吸菸。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Il est interdit de"
+              },
+              {
+                "kind": "structure",
+                "text": "fumer"
+              }
+            ]
+          },
+          {
+            "fr": "Il faut du lait.",
+            "zh_TW": "需要牛奶。",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Il faut"
+              },
+              {
+                "kind": "structure",
+                "text": "du lait"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "錯：Il faut de lait（因為 il faut 而省略 du）。對：Il faut du lait。"
+      },
+      {
+        "id": "U06-G05",
+        "name": "Impératif affirmatif et négatif",
+        "explanation_zh_TW": "命令式常用 tu、nous、vous 的現在式形式並省略主詞；規則 -er 動詞的 tu 肯定命令式通常去 s。否定用 ne...pas 包住動詞。",
+        "examples": [
+          {
+            "fr": "Coupez les légumes !",
+            "zh_TW": "請把蔬菜切好！",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "Coupez"
+              }
+            ]
+          },
+          {
+            "fr": "Ne touchez pas à ça !",
+            "zh_TW": "不要碰那個！",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Ne"
+              },
+              {
+                "kind": "form",
+                "text": "touchez"
+              },
+              {
+                "kind": "structure",
+                "text": "pas"
+              }
+            ]
+          },
+          {
+            "fr": "Mange !",
+            "zh_TW": "吃吧！",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "Mange"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "錯：Tu coupez !。對：Coupez !（vous）。"
+      },
+      {
+        "id": "U06-G06",
+        "name": "Impératif des verbes pronominaux",
+        "explanation_zh_TW": "肯定命令式反身代名詞放動詞後，用連字號（lève-toi）；否定命令式反身代名詞回到動詞前（ne te lève pas）。",
+        "examples": [
+          {
+            "fr": "Lave-toi les mains !",
+            "zh_TW": "洗手！",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "Lave"
+              },
+              {
+                "kind": "structure",
+                "text": "-toi"
+              }
+            ]
+          },
+          {
+            "fr": "Ne te dépêche pas !",
+            "zh_TW": "不要急！",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Ne te"
+              },
+              {
+                "kind": "form",
+                "text": "dépêche"
+              },
+              {
+                "kind": "structure",
+                "text": "pas"
+              }
+            ]
+          }
+        ],
+        "common_mistake": "錯：Ne dépêche-toi pas。對：Ne te dépêche pas。"
+      }
+    ],
+    "expressions": [
+      {
+        "id": "U06-E01",
+        "fr": "Il faut du beurre et de la farine.",
+        "zh_TW": "需要奶油和麵粉。",
+        "context_zh_TW": "食譜"
+      },
+      {
+        "id": "U06-E02",
+        "fr": "Je voudrais un kilo de tomates.",
+        "zh_TW": "我想要一公斤番茄。",
+        "context_zh_TW": "購物"
+      },
+      {
+        "id": "U06-E03",
+        "fr": "Vous en voulez combien ?",
+        "zh_TW": "您要多少？",
+        "context_zh_TW": "購物"
+      },
+      {
+        "id": "U06-E04",
+        "fr": "Ajoutez un peu de sel.",
+        "zh_TW": "加一點鹽。",
+        "context_zh_TW": "料理"
+      },
+      {
+        "id": "U06-E05",
+        "fr": "Faites cuire pendant dix minutes.",
+        "zh_TW": "煮十分鐘。",
+        "context_zh_TW": "料理"
+      },
+      {
+        "id": "U06-E06",
+        "fr": "Il faut nettoyer après avoir cuisiné.",
+        "zh_TW": "煮完飯必須清潔。",
+        "context_zh_TW": "規則"
+      },
+      {
+        "id": "U06-E07",
+        "fr": "Ne laissez pas la porte ouverte !",
+        "zh_TW": "不要讓門開著！",
+        "context_zh_TW": "禁止"
+      },
+      {
+        "id": "U06-E08",
+        "fr": "J’adore la cuisine taïwanaise.",
+        "zh_TW": "我很喜歡台灣料理。",
+        "context_zh_TW": "飲食偏好"
+      }
+    ]
+  },
+  "activity": {
+    "title_zh": "在廚房裡",
+    "reading": {
+      "title": "Des crêpes dans la cuisine commune",
+      "pairs": [
+        [
+          "Ce soir, on prépare des crêpes.",
+          "Tonight we’re making crêpes."
+        ],
+        [
+          "Il faut de la farine, du lait et des œufs.",
+          "We need flour, milk, and eggs."
+        ],
+        [
+          "Il reste deux œufs au frigo,",
+          "There are two eggs left in the fridge,"
+        ],
+        [
+          "mais il n’y a pas de lait.",
+          "but there’s no milk."
+        ],
+        [
+          "Au magasin,",
+          "At the store,"
+        ],
+        [
+          "j’en achète un litre.",
+          "I buy a liter of it."
+        ],
+        [
+          "Mélangez les ingrédients,",
+          "Mix the ingredients,"
+        ],
+        [
+          "puis ajoutez un peu de sel.",
+          "then add a little salt."
+        ],
+        [
+          "Dans la cuisine commune,",
+          "In the shared kitchen,"
+        ],
+        [
+          "il faut nettoyer après utilisation.",
+          "you have to clean up after using it."
+        ],
+        [
+          "Ne laissez pas la porte du frigo ouverte !",
+          "Don’t leave the fridge door open!"
+        ]
+      ],
+      "title_en": "Crêpes in the Shared Kitchen",
+      "zh": "今晚我們要做可麗餅。需要麵粉、牛奶和雞蛋。冰箱還有兩顆蛋，但沒有牛奶。我去商店買了一公升。把食材混合後，再加一點鹽。共用廚房使用完要清潔。別讓冰箱門開著！"
+    },
+    "grammar": {
+      "U06-G01": [
+        "Pour cette recette, il faut ___ farine.",
+        [
+          "du",
+          "de la",
+          "des"
+        ],
+        1
+      ],
+      "U06-G02": [
+        "Je n’ai pas ___ sucre.",
+        [
+          "du",
+          "des",
+          "de"
+        ],
+        2
+      ],
+      "U06-G03": [
+        "Vous voulez deux œufs ? — Oui, ___.",
+        [
+          "j’en voudrais deux",
+          "j’y voudrais deux",
+          "je voudrais en deux"
+        ],
+        0
+      ],
+      "U06-G04": [
+        "哪一句表示「禁止在這裡吸菸」？",
+        [
+          "Il faut fumer ici.",
+          "Il est interdit de fumer ici.",
+          "Vous devez fumer ici."
+        ],
+        1
+      ],
+      "U06-G05": [
+        "___ les tomates !（對 vous，用 couper 的肯定命令式）",
+        [
+          "Tu coupes",
+          "Coupe",
+          "Coupez"
+        ],
+        2
+      ],
+      "U06-G06": [
+        "哪一句是 se dépêcher 對 tu 的否定命令式？",
+        [
+          "Ne te dépêche pas !",
+          "Ne dépêche-toi pas !",
+          "Ne vous dépêchez pas !"
+        ],
+        0
+      ]
+    },
+    "context": "你和室友打算在共用廚房做可麗餅，先採買再下廚。",
+    "quiz": [
+      [
+        "哪個詞是「麵粉」？",
+        [
+          "le beurre",
+          "la farine",
+          "le sel"
+        ],
+        1
+      ],
+      [
+        "Il n’y a pas ___ lait au frigo.",
+        [
+          "du",
+          "de la",
+          "de"
+        ],
+        2
+      ],
+      [
+        "你想說「加一點鹽」。哪一句合適？",
+        [
+          "Ajoutez un peu de sel.",
+          "Faites cuire pendant dix minutes.",
+          "Il faut nettoyer après avoir cuisiné."
+        ],
+        0
+      ],
+      [
+        "Tu veux un litre de lait ? — Oui, j’___ voudrais un litre.",
+        [
+          "y",
+          "en",
+          "le"
+        ],
+        1
+      ]
+    ],
+    "practice": "用法文寫一份簡短食譜。列出三種食材及用量，用命令式寫兩個步驟，再用 il faut 或 il est interdit de 寫一條廚房規則。"
+  }
+}

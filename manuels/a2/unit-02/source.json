@@ -1,0 +1,1276 @@
+{
+  "schema_version": "1.0.0",
+  "unit_id": "02",
+  "title_fr": "Je me souviens",
+  "level": "A2",
+  "learning_objectives": [
+    "敘述回憶",
+    "表達喜歡與不喜歡",
+    "詢問他人的回憶"
+  ],
+  "grammar": [
+    {
+      "id": "u02-g01",
+      "title_fr": "L’imparfait",
+      "title_en": "The imperfect",
+      "title_zh_tw": "未完成過去式",
+      "explanation_zh_tw": "用來描寫過去的背景、狀態、習慣或反覆發生的動作。英文常對應 used to、would、was/were doing 或 simple past。",
+      "rules": [
+        {
+          "pattern": "radical de nous au présent sans -ons + ais, ais, ait, ions, iez, aient",
+          "explanation_zh_tw": "先取現在式 nous 的字幹，去掉 -ons，再加詞尾。"
+        },
+        {
+          "pattern": "être → ét- ",
+          "explanation_zh_tw": "être 是主要例外：j’étais, tu étais, il était, nous étions, vous étiez, ils étaient。"
+        },
+        {
+          "pattern": "changer → je changeais, nous changions",
+          "explanation_zh_tw": "注意 -ger 的拼寫，g 後在 a 前保留 e。"
+        },
+        {
+          "pattern": "se déplacer → je me déplaçais",
+          "explanation_zh_tw": "代名動詞仍需使用對應的反身代名詞。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Quand j’étais petite, je jouais dehors.",
+          "en": "When I was little, I used to play outside.",
+          "zh_tw": "我小時候常在外面玩。"
+        },
+        {
+          "fr": "Il faisait beau et les oiseaux chantaient.",
+          "en": "The weather was nice and the birds were singing.",
+          "zh_tw": "天氣很好，鳥兒正在唱歌。"
+        },
+        {
+          "fr": "Nous nous déplacions souvent en bus.",
+          "en": "We often travelled by bus.",
+          "zh_tw": "我們以前經常搭公車。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Je suis petite à cette époque.",
+          "correct": "J’étais petite à cette époque.",
+          "why_zh_tw": "過去狀態使用 imparfait。"
+        },
+        {
+          "incorrect": "Nous changeions.",
+          "correct": "Nous changions.",
+          "why_zh_tw": "nous 的詞尾 ions 不需要額外 e。"
+        }
+      ],
+      "conjugations": {
+        "avoir": [
+          "avais",
+          "avais",
+          "avait",
+          "avions",
+          "aviez",
+          "avaient"
+        ],
+        "changer": [
+          "changeais",
+          "changeais",
+          "changeait",
+          "changions",
+          "changiez",
+          "changeaient"
+        ],
+        "se déplacer": [
+          "me déplaçais",
+          "te déplaçais",
+          "se déplaçait",
+          "nous déplacions",
+          "vous déplaciez",
+          "se déplaçaient"
+        ]
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u02-g02",
+      "title_fr": "Les pronoms y et en",
+      "title_en": "The pronouns y and en",
+      "title_zh_tw": "地點代名詞 y 與 en",
+      "explanation_zh_tw": "本單元主要是地點代換：y 指在或去某地，en 指從某地來。",
+      "rules": [
+        {
+          "pattern": "y = à / dans / sur / sous + lieu",
+          "explanation_zh_tw": "代換目的地或所在位置。"
+        },
+        {
+          "pattern": "en = de + lieu",
+          "explanation_zh_tw": "代換出發地、來源地。"
+        },
+        {
+          "pattern": "pronom + verbe conjugué",
+          "explanation_zh_tw": "通常放在變位動詞前；複合過去式放助動詞前。"
+        },
+        {
+          "pattern": "verbe conjugué + y/en + infinitif",
+          "explanation_zh_tw": "若代名詞屬於不定詞，放在該不定詞前。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Tu vas à la plage ? Oui, j’y vais.",
+          "en": "Are you going to the beach? Yes, I am.",
+          "zh_tw": "你要去海邊嗎？對，我要去。"
+        },
+        {
+          "fr": "Elle revient de Lyon. Elle en revient.",
+          "en": "She is coming back from Lyon. She is coming back from there.",
+          "zh_tw": "她從里昂回來。"
+        },
+        {
+          "fr": "Nous voulons y retourner.",
+          "en": "We want to go back there.",
+          "zh_tw": "我們想再回到那裡。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Je vais en.",
+          "correct": "J’y vais.",
+          "why_zh_tw": "目的地用 y，不是 en。"
+        },
+        {
+          "incorrect": "Je suis allé y.",
+          "correct": "J’y suis allé.",
+          "why_zh_tw": "複合時態中放在助動詞前。"
+        }
+      ],
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u02-g03",
+      "title_fr": "La place de l’adjectif",
+      "title_en": "Adjective placement",
+      "title_zh_tw": "形容詞位置",
+      "explanation_zh_tw": "多數形容詞置於名詞後；常見短形容詞多置於前。位置有時改變語意。",
+      "rules": [
+        {
+          "pattern": "nom + adjectif de couleur, nationalité, forme",
+          "explanation_zh_tw": "顏色、國籍、形狀通常放名詞後。"
+        },
+        {
+          "pattern": "petit, grand, bon, beau, vieux + nom",
+          "explanation_zh_tw": "常用短形容詞往往置前；仍須性數一致。"
+        },
+        {
+          "pattern": "des → de/d’ + adjectif pluriel + nom",
+          "explanation_zh_tw": "不定冠詞 des 在前置複數形容詞前通常改 de。"
+        },
+        {
+          "pattern": "mon propre sac / un sac propre",
+          "explanation_zh_tw": "前者是我自己的包包，後者是乾淨的包包。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Une jolie maison blanche.",
+          "en": "A lovely white house.",
+          "zh_tw": "一棟漂亮的白色房子。"
+        },
+        {
+          "fr": "J’ai acheté de belles cartes postales.",
+          "en": "I bought beautiful postcards.",
+          "zh_tw": "我買了漂亮的明信片。"
+        },
+        {
+          "fr": "C’est mon propre ordinateur.",
+          "en": "It is my own computer.",
+          "zh_tw": "這是我自己的電腦。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Une française voiture.",
+          "correct": "Une voiture française.",
+          "why_zh_tw": "國籍形容詞通常置後。"
+        },
+        {
+          "incorrect": "Des belles plages.",
+          "correct": "De belles plages.",
+          "why_zh_tw": "標準書面語中用 de。"
+        }
+      ],
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "readings": [
+    {
+      "id": "u02-a",
+      "document_label": "A",
+      "title_fr": "Saveurs de Corse",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Aujourd’hui j’ai envie de replonger dans mon enfance et de vous raconter mes souvenirs… Alors je vais vous parler de ma maison familiale, en Corse. Je suis très attachée à cet endroit.",
+          "en": "Today I feel like revisiting my childhood and telling you about my memories… So I’m going to talk to you about my family home in Corsica. I am very attached to this place.",
+          "zh_tw": "作者想回顧童年，對科西嘉島的老家很有感情。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "La Corse, c’est d’abord des souvenirs culinaires… Je me souviens des confitures que faisait ma grand-mère. Ça sentait bon ! Et quelles saveurs ! Mes préférées : figues, abricots et clémentines, sans hésiter. Le matin, je mangeais mes tartines et je lui tenais la main.",
+          "en": "Corsica first brings back memories of food… I remember the jams my grandmother used to make. They smelled so good! And what flavours! My favourites were fig, apricot and clementine, without a doubt. In the morning, I would eat my slices of bread and hold her hand.",
+          "zh_tw": "祖母做的果醬與早餐回憶；imparfait 表示過去的習慣。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Parfois, je lui demandais de tremper mon pain dans son café. Elle me répondait : « Bon… d’accord, mais juste pour goûter ! ». Je me rappelle aussi les bugnes qu’elle nous préparait. On appelle ça des « frappes » en Corse. Avec mon frère, on adorait les manger assis devant la cheminée.",
+          "en": "Sometimes I would ask her to dip my bread in her coffee. She would reply, “Well… all right, but just to taste it!” I also remember the bugnes she used to make for us. In Corsica they are called frappes. My brother and I loved eating them while sitting in front of the fireplace.",
+          "zh_tw": "祖母讓她把麵包沾咖啡；bugnes 是油炸點心。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "La Corse c’est aussi pour moi le parfum des fleurs au printemps, le chant des oiseaux dans le jardin et le feu qu’y faisait mon grand-père. Encore aujourd’hui, presque 25 ans plus tard, l’odeur, le bruit, la vue du feu me rappellent ces moments avec mon grand-père.",
+          "en": "For me, Corsica also means the scent of flowers in spring, birdsong in the garden and the fire my grandfather used to light there. Even today, almost 25 years later, the smell, sound and sight of the fire remind me of those moments with my grandfather.",
+          "zh_tw": "花香、鳥鳴及火堆的感官回憶喚起與祖父共處的時光。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Et quand je regarde le ciel, la nuit, j’ai toujours une pensée pour lui : le soir, allongés dans l’herbe parfois humide, on regardait les étoiles. « Tu vois, là, c’est la grande ourse ! Oh ! Une étoile filante ! Fais un vœu ! ». Ses mots sont gravés dans ma mémoire, impossible de les oublier.",
+          "en": "And when I look at the sky at night, I always think of him: in the evening, lying in the sometimes damp grass, we would look at the stars. “See, over there, that’s the Great Bear! Oh! A shooting star! Make a wish!” His words are engraved in my memory; I could never forget them.",
+          "zh_tw": "與祖父一起看星星；faire un vœu 是許願。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Oui, la Corse et cette maison en particulier, c’est ma madeleine de Proust !",
+          "en": "Yes, Corsica, and this house in particular, is my Proustian madeleine!",
+          "zh_tw": "madeleine de Proust 指能觸發童年回憶的事物。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "imparfait",
+        "se souvenir de / se rappeler"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u02-b",
+      "document_label": "B",
+      "title_fr": "Revivre de beaux moments !",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Mélina et Aurore regardent de vieilles photos et évoquent des souvenirs. Elles ne ressentent pas toujours la même chose face aux mêmes expériences.",
+          "en": "Mélina and Aurore look at old photographs and recall memories. They do not always feel the same way about the same experiences.",
+          "zh_tw": "兩人看舊照片聊回憶，同樣的經歷可能帶來不同感受。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "ça me plaît",
+        "avoir horreur de"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u02-c",
+      "document_label": "C",
+      "title_fr": "Souvenirs de famille",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Il aimait être un homme ; il aimait la vie […] Et moi, j’aimais être son petit-fils. Mon enfance est une boîte pleine de nos souvenirs. […] On prenait le bus, on traversait tout Paris […] C’était une expédition, j’étais un aventurier. Comme tous les enfants, je demandais à chaque minute : « On arrive bientôt ? – Oh, que non ! Guignol est au bout de la ligne », répondait-il systématiquement.",
+          "en": "He loved being a man; he loved life […] And I loved being his grandson. My childhood is a box full of our memories. […] We would take the bus and cross the whole of Paris […] It was an expedition, and I was an adventurer. Like all children, I asked every minute, “Are we nearly there?” “Oh, no! Guignol is at the end of the line,” he would invariably reply.",
+          "zh_tw": "作者懷念與祖父搭車穿越巴黎去看木偶戲的時光。原教材已有省略號。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Et pour moi, le bout de cette ligne avait le goût du bout du monde. Il regardait sa montre pendant le trajet, avec cette inquiétude des gens qui sont toujours en retard. On courait pour ne pas rater le début. Il était excité, tout autant que moi. […]",
+          "en": "And to me, the end of that line felt like the end of the world. He would look at his watch during the journey, with the anxiety of people who are always late. We would run so as not to miss the beginning. He was just as excited as I was. […]",
+          "zh_tw": "祖父也很興奮；tout autant que moi 表示跟我一樣。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Il venait me chercher à l’école, ça me rendait heureux. […] On ne savait pas très bien ce qu’il faisait, il changeait de métier tout le temps, et ressemblait plus à un acteur qu’à un homme ordinaire.",
+          "en": "He would come to pick me up from school, and that made me happy. […] We never really knew what he did; he was always changing jobs and seemed more like an actor than an ordinary man.",
+          "zh_tw": "祖父來學校接他，工作常變換，像演員多過普通人。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "imparfait"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u02-d",
+      "document_label": "D",
+      "title_fr": "Une vue de rêve",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Il y a des voyages et surtout des paysages qui vous marquent à jamais ! Après plus de quatre ans de voyages, certains marquent encore des années après : une ville ou un endroit en pleine nature, chaque voyage est différent.",
+          "en": "There are journeys, and especially landscapes, that leave a lasting impression on you! After more than four years of travelling, some still stay with you years later: a city or a place surrounded by nature, each journey is different.",
+          "zh_tw": "surtout 是尤其；à jamais 是永遠。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Aujourd’hui je voulais vous parler de l’île Maurice. C’est une île qui est très touristique, mais on y trouve des endroits calmes et magiques. Entre mer et montagne, l’île Maurice offre une grande variété de paysages.",
+          "en": "Today I wanted to tell you about Mauritius. It is a very touristy island, but you can find peaceful, magical places there. Between sea and mountains, Mauritius offers a wide variety of landscapes.",
+          "zh_tw": "y 指在模里西斯島上。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "La photo que vous voyez ici, c’est au Morne Brabant. Classé au patrimoine mondial de l’UNESCO, ce site est tout simplement sublime. Après une petite randonnée de quelques heures assez facile, vous arrivez au sommet pour découvrir une vue magnifique sur les plages et l’intérieur de l’île. Un souvenir inoubliable. Le vent, la barrière de corail, les plages et le silence… que demander de plus pour s’évader ?",
+          "en": "The photo you see here was taken at Le Morne Brabant. Listed as a UNESCO World Heritage Site, it is simply stunning. After a fairly easy hike of a few hours, you reach the summit to discover a magnificent view over the beaches and the interior of the island. An unforgettable memory. The wind, the coral reef, the beaches and the silence… what more could you ask for to get away from it all?",
+          "zh_tw": "介紹世界遺產、健行、珊瑚礁與山頂景色。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Vous ne savez pas quoi faire à l’île Maurice pendant vos vacances ? Mettez une bonne paire de chaussures et faites l’ascension du Morne. On en revient enchanté !",
+          "en": "Don’t know what to do in Mauritius during your holidays? Put on a good pair of shoes and climb Le Morne. You’ll come back delighted!",
+          "zh_tw": "en 取代 de ce lieu，表示從該地回來。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "y / en",
+        "superlatif"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u02-e",
+      "document_label": "E",
+      "title_fr": "Quelle expérience !",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Charlotte et Achille racontent des expériences de vacances différentes et expliquent ce qu’ils en ont retenu.",
+          "en": "Charlotte and Achille describe different holiday experiences and explain what they took away from them.",
+          "zh_tw": "兩人分享不同的度假經歷與心得。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "interroger sur un souvenir"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u02-f",
+      "document_label": "F",
+      "title_fr": "Parlons météo !",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Pourquoi les Français parlent beaucoup de la météo ? « Tu as vu cette pluie ? On va avoir ce temps gris tout le week-end ? » En France, on parle de météo partout et au quotidien. Selon une étude, 86 % des Français disent que la météo est leur sujet de conversation préféré pendant la pause, au travail. La météo est un sujet universel qui permet d’entrer en contact avec les autres, surtout avec les gens qu’on ne connaît pas.",
+          "en": "Why do French people talk so much about the weather? “Have you seen this rain? Are we going to have this grey weather all weekend?” In France, people talk about the weather everywhere, every day. According to a study, 86% of French people say the weather is their favourite topic of conversation during breaks at work. Weather is a universal topic that makes it possible to connect with others, especially people we don’t know.",
+          "zh_tw": "天氣是日常破冰話題；數字是教材中的研究資料。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Le bulletin météo, une révolution pour les Français ! Le bulletin météo apparaît à la radio en 1922, puis à la télévision en 1946. C’est une révolution pour les Français : ils vont pouvoir organiser leurs loisirs ! Avant, pour se décider à faire une sortie, les gens regardaient le ciel. Avec le bulletin météo, ils peuvent prévoir une sortie à vélo pour le week-end. Avec la création de La Chaîne Météo en 1995 puis avec l’arrivée des applis, les Français sont encore plus accros aux prévisions.",
+          "en": "The weather forecast, a revolution for the French! The weather forecast appeared on radio in 1922, then on television in 1946. It was a revolution for French people: they could now plan their leisure activities! Before, people would look at the sky to decide whether to go out. With the weather forecast, they can plan a cycling trip for the weekend. With the creation of La Chaîne Météo in 1995 and then the arrival of apps, French people have become even more hooked on forecasts.",
+          "zh_tw": "以前看天空決定出遊；如今依賴氣象預報。accro à 指很著迷、依賴。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "imparfait",
+        "parler de la pluie et du beau temps"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u02-g",
+      "document_label": "G",
+      "title_fr": "Envie de fraîcheur",
+      "type": "video_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Des Parisiens cherchent un endroit plus frais pendant une période de forte chaleur et découvrent les activités du Cotentin.",
+          "en": "Parisians look for a cooler place during a hot spell and discover activities in the Cotentin.",
+          "zh_tw": "巴黎人在炎熱期間前往較涼爽的科唐坦地區。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "y",
+        "comparaison"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u02-h",
+      "document_label": "H",
+      "title_fr": "Pourquoi on achète des souvenirs de vacances ?",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Plus d’un Français sur deux ramène des souvenirs. Une bonne façon de prolonger la période des congés. C’est une jolie paire d’espadrilles du Pays basque, d’excellentes épices de Fort-de-France, un grand plat à tajine de Marrakech ou du sirop d’érable de Montréal. Dans leurs valises, les globe-trotteurs de l’été ramènent presque toujours à la maison des souvenirs de vacances.",
+          "en": "More than one in two French people brings back souvenirs. It is a good way to extend the holiday period. It might be a pretty pair of espadrilles from the Basque Country, excellent spices from Fort-de-France, a large tagine dish from Marrakesh or maple syrup from Montreal. Summer travellers almost always bring holiday souvenirs home in their suitcases.",
+          "zh_tw": "旅行紀念品讓假期的感受延續；ramener 是帶回來。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "53 % des touristes hexagonaux optent pour un mug londonien, un porte-clés de la tour de Pise ou un magnet en forme de Statue de la Liberté. Ils sont 40 % à jeter leur dévolu sur un vêtement typique comme la marinière bretonne, le sombrero mexicain ou le paréo tahitien.",
+          "en": "Fifty-three percent of mainland French tourists opt for a London mug, a Leaning Tower of Pisa key ring or a Statue of Liberty-shaped magnet. Forty percent choose a traditional item of clothing such as a Breton striped shirt, a Mexican sombrero or a Tahitian sarong.",
+          "zh_tw": "opter pour 是選擇；jeter son dévolu sur 是看中某物。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Pour Estelle, responsable de la boutique de produits locaux « J’irai revoir ma Normandie » à Ouistreham (Calvados), l’achat de souvenirs est une dépense incontournable, d’un montant moyen de « 25-30 euros » pour la famille de touristes français.",
+          "en": "According to Estelle, manager of the local-products shop “J’irai revoir ma Normandie” in Ouistreham (Calvados), buying souvenirs is an unavoidable expense, averaging “25–30 euros” per French tourist family.",
+          "zh_tw": "紀念品是常見旅遊開銷，金額為課文歷史資料。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Ce que les Français ramènent de leurs vacances : 53 % gadget : mug, porte-clés, magnet… ; 40 % vêtement typique : marinière, sombrero, paréo… ; 34 % spécialité gastronomique : foie gras, épices…",
+          "en": "What French people bring back from holidays: 53% gadgets such as mugs, key rings and magnets; 40% traditional clothing such as striped shirts, sombreros and sarongs; 34% culinary specialities such as foie gras and spices.",
+          "zh_tw": "圖表補充紀念品種類與比例。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "adjectifs",
+        "quantités"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u02-i",
+      "document_label": "I",
+      "title_fr": "La tendance rétro",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Les affiches rétro sont appréciées parce qu’elles rappellent des lieux et de bons moments ou donnent envie de visiter une destination.",
+          "en": "Retro posters are popular because they remind people of places and good times or make them want to visit a destination.",
+          "zh_tw": "復古海報能喚起旅遊回憶，也能讓人想拜訪上面的地點。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "rappeler",
+        "donner envie de"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u02-at1",
+      "document_label": "AT1",
+      "title_fr": "Les inoubliables des années 70",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Orange, vert et marron. Dans toutes les maisons du monde, les salons avaient les couleurs du moment : orange, vert et marron.",
+          "en": "Orange, green and brown. In homes around the world, living rooms featured the colours of the time: orange, green and brown.",
+          "zh_tw": "1970 年代室內流行色。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Les soirées Tupperware. À cette époque, des femmes organisaient des réunions Tupperware et avaient des récipients de conservation d’aliments plein la cuisine, souvent de couleur verte, la couleur à la mode !",
+          "en": "Tupperware parties. At that time, women organised Tupperware gatherings and had kitchens full of food storage containers, often green, the fashionable colour!",
+          "zh_tw": "當時流行的保鮮盒聚會。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Le disco. C’était la musique qu’on entendait lors des soirées des années 70.",
+          "en": "Disco. It was the music you heard at parties in the 1970s.",
+          "zh_tw": "迪斯可音樂。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Les pantalons « pattes d’éléphant » et les chaussures plateforme. Les années 1970, ce sont d’inoubliables tendances de mode, et on se souvient surtout de l’incontournable pantalon « pattes d’eph » et des chaussures plateforme qui permettaient d’attirer l’attention sur la piste de danse des discothèques.",
+          "en": "Bell-bottom trousers and platform shoes. The 1970s brought unforgettable fashion trends, particularly the iconic bell-bottom trousers and platform shoes that attracted attention on nightclub dance floors.",
+          "zh_tw": "喇叭褲、厚底鞋是當時的時尚。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "La Renault 5. La R5, comme on disait, c’était LA voiture des années 70 ! Elle n’avait que deux portes, mais elle s’adressait à tous, de l’étudiant au chef d’entreprise qui voulait une voiture de ville sympa. Sa principale concurrente de l’époque était la Peugeot 104, une petite voiture pratique à quatre portes.",
+          "en": "The Renault 5. The R5, as people called it, was THE car of the 1970s! It had only two doors, but it appealed to everyone, from students to business owners who wanted a nice city car. Its main competitor at the time was the Peugeot 104, a practical little four-door car.",
+          "zh_tw": "ne… que 表示只有；s’adresser à 指面向某客群。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "imparfait"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u02-at2",
+      "document_label": "AT2",
+      "title_fr": "Les inoubliables des années 80",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Je suis né en 1978, donc je me souviens très bien des années 1980. Je me rappelle les jeux en plastique multicolores, les vêtements fluo qu’on portait, la musique qu’on commençait à créer avec des ordinateurs ou encore les bonbons au goût chimique qu’on adorait manger ! Et bien sûr, la technologie qui passait au numérique… Voici les inoubliables des années 80 pour moi :",
+          "en": "I was born in 1978, so I remember the 1980s very well. I remember colourful plastic games, the fluorescent clothes we wore, the music people were beginning to create with computers and the artificial-tasting sweets we loved eating! And of course, technology was going digital… Here are my unforgettable memories of the 1980s:",
+          "zh_tw": "1980 年代的玩具、螢光服飾、音樂和數位科技。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Les patins à roulettes. Dans les années 1980, les patins à roulettes avec quatre roues et un frein devant étaient à la mode. C’était moins rapide que les rollers qu’on connaît aujourd’hui, mais c’était plus stable pour débuter. Moi j’aimais bien !",
+          "en": "Roller skates. In the 1980s, skates with four wheels and a brake at the front were fashionable. They were slower than the inline skates we know today, but more stable for beginners. I quite liked them!",
+          "zh_tw": "傳統四輪溜冰鞋比較穩定。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Les téléphones à cadran. Les numéros de téléphone en France avaient huit chiffres, il ne fallait pas se tromper… sinon, on devait recomposer le numéro depuis le début et c’était très énervant…",
+          "en": "Rotary phones. Telephone numbers in France had eight digits, and you couldn’t afford to make a mistake… otherwise, you had to dial the number again from the beginning, which was very annoying.",
+          "zh_tw": "轉盤電話，撥錯要重來。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Les cabines téléphoniques. À pièces puis à cartes, les cabines téléphoniques étaient indispensables pour passer des appels quand on était en déplacement, ou même pour prévenir ses parents qu’on allait être en retard.",
+          "en": "Telephone booths. First coin-operated and later card-operated, telephone booths were essential for making calls while away from home, or even for letting your parents know you would be late.",
+          "zh_tw": "公共電話亭曾是外出聯絡的必需品。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Les pin’s. Le mot français pour les désigner existe (épinglettes), mais tout le monde disait les pin’s ! On les mettait partout : sur nos vêtements, nos vestes, nos sacs à dos, nos casquettes. Pendant une période, c’était incroyable : certains avaient plusieurs milliers de pin’s dans leur collection.",
+          "en": "Pins. There is a French word for them (épinglettes), but everyone said pin’s! We put them everywhere: on our clothes, jackets, backpacks and caps. For a while, it was incredible: some people had several thousand pins in their collections.",
+          "zh_tw": "流行收藏徽章，別在衣服包包上。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "imparfait"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u02-at3",
+      "document_label": "AT3",
+      "title_fr": "Les inoubliables des années 90",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "J’habitais à Paris et j’étais au lycée. À cette époque, Internet et H&M n’existaient pas, mais voilà comment on s’occupait…",
+          "en": "I lived in Paris and was in high school. At that time, the Internet and H&M did not exist, but here is how we kept ourselves busy…",
+          "zh_tw": "作者回憶當時的生活，以課文原敘述為準。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "À la place d’Internet, on avait la télévision. Par chance, ma grand-mère avait le câble. Alors je pouvais regarder toutes les séries américaines. Et pour voir un film dans les années 1990 qui ne passait ni à la télé ni au cinéma du quartier, on devait l’emprunter. Pour cela, on allait dans un vidéoclub.",
+          "en": "Instead of the Internet, we had television. Luckily, my grandmother had cable. So I could watch all the American series. And in the 1990s, to see a film that was neither on television nor showing at the local cinema, we had to borrow it. For that, we went to a video rental shop.",
+          "zh_tw": "有線電視與錄影帶出租店；ni… ni 表示既不……也不……。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Mais c’était la musique qui était au centre de tout. Après l’école, tous les jours, j’allais chez ma meilleure amie, on se préparait un goûter et on le mangeait sur le canapé devant les clips qui passaient sur MTV.",
+          "en": "But music was at the centre of everything. Every day after school, I went to my best friend’s house, we made ourselves a snack and ate it on the sofa in front of the music videos on MTV.",
+          "zh_tw": "每天放學和好友看音樂錄影帶。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Pour aller à un concert comme pour écouter un disque, il fallait aller au Virgin Megastore sur les Champs-Élysées. Il fermait à minuit tous les jours alors on y passait des heures. Quand un album sortait – nous l’attendions pendant des mois – nous allions faire la queue devant le magasin le jour de sa sortie.",
+          "en": "Whether to go to a concert or listen to a record, we had to go to the Virgin Megastore on the Champs-Élysées. It closed at midnight every day, so we spent hours there. When an album came out—we had waited for it for months—we would queue outside the shop on its release day.",
+          "zh_tw": "去唱片行聽音樂、排隊購買新專輯。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Côté communication, avant d’avoir mon premier portable en 1997, j’avais un Tam Tam (c’était peut-être un Tatoo ?). Ces bippers étaient inutiles parce qu’il fallait de toute façon rappeler la personne !",
+          "en": "As for communication, before I got my first mobile phone in 1997, I had a Tam Tam (or perhaps it was a Tatoo?). Those pagers were useless because you had to call the person back anyway!",
+          "zh_tw": "手機出現前使用呼叫器；de toute façon 表示反正、無論如何。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "imparfait"
+      ],
+      "translation_status": "full_text_translated"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "u02-v001",
+      "category": "Le souvenir",
+      "fr": "l’album photos",
+      "en": "photo album",
+      "zh_tw": "相簿",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u02-v002",
+      "category": "Le souvenir",
+      "fr": "oublier",
+      "en": "to forget",
+      "zh_tw": "忘記",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u02-v003",
+      "category": "Le souvenir",
+      "fr": "le souvenir",
+      "en": "memory, souvenir",
+      "zh_tw": "回憶、紀念品",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u02-v004",
+      "category": "Le souvenir",
+      "fr": "la mémoire",
+      "en": "memory",
+      "zh_tw": "記憶",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u02-v005",
+      "category": "Le souvenir",
+      "fr": "l’enfance",
+      "en": "childhood",
+      "zh_tw": "童年",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u02-v006",
+      "category": "Le souvenir",
+      "fr": "la jeunesse",
+      "en": "youth",
+      "zh_tw": "青春",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u02-v007",
+      "category": "Le souvenir",
+      "fr": "l’adolescence",
+      "en": "adolescence",
+      "zh_tw": "青少年時期",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u02-v008",
+      "category": "Le souvenir",
+      "fr": "se rappeler",
+      "en": "to remember",
+      "zh_tw": "記得",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u02-v009",
+      "category": "Le souvenir",
+      "fr": "se souvenir",
+      "en": "to remember",
+      "zh_tw": "記得",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u02-v010",
+      "category": "Le souvenir",
+      "fr": "le bruit",
+      "en": "noise, sound",
+      "zh_tw": "聲響",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u02-v011",
+      "category": "Le souvenir",
+      "fr": "le chant des oiseaux",
+      "en": "birdsong",
+      "zh_tw": "鳥鳴",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u02-v012",
+      "category": "Le souvenir",
+      "fr": "le goût",
+      "en": "taste",
+      "zh_tw": "味道",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u02-v013",
+      "category": "Le souvenir",
+      "fr": "goûter",
+      "en": "to taste",
+      "zh_tw": "品嚐",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u02-v014",
+      "category": "Le souvenir",
+      "fr": "l’odeur",
+      "en": "smell",
+      "zh_tw": "氣味",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u02-v015",
+      "category": "Le souvenir",
+      "fr": "le parfum",
+      "en": "fragrance",
+      "zh_tw": "香氣",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u02-v016",
+      "category": "Le souvenir",
+      "fr": "regarder",
+      "en": "to look at",
+      "zh_tw": "觀看",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u02-v017",
+      "category": "Le souvenir",
+      "fr": "la saveur",
+      "en": "flavour",
+      "zh_tw": "風味",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u02-v018",
+      "category": "Le souvenir",
+      "fr": "sentir",
+      "en": "to smell, feel",
+      "zh_tw": "聞、感覺",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u02-v019",
+      "category": "Le souvenir",
+      "fr": "voir",
+      "en": "to see",
+      "zh_tw": "看見",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u02-v020",
+      "category": "Le souvenir",
+      "fr": "la vue",
+      "en": "view, sight",
+      "zh_tw": "景觀、視覺",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u02-v021",
+      "category": "Le souvenir",
+      "fr": "agréable",
+      "en": "pleasant",
+      "zh_tw": "愉快的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u02-v022",
+      "category": "Le souvenir",
+      "fr": "inoubliable",
+      "en": "unforgettable",
+      "zh_tw": "難忘的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u02-v023",
+      "category": "Le souvenir",
+      "fr": "joyeux, joyeuse",
+      "en": "joyful",
+      "zh_tw": "開心的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u02-v024",
+      "category": "Le souvenir",
+      "fr": "triste",
+      "en": "sad",
+      "zh_tw": "悲傷的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u02-v025",
+      "category": "Le souvenir",
+      "fr": "heureux, heureuse",
+      "en": "happy",
+      "zh_tw": "快樂的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u02-v026",
+      "category": "Les paysages et la météo",
+      "fr": "la marée",
+      "en": "tide",
+      "zh_tw": "潮汐",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u02-v027",
+      "category": "Les paysages et la météo",
+      "fr": "la barrière de corail",
+      "en": "coral reef",
+      "zh_tw": "珊瑚礁",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u02-v028",
+      "category": "Les paysages et la météo",
+      "fr": "la côte",
+      "en": "coast",
+      "zh_tw": "海岸",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u02-v029",
+      "category": "Les paysages et la météo",
+      "fr": "la dune",
+      "en": "sand dune",
+      "zh_tw": "沙丘",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u02-v030",
+      "category": "Les paysages et la météo",
+      "fr": "l’île",
+      "en": "island",
+      "zh_tw": "島",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u02-v031",
+      "category": "Les paysages et la météo",
+      "fr": "la mouette",
+      "en": "seagull",
+      "zh_tw": "海鷗",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u02-v032",
+      "category": "Les paysages et la météo",
+      "fr": "la plage",
+      "en": "beach",
+      "zh_tw": "海灘",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u02-v033",
+      "category": "Les paysages et la météo",
+      "fr": "le port",
+      "en": "harbour",
+      "zh_tw": "港口",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u02-v034",
+      "category": "Les paysages et la météo",
+      "fr": "le sable",
+      "en": "sand",
+      "zh_tw": "沙子",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u02-v035",
+      "category": "Les paysages et la météo",
+      "fr": "le champ",
+      "en": "field",
+      "zh_tw": "田野",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u02-v036",
+      "category": "Les paysages et la météo",
+      "fr": "la ferme",
+      "en": "farm",
+      "zh_tw": "農場",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u02-v037",
+      "category": "Les paysages et la météo",
+      "fr": "la prairie",
+      "en": "meadow",
+      "zh_tw": "草地",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u02-v038",
+      "category": "Les paysages et la météo",
+      "fr": "le chalet",
+      "en": "chalet",
+      "zh_tw": "山間小屋",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u02-v039",
+      "category": "Les paysages et la météo",
+      "fr": "le lac",
+      "en": "lake",
+      "zh_tw": "湖泊",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u02-v040",
+      "category": "Les paysages et la météo",
+      "fr": "le sommet",
+      "en": "summit",
+      "zh_tw": "山頂",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u02-v041",
+      "category": "Les paysages et la météo",
+      "fr": "la canicule",
+      "en": "heatwave",
+      "zh_tw": "熱浪",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u02-v042",
+      "category": "Les paysages et la météo",
+      "fr": "la chaleur",
+      "en": "heat",
+      "zh_tw": "炎熱",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u02-v043",
+      "category": "Les paysages et la météo",
+      "fr": "la fraîcheur",
+      "en": "coolness",
+      "zh_tw": "涼爽",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u02-v044",
+      "category": "Les paysages et la météo",
+      "fr": "le ciel",
+      "en": "sky",
+      "zh_tw": "天空",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u02-v045",
+      "category": "Les paysages et la météo",
+      "fr": "le climat",
+      "en": "climate",
+      "zh_tw": "氣候",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u02-v046",
+      "category": "Les paysages et la météo",
+      "fr": "l’orage",
+      "en": "thunderstorm",
+      "zh_tw": "雷雨",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u02-v047",
+      "category": "Les paysages et la météo",
+      "fr": "la pluie",
+      "en": "rain",
+      "zh_tw": "雨",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u02-v048",
+      "category": "Les paysages et la météo",
+      "fr": "le soleil",
+      "en": "sun",
+      "zh_tw": "太陽",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u02-v049",
+      "category": "Les paysages et la météo",
+      "fr": "la température",
+      "en": "temperature",
+      "zh_tw": "溫度",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u02-v050",
+      "category": "Les paysages et la météo",
+      "fr": "le vent",
+      "en": "wind",
+      "zh_tw": "風",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u02-v051",
+      "category": "Les paysages et la météo",
+      "fr": "humide",
+      "en": "humid",
+      "zh_tw": "潮濕的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u02-v052",
+      "category": "Les paysages et la météo",
+      "fr": "sec, sèche",
+      "en": "dry",
+      "zh_tw": "乾燥的",
+      "part_of_speech": "adjective",
+      "gender": null
+    }
+  ],
+  "expressions": [
+    {
+      "id": "u02-e001",
+      "fr": "se souvenir de",
+      "en": "to remember",
+      "zh_tw": "記得",
+      "example": {
+        "fr": "Je me souviens de mon enfance.",
+        "en": "I remember my childhood.",
+        "zh_tw": "我記得童年。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u02-e002",
+      "fr": "se rappeler quelque chose",
+      "en": "to remember something",
+      "zh_tw": "記得某事",
+      "example": {
+        "fr": "Je me rappelle cette journée.",
+        "en": "I remember that day.",
+        "zh_tw": "我記得那天。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u02-e003",
+      "fr": "replonger dans son enfance",
+      "en": "to revisit one’s childhood",
+      "zh_tw": "重溫童年",
+      "example": {
+        "fr": "Ces photos me font replonger dans mon enfance.",
+        "en": "These photos take me back to my childhood.",
+        "zh_tw": "照片帶我回到童年。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u02-e004",
+      "fr": "être attaché à",
+      "en": "to be attached to",
+      "zh_tw": "對…有感情",
+      "example": {
+        "fr": "Je suis attachée à cette ville.",
+        "en": "I am attached to this city.",
+        "zh_tw": "我對這座城市很有感情。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u02-e005",
+      "fr": "sentir bon",
+      "en": "to smell good",
+      "zh_tw": "聞起來很香",
+      "example": {
+        "fr": "Ça sent bon ici.",
+        "en": "It smells good here.",
+        "zh_tw": "這裡聞起來好香。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u02-e006",
+      "fr": "tenir la main",
+      "en": "to hold someone’s hand",
+      "zh_tw": "牽手",
+      "example": {
+        "fr": "Je lui tiens la main.",
+        "en": "I hold their hand.",
+        "zh_tw": "我牽著對方的手。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u02-e007",
+      "fr": "faire un vœu",
+      "en": "to make a wish",
+      "zh_tw": "許願",
+      "example": {
+        "fr": "Fais un vœu !",
+        "en": "Make a wish!",
+        "zh_tw": "許個願吧！"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u02-e008",
+      "fr": "être gravé dans la mémoire",
+      "en": "to be etched in memory",
+      "zh_tw": "銘記於心",
+      "example": {
+        "fr": "Ce moment est gravé dans ma mémoire.",
+        "en": "This moment is etched in my memory.",
+        "zh_tw": "那一刻深印在我心裡。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u02-e009",
+      "fr": "avoir horreur de",
+      "en": "to hate",
+      "zh_tw": "非常討厭",
+      "example": {
+        "fr": "J’ai horreur de la pluie.",
+        "en": "I hate the rain.",
+        "zh_tw": "我很討厭下雨。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u02-e010",
+      "fr": "de temps en temps",
+      "en": "from time to time",
+      "zh_tw": "偶爾",
+      "example": {
+        "fr": "On se voyait de temps en temps.",
+        "en": "We saw each other from time to time.",
+        "zh_tw": "我們以前偶爾見面。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u02-e011",
+      "fr": "parler de la pluie et du beau temps",
+      "en": "to make small talk",
+      "zh_tw": "閒聊",
+      "example": {
+        "fr": "On parle de la pluie et du beau temps.",
+        "en": "We make small talk.",
+        "zh_tw": "我們閒聊。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u02-e012",
+      "fr": "à marée basse",
+      "en": "at low tide",
+      "zh_tw": "退潮時",
+      "example": {
+        "fr": "On marche à marée basse.",
+        "en": "We walk at low tide.",
+        "zh_tw": "我們在退潮時散步。"
+      },
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "communication": [
+    {
+      "id": "u02-c01",
+      "function_fr": "Raconter un souvenir",
+      "function_zh_tw": "敘述回憶",
+      "patterns": [
+        {
+          "fr": "Je me souviens de…",
+          "en": "I remember…",
+          "zh_tw": "我記得……"
+        },
+        {
+          "fr": "Je me rappelle…",
+          "en": "I recall…",
+          "zh_tw": "我記得……"
+        },
+        {
+          "fr": "À cette époque, j’habitais à Lyon.",
+          "en": "At that time I lived in Lyon.",
+          "zh_tw": "當時我住在里昂。"
+        }
+      ]
+    },
+    {
+      "id": "u02-c02",
+      "function_fr": "Exprimer le fait d’aimer et de ne pas aimer",
+      "function_zh_tw": "表達喜好",
+      "patterns": [
+        {
+          "fr": "Ça me plaît bien.",
+          "en": "I quite like it.",
+          "zh_tw": "我還滿喜歡的。"
+        },
+        {
+          "fr": "Je n’aime pas du tout.",
+          "en": "I don’t like it at all.",
+          "zh_tw": "我完全不喜歡。"
+        },
+        {
+          "fr": "J’ai horreur de ça !",
+          "en": "I hate that!",
+          "zh_tw": "我超討厭那個！"
+        }
+      ]
+    },
+    {
+      "id": "u02-c03",
+      "function_fr": "Interroger sur un souvenir",
+      "function_zh_tw": "詢問回憶",
+      "patterns": [
+        {
+          "fr": "Quels souvenirs gardes-tu de cette expérience ?",
+          "en": "What memories do you have of that experience?",
+          "zh_tw": "你對那次經歷有什麼回憶？"
+        },
+        {
+          "fr": "Tu es content(e) de ton expérience ?",
+          "en": "Are you happy with your experience?",
+          "zh_tw": "你對這次經驗滿意嗎？"
+        }
+      ]
+    }
+  ]
+}

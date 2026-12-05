@@ -1,0 +1,1024 @@
+{
+  "schema_version": "1.0.0",
+  "unit_id": "07",
+  "title_fr": "À votre santé !",
+  "level": "A2",
+  "learning_objectives": [
+    "提供建議",
+    "談論健康問題",
+    "表達觀點"
+  ],
+  "grammar": [
+    {
+      "id": "u07-g01",
+      "title_fr": "Les pronoms COD et COI",
+      "title_en": "Direct and indirect object pronouns",
+      "title_zh_tw": "直接與間接受詞代名詞",
+      "explanation_zh_tw": "避免重複受詞。COD 直接接動詞；本單元 COI 主要代換 à + 人。",
+      "rules": [
+        {
+          "pattern": "COD : me, te, le/la/l’, nous, vous, les",
+          "explanation_zh_tw": "直接受詞無介系詞：voir quelqu’un。"
+        },
+        {
+          "pattern": "COI : me, te, lui, nous, vous, leur",
+          "explanation_zh_tw": "間接受詞：parler à quelqu’un。"
+        },
+        {
+          "pattern": "pronom + verbe conjugué",
+          "explanation_zh_tw": "放在變位動詞前，複合時態放助動詞前。"
+        },
+        {
+          "pattern": "verbe conjugué + pronom + infinitif",
+          "explanation_zh_tw": "受詞屬於不定詞時放在不定詞前。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Je vois le médecin. Je le vois.",
+          "en": "I see the doctor. I see him.",
+          "zh_tw": "我去看醫師。"
+        },
+        {
+          "fr": "Je parle à la pharmacienne. Je lui parle.",
+          "en": "I speak to the pharmacist. I speak to her.",
+          "zh_tw": "我跟藥師說話。"
+        },
+        {
+          "fr": "Je vais leur téléphoner.",
+          "en": "I’m going to call them.",
+          "zh_tw": "我要打給他們。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Je téléphone les.",
+          "correct": "Je leur téléphone.",
+          "why_zh_tw": "téléphoner à quelqu’un 用 COI。"
+        },
+        {
+          "incorrect": "Je lui regarde.",
+          "correct": "Je le/la regarde.",
+          "why_zh_tw": "regarder quelqu’un 用 COD。"
+        }
+      ],
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u07-g02",
+      "title_fr": "Le superlatif",
+      "title_en": "The superlative",
+      "title_zh_tw": "最高級",
+      "explanation_zh_tw": "從同一群體中找出程度最高或最低者。",
+      "rules": [
+        {
+          "pattern": "le/la/les + plus / moins + adjectif",
+          "explanation_zh_tw": "定冠詞與名詞性數配合。"
+        },
+        {
+          "pattern": "le plus / le moins + adverbe",
+          "explanation_zh_tw": "副詞最高級固定 le。"
+        },
+        {
+          "pattern": "verbe + le plus / le moins",
+          "explanation_zh_tw": "比較動作程度。"
+        },
+        {
+          "pattern": "le plus de / le moins de + nom",
+          "explanation_zh_tw": "比較數量。"
+        },
+        {
+          "pattern": "bon → le meilleur ; bien → le mieux",
+          "explanation_zh_tw": "不規則最高級。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "C’est la meilleure tisane.",
+          "en": "It’s the best herbal tea.",
+          "zh_tw": "這是最好的花草茶。"
+        },
+        {
+          "fr": "C’est elle qui dort le mieux.",
+          "en": "She sleeps the best.",
+          "zh_tw": "她睡得最好。"
+        },
+        {
+          "fr": "Il a le moins de temps.",
+          "en": "He has the least time.",
+          "zh_tw": "他的時間最少。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "C’est le plus bon.",
+          "correct": "C’est le meilleur.",
+          "why_zh_tw": "bon 的最高級用 meilleur。"
+        }
+      ],
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u07-g03",
+      "title_fr": "Les pronoms interrogatifs",
+      "title_en": "Interrogative pronouns",
+      "title_zh_tw": "疑問代名詞",
+      "explanation_zh_tw": "lequel 系列用來在已知選項中問「哪一個」。",
+      "rules": [
+        {
+          "pattern": "lequel / laquelle / lesquels / lesquelles",
+          "explanation_zh_tw": "依被代換名詞的性數變化。"
+        },
+        {
+          "pattern": "quel + nom ; lequel sans nom",
+          "explanation_zh_tw": "quel 是疑問形容詞，lequel 代換名詞。"
+        },
+        {
+          "pattern": "à + lequel → auquel ; de + lequel → duquel",
+          "explanation_zh_tw": "注意陽單及複數縮合。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Tu préfères quelle tisane ? Laquelle préfères-tu ?",
+          "en": "Which herbal tea do you prefer? Which one do you prefer?",
+          "zh_tw": "你喜歡哪種花草茶？"
+        },
+        {
+          "fr": "Lesquels sont les plus efficaces ?",
+          "en": "Which ones are the most effective?",
+          "zh_tw": "哪些最有效？"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Lequel plante ?",
+          "correct": "Quelle plante ? / Laquelle ?",
+          "why_zh_tw": "lequel 不直接修飾名詞。"
+        }
+      ],
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "readings": [
+    {
+      "id": "u07-a",
+      "document_label": "A",
+      "title_fr": "Pour bien dormir…",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Vous n’êtes pas en pleine forme au réveil ? Vous avez des douleurs musculaires ? Saviez-vous que la qualité de votre repos dépend en partie de votre manière de dormir ? Il est donc important d’être attentif à votre position de sommeil. Voici quelques conseils pratiques de Nicolas, notre coach bien-être.",
+          "en": "Don’t feel in top form when you wake up? Do you have muscle pain? Did you know that the quality of your rest partly depends on how you sleep? It is therefore important to pay attention to your sleeping position. Here are some practical tips from Nicolas, our wellness coach.",
+          "zh_tw": "être en pleine forme 是狀態很好；dépendre de 是取決於。本文為課文翻譯，非個人醫療建議。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Sur le côté. Si vous avez mal au dos, il est conseillé de dormir sur le côté. Par contre, la colonne vertébrale subit des tensions car elle n’est pas alignée avec le cou. Il faut donc poser votre tête au milieu de l’oreiller : cet oreiller doit toucher votre épaule. Je vous recommande également de placer un oreiller entre vos jambes et un autre sous votre bras pour le surélever, vous relâchez ainsi les tensions dans le haut du corps.",
+          "en": "On your side. If you have back pain, sleeping on your side is recommended. However, the spine experiences strain because it is not aligned with the neck. You therefore need to place your head in the middle of the pillow: the pillow must touch your shoulder. I also recommend placing a pillow between your legs and another under your arm to elevate it, thus releasing tension in your upper body.",
+          "zh_tw": "il est conseillé de、recommander à quelqu’un de；le surélever 的 le 代替 le bras。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Sur le dos. Placez votre tête au milieu de l’oreiller, le cou sera bien calé. Pour éviter de tordre votre colonne vertébrale, mettez un oreiller sous vos genoux. Vos chevilles seront plus reposées : l’oreiller leur évite des tensions inutiles.",
+          "en": "On your back. Place your head in the middle of the pillow, so your neck will be well supported. To avoid twisting your spine, put a pillow under your knees. Your ankles will be more relaxed: the pillow prevents unnecessary strain on them.",
+          "zh_tw": "leur 為間接受詞代名詞，代替 aux chevilles。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Sur le ventre. Je vous déconseille de dormir sur le ventre, c’est mauvais pour le dos. Évitez en général les positions qui lui imposent des tensions. Si vous préférez cette position, placez des oreillers sous votre corps : ventre, cuisses, genoux et pieds. Dans tous les cas, changez de position régulièrement pendant la nuit pour éviter les courbatures.",
+          "en": "On your stomach. I advise against sleeping on your stomach; it is bad for the back. Generally avoid positions that put strain on it. If you prefer this position, place pillows under your body: stomach, thighs, knees and feet. In all cases, change position regularly during the night to avoid muscle soreness.",
+          "zh_tw": "lui 指 le dos；déconseiller de 表不建議。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "… et pour bien se réveiller : Au réveil, restez allongé(e) quelques minutes et étirez-vous. Mettez-vous en position assise et attendez encore un instant pour habituer votre corps qui a été au repos toute la nuit. Enfin levez-vous doucement pour ne pas avoir de vertiges quand vous êtes debout.",
+          "en": "… and to wake up well: When you wake up, stay lying down for a few minutes and stretch. Sit up and wait another moment to allow your body, which has been resting all night, to adjust. Finally, get up slowly so as not to feel dizzy when standing.",
+          "zh_tw": "命令式代名動詞：étirez-vous、levez-vous。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Pour bien dormir — À ne pas faire : regarder un écran, faire du sport, boire du café ou du thé. À faire : lire, faire de la méditation, manger léger.",
+          "en": "To sleep well — What not to do: look at a screen, exercise, drink coffee or tea. What to do: read, meditate, eat lightly.",
+          "zh_tw": "圖示內容。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "COD / COI"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u07-b",
+      "document_label": "B",
+      "title_fr": "Le bar à sieste",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Le bar à sieste propose un endroit où se reposer pendant la journée, notamment dans un fauteuil massant.",
+          "en": "The nap bar offers a place to rest during the day, including in a massage chair.",
+          "zh_tw": "午睡店提供白天休息的場所及按摩椅。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "sommeil"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u07-c",
+      "document_label": "C",
+      "title_fr": "Le cycle du sommeil",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Les cycles du sommeil. Pour passer une bonne nuit, il faut compter 4 à 5 cycles d’environ 90 minutes chacun.",
+          "en": "Sleep cycles. For a good night’s sleep, allow for four to five cycles of about 90 minutes each.",
+          "zh_tw": "教材圖表資訊；chacun 表各自。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "1. Endormissement — 5 à 10 minutes : bâillements, engourdissement. 2. Sommeil lent léger — 10 à 15 minutes : le cerveau est réceptif mais ne comprend plus ; respiration et rythme cardiaque plus lents.",
+          "en": "1. Falling asleep — 5 to 10 minutes: yawning, numbness. 2. Light non-REM sleep — 10 to 15 minutes: the brain is receptive but no longer understands; slower breathing and heart rate.",
+          "zh_tw": "endormissement 入睡；rythme cardiaque 心率。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "3. Sommeil profond — 30 minutes : le cerveau ne perçoit plus rien ; respiration très lente ; muscles relâchés. 4. Sommeil très profond — 30 minutes : étape cruciale de récupération. Le corps se remet de la fatigue physique de la journée.",
+          "en": "3. Deep sleep — 30 minutes: the brain no longer perceives anything; very slow breathing; relaxed muscles. 4. Very deep sleep — 30 minutes: crucial recovery stage. The body recovers from the physical fatigue of the day.",
+          "zh_tw": "ne… plus rien 表不再感知任何事；se remettre de 表恢復。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "5. Sommeil paradoxal — 10 à 15 minutes : respiration et rythme cardiaque irréguliers. Déclenchement des rêves. Lorsque ce cycle prend fin, on peut se réveiller ou reprendre un cycle de sommeil lent léger.",
+          "en": "5. REM sleep — 10 to 15 minutes: irregular breathing and heart rate. Dreams begin. When this cycle ends, you may wake up or start another light non-REM sleep cycle.",
+          "zh_tw": "sommeil paradoxal 快速動眼睡眠；prendre fin 結束。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "sommeil"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u07-d",
+      "document_label": "D",
+      "title_fr": "Les meilleures plantes pour les tisanes",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Le thym : le thym est une plante aromatique et un formidable remède. Il est le plus souvent utilisé pour les maux de gorge, la toux et le rhume, mais il est aussi efficace pour les problèmes digestifs.",
+          "en": "Thyme: thyme is an aromatic plant and a remarkable remedy. It is most often used for sore throats, coughs and colds, but is also effective for digestive problems.",
+          "zh_tw": "教材中的草本功效敘述，非經驗證的醫療建議；le plus souvent 表最常。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Le romarin : c’est le romarin qui soulage le mieux les migraines. Il donne de l’énergie en cas de stress ou d’anxiété et il est bénéfique pour la concentration et la mémoire. C’est une plante qui donne du tonus.",
+          "en": "Rosemary: rosemary is what best relieves migraines. It provides energy in cases of stress or anxiety and is beneficial for concentration and memory. It is a plant that gives you a boost.",
+          "zh_tw": "le mieux 為 bien 的最高級；donner du tonus 表提振精神。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "La lavande : cette plante est antiseptique et aide à s’endormir. Elle soigne également les indigestions, les problèmes de peau et les piqûres d’insectes.",
+          "en": "Lavender: this plant is antiseptic and helps you fall asleep. It also treats indigestion, skin problems and insect bites.",
+          "zh_tw": "s’endormir 入睡；aider à。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "L’eucalyptus : c’est la plus efficace des plantes contre les rhumes et les infections grâce à son pouvoir antiseptique. L’eucalyptus est particulièrement efficace contre la fièvre.",
+          "en": "Eucalyptus: it is the most effective plant against colds and infections thanks to its antiseptic properties. Eucalyptus is particularly effective against fever.",
+          "zh_tw": "la plus efficace 是形容詞最高級。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Le millepertuis : c’est peut-être la plante la moins connue de cette liste mais c’est un excellent remède contre les insomnies et l’anxiété.",
+          "en": "St John’s wort: it may be the least well-known plant on this list, but it is an excellent remedy for insomnia and anxiety.",
+          "zh_tw": "la moins connue 是最低程度的最高級。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "L’échinacée : c’est une plante intéressante pour ses propriétés antibiotiques, elle est efficace pour aider le système immunitaire. Elle soulage entre autres les allergies ou encore l’asthme.",
+          "en": "Echinacea: it is an interesting plant for its antibiotic properties; it is effective in helping the immune system. It relieves, among other things, allergies and asthma.",
+          "zh_tw": "entre autres 表其中包括。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "superlatif"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u07-e",
+      "document_label": "E",
+      "title_fr": "Chez la pharmacienne",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Monsieur Rousseau explique à la pharmacienne qu’il ne se sent pas bien. Elle lui pose des questions sur ses symptômes.",
+          "en": "Mr Rousseau tells the pharmacist that he feels unwell. She asks him about his symptoms.",
+          "zh_tw": "Rousseau 先生到藥局說明不適，藥師詢問症狀。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "COI"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u07-f",
+      "document_label": "F",
+      "title_fr": "18 ou 112 ?",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Le document explique les numéros d’urgence et les services auxquels ils correspondent.",
+          "en": "The document explains emergency numbers and the services they reach.",
+          "zh_tw": "文章介紹緊急電話及對應服務。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "urgences"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u07-g",
+      "document_label": "G",
+      "title_fr": "Le transport d’urgence au Québec",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Jusqu’aux années 50, la ville de Montréal ne propose pas de service ambulancier municipal aux citoyens victimes d’accidents de la circulation. Ce sont les pompes funèbres qui prennent en charge les blessés. Pour les aider, la mairie engage environ 120 policiers en 1959. Ils vont conduire des ambulances.",
+          "en": "Until the 1950s, the city of Montreal did not provide municipal ambulance services to citizens injured in road accidents. Funeral services took care of the injured. To help them, the city hired around 120 police officers in 1959. They would drive ambulances.",
+          "zh_tw": "歷史現在式；prendre en charge 是負責照護。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "La première loi sur les services de transport d’urgence est de 1972. Les entreprises privées doivent avoir un permis pour proposer des services ambulanciers.",
+          "en": "The first law on emergency transport services dates from 1972. Private companies must have a permit to provide ambulance services.",
+          "zh_tw": "un permis 許可證。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "À partir de 1973, le transport ambulancier est réglementé. Les ambulanciers doivent être diplômés pour exercer leur métier et les entreprises de transport d’urgence doivent avoir des équipements adaptés.",
+          "en": "From 1973, ambulance transport was regulated. Ambulance workers must be qualified to practise their profession and emergency transport companies must have suitable equipment.",
+          "zh_tw": "être diplômé 具備文憑；exercer son métier 從事職業。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "En 1977, les habitants de Laval sont les premiers au Québec à avoir un numéro central d’urgence : le 911. À la centrale d’urgence, les appels sont traités et renvoyés vers les pompiers, les ambulanciers ou les policiers, selon le cas.",
+          "en": "In 1977, residents of Laval were the first in Quebec to have a central emergency number: 911. At the emergency centre, calls are handled and forwarded to firefighters, ambulance workers or police officers, depending on the case.",
+          "zh_tw": "selon le cas 視情況而定；被動式 sont traités。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "urgences"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u07-h",
+      "document_label": "H",
+      "title_fr": "Les Mille et Une Vies des urgences",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "L’effet placebo du soignant. Saviez-vous qu’un patient qui a l’impression d’être soigné par un vrai médecin, c’est déjà 50 % de sa guérison ?",
+          "en": "The caregiver’s placebo effect. Did you know that a patient who feels they are being treated by a real doctor is already halfway to recovery? ",
+          "zh_tw": "漫畫幽默表述，非醫學統計；avoir l’impression de。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Hé ! Hé ! C’est ce gamin qui va me soigner ? Hum ! Hum ! Lunettes à monture noire. Barbe naissante. Voix « Uncle Ben’s ». Chemise de grand-père. Même parfois le stétho dans la poche. Je suis prêt.",
+          "en": "Hey! Hey! Is this kid going to treat me? Ahem! Ahem! Black-framed glasses. Emerging beard. An “Uncle Ben’s” voice. Grandpa’s shirt. Sometimes even the stethoscope in the pocket. I’m ready.",
+          "zh_tw": "漫畫描述改變外表；stétho 為 stéthoscope 的口語縮寫。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Étant un peu renard et doutant encore de ma technique, je « placébote » mes patients avec mon allure de jeune-futur-vieux professeur de médecine.",
+          "en": "Being a little sly and still doubting my technique, I use a “placebo” effect on my patients with my appearance as a young-future-old professor of medicine.",
+          "zh_tw": "allure 外表；placébote 是漫畫自創幽默詞。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Baptiste, interne aux urgences. Que puis-je pour vous ? Je me sens déjà mieux, docteur.",
+          "en": "Baptiste, emergency department intern. What can I do for you? I feel better already, doctor.",
+          "zh_tw": "interne 醫學實習醫師；Que puis-je pour vous ? 是禮貌詢問。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "médecine"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u07-i",
+      "document_label": "I",
+      "title_fr": "Médecine d’Outre-mer",
+      "type": "video_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Le reportage traite de pratiques de santé et de soins à La Réunion.",
+          "en": "The report deals with health and care practices on Réunion Island.",
+          "zh_tw": "影片介紹留尼旺島的健康照護。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "santé"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u07-j",
+      "document_label": "J",
+      "title_fr": "Que faire en cas d’urgence ?",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Seulement 20 % des Français sont formés aux gestes de premiers secours. Pour nous, secouristes et formateurs, ce n’est pas suffisant. Nous pensons que les formations gratuites aux gestes d’urgence ne sont pas assez nombreuses. Accident, brûlure, malaise... dans ce genre de situation, garder son calme est très important. Nous vous proposons un petit test.",
+          "en": "Only 20% of French people are trained in first-aid techniques. For us first responders and trainers, that is not enough. We think there are not enough free emergency first-aid training courses. Accident, burn, feeling unwell… in this kind of situation, staying calm is very important. We offer you a short test.",
+          "zh_tw": "只保留測驗前的短文，不收錄原題；數字是教材內容。garder son calme 保持冷靜。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "interrogation"
+      ],
+      "translation_status": "intro_only_quiz_excluded"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "u07-v001",
+      "category": "Le corps et la santé",
+      "fr": "la tête",
+      "en": "head",
+      "zh_tw": "頭",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u07-v002",
+      "category": "Le corps et la santé",
+      "fr": "le cou",
+      "en": "neck",
+      "zh_tw": "脖子",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u07-v003",
+      "category": "Le corps et la santé",
+      "fr": "l’épaule",
+      "en": "shoulder",
+      "zh_tw": "肩膀",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u07-v004",
+      "category": "Le corps et la santé",
+      "fr": "le bras",
+      "en": "arm",
+      "zh_tw": "手臂",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u07-v005",
+      "category": "Le corps et la santé",
+      "fr": "le coude",
+      "en": "elbow",
+      "zh_tw": "手肘",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u07-v006",
+      "category": "Le corps et la santé",
+      "fr": "le poignet",
+      "en": "wrist",
+      "zh_tw": "手腕",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u07-v007",
+      "category": "Le corps et la santé",
+      "fr": "la main",
+      "en": "hand",
+      "zh_tw": "手",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u07-v008",
+      "category": "Le corps et la santé",
+      "fr": "le doigt",
+      "en": "finger",
+      "zh_tw": "手指",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u07-v009",
+      "category": "Le corps et la santé",
+      "fr": "le dos",
+      "en": "back",
+      "zh_tw": "背部",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u07-v010",
+      "category": "Le corps et la santé",
+      "fr": "le ventre",
+      "en": "stomach, belly",
+      "zh_tw": "腹部",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u07-v011",
+      "category": "Le corps et la santé",
+      "fr": "la jambe",
+      "en": "leg",
+      "zh_tw": "腿",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u07-v012",
+      "category": "Le corps et la santé",
+      "fr": "le genou",
+      "en": "knee",
+      "zh_tw": "膝蓋",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u07-v013",
+      "category": "Le corps et la santé",
+      "fr": "la cheville",
+      "en": "ankle",
+      "zh_tw": "腳踝",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u07-v014",
+      "category": "Le corps et la santé",
+      "fr": "le pied",
+      "en": "foot",
+      "zh_tw": "腳",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u07-v015",
+      "category": "Le corps et la santé",
+      "fr": "la colonne vertébrale",
+      "en": "spine",
+      "zh_tw": "脊椎",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u07-v016",
+      "category": "Le corps et la santé",
+      "fr": "la douleur",
+      "en": "pain",
+      "zh_tw": "疼痛",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u07-v017",
+      "category": "Le corps et la santé",
+      "fr": "la fatigue",
+      "en": "tiredness",
+      "zh_tw": "疲勞",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u07-v018",
+      "category": "Le corps et la santé",
+      "fr": "le sommeil",
+      "en": "sleep",
+      "zh_tw": "睡眠",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u07-v019",
+      "category": "Le corps et la santé",
+      "fr": "la sieste",
+      "en": "nap",
+      "zh_tw": "午睡",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u07-v020",
+      "category": "Le corps et la santé",
+      "fr": "l’oreiller",
+      "en": "pillow",
+      "zh_tw": "枕頭",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u07-v021",
+      "category": "Le corps et la santé",
+      "fr": "se réveiller",
+      "en": "to wake up",
+      "zh_tw": "醒來",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u07-v022",
+      "category": "Le corps et la santé",
+      "fr": "s’endormir",
+      "en": "to fall asleep",
+      "zh_tw": "入睡",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u07-v023",
+      "category": "Le corps et la santé",
+      "fr": "se pencher",
+      "en": "to bend over",
+      "zh_tw": "彎腰",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u07-v024",
+      "category": "Le corps et la santé",
+      "fr": "s’allonger",
+      "en": "to lie down",
+      "zh_tw": "躺下",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u07-v025",
+      "category": "Le corps et la santé",
+      "fr": "respirer",
+      "en": "to breathe",
+      "zh_tw": "呼吸",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u07-v026",
+      "category": "Le corps et la santé",
+      "fr": "se détendre",
+      "en": "to relax",
+      "zh_tw": "放鬆",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u07-v027",
+      "category": "La médecine et les urgences",
+      "fr": "le médecin",
+      "en": "doctor",
+      "zh_tw": "醫師",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u07-v028",
+      "category": "La médecine et les urgences",
+      "fr": "le pharmacien, la pharmacienne",
+      "en": "pharmacist",
+      "zh_tw": "藥師",
+      "part_of_speech": "noun",
+      "gender": "masculine/feminine"
+    },
+    {
+      "id": "u07-v029",
+      "category": "La médecine et les urgences",
+      "fr": "la pharmacie",
+      "en": "pharmacy",
+      "zh_tw": "藥局",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u07-v030",
+      "category": "La médecine et les urgences",
+      "fr": "le médicament",
+      "en": "medicine",
+      "zh_tw": "藥物",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u07-v031",
+      "category": "La médecine et les urgences",
+      "fr": "l’ordonnance",
+      "en": "prescription",
+      "zh_tw": "處方箋",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u07-v032",
+      "category": "La médecine et les urgences",
+      "fr": "le symptôme",
+      "en": "symptom",
+      "zh_tw": "症狀",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u07-v033",
+      "category": "La médecine et les urgences",
+      "fr": "la fièvre",
+      "en": "fever",
+      "zh_tw": "發燒",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u07-v034",
+      "category": "La médecine et les urgences",
+      "fr": "la toux",
+      "en": "cough",
+      "zh_tw": "咳嗽",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u07-v035",
+      "category": "La médecine et les urgences",
+      "fr": "le rhume",
+      "en": "cold",
+      "zh_tw": "感冒",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u07-v036",
+      "category": "La médecine et les urgences",
+      "fr": "la blessure",
+      "en": "injury",
+      "zh_tw": "傷口、傷勢",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u07-v037",
+      "category": "La médecine et les urgences",
+      "fr": "la tisane",
+      "en": "herbal tea",
+      "zh_tw": "花草茶",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u07-v038",
+      "category": "La médecine et les urgences",
+      "fr": "l’infusion",
+      "en": "infusion",
+      "zh_tw": "浸泡飲品",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u07-v039",
+      "category": "La médecine et les urgences",
+      "fr": "se soigner",
+      "en": "to treat oneself",
+      "zh_tw": "照護自己",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u07-v040",
+      "category": "La médecine et les urgences",
+      "fr": "guérir",
+      "en": "to recover",
+      "zh_tw": "康復",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u07-v041",
+      "category": "La médecine et les urgences",
+      "fr": "l’urgence",
+      "en": "emergency",
+      "zh_tw": "緊急狀況",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u07-v042",
+      "category": "La médecine et les urgences",
+      "fr": "les secours",
+      "en": "emergency assistance",
+      "zh_tw": "救援",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u07-v043",
+      "category": "La médecine et les urgences",
+      "fr": "l’ambulance",
+      "en": "ambulance",
+      "zh_tw": "救護車",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u07-v044",
+      "category": "La médecine et les urgences",
+      "fr": "le secouriste, la secouriste",
+      "en": "first aider",
+      "zh_tw": "急救人員",
+      "part_of_speech": "noun",
+      "gender": "masculine/feminine"
+    },
+    {
+      "id": "u07-v045",
+      "category": "La médecine et les urgences",
+      "fr": "la prévention",
+      "en": "prevention",
+      "zh_tw": "預防",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u07-v046",
+      "category": "La médecine et les urgences",
+      "fr": "le malaise",
+      "en": "feeling faint, illness",
+      "zh_tw": "身體不適",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "u07-e001",
+      "fr": "avoir mal à",
+      "en": "to have pain in",
+      "zh_tw": "…疼痛",
+      "example": {
+        "fr": "J’ai mal au dos.",
+        "en": "My back hurts.",
+        "zh_tw": "我背痛。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u07-e002",
+      "fr": "être en pleine forme",
+      "en": "to be in great shape",
+      "zh_tw": "精神很好",
+      "example": {
+        "fr": "Je suis en pleine forme.",
+        "en": "I feel great.",
+        "zh_tw": "我精神很好。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u07-e003",
+      "fr": "se sentir bien",
+      "en": "to feel well",
+      "zh_tw": "感覺良好",
+      "example": {
+        "fr": "Je me sens mieux.",
+        "en": "I feel better.",
+        "zh_tw": "我感覺好一點了。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u07-e004",
+      "fr": "faire du bien à",
+      "en": "to do good to",
+      "zh_tw": "對…有益",
+      "example": {
+        "fr": "Cette pause me fait du bien.",
+        "en": "This break does me good.",
+        "zh_tw": "這個休息對我有幫助。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u07-e005",
+      "fr": "être patraque",
+      "en": "to feel under the weather",
+      "zh_tw": "身體不舒服",
+      "example": {
+        "fr": "Je suis un peu patraque.",
+        "en": "I feel a bit under the weather.",
+        "zh_tw": "我有點不舒服。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u07-e006",
+      "fr": "prendre rendez-vous",
+      "en": "to make an appointment",
+      "zh_tw": "預約",
+      "example": {
+        "fr": "Je prends rendez-vous chez le médecin.",
+        "en": "I make a doctor’s appointment.",
+        "zh_tw": "我預約看醫師。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u07-e007",
+      "fr": "à mon avis",
+      "en": "in my opinion",
+      "zh_tw": "依我看",
+      "example": {
+        "fr": "À mon avis, il faut se reposer.",
+        "en": "In my opinion, you should rest.",
+        "zh_tw": "依我看應該休息。"
+      },
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "communication": [
+    {
+      "id": "u07-c01",
+      "function_fr": "Donner un conseil",
+      "function_zh_tw": "提供建議",
+      "patterns": [
+        {
+          "fr": "Tu devrais te reposer.",
+          "en": "You should rest.",
+          "zh_tw": "你應該休息。"
+        },
+        {
+          "fr": "Je te conseille de dormir davantage.",
+          "en": "I advise you to sleep more.",
+          "zh_tw": "我建議你多睡一點。"
+        }
+      ]
+    },
+    {
+      "id": "u07-c02",
+      "function_fr": "Parler des problèmes de santé",
+      "function_zh_tw": "談論健康問題",
+      "patterns": [
+        {
+          "fr": "J’ai mal à la gorge.",
+          "en": "I have a sore throat.",
+          "zh_tw": "我喉嚨痛。"
+        },
+        {
+          "fr": "Je ne me sens pas bien.",
+          "en": "I don’t feel well.",
+          "zh_tw": "我覺得不舒服。"
+        }
+      ]
+    },
+    {
+      "id": "u07-c03",
+      "function_fr": "Exprimer son point de vue",
+      "function_zh_tw": "表達觀點",
+      "patterns": [
+        {
+          "fr": "À mon avis…",
+          "en": "In my opinion…",
+          "zh_tw": "依我看……"
+        },
+        {
+          "fr": "Je pense que…",
+          "en": "I think that…",
+          "zh_tw": "我認為……"
+        }
+      ]
+    }
+  ]
+}

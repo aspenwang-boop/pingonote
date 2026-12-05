@@ -1,0 +1,4676 @@
+{
+  "unit": {
+    "id": "unit_29",
+    "title_fr": "Les médias, l’information et la communication scientifique",
+    "title_zh_TW": "媒體、資訊與科學傳播",
+    "level": "A2–B1",
+    "topics_zh_TW": [
+      "社群媒體",
+      "科學傳播",
+      "假新聞",
+      "目的",
+      "固定搭配"
+    ],
+    "source_unit_id": "media_and_scientific_communication",
+    "vocabulary": [
+      {
+        "id": "media_and_scientific_communication_vocabulary_001",
+        "french": "un réseau social",
+        "chinese": "社群媒體",
+        "english": "social network",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "des réseaux sociaux",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "un réseau social",
+        "zh_TW": "社群媒體",
+        "en": "social network",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_001",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_001",
+              "french": "un réseau social",
+              "chinese": "社群媒體",
+              "english": "social network",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "des réseaux sociaux",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_002",
+        "french": "un internaute",
+        "chinese": "網路使用者",
+        "english": "internet user",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "des internautes",
+        "conjugation": null,
+        "example_fr": "Il faut que les internautes fassent attention aux infox.",
+        "example_zh": "網路使用者必須小心假新聞。",
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "un internaute",
+        "zh_TW": "網路使用者",
+        "en": "internet user",
+        "pos": "nom masculin",
+        "example_zh_TW": "網路使用者必須小心假新聞。",
+        "source_id": "media_and_scientific_communication_vocabulary_002",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_002",
+              "french": "un internaute",
+              "chinese": "網路使用者",
+              "english": "internet user",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "des internautes",
+              "conjugation": null,
+              "example_fr": "Il faut que les internautes fassent attention aux infox.",
+              "example_zh": "網路使用者必須小心假新聞。",
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_005",
+        "french": "une infox",
+        "chinese": "假新聞",
+        "english": "fake news",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "des infox",
+        "conjugation": null,
+        "example_fr": "Il faut faire attention aux infox.",
+        "example_zh": "必須小心假新聞。",
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "une infox",
+        "zh_TW": "假新聞",
+        "en": "fake news",
+        "pos": "nom féminin",
+        "example_zh_TW": "必須小心假新聞。",
+        "source_id": "media_and_scientific_communication_vocabulary_005",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_005",
+              "french": "une infox",
+              "chinese": "假新聞",
+              "english": "fake news",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "des infox",
+              "conjugation": null,
+              "example_fr": "Il faut faire attention aux infox.",
+              "example_zh": "必須小心假新聞。",
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_006",
+        "french": "une fausse nouvelle",
+        "chinese": "假消息",
+        "english": "false news",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "des fausses nouvelles",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "une fausse nouvelle",
+        "zh_TW": "假消息",
+        "en": "false news",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_006",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_006",
+              "french": "une fausse nouvelle",
+              "chinese": "假消息",
+              "english": "false news",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "des fausses nouvelles",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_007",
+        "french": "une fausse information",
+        "chinese": "不實資訊",
+        "english": "false information",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "des fausses informations",
+        "conjugation": null,
+        "example_fr": "Une infox est une fausse information qui circule sur Internet ou sur les réseaux sociaux.",
+        "example_zh": "假新聞是在網路或社群媒體流傳的不實資訊。",
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "une fausse information",
+        "zh_TW": "不實資訊",
+        "en": "false information",
+        "pos": "nom féminin",
+        "example_zh_TW": "假新聞是在網路或社群媒體流傳的不實資訊。",
+        "source_id": "media_and_scientific_communication_vocabulary_007",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_007",
+              "french": "une fausse information",
+              "chinese": "不實資訊",
+              "english": "false information",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "des fausses informations",
+              "conjugation": null,
+              "example_fr": "Une infox est une fausse information qui circule sur Internet ou sur les réseaux sociaux.",
+              "example_zh": "假新聞是在網路或社群媒體流傳的不實資訊。",
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_008",
+        "french": "un scientifique",
+        "chinese": "科學家",
+        "english": "scientist",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "des scientifiques",
+        "conjugation": null,
+        "example_fr": "Les scientifiques utilisent les réseaux sociaux pour partager leurs recherches, communiquer avec le public et lutter contre les fausses informations.",
+        "example_zh": "科學家使用社群媒體分享研究、與大眾交流及對抗假資訊。",
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "un scientifique",
+        "zh_TW": "科學家",
+        "en": "scientist",
+        "pos": "nom masculin",
+        "example_zh_TW": "科學家使用社群媒體分享研究、與大眾交流及對抗假資訊。",
+        "source_id": "media_and_scientific_communication_vocabulary_008",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_008",
+              "french": "un scientifique",
+              "chinese": "科學家",
+              "english": "scientist",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "des scientifiques",
+              "conjugation": null,
+              "example_fr": "Les scientifiques utilisent les réseaux sociaux pour partager leurs recherches, communiquer avec le public et lutter contre les fausses informations.",
+              "example_zh": "科學家使用社群媒體分享研究、與大眾交流及對抗假資訊。",
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_009",
+        "french": "un congrès",
+        "chinese": "研討會",
+        "english": "conference",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "des congrès",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "un congrès",
+        "zh_TW": "研討會",
+        "en": "conference",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_009",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_009",
+              "french": "un congrès",
+              "chinese": "研討會",
+              "english": "conference",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "des congrès",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_010",
+        "french": "un participant",
+        "chinese": "參與者",
+        "english": "participant",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": "des participants",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "un participant",
+        "zh_TW": "參與者",
+        "en": "participant",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_010",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_010",
+              "french": "un participant",
+              "chinese": "參與者",
+              "english": "participant",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": "des participants",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_011",
+        "french": "les travaux",
+        "chinese": "研究工作",
+        "english": "research work",
+        "part_of_speech": "名詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "les travaux",
+        "zh_TW": "研究工作",
+        "en": "research work",
+        "pos": "名詞",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_011",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_011",
+              "french": "les travaux",
+              "chinese": "研究工作",
+              "english": "research work",
+              "part_of_speech": "名詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_012",
+        "french": "une recherche",
+        "chinese": "研究",
+        "english": "research",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "des recherches",
+        "conjugation": null,
+        "example_fr": "Les scientifiques utilisent les réseaux sociaux pour partager leurs recherches, communiquer avec le public et lutter contre les fausses informations.",
+        "example_zh": "科學家使用社群媒體分享研究、與大眾交流及對抗假資訊。",
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "une recherche",
+        "zh_TW": "研究",
+        "en": "research",
+        "pos": "nom féminin",
+        "example_zh_TW": "科學家使用社群媒體分享研究、與大眾交流及對抗假資訊。",
+        "source_id": "media_and_scientific_communication_vocabulary_012",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_012",
+              "french": "une recherche",
+              "chinese": "研究",
+              "english": "research",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "des recherches",
+              "conjugation": null,
+              "example_fr": "Les scientifiques utilisent les réseaux sociaux pour partager leurs recherches, communiquer avec le public et lutter contre les fausses informations.",
+              "example_zh": "科學家使用社群媒體分享研究、與大眾交流及對抗假資訊。",
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_013",
+        "french": "lutter contre",
+        "chinese": "對抗",
+        "english": "fight against",
+        "part_of_speech": "固定搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": "Les scientifiques utilisent les réseaux sociaux pour partager leurs recherches, communiquer avec le public et lutter contre les fausses informations.",
+        "example_zh": "科學家使用社群媒體分享研究、與大眾交流及對抗假資訊。",
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "lutter contre",
+        "zh_TW": "對抗",
+        "en": "fight against",
+        "pos": "固定搭配",
+        "example_zh_TW": "科學家使用社群媒體分享研究、與大眾交流及對抗假資訊。",
+        "source_id": "media_and_scientific_communication_vocabulary_013",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_013",
+              "french": "lutter contre",
+              "chinese": "對抗",
+              "english": "fight against",
+              "part_of_speech": "固定搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": "Les scientifiques utilisent les réseaux sociaux pour partager leurs recherches, communiquer avec le public et lutter contre les fausses informations.",
+              "example_zh": "科學家使用社群媒體分享研究、與大眾交流及對抗假資訊。",
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_014",
+        "french": "faire barrage à",
+        "chinese": "阻止",
+        "english": "block",
+        "part_of_speech": "固定搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "faire barrage à",
+        "zh_TW": "阻止",
+        "en": "block",
+        "pos": "固定搭配",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_014",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_014",
+              "french": "faire barrage à",
+              "chinese": "阻止",
+              "english": "block",
+              "part_of_speech": "固定搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_015",
+        "french": "sensibiliser",
+        "chinese": "提高意識",
+        "english": "raise awareness",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": "Il faut sensibiliser les jeunes aux dangers d’Internet.",
+        "example_zh": "必須提高年輕人對網路危險的認識。",
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "sensibiliser",
+        "zh_TW": "提高意識",
+        "en": "raise awareness",
+        "pos": "動詞",
+        "example_zh_TW": "必須提高年輕人對網路危險的認識。",
+        "source_id": "media_and_scientific_communication_vocabulary_015",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_015",
+              "french": "sensibiliser",
+              "chinese": "提高意識",
+              "english": "raise awareness",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": "Il faut sensibiliser les jeunes aux dangers d’Internet.",
+              "example_zh": "必須提高年輕人對網路危險的認識。",
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_016",
+        "french": "se méfier de",
+        "chinese": "提防",
+        "english": "be wary of",
+        "part_of_speech": "固定搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "se méfier de",
+        "zh_TW": "提防",
+        "en": "be wary of",
+        "pos": "固定搭配",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_016",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_016",
+              "french": "se méfier de",
+              "chinese": "提防",
+              "english": "be wary of",
+              "part_of_speech": "固定搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_017",
+        "french": "permettre",
+        "chinese": "使能夠",
+        "english": "enable",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "permettre",
+        "zh_TW": "使能夠",
+        "en": "enable",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_017",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_017",
+              "french": "permettre",
+              "chinese": "使能夠",
+              "english": "enable",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_018",
+        "french": "faciliter",
+        "chinese": "使容易",
+        "english": "facilitate",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "faciliter",
+        "zh_TW": "使容易",
+        "en": "facilitate",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_018",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_018",
+              "french": "faciliter",
+              "chinese": "使容易",
+              "english": "facilitate",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_019",
+        "french": "collaborer",
+        "chinese": "合作",
+        "english": "collaborate",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "collaborer",
+        "zh_TW": "合作",
+        "en": "collaborate",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_019",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_019",
+              "french": "collaborer",
+              "chinese": "合作",
+              "english": "collaborate",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_020",
+        "french": "commenter",
+        "chinese": "評論",
+        "english": "comment on",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "commenter",
+        "zh_TW": "評論",
+        "en": "comment on",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_020",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_020",
+              "french": "commenter",
+              "chinese": "評論",
+              "english": "comment on",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_021",
+        "french": "compléter",
+        "chinese": "補充",
+        "english": "add to",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "compléter",
+        "zh_TW": "補充",
+        "en": "add to",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_021",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_021",
+              "french": "compléter",
+              "chinese": "補充",
+              "english": "add to",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_022",
+        "french": "une présentation",
+        "chinese": "簡報",
+        "english": "presentation",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": "des présentations",
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "une présentation",
+        "zh_TW": "簡報",
+        "en": "presentation",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_022",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_022",
+              "french": "une présentation",
+              "chinese": "簡報",
+              "english": "presentation",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": "des présentations",
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_023",
+        "french": "à distance",
+        "chinese": "遠端地",
+        "english": "remotely",
+        "part_of_speech": "副詞搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "à distance",
+        "zh_TW": "遠端地",
+        "en": "remotely",
+        "pos": "副詞搭配",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_023",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_023",
+              "french": "à distance",
+              "chinese": "遠端地",
+              "english": "remotely",
+              "part_of_speech": "副詞搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_024",
+        "french": "diffuser",
+        "chinese": "傳播",
+        "english": "disseminate",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "diffuser",
+        "zh_TW": "傳播",
+        "en": "disseminate",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_024",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_024",
+              "french": "diffuser",
+              "chinese": "傳播",
+              "english": "disseminate",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_025",
+        "french": "s’adapter à",
+        "chinese": "適應",
+        "english": "adapt to",
+        "part_of_speech": "固定搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "s’adapter à",
+        "zh_TW": "適應",
+        "en": "adapt to",
+        "pos": "固定搭配",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_025",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_025",
+              "french": "s’adapter à",
+              "chinese": "適應",
+              "english": "adapt to",
+              "part_of_speech": "固定搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_026",
+        "french": "accompagner",
+        "chinese": "引導、陪伴",
+        "english": "guide",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "accompagner",
+        "zh_TW": "引導、陪伴",
+        "en": "guide",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_026",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_026",
+              "french": "accompagner",
+              "chinese": "引導、陪伴",
+              "english": "guide",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_027",
+        "french": "un esprit critique",
+        "chinese": "批判性思考",
+        "english": "critical mindset",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "un esprit critique",
+        "zh_TW": "批判性思考",
+        "en": "critical mindset",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_027",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_027",
+              "french": "un esprit critique",
+              "chinese": "批判性思考",
+              "english": "critical mindset",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_028",
+        "french": "un dispositif",
+        "chinese": "媒介、裝置",
+        "english": "device",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "un dispositif",
+        "zh_TW": "媒介、裝置",
+        "en": "device",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_028",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_028",
+              "french": "un dispositif",
+              "chinese": "媒介、裝置",
+              "english": "device",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_030",
+        "french": "un moyen",
+        "chinese": "方法",
+        "english": "means",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "un moyen",
+        "zh_TW": "方法",
+        "en": "means",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_030",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_030",
+              "french": "un moyen",
+              "chinese": "方法",
+              "english": "means",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_031",
+        "french": "un code",
+        "chinese": "傳播規則、符碼",
+        "english": "code",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "un code",
+        "zh_TW": "傳播規則、符碼",
+        "en": "code",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_031",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_031",
+              "french": "un code",
+              "chinese": "傳播規則、符碼",
+              "english": "code",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_032",
+        "french": "une façon",
+        "chinese": "方式",
+        "english": "way",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": "Il y a plusieurs façons d’apprendre une langue.",
+        "example_zh": "學語言有很多方法。",
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "une façon",
+        "zh_TW": "方式",
+        "en": "way",
+        "pos": "nom féminin",
+        "example_zh_TW": "學語言有很多方法。",
+        "source_id": "media_and_scientific_communication_vocabulary_032",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_032",
+              "french": "une façon",
+              "chinese": "方式",
+              "english": "way",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": "Il y a plusieurs façons d’apprendre une langue.",
+              "example_zh": "學語言有很多方法。",
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_033",
+        "french": "le public",
+        "chinese": "受眾",
+        "english": "audience",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": "Les scientifiques utilisent les réseaux sociaux pour partager leurs recherches, communiquer avec le public et lutter contre les fausses informations.",
+        "example_zh": "科學家使用社群媒體分享研究、與大眾交流及對抗假資訊。",
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "le public",
+        "zh_TW": "受眾",
+        "en": "audience",
+        "pos": "nom masculin",
+        "example_zh_TW": "科學家使用社群媒體分享研究、與大眾交流及對抗假資訊。",
+        "source_id": "media_and_scientific_communication_vocabulary_033",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_033",
+              "french": "le public",
+              "chinese": "受眾",
+              "english": "audience",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": "Les scientifiques utilisent les réseaux sociaux pour partager leurs recherches, communiquer avec le public et lutter contre les fausses informations.",
+              "example_zh": "科學家使用社群媒體分享研究、與大眾交流及對抗假資訊。",
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_034",
+        "french": "puissant",
+        "chinese": "強大的",
+        "english": "powerful",
+        "part_of_speech": "形容詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "puissant",
+        "zh_TW": "強大的",
+        "en": "powerful",
+        "pos": "形容詞",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_034",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_034",
+              "french": "puissant",
+              "chinese": "強大的",
+              "english": "powerful",
+              "part_of_speech": "形容詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_035",
+        "french": "véritable",
+        "chinese": "真正的",
+        "english": "genuine",
+        "part_of_speech": "形容詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "véritable",
+        "zh_TW": "真正的",
+        "en": "genuine",
+        "pos": "形容詞",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_035",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_035",
+              "french": "véritable",
+              "chinese": "真正的",
+              "english": "genuine",
+              "part_of_speech": "形容詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_036",
+        "french": "seulement",
+        "chinese": "僅僅",
+        "english": "only",
+        "part_of_speech": "副詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": "Les réseaux sociaux ne sont pas seulement amusants, ils sont aussi utiles.",
+        "example_zh": "社群媒體不只有趣，也很實用。",
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "seulement",
+        "zh_TW": "僅僅",
+        "en": "only",
+        "pos": "副詞",
+        "example_zh_TW": "社群媒體不只有趣，也很實用。",
+        "source_id": "media_and_scientific_communication_vocabulary_036",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_036",
+              "french": "seulement",
+              "chinese": "僅僅",
+              "english": "only",
+              "part_of_speech": "副詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": "Les réseaux sociaux ne sont pas seulement amusants, ils sont aussi utiles.",
+              "example_zh": "社群媒體不只有趣，也很實用。",
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_037",
+        "french": "aussi",
+        "chinese": "也",
+        "english": "also",
+        "part_of_speech": "副詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": "Les réseaux sociaux ne sont pas seulement amusants, ils sont aussi utiles.",
+        "example_zh": "社群媒體不只有趣，也很實用。",
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "aussi",
+        "zh_TW": "也",
+        "en": "also",
+        "pos": "副詞",
+        "example_zh_TW": "社群媒體不只有趣，也很實用。",
+        "source_id": "media_and_scientific_communication_vocabulary_037",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_037",
+              "french": "aussi",
+              "chinese": "也",
+              "english": "also",
+              "part_of_speech": "副詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": "Les réseaux sociaux ne sont pas seulement amusants, ils sont aussi utiles.",
+              "example_zh": "社群媒體不只有趣，也很實用。",
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_038",
+        "french": "chaque",
+        "chinese": "每一",
+        "english": "each",
+        "part_of_speech": "限定詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "chaque",
+        "zh_TW": "每一",
+        "en": "each",
+        "pos": "限定詞",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_038",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_038",
+              "french": "chaque",
+              "chinese": "每一",
+              "english": "each",
+              "part_of_speech": "限定詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_039",
+        "french": "les séniors",
+        "chinese": "銀髮族",
+        "english": "seniors",
+        "part_of_speech": "名詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "les séniors",
+        "zh_TW": "銀髮族",
+        "en": "seniors",
+        "pos": "名詞",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_039",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_039",
+              "french": "les séniors",
+              "chinese": "銀髮族",
+              "english": "seniors",
+              "part_of_speech": "名詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_040",
+        "french": "les personnes âgées",
+        "chinese": "年長者",
+        "english": "older people",
+        "part_of_speech": "名詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "les personnes âgées",
+        "zh_TW": "年長者",
+        "en": "older people",
+        "pos": "名詞",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_040",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_040",
+              "french": "les personnes âgées",
+              "chinese": "年長者",
+              "english": "older people",
+              "part_of_speech": "名詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_042",
+        "french": "un plat préféré",
+        "chinese": "最喜歡的菜",
+        "english": "favorite dish",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "un plat préféré",
+        "zh_TW": "最喜歡的菜",
+        "en": "favorite dish",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_042",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_042",
+              "french": "un plat préféré",
+              "chinese": "最喜歡的菜",
+              "english": "favorite dish",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_043",
+        "french": "une vidéo",
+        "chinese": "影片",
+        "english": "video",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "une vidéo",
+        "zh_TW": "影片",
+        "en": "video",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_043",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_043",
+              "french": "une vidéo",
+              "chinese": "影片",
+              "english": "video",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_044",
+        "french": "présenter",
+        "chinese": "介紹",
+        "english": "present",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "présenter",
+        "zh_TW": "介紹",
+        "en": "present",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_044",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_044",
+              "french": "présenter",
+              "chinese": "介紹",
+              "english": "present",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_045",
+        "french": "entendre parler de",
+        "chinese": "聽說",
+        "english": "hear about",
+        "part_of_speech": "固定搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "entendre parler de",
+        "zh_TW": "聽說",
+        "en": "hear about",
+        "pos": "固定搭配",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_045",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_045",
+              "french": "entendre parler de",
+              "chinese": "聽說",
+              "english": "hear about",
+              "part_of_speech": "固定搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_046",
+        "french": "passer par",
+        "chinese": "透過",
+        "english": "go through",
+        "part_of_speech": "固定搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "textbook",
+        "fr": "passer par",
+        "zh_TW": "透過",
+        "en": "go through",
+        "pos": "固定搭配",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_046",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_046",
+              "french": "passer par",
+              "chinese": "透過",
+              "english": "go through",
+              "part_of_speech": "固定搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "textbook"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_047",
+        "french": "un journal télévisé (JT)",
+        "chinese": "電視新聞",
+        "english": "TV news",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "teacher",
+        "fr": "un journal télévisé (JT)",
+        "zh_TW": "電視新聞",
+        "en": "TV news",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_047",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_047",
+              "french": "un journal télévisé (JT)",
+              "chinese": "電視新聞",
+              "english": "TV news",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_048",
+        "french": "une chaîne télévisée",
+        "chinese": "電視頻道",
+        "english": "TV channel",
+        "part_of_speech": "名詞",
+        "gender": "f",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "teacher",
+        "fr": "une chaîne télévisée",
+        "zh_TW": "電視頻道",
+        "en": "TV channel",
+        "pos": "nom féminin",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_048",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_048",
+              "french": "une chaîne télévisée",
+              "chinese": "電視頻道",
+              "english": "TV channel",
+              "part_of_speech": "名詞",
+              "gender": "f",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_049",
+        "french": "un laboratoire",
+        "chinese": "實驗室",
+        "english": "laboratory",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "teacher",
+        "fr": "un laboratoire",
+        "zh_TW": "實驗室",
+        "en": "laboratory",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_049",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_049",
+              "french": "un laboratoire",
+              "chinese": "實驗室",
+              "english": "laboratory",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_050",
+        "french": "un labo",
+        "chinese": "實驗室（口語）",
+        "english": "lab",
+        "part_of_speech": "名詞",
+        "gender": "m",
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "teacher",
+        "fr": "un labo",
+        "zh_TW": "實驗室（口語）",
+        "en": "lab",
+        "pos": "nom masculin",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_050",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_050",
+              "french": "un labo",
+              "chinese": "實驗室（口語）",
+              "english": "lab",
+              "part_of_speech": "名詞",
+              "gender": "m",
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "teacher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_051",
+        "french": "vérifier",
+        "chinese": "查證",
+        "english": "verify",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": "Il faut vérifier les informations.",
+        "example_zh": "必須查證資訊。",
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "vérifier",
+        "zh_TW": "查證",
+        "en": "verify",
+        "pos": "動詞",
+        "example_zh_TW": "必須查證資訊。",
+        "source_id": "media_and_scientific_communication_vocabulary_051",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_051",
+              "french": "vérifier",
+              "chinese": "查證",
+              "english": "verify",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": "Il faut vérifier les informations.",
+              "example_zh": "必須查證資訊。",
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_052",
+        "french": "expliquer",
+        "chinese": "解釋",
+        "english": "explain",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": null,
+        "example_zh": null,
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "expliquer",
+        "zh_TW": "解釋",
+        "en": "explain",
+        "pos": "動詞",
+        "example_zh_TW": null,
+        "source_id": "media_and_scientific_communication_vocabulary_052",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_052",
+              "french": "expliquer",
+              "chinese": "解釋",
+              "english": "explain",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": null,
+              "example_zh": null,
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_053",
+        "french": "compliqué",
+        "chinese": "複雜的",
+        "english": "complicated",
+        "part_of_speech": "形容詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": "Les scientifiques expliquent les informations compliquées de manière simple pour que tout le monde puisse comprendre.",
+        "example_zh": "科學家用簡單方式解釋複雜資訊，讓每個人理解。",
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "compliqué",
+        "zh_TW": "複雜的",
+        "en": "complicated",
+        "pos": "形容詞",
+        "example_zh_TW": "科學家用簡單方式解釋複雜資訊，讓每個人理解。",
+        "source_id": "media_and_scientific_communication_vocabulary_053",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_053",
+              "french": "compliqué",
+              "chinese": "複雜的",
+              "english": "complicated",
+              "part_of_speech": "形容詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": "Les scientifiques expliquent les informations compliquées de manière simple pour que tout le monde puisse comprendre.",
+              "example_zh": "科學家用簡單方式解釋複雜資訊，讓每個人理解。",
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_054",
+        "french": "simple",
+        "chinese": "簡單的",
+        "english": "simple",
+        "part_of_speech": "形容詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": "Les scientifiques expliquent les informations compliquées de manière simple pour que tout le monde puisse comprendre.",
+        "example_zh": "科學家用簡單方式解釋複雜資訊，讓每個人理解。",
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "simple",
+        "zh_TW": "簡單的",
+        "en": "simple",
+        "pos": "形容詞",
+        "example_zh_TW": "科學家用簡單方式解釋複雜資訊，讓每個人理解。",
+        "source_id": "media_and_scientific_communication_vocabulary_054",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_054",
+              "french": "simple",
+              "chinese": "簡單的",
+              "english": "simple",
+              "part_of_speech": "形容詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": "Les scientifiques expliquent les informations compliquées de manière simple pour que tout le monde puisse comprendre.",
+              "example_zh": "科學家用簡單方式解釋複雜資訊，讓每個人理解。",
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_055",
+        "french": "de manière simple",
+        "chinese": "以簡單方式",
+        "english": "in a simple way",
+        "part_of_speech": "固定搭配",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": "Les scientifiques expliquent les informations compliquées de manière simple pour que tout le monde puisse comprendre.",
+        "example_zh": "科學家用簡單方式解釋複雜資訊，讓每個人理解。",
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "de manière simple",
+        "zh_TW": "以簡單方式",
+        "en": "in a simple way",
+        "pos": "固定搭配",
+        "example_zh_TW": "科學家用簡單方式解釋複雜資訊，讓每個人理解。",
+        "source_id": "media_and_scientific_communication_vocabulary_055",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_055",
+              "french": "de manière simple",
+              "chinese": "以簡單方式",
+              "english": "in a simple way",
+              "part_of_speech": "固定搭配",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": "Les scientifiques expliquent les informations compliquées de manière simple pour que tout le monde puisse comprendre.",
+              "example_zh": "科學家用簡單方式解釋複雜資訊，讓每個人理解。",
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_056",
+        "french": "rendre",
+        "chinese": "使變得",
+        "english": "make",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": "Je passe par une application pour apprendre le français.",
+        "example_zh": "我透過應用程式學法文。",
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "rendre",
+        "zh_TW": "使變得",
+        "en": "make",
+        "pos": "動詞",
+        "example_zh_TW": "我透過應用程式學法文。",
+        "source_id": "media_and_scientific_communication_vocabulary_056",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_056",
+              "french": "rendre",
+              "chinese": "使變得",
+              "english": "make",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": "Je passe par une application pour apprendre le français.",
+              "example_zh": "我透過應用程式學法文。",
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_vocabulary_057",
+        "french": "communiquer",
+        "chinese": "交流",
+        "english": "communicate",
+        "part_of_speech": "動詞",
+        "gender": null,
+        "plural": null,
+        "conjugation": null,
+        "example_fr": "Les scientifiques utilisent les réseaux sociaux pour partager leurs recherches, communiquer avec le public et lutter contre les fausses informations.",
+        "example_zh": "科學家使用社群媒體分享研究、與大眾交流及對抗假資訊。",
+        "usage_notes": null,
+        "source_type": "assistant",
+        "fr": "communiquer",
+        "zh_TW": "交流",
+        "en": "communicate",
+        "pos": "動詞",
+        "example_zh_TW": "科學家使用社群媒體分享研究、與大眾交流及對抗假資訊。",
+        "source_id": "media_and_scientific_communication_vocabulary_057",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_vocabulary_057",
+              "french": "communiquer",
+              "chinese": "交流",
+              "english": "communicate",
+              "part_of_speech": "動詞",
+              "gender": null,
+              "plural": null,
+              "conjugation": null,
+              "example_fr": "Les scientifiques utilisent les réseaux sociaux pour partager leurs recherches, communiquer avec le public et lutter contre les fausses informations.",
+              "example_zh": "科學家使用社群媒體分享研究、與大眾交流及對抗假資訊。",
+              "usage_notes": null,
+              "source_type": "assistant"
+            }
+          }
+        ]
+      }
+    ],
+    "vocabulary_refs": [
+      {
+        "unit_id": "unit_28",
+        "entry_id": "interests_and_opinions_vocabulary_005",
+        "source": {
+          "file": "french_unit_media_and_scientific_communication.json",
+          "level": "A2–B1",
+          "source_unit_id": "media_and_scientific_communication",
+          "record": {
+            "id": "media_and_scientific_communication_vocabulary_003",
+            "french": "un compte",
+            "chinese": "帳號",
+            "english": "account",
+            "part_of_speech": "名詞",
+            "gender": "m",
+            "plural": "des comptes",
+            "conjugation": null,
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": "textbook"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_28",
+        "entry_id": "interests_and_opinions_vocabulary_008",
+        "source": {
+          "file": "french_unit_media_and_scientific_communication.json",
+          "level": "A2–B1",
+          "source_unit_id": "media_and_scientific_communication",
+          "record": {
+            "id": "media_and_scientific_communication_vocabulary_004",
+            "french": "poster",
+            "chinese": "發布",
+            "english": "post",
+            "part_of_speech": "動詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": null,
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": "textbook"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_24",
+        "entry_id": "consumption_barter_and_diy_vocabulary_050",
+        "source": {
+          "file": "french_unit_media_and_scientific_communication.json",
+          "level": "A2–B1",
+          "source_unit_id": "media_and_scientific_communication",
+          "record": {
+            "id": "media_and_scientific_communication_vocabulary_029",
+            "french": "un outil",
+            "chinese": "工具",
+            "english": "tool",
+            "part_of_speech": "名詞",
+            "gender": "m",
+            "plural": null,
+            "conjugation": null,
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": "textbook"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_28",
+        "entry_id": "interests_and_opinions_vocabulary_010",
+        "source": {
+          "file": "french_unit_media_and_scientific_communication.json",
+          "level": "A2–B1",
+          "source_unit_id": "media_and_scientific_communication",
+          "record": {
+            "id": "media_and_scientific_communication_vocabulary_041",
+            "french": "les petits-enfants",
+            "chinese": "孫子女",
+            "english": "grandchildren",
+            "part_of_speech": "名詞",
+            "gender": null,
+            "plural": null,
+            "conjugation": null,
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": "textbook"
+          }
+        }
+      },
+      {
+        "unit_id": "unit_28",
+        "entry_id": "interests_and_opinions_vocabulary_086",
+        "source": {
+          "file": "french_unit_media_and_scientific_communication.json",
+          "level": "A2–B1",
+          "source_unit_id": "media_and_scientific_communication",
+          "record": {
+            "id": "media_and_scientific_communication_vocabulary_058",
+            "french": "faire attention à",
+            "chinese": "注意",
+            "english": "pay attention to",
+            "part_of_speech": "固定搭配",
+            "gender": null,
+            "plural": null,
+            "conjugation": null,
+            "example_fr": null,
+            "example_zh": null,
+            "usage_notes": null,
+            "source_type": "assistant"
+          }
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "media_and_scientific_communication_grammar_001",
+        "title_fr": "Entendre parler de",
+        "title_zh": "聽說",
+        "level": "A2–B1",
+        "explanation_zh": "entendre 是聽見；entendre parler de 是聽說某事。",
+        "formation": "entendre parler de + nom",
+        "usage": "entendre 是聽見；entendre parler de 是聽說某事。",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "J’ai entendu parler de ce film.",
+            "zh_TW": "我聽說過這部電影。",
+            "en": "I have heard of this film.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "entendu"
+              },
+              {
+                "kind": "structure",
+                "text": "parler de"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": [
+          "textbook",
+          "assistant"
+        ],
+        "name": "Entendre parler de",
+        "source_id": "media_and_scientific_communication_grammar_001",
+        "explanation_zh_TW": "entendre 是聽見；entendre parler de 是聽說某事。",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_grammar_001",
+              "title_fr": "Entendre parler de",
+              "title_zh": "聽說",
+              "level": "A2–B1",
+              "explanation_zh": "entendre 是聽見；entendre parler de 是聽說某事。",
+              "formation": "entendre parler de + nom",
+              "usage": "entendre 是聽見；entendre parler de 是聽說某事。",
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "J’ai entendu parler de ce film.",
+                  "chinese": "我聽說過這部電影。"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": [
+                "textbook",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_grammar_002",
+        "title_fr": "Passer par",
+        "title_zh": "透過",
+        "level": "A2–B1",
+        "explanation_zh": "表示經由某媒介。",
+        "formation": "passer par + nom",
+        "usage": "表示經由某媒介。",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "Je passe par une application.",
+            "zh_TW": "我透過應用程式。",
+            "en": "I use an app as an intermediary.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "passe"
+              },
+              {
+                "kind": "structure",
+                "text": "par"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": [
+          "textbook",
+          "assistant"
+        ],
+        "name": "Passer par",
+        "source_id": "media_and_scientific_communication_grammar_002",
+        "explanation_zh_TW": "表示經由某媒介。",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_grammar_002",
+              "title_fr": "Passer par",
+              "title_zh": "透過",
+              "level": "A2–B1",
+              "explanation_zh": "表示經由某媒介。",
+              "formation": "passer par + nom",
+              "usage": "表示經由某媒介。",
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "Je passe par une application.",
+                  "chinese": "我透過應用程式。"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": [
+                "textbook",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_grammar_003",
+        "title_fr": "Permettre",
+        "title_zh": "使能夠",
+        "level": "A2–B1",
+        "explanation_zh": "人是間接受詞，可用 me、nous 等替代。",
+        "formation": "permettre à quelqu’un de + infinitif",
+        "usage": "人是間接受詞，可用 me、nous 等替代。",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "Ça me permet de travailler.",
+            "zh_TW": "這讓我能工作。",
+            "en": "It allows me to work.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "me"
+              },
+              {
+                "kind": "form",
+                "text": "permet"
+              },
+              {
+                "kind": "structure",
+                "text": "de"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": [
+          "textbook",
+          "assistant"
+        ],
+        "name": "Permettre",
+        "source_id": "media_and_scientific_communication_grammar_003",
+        "explanation_zh_TW": "人是間接受詞，可用 me、nous 等替代。",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_grammar_003",
+              "title_fr": "Permettre",
+              "title_zh": "使能夠",
+              "level": "A2–B1",
+              "explanation_zh": "人是間接受詞，可用 me、nous 等替代。",
+              "formation": "permettre à quelqu’un de + infinitif",
+              "usage": "人是間接受詞，可用 me、nous 等替代。",
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "Ça me permet de travailler.",
+                  "chinese": "這讓我能工作。"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": [
+                "textbook",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_grammar_004",
+        "title_fr": "Apprendre",
+        "title_zh": "教某人",
+        "level": "A2–B1",
+        "explanation_zh": "leur 代替 aux internautes；lui 代替單數間接受詞。",
+        "formation": "apprendre à quelqu’un à + infinitif",
+        "usage": "leur 代替 aux internautes；lui 代替單數間接受詞。",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "Je lui apprends à lire.",
+            "zh_TW": "我教他閱讀。",
+            "en": "I teach him to read.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "lui"
+              },
+              {
+                "kind": "form",
+                "text": "apprends"
+              },
+              {
+                "kind": "structure",
+                "text": "à"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": [
+          "textbook",
+          "assistant"
+        ],
+        "name": "Apprendre",
+        "source_id": "media_and_scientific_communication_grammar_004",
+        "explanation_zh_TW": "leur 代替 aux internautes；lui 代替單數間接受詞。",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_grammar_004",
+              "title_fr": "Apprendre",
+              "title_zh": "教某人",
+              "level": "A2–B1",
+              "explanation_zh": "leur 代替 aux internautes；lui 代替單數間接受詞。",
+              "formation": "apprendre à quelqu’un à + infinitif",
+              "usage": "leur 代替 aux internautes；lui 代替單數間接受詞。",
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "Je lui apprends à lire.",
+                  "chinese": "我教他閱讀。"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": [
+                "textbook",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_grammar_005",
+        "title_fr": "Sensibiliser",
+        "title_zh": "提高意識",
+        "level": "A2–B1",
+        "explanation_zh": "表示提高某人對某事的認識。",
+        "formation": "sensibiliser quelqu’un à quelque chose",
+        "usage": "表示提高某人對某事的認識。",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "Il faut sensibiliser les jeunes aux dangers d’Internet.",
+            "zh_TW": "必須提高年輕人對網路危險的認識。",
+            "en": "Young people must be made aware of the dangers of the Internet.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "sensibiliser"
+              },
+              {
+                "kind": "structure",
+                "text": "les jeunes"
+              },
+              {
+                "kind": "structure",
+                "text": "aux"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": [
+          "textbook",
+          "assistant"
+        ],
+        "name": "Sensibiliser",
+        "source_id": "media_and_scientific_communication_grammar_005",
+        "explanation_zh_TW": "表示提高某人對某事的認識。",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_grammar_005",
+              "title_fr": "Sensibiliser",
+              "title_zh": "提高意識",
+              "level": "A2–B1",
+              "explanation_zh": "表示提高某人對某事的認識。",
+              "formation": "sensibiliser quelqu’un à quelque chose",
+              "usage": "表示提高某人對某事的認識。",
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "Il faut sensibiliser les jeunes aux dangers d’Internet.",
+                  "chinese": "必須提高年輕人對網路危險的認識。"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": [
+                "textbook",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_grammar_006",
+        "title_fr": "Faciliter",
+        "title_zh": "使容易",
+        "level": "A2–B1",
+        "explanation_zh": "直接接名詞。",
+        "formation": "faciliter + nom",
+        "usage": "直接接名詞。",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "Internet facilite la communication.",
+            "zh_TW": "網路讓溝通更容易。",
+            "en": "The Internet makes communication easier.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "facilite"
+              },
+              {
+                "kind": "structure",
+                "text": "la communication"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": [
+          "textbook",
+          "assistant"
+        ],
+        "name": "Faciliter",
+        "source_id": "media_and_scientific_communication_grammar_006",
+        "explanation_zh_TW": "直接接名詞。",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_grammar_006",
+              "title_fr": "Faciliter",
+              "title_zh": "使容易",
+              "level": "A2–B1",
+              "explanation_zh": "直接接名詞。",
+              "formation": "faciliter + nom",
+              "usage": "直接接名詞。",
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "Internet facilite la communication.",
+                  "chinese": "網路讓溝通更容易。"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": [
+                "textbook",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_grammar_007",
+        "title_fr": "Rendre",
+        "title_zh": "使變得",
+        "level": "A2–B1",
+        "explanation_zh": "形容詞描述受詞的結果狀態。",
+        "formation": "rendre + nom + adjectif",
+        "usage": "形容詞描述受詞的結果狀態。",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "Les scientifiques rendent les informations compliquées plus faciles à comprendre.",
+            "zh_TW": "科學家讓複雜資訊更容易理解。",
+            "en": "Scientists make complicated information easier to understand.",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "rendent"
+              },
+              {
+                "kind": "structure",
+                "text": "les informations compliquées"
+              },
+              {
+                "kind": "form",
+                "text": "plus faciles"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": [
+          "textbook",
+          "assistant"
+        ],
+        "name": "Rendre",
+        "source_id": "media_and_scientific_communication_grammar_007",
+        "explanation_zh_TW": "形容詞描述受詞的結果狀態。",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_grammar_007",
+              "title_fr": "Rendre",
+              "title_zh": "使變得",
+              "level": "A2–B1",
+              "explanation_zh": "形容詞描述受詞的結果狀態。",
+              "formation": "rendre + nom + adjectif",
+              "usage": "形容詞描述受詞的結果狀態。",
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "Les scientifiques rendent les informations compliquées plus faciles à comprendre.",
+                  "chinese": "科學家讓複雜資訊更容易理解。"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": [
+                "textbook",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_grammar_008",
+        "title_fr": "Une façon de",
+        "title_zh": "方法",
+        "level": "A2–B1",
+        "explanation_zh": "表示做某事的方式。",
+        "formation": "une façon de + infinitif",
+        "usage": "表示做某事的方式。",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "Il y a plusieurs façons d’apprendre une langue.",
+            "zh_TW": "學語言有很多方法。",
+            "en": "There are several ways to learn a language.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "façons d’"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": [
+          "textbook",
+          "assistant"
+        ],
+        "name": "Une façon de",
+        "source_id": "media_and_scientific_communication_grammar_008",
+        "explanation_zh_TW": "表示做某事的方式。",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_grammar_008",
+              "title_fr": "Une façon de",
+              "title_zh": "方法",
+              "level": "A2–B1",
+              "explanation_zh": "表示做某事的方式。",
+              "formation": "une façon de + infinitif",
+              "usage": "表示做某事的方式。",
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "Il y a plusieurs façons d’apprendre une langue.",
+                  "chinese": "學語言有很多方法。"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": [
+                "textbook",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_grammar_009",
+        "title_fr": "Chaque",
+        "title_zh": "每一",
+        "level": "A2–B1",
+        "explanation_zh": "後接單數名詞。",
+        "formation": "chaque + nom singulier",
+        "usage": "後接單數名詞。",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "Chaque semaine",
+            "zh_TW": "每週",
+            "en": "Every week",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "Chaque"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": [
+          "textbook",
+          "assistant"
+        ],
+        "name": "Chaque",
+        "source_id": "media_and_scientific_communication_grammar_009",
+        "explanation_zh_TW": "後接單數名詞。",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_grammar_009",
+              "title_fr": "Chaque",
+              "title_zh": "每一",
+              "level": "A2–B1",
+              "explanation_zh": "後接單數名詞。",
+              "formation": "chaque + nom singulier",
+              "usage": "後接單數名詞。",
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "Chaque semaine",
+                  "chinese": "每週"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": [
+                "textbook",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_grammar_010",
+        "title_fr": "En train de",
+        "title_zh": "正在",
+        "level": "A2–B1",
+        "explanation_zh": "強調正在進行。",
+        "formation": "être en train de + infinitif",
+        "usage": "強調正在進行。",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "Je suis en train de lire.",
+            "zh_TW": "我正在閱讀。",
+            "en": "I am reading right now.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "suis en train de"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": [
+          "textbook",
+          "assistant"
+        ],
+        "name": "En train de",
+        "source_id": "media_and_scientific_communication_grammar_010",
+        "explanation_zh_TW": "強調正在進行。",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_grammar_010",
+              "title_fr": "En train de",
+              "title_zh": "正在",
+              "level": "A2–B1",
+              "explanation_zh": "強調正在進行。",
+              "formation": "être en train de + infinitif",
+              "usage": "強調正在進行。",
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "Je suis en train de lire.",
+                  "chinese": "我正在閱讀。"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": [
+                "textbook",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_grammar_011",
+        "title_fr": "Seulement et aussi",
+        "title_zh": "僅僅與也",
+        "level": "A2–B1",
+        "explanation_zh": "連接兩個並列資訊。",
+        "formation": "non seulement… mais aussi…",
+        "usage": "連接兩個並列資訊。",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "Les réseaux sociaux ne sont pas seulement amusants, ils sont aussi utiles.",
+            "zh_TW": "社群媒體不只有趣也實用。",
+            "en": "Social media is not only entertaining; it is also useful.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "ne"
+              },
+              {
+                "kind": "structure",
+                "text": "pas seulement"
+              },
+              {
+                "kind": "structure",
+                "text": "aussi"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": [
+          "textbook",
+          "assistant"
+        ],
+        "name": "Seulement et aussi",
+        "source_id": "media_and_scientific_communication_grammar_011",
+        "explanation_zh_TW": "連接兩個並列資訊。",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_grammar_011",
+              "title_fr": "Seulement et aussi",
+              "title_zh": "僅僅與也",
+              "level": "A2–B1",
+              "explanation_zh": "連接兩個並列資訊。",
+              "formation": "non seulement… mais aussi…",
+              "usage": "連接兩個並列資訊。",
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "Les réseaux sociaux ne sont pas seulement amusants, ils sont aussi utiles.",
+                  "chinese": "社群媒體不只有趣也實用。"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": [
+                "textbook",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_grammar_012",
+        "title_fr": "Pour et pour que",
+        "title_zh": "表達目的",
+        "level": "A2–B1",
+        "explanation_zh": "前後動作主詞相同通常用 pour；不同通常用 pour que，後者須使用適當的虛擬式形式，但本單元不展開變位。",
+        "formation": "pour + infinitif / pour que + sujet + verbe",
+        "usage": "前後動作主詞相同通常用 pour；不同通常用 pour que，後者須使用適當的虛擬式形式，但本單元不展開變位。",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "Je lis pour apprendre.",
+            "zh_TW": "我閱讀是為了學習。",
+            "en": "I read to learn.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "pour"
+              }
+            ]
+          },
+          {
+            "fr": "Je parle lentement pour que tu comprennes.",
+            "zh_TW": "我說慢一點讓你聽懂。",
+            "en": "I speak slowly so that you can understand.",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "pour que"
+              },
+              {
+                "kind": "form",
+                "text": "comprennes"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": [
+          "textbook",
+          "assistant"
+        ],
+        "name": "Pour et pour que",
+        "source_id": "media_and_scientific_communication_grammar_012",
+        "explanation_zh_TW": "前後動作主詞相同通常用 pour；不同通常用 pour que，後者須使用適當的虛擬式形式，但本單元不展開變位。",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_grammar_012",
+              "title_fr": "Pour et pour que",
+              "title_zh": "表達目的",
+              "level": "A2–B1",
+              "explanation_zh": "前後動作主詞相同通常用 pour；不同通常用 pour que，後者須使用適當的虛擬式形式，但本單元不展開變位。",
+              "formation": "pour + infinitif / pour que + sujet + verbe",
+              "usage": "前後動作主詞相同通常用 pour；不同通常用 pour que，後者須使用適當的虛擬式形式，但本單元不展開變位。",
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "Je lis pour apprendre.",
+                  "chinese": "我閱讀是為了學習。"
+                },
+                {
+                  "french": "Je parle lentement pour que tu comprennes.",
+                  "chinese": "我說慢一點讓你聽懂。"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": [
+                "textbook",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_grammar_013",
+        "title_fr": "Les questions",
+        "title_zh": "疑問句",
+        "level": "A2–B1",
+        "explanation_zh": "倒裝較書面；est-ce que 常用於口語。動詞須配合主詞。",
+        "formation": "mot interrogatif + est-ce que + sujet + verbe / inversion",
+        "usage": "倒裝較書面；est-ce que 常用於口語。動詞須配合主詞。",
+        "conjugation_tables": [],
+        "examples": [
+          {
+            "fr": "Comment est-ce que les scientifiques utilisent les réseaux sociaux ?",
+            "zh_TW": "科學家如何使用社群媒體？",
+            "en": "How do scientists use social media?",
+            "highlights": [
+              {
+                "kind": "structure",
+                "text": "est-ce que"
+              },
+              {
+                "kind": "form",
+                "text": "utilisent"
+              }
+            ]
+          },
+          {
+            "fr": "Comment les scientifiques utilisent-ils les réseaux sociaux ?",
+            "zh_TW": "科學家如何使用社群媒體？",
+            "en": "How do scientists use social media?",
+            "highlights": [
+              {
+                "kind": "form",
+                "text": "utilisent"
+              },
+              {
+                "kind": "structure",
+                "text": "ils"
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "common_mistakes": [],
+        "exceptions": [],
+        "source_type": [
+          "textbook",
+          "assistant"
+        ],
+        "name": "Les questions",
+        "source_id": "media_and_scientific_communication_grammar_013",
+        "explanation_zh_TW": "倒裝較書面；est-ce que 常用於口語。動詞須配合主詞。",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_grammar_013",
+              "title_fr": "Les questions",
+              "title_zh": "疑問句",
+              "level": "A2–B1",
+              "explanation_zh": "倒裝較書面；est-ce que 常用於口語。動詞須配合主詞。",
+              "formation": "mot interrogatif + est-ce que + sujet + verbe / inversion",
+              "usage": "倒裝較書面；est-ce que 常用於口語。動詞須配合主詞。",
+              "conjugation_tables": [],
+              "examples": [
+                {
+                  "french": "Comment est-ce que les scientifiques utilisent les réseaux sociaux ?",
+                  "chinese": "科學家如何使用社群媒體？"
+                },
+                {
+                  "french": "Comment les scientifiques utilisent-ils les réseaux sociaux ?",
+                  "chinese": "科學家如何使用社群媒體？"
+                }
+              ],
+              "comparisons": [],
+              "common_mistakes": [],
+              "exceptions": [],
+              "source_type": [
+                "textbook",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "expressions": [
+      {
+        "id": "media_and_scientific_communication_expressions_001",
+        "french": "J’ai entendu parler de ce film.",
+        "chinese": "我聽說過這部電影。",
+        "english": "I’ve heard about this movie.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "J’ai entendu parler de ce film.",
+        "zh_TW": "我聽說過這部電影。",
+        "en": "I’ve heard about this movie.",
+        "source_id": "media_and_scientific_communication_expressions_001",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_001",
+              "french": "J’ai entendu parler de ce film.",
+              "chinese": "我聽說過這部電影。",
+              "english": "I’ve heard about this movie.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_002",
+        "french": "Tu as entendu parler de cette nouvelle ?",
+        "chinese": "你聽說這個消息了嗎？",
+        "english": "Have you heard about this news?",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Tu as entendu parler de cette nouvelle ?",
+        "zh_TW": "你聽說這個消息了嗎？",
+        "en": "Have you heard about this news?",
+        "source_id": "media_and_scientific_communication_expressions_002",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_002",
+              "french": "Tu as entendu parler de cette nouvelle ?",
+              "chinese": "你聽說這個消息了嗎？",
+              "english": "Have you heard about this news?",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_003",
+        "french": "J’ai entendu parler de ça.",
+        "chinese": "我聽說過這件事。",
+        "english": "I’ve heard about that.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "J’ai entendu parler de ça.",
+        "zh_TW": "我聽說過這件事。",
+        "en": "I’ve heard about that.",
+        "source_id": "media_and_scientific_communication_expressions_003",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_003",
+              "french": "J’ai entendu parler de ça.",
+              "chinese": "我聽說過這件事。",
+              "english": "I’ve heard about that.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_004",
+        "french": "Je passe par une application pour apprendre le français.",
+        "chinese": "我透過應用程式學法文。",
+        "english": "I use an app to learn French.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Je passe par une application pour apprendre le français.",
+        "zh_TW": "我透過應用程式學法文。",
+        "en": "I use an app to learn French.",
+        "source_id": "media_and_scientific_communication_expressions_004",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_004",
+              "french": "Je passe par une application pour apprendre le français.",
+              "chinese": "我透過應用程式學法文。",
+              "english": "I use an app to learn French.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_005",
+        "french": "J’utilise Internet pour apprendre.",
+        "chinese": "我用網路學習。",
+        "english": "I use the internet to learn.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "J’utilise Internet pour apprendre.",
+        "zh_TW": "我用網路學習。",
+        "en": "I use the internet to learn.",
+        "source_id": "media_and_scientific_communication_expressions_005",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_005",
+              "french": "J’utilise Internet pour apprendre.",
+              "chinese": "我用網路學習。",
+              "english": "I use the internet to learn.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_006",
+        "french": "Il faut vérifier les informations.",
+        "chinese": "必須查證資訊。",
+        "english": "We need to verify information.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Il faut vérifier les informations.",
+        "zh_TW": "必須查證資訊。",
+        "en": "We need to verify information.",
+        "source_id": "media_and_scientific_communication_expressions_006",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_006",
+              "french": "Il faut vérifier les informations.",
+              "chinese": "必須查證資訊。",
+              "english": "We need to verify information.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_007",
+        "french": "Il faut faire attention aux infox.",
+        "chinese": "必須小心假新聞。",
+        "english": "We need to be careful about fake news.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Il faut faire attention aux infox.",
+        "zh_TW": "必須小心假新聞。",
+        "en": "We need to be careful about fake news.",
+        "source_id": "media_and_scientific_communication_expressions_007",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_007",
+              "french": "Il faut faire attention aux infox.",
+              "chinese": "必須小心假新聞。",
+              "english": "We need to be careful about fake news.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_008",
+        "french": "Il faut sensibiliser les jeunes aux dangers d’Internet.",
+        "chinese": "必須提高年輕人對網路危險的認識。",
+        "english": "We need to raise young people’s awareness of online dangers.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Il faut sensibiliser les jeunes aux dangers d’Internet.",
+        "zh_TW": "必須提高年輕人對網路危險的認識。",
+        "en": "We need to raise young people’s awareness of online dangers.",
+        "source_id": "media_and_scientific_communication_expressions_008",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_008",
+              "french": "Il faut sensibiliser les jeunes aux dangers d’Internet.",
+              "chinese": "必須提高年輕人對網路危險的認識。",
+              "english": "We need to raise young people’s awareness of online dangers.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_009",
+        "french": "Je leur parle.",
+        "chinese": "我跟他們說話。",
+        "english": "I talk to them.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Je leur parle.",
+        "zh_TW": "我跟他們說話。",
+        "en": "I talk to them.",
+        "source_id": "media_and_scientific_communication_expressions_009",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_009",
+              "french": "Je leur parle.",
+              "chinese": "我跟他們說話。",
+              "english": "I talk to them.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_010",
+        "french": "Je leur apprends le français.",
+        "chinese": "我教他們法文。",
+        "english": "I teach them French.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Je leur apprends le français.",
+        "zh_TW": "我教他們法文。",
+        "en": "I teach them French.",
+        "source_id": "media_and_scientific_communication_expressions_010",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_010",
+              "french": "Je leur apprends le français.",
+              "chinese": "我教他們法文。",
+              "english": "I teach them French.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_011",
+        "french": "Internet me permet d’apprendre le français.",
+        "chinese": "網路讓我能學法文。",
+        "english": "The internet allows me to learn French.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Internet me permet d’apprendre le français.",
+        "zh_TW": "網路讓我能學法文。",
+        "en": "The internet allows me to learn French.",
+        "source_id": "media_and_scientific_communication_expressions_011",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_011",
+              "french": "Internet me permet d’apprendre le français.",
+              "chinese": "網路讓我能學法文。",
+              "english": "The internet allows me to learn French.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_012",
+        "french": "Cette application nous permet de gagner du temps.",
+        "chinese": "這個應用程式讓我們節省時間。",
+        "english": "This app saves us time.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Cette application nous permet de gagner du temps.",
+        "zh_TW": "這個應用程式讓我們節省時間。",
+        "en": "This app saves us time.",
+        "source_id": "media_and_scientific_communication_expressions_012",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_012",
+              "french": "Cette application nous permet de gagner du temps.",
+              "chinese": "這個應用程式讓我們節省時間。",
+              "english": "This app saves us time.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_013",
+        "french": "Cette application me permet de pratiquer mon français.",
+        "chinese": "這個應用程式讓我練習法文。",
+        "english": "This app lets me practise French.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Cette application me permet de pratiquer mon français.",
+        "zh_TW": "這個應用程式讓我練習法文。",
+        "en": "This app lets me practise French.",
+        "source_id": "media_and_scientific_communication_expressions_013",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_013",
+              "french": "Cette application me permet de pratiquer mon français.",
+              "chinese": "這個應用程式讓我練習法文。",
+              "english": "This app lets me practise French.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_014",
+        "french": "Ça me permet de pratiquer mon français.",
+        "chinese": "這讓我練習法文。",
+        "english": "It lets me practise French.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Ça me permet de pratiquer mon français.",
+        "zh_TW": "這讓我練習法文。",
+        "en": "It lets me practise French.",
+        "source_id": "media_and_scientific_communication_expressions_014",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_014",
+              "french": "Ça me permet de pratiquer mon français.",
+              "chinese": "這讓我練習法文。",
+              "english": "It lets me practise French.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_015",
+        "french": "Internet facilite la communication.",
+        "chinese": "網路讓溝通更容易。",
+        "english": "The internet makes communication easier.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Internet facilite la communication.",
+        "zh_TW": "網路讓溝通更容易。",
+        "en": "The internet makes communication easier.",
+        "source_id": "media_and_scientific_communication_expressions_015",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_015",
+              "french": "Internet facilite la communication.",
+              "chinese": "網路讓溝通更容易。",
+              "english": "The internet makes communication easier.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_016",
+        "french": "Il y a plusieurs façons d’apprendre une langue.",
+        "chinese": "學語言有很多方法。",
+        "english": "There are several ways to learn a language.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Il y a plusieurs façons d’apprendre une langue.",
+        "zh_TW": "學語言有很多方法。",
+        "en": "There are several ways to learn a language.",
+        "source_id": "media_and_scientific_communication_expressions_016",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_016",
+              "french": "Il y a plusieurs façons d’apprendre une langue.",
+              "chinese": "學語言有很多方法。",
+              "english": "There are several ways to learn a language.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_017",
+        "french": "Je dois m’adapter à ma nouvelle vie.",
+        "chinese": "我必須適應新生活。",
+        "english": "I must adapt to my new life.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Je dois m’adapter à ma nouvelle vie.",
+        "zh_TW": "我必須適應新生活。",
+        "en": "I must adapt to my new life.",
+        "source_id": "media_and_scientific_communication_expressions_017",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_017",
+              "french": "Je dois m’adapter à ma nouvelle vie.",
+              "chinese": "我必須適應新生活。",
+              "english": "I must adapt to my new life.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_018",
+        "french": "Je suis en train de lire.",
+        "chinese": "我正在閱讀。",
+        "english": "I’m reading right now.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Je suis en train de lire.",
+        "zh_TW": "我正在閱讀。",
+        "en": "I’m reading right now.",
+        "source_id": "media_and_scientific_communication_expressions_018",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_018",
+              "french": "Je suis en train de lire.",
+              "chinese": "我正在閱讀。",
+              "english": "I’m reading right now.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_019",
+        "french": "Elle est en train de travailler.",
+        "chinese": "她正在工作。",
+        "english": "She’s working right now.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Elle est en train de travailler.",
+        "zh_TW": "她正在工作。",
+        "en": "She’s working right now.",
+        "source_id": "media_and_scientific_communication_expressions_019",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_019",
+              "french": "Elle est en train de travailler.",
+              "chinese": "她正在工作。",
+              "english": "She’s working right now.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_020",
+        "french": "On est en train de manger.",
+        "chinese": "我們正在吃飯。",
+        "english": "We’re eating right now.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "On est en train de manger.",
+        "zh_TW": "我們正在吃飯。",
+        "en": "We’re eating right now.",
+        "source_id": "media_and_scientific_communication_expressions_020",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_020",
+              "french": "On est en train de manger.",
+              "chinese": "我們正在吃飯。",
+              "english": "We’re eating right now.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_021",
+        "french": "Je suis en train d’étudier.",
+        "chinese": "我正在讀書。",
+        "english": "I’m studying right now.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Je suis en train d’étudier.",
+        "zh_TW": "我正在讀書。",
+        "en": "I’m studying right now.",
+        "source_id": "media_and_scientific_communication_expressions_021",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_021",
+              "french": "Je suis en train d’étudier.",
+              "chinese": "我正在讀書。",
+              "english": "I’m studying right now.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_022",
+        "french": "Je lis pour apprendre.",
+        "chinese": "我閱讀是為了學習。",
+        "english": "I read to learn.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Je lis pour apprendre.",
+        "zh_TW": "我閱讀是為了學習。",
+        "en": "I read to learn.",
+        "source_id": "media_and_scientific_communication_expressions_022",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_022",
+              "french": "Je lis pour apprendre.",
+              "chinese": "我閱讀是為了學習。",
+              "english": "I read to learn.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_023",
+        "french": "Je parle lentement pour que tu comprennes.",
+        "chinese": "我說慢一點讓你聽懂。",
+        "english": "I speak slowly so you can understand.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Je parle lentement pour que tu comprennes.",
+        "zh_TW": "我說慢一點讓你聽懂。",
+        "en": "I speak slowly so you can understand.",
+        "source_id": "media_and_scientific_communication_expressions_023",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_023",
+              "french": "Je parle lentement pour que tu comprennes.",
+              "chinese": "我說慢一點讓你聽懂。",
+              "english": "I speak slowly so you can understand.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_024",
+        "french": "Je t’aide pour que tu réussisses.",
+        "chinese": "我幫你讓你成功。",
+        "english": "I help you so you can succeed.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Je t’aide pour que tu réussisses.",
+        "zh_TW": "我幫你讓你成功。",
+        "en": "I help you so you can succeed.",
+        "source_id": "media_and_scientific_communication_expressions_024",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_024",
+              "french": "Je t’aide pour que tu réussisses.",
+              "chinese": "我幫你讓你成功。",
+              "english": "I help you so you can succeed.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_025",
+        "french": "Je t’aide pour que tu comprennes.",
+        "chinese": "我幫你讓你理解。",
+        "english": "I help you so you can understand.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Je t’aide pour que tu comprennes.",
+        "zh_TW": "我幫你讓你理解。",
+        "en": "I help you so you can understand.",
+        "source_id": "media_and_scientific_communication_expressions_025",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_025",
+              "french": "Je t’aide pour que tu comprennes.",
+              "chinese": "我幫你讓你理解。",
+              "english": "I help you so you can understand.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_026",
+        "french": "J’étudie pour réussir.",
+        "chinese": "我讀書是為了成功。",
+        "english": "I study to succeed.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "J’étudie pour réussir.",
+        "zh_TW": "我讀書是為了成功。",
+        "en": "I study to succeed.",
+        "source_id": "media_and_scientific_communication_expressions_026",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_026",
+              "french": "J’étudie pour réussir.",
+              "chinese": "我讀書是為了成功。",
+              "english": "I study to succeed.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_027",
+        "french": "Les réseaux sociaux ne sont pas seulement amusants, ils sont aussi utiles.",
+        "chinese": "社群媒體不只有趣，也很實用。",
+        "english": "Social media is not only fun but also useful.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Les réseaux sociaux ne sont pas seulement amusants, ils sont aussi utiles.",
+        "zh_TW": "社群媒體不只有趣，也很實用。",
+        "en": "Social media is not only fun but also useful.",
+        "source_id": "media_and_scientific_communication_expressions_027",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_027",
+              "french": "Les réseaux sociaux ne sont pas seulement amusants, ils sont aussi utiles.",
+              "chinese": "社群媒體不只有趣，也很實用。",
+              "english": "Social media is not only fun but also useful.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_028",
+        "french": "Une infox est une fausse information qui circule sur Internet ou sur les réseaux sociaux.",
+        "chinese": "假新聞是在網路或社群媒體流傳的不實資訊。",
+        "english": "Fake news is false information that circulates online or on social media.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Une infox est une fausse information qui circule sur Internet ou sur les réseaux sociaux.",
+        "zh_TW": "假新聞是在網路或社群媒體流傳的不實資訊。",
+        "en": "Fake news is false information that circulates online or on social media.",
+        "source_id": "media_and_scientific_communication_expressions_028",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_028",
+              "french": "Une infox est une fausse information qui circule sur Internet ou sur les réseaux sociaux.",
+              "chinese": "假新聞是在網路或社群媒體流傳的不實資訊。",
+              "english": "Fake news is false information that circulates online or on social media.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_029",
+        "french": "Les scientifiques utilisent les réseaux sociaux pour partager leurs recherches, communiquer avec le public et lutter contre les fausses informations.",
+        "chinese": "科學家使用社群媒體分享研究、與大眾交流及對抗假資訊。",
+        "english": "Scientists use social media to share research, communicate with the public and fight misinformation.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Les scientifiques utilisent les réseaux sociaux pour partager leurs recherches, communiquer avec le public et lutter contre les fausses informations.",
+        "zh_TW": "科學家使用社群媒體分享研究、與大眾交流及對抗假資訊。",
+        "en": "Scientists use social media to share research, communicate with the public and fight misinformation.",
+        "source_id": "media_and_scientific_communication_expressions_029",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_029",
+              "french": "Les scientifiques utilisent les réseaux sociaux pour partager leurs recherches, communiquer avec le public et lutter contre les fausses informations.",
+              "chinese": "科學家使用社群媒體分享研究、與大眾交流及對抗假資訊。",
+              "english": "Scientists use social media to share research, communicate with the public and fight misinformation.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_030",
+        "french": "Les scientifiques expliquent les informations compliquées de manière simple pour que tout le monde puisse comprendre.",
+        "chinese": "科學家用簡單方式解釋複雜資訊，讓每個人理解。",
+        "english": "Scientists explain complex information simply so everyone can understand.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": [
+          "user",
+          "assistant"
+        ],
+        "fr": "Les scientifiques expliquent les informations compliquées de manière simple pour que tout le monde puisse comprendre.",
+        "zh_TW": "科學家用簡單方式解釋複雜資訊，讓每個人理解。",
+        "en": "Scientists explain complex information simply so everyone can understand.",
+        "source_id": "media_and_scientific_communication_expressions_030",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_030",
+              "french": "Les scientifiques expliquent les informations compliquées de manière simple pour que tout le monde puisse comprendre.",
+              "chinese": "科學家用簡單方式解釋複雜資訊，讓每個人理解。",
+              "english": "Scientists explain complex information simply so everyone can understand.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": [
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_031",
+        "french": "Les scientifiques rendent les informations compliquées plus faciles à comprendre.",
+        "chinese": "科學家讓複雜資訊更容易理解。",
+        "english": "Scientists make complex information easier to understand.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": [
+          "user",
+          "assistant"
+        ],
+        "fr": "Les scientifiques rendent les informations compliquées plus faciles à comprendre.",
+        "zh_TW": "科學家讓複雜資訊更容易理解。",
+        "en": "Scientists make complex information easier to understand.",
+        "source_id": "media_and_scientific_communication_expressions_031",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_031",
+              "french": "Les scientifiques rendent les informations compliquées plus faciles à comprendre.",
+              "chinese": "科學家讓複雜資訊更容易理解。",
+              "english": "Scientists make complex information easier to understand.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": [
+                "user",
+                "assistant"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_032",
+        "french": "Il est nécessaire de vérifier les informations.",
+        "chinese": "查證資訊是必要的。",
+        "english": "It is necessary to verify information.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Il est nécessaire de vérifier les informations.",
+        "zh_TW": "查證資訊是必要的。",
+        "en": "It is necessary to verify information.",
+        "source_id": "media_and_scientific_communication_expressions_032",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_032",
+              "french": "Il est nécessaire de vérifier les informations.",
+              "chinese": "查證資訊是必要的。",
+              "english": "It is necessary to verify information.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_033",
+        "french": "Il faut que les internautes fassent attention aux infox.",
+        "chinese": "網路使用者必須小心假新聞。",
+        "english": "Internet users need to be careful about fake news.",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Il faut que les internautes fassent attention aux infox.",
+        "zh_TW": "網路使用者必須小心假新聞。",
+        "en": "Internet users need to be careful about fake news.",
+        "source_id": "media_and_scientific_communication_expressions_033",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_033",
+              "french": "Il faut que les internautes fassent attention aux infox.",
+              "chinese": "網路使用者必須小心假新聞。",
+              "english": "Internet users need to be careful about fake news.",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_034",
+        "french": "Sont-ils utiles ?",
+        "chinese": "它們有用嗎？",
+        "english": "Are they useful?",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Sont-ils utiles ?",
+        "zh_TW": "它們有用嗎？",
+        "en": "Are they useful?",
+        "source_id": "media_and_scientific_communication_expressions_034",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_034",
+              "french": "Sont-ils utiles ?",
+              "chinese": "它們有用嗎？",
+              "english": "Are they useful?",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_035",
+        "french": "Peuvent-ils nous aider ?",
+        "chinese": "它們能幫我們嗎？",
+        "english": "Can they help us?",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Peuvent-ils nous aider ?",
+        "zh_TW": "它們能幫我們嗎？",
+        "en": "Can they help us?",
+        "source_id": "media_and_scientific_communication_expressions_035",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_035",
+              "french": "Peuvent-ils nous aider ?",
+              "chinese": "它們能幫我們嗎？",
+              "english": "Can they help us?",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "media_and_scientific_communication_expressions_036",
+        "french": "Est-ce qu’ils peuvent nous aider ?",
+        "chinese": "它們能幫我們嗎？",
+        "english": "Can they help us?",
+        "context": "日常或課堂表達",
+        "pattern": null,
+        "register": "一般用語",
+        "alternatives": [],
+        "source_type": "assistant",
+        "fr": "Est-ce qu’ils peuvent nous aider ?",
+        "zh_TW": "它們能幫我們嗎？",
+        "en": "Can they help us?",
+        "source_id": "media_and_scientific_communication_expressions_036",
+        "context_zh_TW": "日常或課堂表達",
+        "sources": [
+          {
+            "file": "french_unit_media_and_scientific_communication.json",
+            "level": "A2–B1",
+            "source_unit_id": "media_and_scientific_communication",
+            "record": {
+              "id": "media_and_scientific_communication_expressions_036",
+              "french": "Est-ce qu’ils peuvent nous aider ?",
+              "chinese": "它們能幫我們嗎？",
+              "english": "Can they help us?",
+              "context": "日常或課堂表達",
+              "pattern": null,
+              "register": "一般用語",
+              "alternatives": [],
+              "source_type": "assistant"
+            }
+          }
+        ]
+      }
+    ],
+    "corrections": [
+      {
+        "file": "french_unit_media_and_scientific_communication.json",
+        "level": "A2–B1",
+        "source_unit_id": "media_and_scientific_communication",
+        "record": {
+          "id": "media_and_scientific_communication_corrections_001",
+          "original": "Qu’est ce qu’une infox?",
+          "corrected": "Qu’est-ce qu’une infox ?",
+          "chinese": "什麼是假新聞？",
+          "explanation_zh": "est-ce 需要連字號。",
+          "error_type": [
+            "spelling"
+          ],
+          "grammar_id": "media_and_scientific_communication_grammar_013",
+          "correction_type": "actual_error"
+        }
+      },
+      {
+        "file": "french_unit_media_and_scientific_communication.json",
+        "level": "A2–B1",
+        "source_unit_id": "media_and_scientific_communication",
+        "record": {
+          "id": "media_and_scientific_communication_corrections_002",
+          "original": "Comment les scientifiques utiliser les reseux sociaux?",
+          "corrected": "Comment les scientifiques utilisent-ils les réseaux sociaux ?",
+          "chinese": "科學家如何使用社群媒體？",
+          "explanation_zh": "utiliser 須配合複數主詞；réseaux 拼字有誤；採用倒裝問句。",
+          "error_type": [
+            "conjugation",
+            "spelling",
+            "word_order"
+          ],
+          "grammar_id": "media_and_scientific_communication_grammar_013",
+          "correction_type": "actual_error"
+        }
+      }
+    ],
+    "learning_notes": [
+      {
+        "file": "french_unit_media_and_scientific_communication.json",
+        "level": "A2–B1",
+        "source_unit_id": "media_and_scientific_communication",
+        "record": {
+          "id": "media_and_scientific_communication_learning_notes_002",
+          "title": "Les séniors sur les réseaux",
+          "content_zh": "課本 D 主題：年長者使用社群媒體、了解家人近況、觀看孫子女影片、發布喜愛的菜色照片。這些是題目中的情境，並非已確認的聽力事實。",
+          "examples": [],
+          "source_type": "textbook"
+        }
+      },
+      {
+        "file": "french_unit_media_and_scientific_communication.json",
+        "level": "A2–B1",
+        "source_unit_id": "media_and_scientific_communication",
+        "record": {
+          "id": "media_and_scientific_communication_learning_notes_003",
+          "title": "個人表達來源",
+          "content_zh": "使用者英文原句：Transfer diccicult information into simple one for people。已收錄兩種法文表達，不列為法文錯誤。",
+          "examples": [],
+          "source_type": [
+            "user",
+            "assistant"
+          ]
+        }
+      },
+      {
+        "file": "french_unit_media_and_scientific_communication.json",
+        "level": "A2–B1",
+        "source_unit_id": "media_and_scientific_communication",
+        "record": {
+          "id": "media_and_scientific_communication_learning_notes_004",
+          "title": "指涉歧義",
+          "content_zh": "先前回答中的 ils fassent attention 可能指科學家或一般大眾；若指網友，使用 les internautes 可明確指涉。",
+          "examples": [],
+          "source_type": "assistant"
+        }
+      }
+    ]
+  },
+  "activity": {
+    "title_zh": "媒體、資訊與科學傳播",
+    "grammar": {},
+    "reading": {
+      "title": "Sciences et réseaux sociaux",
+      "title_en": "Science and Social Media",
+      "fr": "Twitter, Facebook, Instagram, Snapchat, YouTube… Sont-ils seulement des passe-temps ? Ou peuvent-ils aussi être des dispositifs de communication scientifique ? Nous entendons beaucoup parler d’« Infox » aujourd’hui. Mais les scientifiques peuvent passer par les réseaux sociaux pour faire barrage à ces fausses nouvelles. Pour cela, il faut utiliser les mêmes codes et outils pour sensibiliser les internautes et leur apprendre à se méfier. Les réseaux sociaux permettent aux participants de congrès de collaborer. Ils facilitent les façons de commenter ou de compléter une présentation à distance. Aussi, ils sont un bon moyen pour montrer la science « en train de se faire ». Sur le compte Twitter @EnDirectDuLabo, chaque semaine, un nouveau scientifique présente ses travaux et sa façon de travailler. Donc oui, les réseaux sociaux sont un outil puissant pour la communication scientifique. Mais, il est important qu’ils s’adaptent aux différents publics. Il faut aussi qu’on accompagne ces publics pour qu’ils gardent un esprit critique.",
+      "en": "Twitter, Facebook, Instagram, Snapchat, YouTube… Are they only pastimes? Or can they also be tools for scientific communication? We hear a lot about “fake news” today. But scientists can use social media to counter this false information. To do so, they need to use the same codes and tools to raise awareness among Internet users and teach them to be cautious. Social media allows conference participants to collaborate. It makes it easier to comment on or add to a presentation remotely. It is also a good way to show science “as it happens”. On the Twitter account @EnDirectDuLabo, a different scientist presents their research and working methods each week. So yes, social media is a powerful tool for scientific communication. But it is important that it adapt to different audiences. These audiences also need guidance so that they maintain a critical mind.",
+      "pairs": [
+        [
+          "Twitter, Facebook, Instagram, Snapchat, YouTube…",
+          "Twitter, Facebook, Instagram, Snapchat, YouTube…"
+        ],
+        [
+          "Sont-ils seulement des passe-temps ?",
+          "Are they only pastimes?"
+        ],
+        [
+          "Ou peuvent-ils aussi être des dispositifs de communication scientifique ?",
+          "Or can they also be tools for scientific communication?"
+        ],
+        [
+          "Nous entendons beaucoup parler d’« Infox » aujourd’hui.",
+          "We hear a lot about “fake news” today."
+        ],
+        [
+          "Mais les scientifiques peuvent passer par les réseaux sociaux",
+          "But scientists can use social media"
+        ],
+        [
+          "pour faire barrage à ces fausses nouvelles.",
+          "to counter this false information."
+        ],
+        [
+          "Pour cela, il faut utiliser les mêmes codes et outils",
+          "To do so, they need to use the same codes and tools"
+        ],
+        [
+          "pour sensibiliser les internautes",
+          "to raise awareness among Internet users"
+        ],
+        [
+          "et leur apprendre à se méfier.",
+          "and teach them to be cautious."
+        ],
+        [
+          "Les réseaux sociaux permettent aux participants de congrès de collaborer.",
+          "Social media allows conference participants to collaborate."
+        ],
+        [
+          "Ils facilitent les façons de commenter ou de compléter une présentation à distance.",
+          "It makes it easier to comment on or add to a presentation remotely."
+        ],
+        [
+          "Aussi, ils sont un bon moyen",
+          "It is also a good way"
+        ],
+        [
+          "pour montrer la science « en train de se faire ».",
+          "to show science “as it happens”."
+        ],
+        [
+          "Sur le compte Twitter @EnDirectDuLabo,",
+          "On the Twitter account @EnDirectDuLabo,"
+        ],
+        [
+          "chaque semaine, un nouveau scientifique présente ses travaux et sa façon de travailler.",
+          "a different scientist presents their research and working methods each week."
+        ],
+        [
+          "Donc oui, les réseaux sociaux sont un outil puissant pour la communication scientifique.",
+          "So yes, social media is a powerful tool for scientific communication."
+        ],
+        [
+          "Mais, il est important qu’ils s’adaptent aux différents publics.",
+          "But it is important that it adapt to different audiences."
+        ],
+        [
+          "Il faut aussi qu’on accompagne ces publics",
+          "These audiences also need guidance"
+        ],
+        [
+          "pour qu’ils gardent un esprit critique.",
+          "so that they maintain a critical mind."
+        ]
+      ],
+      "zh": "它們只是消遣嗎？還是也能成為科學傳播媒介？\n\n現在我們常聽到假新聞。科學家可以透過社群媒體阻止假消息，使用相同的傳播方式與工具提高網友警覺，教他們謹慎判斷。\n\n社群媒體讓研討會參與者合作，也讓遠端評論或補充簡報更容易。\n\n此外，它們能展示正在進行的科學研究。該 Twitter 帳號每週由不同科學家介紹研究與工作方式。\n\n社群媒體確實是科學傳播的強大工具，但須適應不同受眾，也須引導受眾保持批判性思考。",
+      "sources": [
+        {
+          "file": "french_unit_media_and_scientific_communication.json",
+          "level": "A2–B1",
+          "source_unit_id": "media_and_scientific_communication",
+          "record": {
+            "id": "media_and_scientific_communication_learning_notes_001",
+            "title": "Sciences et réseaux sociaux",
+            "content_zh": "課本 E 閱讀文章，依原段落保存；小標題：Lutter contre les « infox »；Un véritable intérêt pour la communication scientifique。",
+            "examples": [
+              {
+                "french": "Twitter, Facebook, Instagram, Snapchat, YouTube… Sont-ils seulement des passe-temps ? Ou peuvent-ils aussi être des dispositifs de communication scientifique ?",
+                "chinese": "它們只是消遣嗎？還是也能成為科學傳播媒介？",
+                "english": "Are they just pastimes, or can they also be tools for scientific communication?"
+              },
+              {
+                "french": "Nous entendons beaucoup parler d’« Infox » aujourd’hui. Mais les scientifiques peuvent passer par les réseaux sociaux pour faire barrage à ces fausses nouvelles. Pour cela, il faut utiliser les mêmes codes et outils pour sensibiliser les internautes et leur apprendre à se méfier.",
+                "chinese": "現在我們常聽到假新聞。科學家可以透過社群媒體阻止假消息，使用相同的傳播方式與工具提高網友警覺，教他們謹慎判斷。",
+                "english": "We hear a lot about fake news today. Scientists can use social media to counter it, using the same codes and tools to raise awareness and teach internet users to be cautious."
+              },
+              {
+                "french": "Les réseaux sociaux permettent aux participants de congrès de collaborer. Ils facilitent les façons de commenter ou de compléter une présentation à distance.",
+                "chinese": "社群媒體讓研討會參與者合作，也讓遠端評論或補充簡報更容易。",
+                "english": "Social media enables conference participants to collaborate and makes it easier to comment on or add to presentations remotely."
+              },
+              {
+                "french": "Aussi, ils sont un bon moyen pour montrer la science « en train de se faire ». Sur le compte Twitter @EnDirectDuLabo, chaque semaine, un nouveau scientifique présente ses travaux et sa façon de travailler.",
+                "chinese": "此外，它們能展示正在進行的科學研究。該 Twitter 帳號每週由不同科學家介紹研究與工作方式。",
+                "english": "They also show science as it happens. Each week a different scientist presents their work and working methods on @EnDirectDuLabo."
+              },
+              {
+                "french": "Donc oui, les réseaux sociaux sont un outil puissant pour la communication scientifique. Mais, il est important qu’ils s’adaptent aux différents publics. Il faut aussi qu’on accompagne ces publics pour qu’ils gardent un esprit critique.",
+                "chinese": "社群媒體確實是科學傳播的強大工具，但須適應不同受眾，也須引導受眾保持批判性思考。",
+                "english": "Social media is a powerful tool for scientific communication, but it must adapt to different audiences, who also need guidance to maintain critical thinking."
+              }
+            ],
+            "source_type": "textbook"
+          }
+        }
+      ]
+    }
+  },
+  "import_metadata": {
+    "source_file": "french_unit_media_and_scientific_communication.json",
+    "source_unit_id": "media_and_scientific_communication",
+    "description_zh": "依本對話課堂資料整理，以詞彙與實用表達為主，不另設時態或語式教學。",
+    "reading_status": "Complete source article preserved with 19 aligned French-English segments.",
+    "original_source": "sources/french_unit_media_and_scientific_communication.json"
+  }
+}

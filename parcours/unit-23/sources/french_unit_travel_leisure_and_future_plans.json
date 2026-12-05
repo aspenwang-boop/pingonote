@@ -1,0 +1,3645 @@
+{
+  "schema_version": "1.0",
+  "document_type": "french_learning_unit",
+  "unit_id": "travel_leisure_and_future_plans",
+  "title_fr": "Les voyages, les loisirs et les projets d’avenir",
+  "title_zh": "旅行、休閒活動與未來計畫",
+  "description_zh": "2026 年 11 月 18 日課堂及本對話實際學習內容，依主題整理。",
+  "level": "A2",
+  "source_conversation": "current_conversation_only",
+  "lesson_date": "2026-11-18",
+  "topics": [
+    "戶外活動",
+    "旅行",
+    "未來與假設"
+  ],
+  "tags": [
+    "futur simple",
+    "conditionnel",
+    "imparfait",
+    "y"
+  ],
+  "vocabulary": [
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_001",
+      "french": "le canoë-kayak",
+      "chinese": "獨木舟、皮艇運動",
+      "english": "canoeing / kayaking",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_002",
+      "french": "le stand-up paddle",
+      "chinese": "立式划槳",
+      "english": "stand-up paddleboarding",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_003",
+      "french": "le vélo",
+      "chinese": "腳踏車、騎車",
+      "english": "cycling",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_004",
+      "french": "la via ferrata",
+      "chinese": "鐵索攀登",
+      "english": "via ferrata",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_005",
+      "french": "pagayer",
+      "chinese": "划槳",
+      "english": "paddle",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_006",
+      "french": "tenir debout",
+      "chinese": "站穩",
+      "english": "stand upright",
+      "part_of_speech": "固定搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_007",
+      "french": "se muscler",
+      "chinese": "鍛鍊肌肉",
+      "english": "build muscle",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_008",
+      "french": "une épaule",
+      "chinese": "肩膀",
+      "english": "shoulder",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_009",
+      "french": "l’équilibre",
+      "chinese": "平衡",
+      "english": "balance",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_010",
+      "french": "un voyage sur mesure",
+      "chinese": "客製化旅行",
+      "english": "tailor-made trip",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_011",
+      "french": "un séjour",
+      "chinese": "停留、旅程",
+      "english": "stay",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Vous passerez un séjour unique.",
+      "example_zh": "你將度過獨特旅程。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "example_source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_012",
+      "french": "un circuit",
+      "chinese": "旅遊路線",
+      "english": "tour",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_013",
+      "french": "une balade",
+      "chinese": "散步、漫遊",
+      "english": "stroll",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_014",
+      "french": "une croisière",
+      "chinese": "遊船旅行",
+      "english": "cruise",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_015",
+      "french": "une destination",
+      "chinese": "目的地",
+      "english": "destination",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_016",
+      "french": "un itinéraire",
+      "chinese": "行程路線",
+      "english": "itinerary",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Selon l’itinéraire choisi…",
+      "example_zh": "依照選擇的行程……",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "example_source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_017",
+      "french": "un devis",
+      "chinese": "報價單",
+      "english": "quotation",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Demander un devis",
+      "example_zh": "要求報價",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "example_source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_018",
+      "french": "une agence de voyage",
+      "chinese": "旅行社",
+      "english": "travel agency",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_019",
+      "french": "prendre un vol",
+      "chinese": "搭飛機",
+      "english": "take a flight",
+      "part_of_speech": "固定搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_020",
+      "french": "le covoiturage",
+      "chinese": "共乘",
+      "english": "carpooling",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_021",
+      "french": "une capitale",
+      "chinese": "首都",
+      "english": "capital",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_022",
+      "french": "un monument",
+      "chinese": "古蹟、地標",
+      "english": "monument",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_023",
+      "french": "une rizière",
+      "chinese": "稻田",
+      "english": "rice paddy",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_024",
+      "french": "la campagne",
+      "chinese": "鄉村",
+      "english": "countryside",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_025",
+      "french": "une plage",
+      "chinese": "海灘",
+      "english": "beach",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_026",
+      "french": "un incontournable",
+      "chinese": "必訪景點",
+      "english": "must-see",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_027",
+      "french": "les locaux",
+      "chinese": "當地居民",
+      "english": "locals",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": "les locaux",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_028",
+      "french": "un habitant",
+      "chinese": "居民",
+      "english": "resident",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Quand je voyage, j’aime rencontrer des habitants.",
+      "example_zh": "旅行時我喜歡認識當地居民。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "example_source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_029",
+      "french": "un guide",
+      "chinese": "導遊",
+      "english": "guide",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_030",
+      "french": "francophone",
+      "chinese": "說法文的",
+      "english": "French-speaking",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_031",
+      "french": "le quotidien",
+      "chinese": "日常生活",
+      "english": "daily life",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_032",
+      "french": "découvrir",
+      "chinese": "探索",
+      "english": "discover",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Découvrir une ville autrement",
+      "example_zh": "以不同方式探索城市",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "example_source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_033",
+      "french": "rencontrer",
+      "chinese": "遇見",
+      "english": "meet",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Quand je voyage, j’aime rencontrer des habitants.",
+      "example_zh": "旅行時我喜歡認識當地居民。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "example_source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_034",
+      "french": "profiter de",
+      "chinese": "享受、善用",
+      "english": "enjoy",
+      "part_of_speech": "固定搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_035",
+      "french": "appréhender",
+      "chinese": "理解、認識",
+      "english": "understand",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_036",
+      "french": "inoubliable",
+      "chinese": "難忘的",
+      "english": "unforgettable",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_037",
+      "french": "unique",
+      "chinese": "獨特的",
+      "english": "unique",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Vous passerez un séjour unique.",
+      "example_zh": "你將度過獨特旅程。",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "example_source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_038",
+      "french": "un rêve",
+      "chinese": "夢想",
+      "english": "dream",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Dans mes rêves…",
+      "example_zh": "在我的夢想中……",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "example_source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_039",
+      "french": "idéal",
+      "chinese": "理想的",
+      "english": "ideal",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Dans mon monde idéal…",
+      "example_zh": "在我的理想世界裡……",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "example_source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_040",
+      "french": "exister",
+      "chinese": "存在",
+      "english": "exist",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        {
+          "verb": "exister",
+          "tense": "futur simple",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "existerai",
+            "existeras",
+            "existera",
+            "existerons",
+            "existerez",
+            "existeront"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "exister",
+          "tense": "conditionnel présent",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "existerais",
+            "existerais",
+            "existerait",
+            "existerions",
+            "existeriez",
+            "existeraient"
+          ],
+          "source_type": "assistant"
+        }
+      ],
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_041",
+      "french": "sans compter",
+      "chinese": "不計較花費",
+      "english": "without counting",
+      "part_of_speech": "固定搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Dépenser son argent sans compter",
+      "example_zh": "毫無顧忌地花錢",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "example_source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_042",
+      "french": "d’abord",
+      "chinese": "首先",
+      "english": "first",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_043",
+      "french": "ensuite",
+      "chinese": "接著",
+      "english": "then",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_044",
+      "french": "après",
+      "chinese": "之後",
+      "english": "afterwards",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_045",
+      "french": "enfin",
+      "chinese": "最後",
+      "english": "finally",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_046",
+      "french": "selon",
+      "chinese": "依照",
+      "english": "according to",
+      "part_of_speech": "介系詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Selon l’itinéraire choisi…",
+      "example_zh": "依照選擇的行程……",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "example_source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_047",
+      "french": "grâce à",
+      "chinese": "多虧、透過",
+      "english": "thanks to",
+      "part_of_speech": "介系詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_048",
+      "french": "autrement",
+      "chinese": "以不同方式",
+      "english": "differently",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Découvrir une ville autrement",
+      "example_zh": "以不同方式探索城市",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "example_source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_049",
+      "french": "un paysage",
+      "chinese": "風景",
+      "english": "landscape",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_050",
+      "french": "un sport d’eau",
+      "chinese": "水上運動",
+      "english": "water sport",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_051",
+      "french": "une randonnée",
+      "chinese": "健行",
+      "english": "hike",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_052",
+      "french": "l’escalade",
+      "chinese": "攀岩",
+      "english": "climbing",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_053",
+      "french": "un parcours",
+      "chinese": "路線",
+      "english": "route",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_054",
+      "french": "le matériel de sécurité",
+      "chinese": "安全裝備",
+      "english": "safety equipment",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_055",
+      "french": "une montagne",
+      "chinese": "山",
+      "english": "mountain",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_056",
+      "french": "une fleur",
+      "chinese": "花",
+      "english": "flower",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_057",
+      "french": "un produit",
+      "chinese": "產品",
+      "english": "product",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "textbook"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_058",
+      "french": "la vraie vie",
+      "chinese": "現實生活",
+      "english": "real life",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Dans la vraie vie…",
+      "example_zh": "在現實生活中……",
+      "usage_notes": null,
+      "source_type": "textbook",
+      "example_source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_059",
+      "french": "le camping",
+      "chinese": "露營",
+      "english": "camping",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_060",
+      "french": "camper",
+      "chinese": "露營",
+      "english": "camp",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_061",
+      "french": "une tente",
+      "chinese": "帳篷",
+      "english": "tent",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_062",
+      "french": "un feu de camp",
+      "chinese": "營火",
+      "english": "campfire",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_063",
+      "french": "le parachutisme",
+      "chinese": "跳傘運動",
+      "english": "skydiving",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "J’ai toujours voulu essayer le parachutisme !",
+      "example_zh": "我一直想試跳傘！",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "example_source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_064",
+      "french": "un parachute",
+      "chinese": "降落傘",
+      "english": "parachute",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Tu as déjà sauté en parachute ?",
+      "example_zh": "你以前跳過傘嗎？",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "example_source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_065",
+      "french": "un parachutiste",
+      "chinese": "跳傘者",
+      "english": "skydiver",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_066",
+      "french": "sauter en parachute",
+      "chinese": "跳傘",
+      "english": "skydive",
+      "part_of_speech": "固定搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_067",
+      "french": "un saut en parachute",
+      "chinese": "一次跳傘",
+      "english": "parachute jump",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_068",
+      "french": "un saut en tandem",
+      "chinese": "雙人跳傘",
+      "english": "tandem jump",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_069",
+      "french": "le saut à l’élastique",
+      "chinese": "高空彈跳",
+      "english": "bungee jumping",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_070",
+      "french": "avoir le vertige",
+      "chinese": "暈眩、懼高",
+      "english": "feel dizzy / fear heights",
+      "part_of_speech": "固定搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_071",
+      "french": "les sensations fortes",
+      "chinese": "刺激感",
+      "english": "thrills",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": "les sensations fortes",
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_072",
+      "french": "partager les frais",
+      "chinese": "分攤費用",
+      "english": "share costs",
+      "part_of_speech": "固定搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_073",
+      "french": "à plusieurs",
+      "chinese": "多人一起",
+      "english": "with several people",
+      "part_of_speech": "固定搭配",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_074",
+      "french": "pouvoir",
+      "chinese": "能夠",
+      "english": "can",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        {
+          "verb": "pouvoir",
+          "tense": "futur simple",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "pourrai",
+            "pourras",
+            "pourra",
+            "pourrons",
+            "pourrez",
+            "pourront"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "pouvoir",
+          "tense": "conditionnel présent",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "pourrais",
+            "pourrais",
+            "pourrait",
+            "pourrions",
+            "pourriez",
+            "pourraient"
+          ],
+          "source_type": "assistant"
+        }
+      ],
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_075",
+      "french": "vouloir",
+      "chinese": "想要",
+      "english": "want",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        {
+          "verb": "vouloir",
+          "tense": "futur simple",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "voudrai",
+            "voudras",
+            "voudra",
+            "voudrons",
+            "voudrez",
+            "voudront"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "vouloir",
+          "tense": "conditionnel présent",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "voudrais",
+            "voudrais",
+            "voudrait",
+            "voudrions",
+            "voudriez",
+            "voudraient"
+          ],
+          "source_type": "assistant"
+        }
+      ],
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_076",
+      "french": "savoir",
+      "chinese": "知道、會",
+      "english": "know",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        {
+          "verb": "savoir",
+          "tense": "futur simple",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "saurai",
+            "sauras",
+            "saura",
+            "saurons",
+            "saurez",
+            "sauront"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "savoir",
+          "tense": "conditionnel présent",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "saurais",
+            "saurais",
+            "saurait",
+            "saurions",
+            "sauriez",
+            "sauraient"
+          ],
+          "source_type": "assistant"
+        }
+      ],
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_077",
+      "french": "devoir",
+      "chinese": "必須",
+      "english": "must",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        {
+          "verb": "devoir",
+          "tense": "présent",
+          "forms": [
+            "dois",
+            "dois",
+            "doit",
+            "devons",
+            "devez",
+            "doivent"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "devoir",
+          "tense": "futur simple",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "devrai",
+            "devras",
+            "devra",
+            "devrons",
+            "devrez",
+            "devront"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "devoir",
+          "tense": "conditionnel présent",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "devrais",
+            "devrais",
+            "devrait",
+            "devrions",
+            "devriez",
+            "devraient"
+          ],
+          "source_type": "assistant"
+        }
+      ],
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_078",
+      "french": "être",
+      "chinese": "是",
+      "english": "be",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        {
+          "verb": "être",
+          "tense": "futur simple",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "serai",
+            "seras",
+            "sera",
+            "serons",
+            "serez",
+            "seront"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "être",
+          "tense": "conditionnel présent",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "serais",
+            "serais",
+            "serait",
+            "serions",
+            "seriez",
+            "seraient"
+          ],
+          "source_type": "assistant"
+        }
+      ],
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_079",
+      "french": "avoir",
+      "chinese": "有",
+      "english": "have",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        {
+          "verb": "avoir",
+          "tense": "futur simple",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "aurai",
+            "auras",
+            "aura",
+            "aurons",
+            "aurez",
+            "auront"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "avoir",
+          "tense": "conditionnel présent",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "aurais",
+            "aurais",
+            "aurait",
+            "aurions",
+            "auriez",
+            "auraient"
+          ],
+          "source_type": "assistant"
+        }
+      ],
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_080",
+      "french": "venir",
+      "chinese": "來",
+      "english": "come",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        {
+          "verb": "venir",
+          "tense": "futur simple",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "viendrai",
+            "viendras",
+            "viendra",
+            "viendrons",
+            "viendrez",
+            "viendront"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "venir",
+          "tense": "conditionnel présent",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "viendrais",
+            "viendrais",
+            "viendrait",
+            "viendrions",
+            "viendriez",
+            "viendraient"
+          ],
+          "source_type": "assistant"
+        }
+      ],
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_081",
+      "french": "essayer",
+      "chinese": "嘗試",
+      "english": "try",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        {
+          "verb": "essayer",
+          "tense": "futur simple",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "essaierai",
+            "essaieras",
+            "essaiera",
+            "essaierons",
+            "essaierez",
+            "essaieront"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "essayer",
+          "variant": "essayer-",
+          "tense": "futur simple",
+          "forms": [
+            "essayerai",
+            "essayeras",
+            "essayera",
+            "essayerons",
+            "essayerez",
+            "essayeront"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "essayer",
+          "tense": "conditionnel présent",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "essaierais",
+            "essaierais",
+            "essaierait",
+            "essaierions",
+            "essaieriez",
+            "essaieraient"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "essayer",
+          "variant": "essayer-",
+          "tense": "conditionnel présent",
+          "forms": [
+            "essayerais",
+            "essayerais",
+            "essayerait",
+            "essayerions",
+            "essayeriez",
+            "essayeraient"
+          ],
+          "source_type": "assistant"
+        }
+      ],
+      "example_fr": "J’ai toujours voulu essayer le parachutisme !",
+      "example_zh": "我一直想試跳傘！",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "example_source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_082",
+      "french": "pleuvoir",
+      "chinese": "下雨",
+      "english": "rain",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        {
+          "tense": "présent",
+          "forms": [
+            "il pleut"
+          ]
+        },
+        {
+          "tense": "passé composé",
+          "forms": [
+            "il a plu"
+          ]
+        },
+        {
+          "verb": "pleuvoir",
+          "tense": "futur simple",
+          "forms": [
+            "il pleuvra"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "pleuvoir",
+          "tense": "conditionnel présent",
+          "forms": [
+            "il pleuvrait"
+          ],
+          "source_type": "assistant"
+        }
+      ],
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_083",
+      "french": "lever",
+      "chinese": "舉起",
+      "english": "raise",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        {
+          "verb": "lever",
+          "tense": "futur simple",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "lèverai",
+            "lèveras",
+            "lèvera",
+            "lèverons",
+            "lèverez",
+            "lèveront"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "lever",
+          "tense": "conditionnel présent",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "lèverais",
+            "lèverais",
+            "lèverait",
+            "lèverions",
+            "lèveriez",
+            "lèveraient"
+          ],
+          "source_type": "assistant"
+        }
+      ],
+      "example_fr": "Il faut l’enlever avant d’ajouter les terminaisons.",
+      "example_zh": "加字尾前要去掉它。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "example_source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_084",
+      "french": "se lever",
+      "chinese": "起床、站起來",
+      "english": "get up",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        {
+          "verb": "se lever",
+          "tense": "futur simple",
+          "forms": [
+            "je me lèverai",
+            "tu te lèveras",
+            "il se lèvera",
+            "nous nous lèverons",
+            "vous vous lèverez",
+            "ils se lèveront"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "se lever",
+          "tense": "conditionnel présent",
+          "forms": [
+            "je me lèverais",
+            "tu te lèverais",
+            "il se lèverait",
+            "nous nous lèverions",
+            "vous vous lèveriez",
+            "ils se lèveraient"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "tense": "présent",
+          "forms": [
+            "je me lève"
+          ]
+        },
+        {
+          "tense": "passé composé",
+          "forms": [
+            "je me suis levé(e)"
+          ]
+        }
+      ],
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_085",
+      "french": "gratuitement",
+      "chinese": "免費地",
+      "english": "for free",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_086",
+      "french": "entier / entière",
+      "chinese": "整個的",
+      "english": "whole",
+      "part_of_speech": "形容詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_087",
+      "french": "entièrement",
+      "chinese": "完全地",
+      "english": "entirely",
+      "part_of_speech": "副詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_088",
+      "french": "enlever",
+      "chinese": "去掉",
+      "english": "remove",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Il faut l’enlever avant d’ajouter les terminaisons.",
+      "example_zh": "加字尾前要去掉它。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "example_source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_089",
+      "french": "ajouter",
+      "chinese": "加上",
+      "english": "add",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Il faut l’enlever avant d’ajouter les terminaisons.",
+      "example_zh": "加字尾前要去掉它。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "example_source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_090",
+      "french": "une terminaison",
+      "chinese": "變位字尾",
+      "english": "ending",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": "Il faut l’enlever avant d’ajouter les terminaisons.",
+      "example_zh": "加字尾前要去掉它。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "example_source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_091",
+      "french": "un radical",
+      "chinese": "字根",
+      "english": "stem",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_092",
+      "french": "le surf",
+      "chinese": "衝浪",
+      "english": "surfing",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_093",
+      "french": "le ski",
+      "chinese": "滑雪",
+      "english": "skiing",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_094",
+      "french": "la météo",
+      "chinese": "天氣預報",
+      "english": "weather",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_095",
+      "french": "un budget",
+      "chinese": "預算",
+      "english": "budget",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_096",
+      "french": "un appartement",
+      "chinese": "公寓",
+      "english": "apartment",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_097",
+      "french": "un ordinateur",
+      "chinese": "電腦",
+      "english": "computer",
+      "part_of_speech": "名詞",
+      "gender": "m",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_098",
+      "french": "vivre",
+      "chinese": "居住、生活",
+      "english": "live",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        {
+          "verb": "vivre",
+          "tense": "futur simple",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "vivrai",
+            "vivras",
+            "vivra",
+            "vivrons",
+            "vivrez",
+            "vivront"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "vivre",
+          "tense": "conditionnel présent",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "vivrais",
+            "vivrais",
+            "vivrait",
+            "vivrions",
+            "vivriez",
+            "vivraient"
+          ],
+          "source_type": "assistant"
+        }
+      ],
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_099",
+      "french": "passer",
+      "chinese": "度過、經過",
+      "english": "spend / pass",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": [
+        {
+          "verb": "passer",
+          "tense": "futur simple",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "passerai",
+            "passeras",
+            "passera",
+            "passerons",
+            "passerez",
+            "passeront"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "passer",
+          "tense": "conditionnel présent",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "passerais",
+            "passerais",
+            "passerait",
+            "passerions",
+            "passeriez",
+            "passeraient"
+          ],
+          "source_type": "assistant"
+        }
+      ],
+      "example_fr": "Vous passerez un séjour unique.",
+      "example_zh": "你將度過獨特旅程。",
+      "usage_notes": null,
+      "source_type": "assistant",
+      "example_source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_100",
+      "french": "permettre",
+      "chinese": "允許、使能夠",
+      "english": "allow",
+      "part_of_speech": "動詞",
+      "gender": null,
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_vocabulary_101",
+      "french": "la pollution",
+      "chinese": "污染",
+      "english": "pollution",
+      "part_of_speech": "名詞",
+      "gender": "f",
+      "plural": null,
+      "conjugation": null,
+      "example_fr": null,
+      "example_zh": null,
+      "usage_notes": null,
+      "source_type": "assistant"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "travel_leisure_and_future_plans_grammar_future",
+      "title_fr": "Le futur simple",
+      "title_zh": "簡單未來式",
+      "level": "A2",
+      "explanation_zh": "描述未來計畫或預期。一般以原形為字根，-re 去掉末尾 e；特殊字根見表。",
+      "formation": "radical du futur + ai/as/a/ons/ez/ont",
+      "usage": [],
+      "conjugation_tables": [
+        {
+          "verb": "être",
+          "tense": "futur simple",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "serai",
+            "seras",
+            "sera",
+            "serons",
+            "serez",
+            "seront"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "avoir",
+          "tense": "futur simple",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "aurai",
+            "auras",
+            "aura",
+            "aurons",
+            "aurez",
+            "auront"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "pouvoir",
+          "tense": "futur simple",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "pourrai",
+            "pourras",
+            "pourra",
+            "pourrons",
+            "pourrez",
+            "pourront"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "vouloir",
+          "tense": "futur simple",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "voudrai",
+            "voudras",
+            "voudra",
+            "voudrons",
+            "voudrez",
+            "voudront"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "savoir",
+          "tense": "futur simple",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "saurai",
+            "sauras",
+            "saura",
+            "saurons",
+            "saurez",
+            "sauront"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "devoir",
+          "tense": "futur simple",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "devrai",
+            "devras",
+            "devra",
+            "devrons",
+            "devrez",
+            "devront"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "venir",
+          "tense": "futur simple",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "viendrai",
+            "viendras",
+            "viendra",
+            "viendrons",
+            "viendrez",
+            "viendront"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "vendre",
+          "tense": "futur simple",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "vendrai",
+            "vendras",
+            "vendra",
+            "vendrons",
+            "vendrez",
+            "vendront"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "envoyer",
+          "tense": "futur simple",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "enverrai",
+            "enverras",
+            "enverra",
+            "enverrons",
+            "enverrez",
+            "enverront"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "essayer",
+          "tense": "futur simple",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "essaierai",
+            "essaieras",
+            "essaiera",
+            "essaierons",
+            "essaierez",
+            "essaieront"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "lever",
+          "tense": "futur simple",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "lèverai",
+            "lèveras",
+            "lèvera",
+            "lèverons",
+            "lèverez",
+            "lèveront"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "exister",
+          "tense": "futur simple",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "existerai",
+            "existeras",
+            "existera",
+            "existerons",
+            "existerez",
+            "existeront"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "passer",
+          "tense": "futur simple",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "passerai",
+            "passeras",
+            "passera",
+            "passerons",
+            "passerez",
+            "passeront"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "vivre",
+          "tense": "futur simple",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "vivrai",
+            "vivras",
+            "vivra",
+            "vivrons",
+            "vivrez",
+            "vivront"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "essayer",
+          "variant": "essayer-",
+          "tense": "futur simple",
+          "forms": [
+            "essayerai",
+            "essayeras",
+            "essayera",
+            "essayerons",
+            "essayerez",
+            "essayeront"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "pleuvoir",
+          "tense": "futur simple",
+          "forms": [
+            "il pleuvra"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "se lever",
+          "tense": "futur simple",
+          "forms": [
+            "je me lèverai",
+            "tu te lèveras",
+            "il se lèvera",
+            "nous nous lèverons",
+            "vous vous lèverez",
+            "ils se lèveront"
+          ],
+          "source_type": "assistant"
+        }
+      ],
+      "examples": [
+        {
+          "french": "Vous passerez un séjour unique au Vietnam !",
+          "chinese": "你將在越南度過獨特旅程。",
+          "source_type": "assistant"
+        },
+        {
+          "french": "Vous pourrez prendre un vol.",
+          "chinese": "你將可以搭飛機。",
+          "source_type": "assistant"
+        },
+        {
+          "french": "Demain, il pleuvra.",
+          "chinese": "明天會下雨。",
+          "source_type": "assistant"
+        },
+        {
+          "french": "J’essaierai de parler français.",
+          "chinese": "我會試著說法文。",
+          "source_type": "assistant"
+        },
+        {
+          "french": "J’enverrai le chèque demain.",
+          "chinese": "我明天會寄支票。",
+          "source_type": "assistant"
+        },
+        {
+          "french": "Demain, je me lèverai à 7 heures.",
+          "chinese": "明天七點起床。",
+          "source_type": "assistant"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [
+        "leverai → lèverai；vendreai → vendrai。"
+      ],
+      "exceptions": [
+        "essayer 可用 essaier- 或 essayer-；pleuvoir 天氣義通常只用 il；lever 字根 lèver-；envoyer 字根 enverr-。"
+      ],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "travel_leisure_and_future_plans_grammar_conditional",
+      "title_fr": "Le conditionnel présent",
+      "title_zh": "現在條件式",
+      "level": "A2",
+      "explanation_zh": "表示假設、願望、委婉請求或建議。字根與未來式相同，字尾與 imparfait 相同。",
+      "formation": "radical du futur + ais/ais/ait/ions/iez/aient",
+      "usage": [],
+      "conjugation_tables": [
+        {
+          "verb": "être",
+          "tense": "conditionnel présent",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "serais",
+            "serais",
+            "serait",
+            "serions",
+            "seriez",
+            "seraient"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "avoir",
+          "tense": "conditionnel présent",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "aurais",
+            "aurais",
+            "aurait",
+            "aurions",
+            "auriez",
+            "auraient"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "pouvoir",
+          "tense": "conditionnel présent",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "pourrais",
+            "pourrais",
+            "pourrait",
+            "pourrions",
+            "pourriez",
+            "pourraient"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "vouloir",
+          "tense": "conditionnel présent",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "voudrais",
+            "voudrais",
+            "voudrait",
+            "voudrions",
+            "voudriez",
+            "voudraient"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "savoir",
+          "tense": "conditionnel présent",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "saurais",
+            "saurais",
+            "saurait",
+            "saurions",
+            "sauriez",
+            "sauraient"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "devoir",
+          "tense": "conditionnel présent",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "devrais",
+            "devrais",
+            "devrait",
+            "devrions",
+            "devriez",
+            "devraient"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "venir",
+          "tense": "conditionnel présent",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "viendrais",
+            "viendrais",
+            "viendrait",
+            "viendrions",
+            "viendriez",
+            "viendraient"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "vendre",
+          "tense": "conditionnel présent",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "vendrais",
+            "vendrais",
+            "vendrait",
+            "vendrions",
+            "vendriez",
+            "vendraient"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "envoyer",
+          "tense": "conditionnel présent",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "enverrais",
+            "enverrais",
+            "enverrait",
+            "enverrions",
+            "enverriez",
+            "enverraient"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "essayer",
+          "tense": "conditionnel présent",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "essaierais",
+            "essaierais",
+            "essaierait",
+            "essaierions",
+            "essaieriez",
+            "essaieraient"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "lever",
+          "tense": "conditionnel présent",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "lèverais",
+            "lèverais",
+            "lèverait",
+            "lèverions",
+            "lèveriez",
+            "lèveraient"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "exister",
+          "tense": "conditionnel présent",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "existerais",
+            "existerais",
+            "existerait",
+            "existerions",
+            "existeriez",
+            "existeraient"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "passer",
+          "tense": "conditionnel présent",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "passerais",
+            "passerais",
+            "passerait",
+            "passerions",
+            "passeriez",
+            "passeraient"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "vivre",
+          "tense": "conditionnel présent",
+          "persons": [
+            "je",
+            "tu",
+            "il/elle",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "forms": [
+            "vivrais",
+            "vivrais",
+            "vivrait",
+            "vivrions",
+            "vivriez",
+            "vivraient"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "essayer",
+          "variant": "essayer-",
+          "tense": "conditionnel présent",
+          "forms": [
+            "essayerais",
+            "essayerais",
+            "essayerait",
+            "essayerions",
+            "essayeriez",
+            "essayeraient"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "pleuvoir",
+          "tense": "conditionnel présent",
+          "forms": [
+            "il pleuvrait"
+          ],
+          "source_type": "assistant"
+        },
+        {
+          "verb": "se lever",
+          "tense": "conditionnel présent",
+          "forms": [
+            "je me lèverais",
+            "tu te lèverais",
+            "il se lèverait",
+            "nous nous lèverions",
+            "vous vous lèveriez",
+            "ils se lèveraient"
+          ],
+          "source_type": "assistant"
+        }
+      ],
+      "examples": [
+        {
+          "french": "Vous devriez essayer le troc.",
+          "chinese": "你們應該試試以物易物。",
+          "source_type": "assistant"
+        },
+        {
+          "french": "Nous aimerions économiser plus d’argent.",
+          "chinese": "我們想存更多錢。",
+          "source_type": "assistant"
+        },
+        {
+          "french": "On pourrait proposer nos services dans une accorderie.",
+          "chinese": "我們可以提供服務。",
+          "source_type": "assistant"
+        },
+        {
+          "french": "Une vétothèque serait un lieu où on emprunterait des vêtements.",
+          "chinese": "衣物借用館會是借衣服的地方。",
+          "source_type": "assistant"
+        },
+        {
+          "french": "Tu m’aiderais à réparer ma voiture ?",
+          "chinese": "你願意幫我修車嗎？",
+          "source_type": "assistant"
+        },
+        {
+          "french": "Dans mes rêves, je pourrais dépenser mon argent sans compter.",
+          "chinese": "夢想中我能毫無顧忌地花錢。",
+          "source_type": "assistant"
+        },
+        {
+          "french": "Dans mon monde idéal, les produits en plastique n’existeraient plus.",
+          "chinese": "理想世界裡塑膠製品不再存在。",
+          "source_type": "assistant"
+        },
+        {
+          "french": "Tu saurais où se trouve la gare ?",
+          "chinese": "你知道車站在哪嗎（委婉）？",
+          "source_type": "assistant"
+        },
+        {
+          "french": "Je ne vendrais jamais cette maison.",
+          "chinese": "我絕不會賣這房子。",
+          "source_type": "assistant"
+        }
+      ],
+      "comparisons": [
+        "Tu dois：必須；tu devrais：應該。 Tu peux：可以；tu pourrais：委婉請求或可能性。",
+        "Vous pourrez：未來能夠；vous pourriez：建議或假設。",
+        "saurais 來自 savoir；serais 來自 être；vendrais 來自 vendre；viendrais 來自 venir。"
+      ],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "travel_leisure_and_future_plans_grammar_imparfait",
+      "title_fr": "Imparfait et conditionnel",
+      "title_zh": "未完成過去式與條件式",
+      "level": "A2",
+      "explanation_zh": "imparfait 描述過去習慣、背景與持續狀態；條件式表假設等。兩者字尾相同但字根不同。",
+      "formation": "imparfait : radical de nous au présent sans -ons + ais/ais/ait/ions/iez/aient",
+      "usage": [],
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Avant, je vivais à la campagne dans une maison.",
+          "chinese": "以前我住在鄉下房子裡。",
+          "source_type": "assistant"
+        },
+        {
+          "french": "Maintenant, j’habite dans un appartement.",
+          "chinese": "現在我住公寓。",
+          "source_type": "assistant"
+        },
+        {
+          "french": "Si j’avais beaucoup d’argent, je vivrais à la campagne.",
+          "chinese": "如果我有很多錢，我會住鄉下。",
+          "source_type": "assistant"
+        }
+      ],
+      "comparisons": [
+        "vivais：過去事實；vivrais：假設。"
+      ],
+      "common_mistakes": [],
+      "exceptions": [
+        "être 的 imparfait 字根 ét-。"
+      ],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "travel_leisure_and_future_plans_grammar_si",
+      "title_fr": "Si + imparfait + conditionnel",
+      "title_zh": "假設句",
+      "level": "A2",
+      "explanation_zh": "對現在或未來的假設使用 si + imparfait，結果用 conditionnel。",
+      "formation": "Si + imparfait, conditionnel présent",
+      "usage": [],
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Si j’étais riche, je voyagerais partout dans le monde.",
+          "chinese": "如果我有錢，我會環遊世界。",
+          "source_type": "assistant"
+        },
+        {
+          "french": "Si j’avais plus de temps, j’apprendrais à coudre.",
+          "chinese": "如果有更多時間，我會學縫紉。",
+          "source_type": "assistant"
+        },
+        {
+          "french": "Si je pouvais, j’achèterais cet appartement.",
+          "chinese": "如果可以，我會買公寓。",
+          "source_type": "assistant"
+        },
+        {
+          "french": "Si j’avais le courage, je ferais du parachutisme.",
+          "chinese": "如果有勇氣，我會跳傘。",
+          "source_type": "assistant"
+        },
+        {
+          "french": "Si je n’avais pas cours demain, je me lèverais plus tard.",
+          "chinese": "如果明天沒課，我會晚點起床。",
+          "source_type": "assistant"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [
+        "此類假設句的 si 子句不用 conditionnel。"
+      ],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "travel_leisure_and_future_plans_grammar_y",
+      "title_fr": "Le pronom y et le futur proche",
+      "title_zh": "地點代名詞 y 與最近未來式",
+      "level": "A2",
+      "explanation_zh": "y 代替地點，通常放在它所屬的動詞前。aller 作最近未來式助動詞時，地點若屬於原形動詞，y 放在原形前。",
+      "formation": "aller conjugué + y + infinitif ; ne + aller + pas + y + infinitif",
+      "usage": [],
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Vas-tu manger au restaurant ?",
+          "chinese": "你要去餐廳吃飯嗎？",
+          "source_type": "assistant"
+        },
+        {
+          "french": "Non, je ne vais pas y manger.",
+          "chinese": "不，我不打算在那裡吃飯。",
+          "source_type": "assistant"
+        },
+        {
+          "french": "Non, je n’y vais pas.",
+          "chinese": "不，我不去那裡。",
+          "source_type": "assistant"
+        },
+        {
+          "french": "J’y travaille.",
+          "chinese": "我在那裡工作。",
+          "source_type": "assistant"
+        },
+        {
+          "french": "Je vais y travailler.",
+          "chinese": "我將在那裡工作。",
+          "source_type": "assistant"
+        },
+        {
+          "french": "Je voudrais y vivre.",
+          "chinese": "我想住那裡。",
+          "source_type": "assistant"
+        },
+        {
+          "french": "Je ne voudrais pas y vivre.",
+          "chinese": "我不想住那裡。",
+          "source_type": "assistant"
+        }
+      ],
+      "comparisons": [
+        "Je n’y vais pas 不保留 manger，但也是自然回答。",
+        "Je n’y vais pas manger 可理解為實義 aller 搭配目的動作；不是本題最近未來式的標準改寫。"
+      ],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "travel_leisure_and_future_plans_grammar_negplus",
+      "title_fr": "Ne… plus / non plus… mais…",
+      "title_zh": "不再與對比",
+      "level": "A2",
+      "explanation_zh": "ne…plus 表不再；non plus comme… mais comme… 在文章中否定原本的觀察角度並提出另一角度。",
+      "formation": "ne + verbe + plus ; non plus comme A mais comme B",
+      "usage": [],
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Les produits en plastique n’existeraient plus.",
+          "chinese": "塑膠製品將不再存在。",
+          "source_type": "assistant"
+        },
+        {
+          "french": "Je ne veux plus voyager comme un touriste, mais comme un habitant.",
+          "chinese": "我不再想以觀光客方式旅行，而想像居民一樣。",
+          "source_type": "assistant"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "travel_leisure_and_future_plans_grammar_essayer",
+      "title_fr": "Essayer de",
+      "title_zh": "嘗試",
+      "level": "A2",
+      "explanation_zh": "接動詞使用 de；接名詞直接接。",
+      "formation": "essayer de + infinitif",
+      "usage": [],
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "J’essaierai de réparer mon vélo.",
+          "chinese": "我會試著修車。",
+          "source_type": "assistant"
+        },
+        {
+          "french": "Nous essaierons un nouveau restaurant.",
+          "chinese": "我們會試一家新餐廳。",
+          "source_type": "assistant"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "travel_leisure_and_future_plans_grammar_permettre",
+      "title_fr": "Permettre de",
+      "title_zh": "使能夠",
+      "level": "A2",
+      "explanation_zh": "permettre de 接原形；明示受益者用 à quelqu’un。",
+      "formation": "permettre (à quelqu’un) de + infinitif",
+      "usage": [],
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Cette activité permet de découvrir d’une autre manière la montagne.",
+          "chinese": "這活動讓人以另一種方式探索山區。",
+          "source_type": "assistant"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "travel_leisure_and_future_plans_grammar_enapprendre",
+      "title_fr": "En apprendre plus sur",
+      "title_zh": "進一步了解",
+      "level": "A2",
+      "explanation_zh": "en apprendre plus sur 是常見搭配；en 有代名詞性質，不是無意義字。",
+      "formation": "en apprendre plus sur + nom",
+      "usage": [],
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Vous en apprenez plus sur l’histoire de la ville.",
+          "chinese": "你更了解城市歷史。",
+          "source_type": "assistant"
+        },
+        {
+          "french": "J’aimerais en apprendre plus sur la culture française.",
+          "chinese": "我想深入了解法國文化。",
+          "source_type": "assistant"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "travel_leisure_and_future_plans_grammar_cet",
+      "title_fr": "Ce / cet",
+      "title_zh": "指示形容詞",
+      "level": "A2",
+      "explanation_zh": "陽性單數通常 ce，母音或不發音 h 開頭用 cet。",
+      "formation": "ce / cet + nom masculin",
+      "usage": [],
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "ce vélo",
+          "chinese": "這台腳踏車",
+          "source_type": "assistant"
+        },
+        {
+          "french": "cet appartement",
+          "chinese": "這間公寓",
+          "source_type": "assistant"
+        },
+        {
+          "french": "cet ordinateur",
+          "chinese": "這台電腦",
+          "source_type": "assistant"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "travel_leisure_and_future_plans_grammar_selon",
+      "title_fr": "Selon / grâce à",
+      "title_zh": "依據與促成原因",
+      "level": "A2",
+      "explanation_zh": "selon 表依據；grâce à 通常表示有利原因。",
+      "formation": "selon + nom ; grâce à + nom",
+      "usage": [],
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Selon la météo, nous irons à la plage.",
+          "chinese": "依天氣決定去海灘。",
+          "source_type": "assistant"
+        },
+        {
+          "french": "On peut échanger nos affaires grâce à Internet.",
+          "chinese": "我們可透過網路交換物品。",
+          "source_type": "assistant"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "travel_leisure_and_future_plans_grammar_bon",
+      "title_fr": "Être bon pour",
+      "title_zh": "對…有益",
+      "level": "A2",
+      "explanation_zh": "pour 後可接名詞或原形。",
+      "formation": "être bon pour + nom / infinitif",
+      "usage": [],
+      "conjugation_tables": [],
+      "examples": [
+        {
+          "french": "Le canoë-kayak est bon pour se muscler les épaules.",
+          "chinese": "划艇有助鍛鍊肩膀。",
+          "source_type": "assistant"
+        },
+        {
+          "french": "Le stand-up paddle est bon pour l’équilibre.",
+          "chinese": "立式划槳有助平衡。",
+          "source_type": "assistant"
+        }
+      ],
+      "comparisons": [],
+      "common_mistakes": [],
+      "exceptions": [],
+      "source_type": [
+        "teacher",
+        "assistant"
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "travel_leisure_and_future_plans_expressions_001",
+      "french": "Ça y est !",
+      "chinese": "好了！",
+      "english": "That’s it!",
+      "context": "日常",
+      "pattern": "Ça y est",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_expressions_002",
+      "french": "C’est l’occasion de…",
+      "chinese": "這是做……的機會。",
+      "english": "It’s an opportunity to…",
+      "context": "計畫",
+      "pattern": "occasion de + infinitif",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_expressions_003",
+      "french": "Pourquoi pas… ?",
+      "chinese": "為何不……？",
+      "english": "Why not…?",
+      "context": "建議",
+      "pattern": "Pourquoi pas",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_expressions_004",
+      "french": "En plus de…",
+      "chinese": "除了……之外",
+      "english": "In addition to…",
+      "context": "補充",
+      "pattern": "en plus de",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_expressions_005",
+      "french": "En plein air",
+      "chinese": "在戶外",
+      "english": "Outdoors",
+      "context": "活動",
+      "pattern": "en plein air",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_expressions_006",
+      "french": "Entre amis",
+      "chinese": "和朋友一起",
+      "english": "With friends",
+      "context": "旅行",
+      "pattern": "entre amis",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_expressions_007",
+      "french": "En famille",
+      "chinese": "和家人一起",
+      "english": "With family",
+      "context": "旅行",
+      "pattern": "en famille",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_expressions_008",
+      "french": "En couple",
+      "chinese": "和伴侶一起",
+      "english": "As a couple",
+      "context": "旅行",
+      "pattern": "en couple",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_expressions_009",
+      "french": "Selon l’itinéraire choisi…",
+      "chinese": "依照選擇的行程……",
+      "english": "Depending on the chosen itinerary…",
+      "context": "旅行",
+      "pattern": "selon + nom",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_expressions_010",
+      "french": "Vous passerez un séjour unique.",
+      "chinese": "你將度過獨特旅程。",
+      "english": "You will have a unique stay.",
+      "context": "旅行",
+      "pattern": "passer un séjour",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_expressions_011",
+      "french": "J’aimerais en apprendre plus sur…",
+      "chinese": "我想深入了解……",
+      "english": "I’d like to learn more about…",
+      "context": "文化",
+      "pattern": "en apprendre plus sur",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_expressions_012",
+      "french": "Découvrir une ville autrement",
+      "chinese": "以不同方式探索城市",
+      "english": "Discover a city differently",
+      "context": "旅行",
+      "pattern": "découvrir autrement",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_expressions_013",
+      "french": "Dans mes rêves…",
+      "chinese": "在我的夢想中……",
+      "english": "In my dreams…",
+      "context": "假設",
+      "pattern": "dans mes rêves",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_expressions_014",
+      "french": "Dans mon monde idéal…",
+      "chinese": "在我的理想世界裡……",
+      "english": "In my ideal world…",
+      "context": "假設",
+      "pattern": "dans mon monde idéal",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_expressions_015",
+      "french": "Dans la vraie vie…",
+      "chinese": "在現實生活中……",
+      "english": "In real life…",
+      "context": "現實",
+      "pattern": "dans la vraie vie",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_expressions_016",
+      "french": "Dépenser son argent sans compter",
+      "chinese": "毫無顧忌地花錢",
+      "english": "Spend money without counting",
+      "context": "消費",
+      "pattern": "sans compter",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_expressions_017",
+      "french": "Si j’étais riche…",
+      "chinese": "如果我有錢……",
+      "english": "If I were rich…",
+      "context": "假設",
+      "pattern": "si + imparfait",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_expressions_018",
+      "french": "Si je pouvais…",
+      "chinese": "如果我可以……",
+      "english": "If I could…",
+      "context": "假設",
+      "pattern": "si + imparfait",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_expressions_019",
+      "french": "Tu as déjà sauté en parachute ?",
+      "chinese": "你以前跳過傘嗎？",
+      "english": "Have you ever been skydiving?",
+      "context": "經驗",
+      "pattern": "avoir déjà + participe passé",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_expressions_020",
+      "french": "J’ai toujours voulu essayer le parachutisme !",
+      "chinese": "我一直想試跳傘！",
+      "english": "I’ve always wanted to try skydiving!",
+      "context": "願望",
+      "pattern": "avoir toujours voulu + infinitif",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_expressions_021",
+      "french": "Demain, je me lèverai à 7 heures.",
+      "chinese": "明天我七點起床。",
+      "english": "Tomorrow I’ll get up at seven.",
+      "context": "作息",
+      "pattern": "se lever à",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_expressions_022",
+      "french": "Non, je ne vais pas y manger.",
+      "chinese": "不，我不打算在那裡吃飯。",
+      "english": "No, I’m not going to eat there.",
+      "context": "地點",
+      "pattern": "aller + y + infinitif",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_expressions_023",
+      "french": "Non, je n’y vais pas.",
+      "chinese": "不，我不去那裡。",
+      "english": "No, I’m not going there.",
+      "context": "地點",
+      "pattern": "y aller",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_expressions_024",
+      "french": "Je préfère les voyages sur mesure.",
+      "chinese": "我偏好客製旅行。",
+      "english": "I prefer tailor-made trips.",
+      "context": "偏好",
+      "pattern": "préférer + nom",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_expressions_025",
+      "french": "Quand je voyage, j’aime rencontrer des habitants.",
+      "chinese": "旅行時我喜歡認識當地居民。",
+      "english": "When I travel, I like meeting locals.",
+      "context": "旅行",
+      "pattern": "quand + présent",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_expressions_026",
+      "french": "Demander un devis",
+      "chinese": "要求報價",
+      "english": "Request a quote",
+      "context": "旅行",
+      "pattern": "demander un devis",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_expressions_027",
+      "french": "Il faut l’enlever avant d’ajouter les terminaisons.",
+      "chinese": "加字尾前要去掉它。",
+      "english": "Remove it before adding the endings.",
+      "context": "課堂",
+      "pattern": "avant de + infinitif",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_expressions_028",
+      "french": "En classe entière",
+      "chinese": "全班一起",
+      "english": "As a whole class",
+      "context": "課堂",
+      "pattern": "entier / entière",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_expressions_029",
+      "french": "Le monde entier",
+      "chinese": "全世界",
+      "english": "The whole world",
+      "context": "日常",
+      "pattern": "nom + entier",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_expressions_030",
+      "french": "J’ai lu le livre en entier.",
+      "chinese": "我讀完整本書。",
+      "english": "I read the whole book.",
+      "context": "日常",
+      "pattern": "en entier",
+      "register": "一般用語",
+      "alternatives": [],
+      "source_type": "assistant"
+    }
+  ],
+  "corrections": [
+    {
+      "id": "travel_leisure_and_future_plans_corrections_001",
+      "original": "Leverai",
+      "corrected": "Lèverai",
+      "chinese": "我將舉起。",
+      "explanation_zh": "若指 lever 的未來式，字根為 lèver-；起床需 se lever。",
+      "error_type": "spelling",
+      "grammar_id": "travel_leisure_and_future_plans_grammar_future",
+      "correction_type": "actual_error"
+    }
+  ],
+  "learning_notes": [
+    {
+      "id": "travel_leisure_and_future_plans_learning_notes_001",
+      "title": "未來式與條件式發音",
+      "content_zh": "-ai 與 -ais 在部分口音中分別為 /e/ 與 /ɛ/，在另一些口音中合流。",
+      "examples": [
+        "j’essaierai",
+        "j’essaierais"
+      ],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_learning_notes_002",
+      "title": "易混淆字根",
+      "content_zh": "saurais 是 savoir；serais 是 être；vendrais 是 vendre；viendrais 是 venir。",
+      "examples": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_learning_notes_003",
+      "title": "跳傘發音",
+      "content_zh": "parachutisme /pa.ʁa.ʃy.tism/；u /y/ 為圓唇前母音。avoir le vertige 可指暈眩或懼高。",
+      "examples": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_learning_notes_004",
+      "title": "越南旅遊文章",
+      "content_zh": "路線由河內開始，接著下龍灣遊船、搭飛機至順化、依行程到會安。文章介紹 francophone Welcome Host，從居民日常角度探索城市。",
+      "examples": [
+        "Balade au pays du dragon",
+        "sous l’angle du quotidien"
+      ],
+      "source_type": [
+        "textbook",
+        "assistant"
+      ]
+    },
+    {
+      "id": "travel_leisure_and_future_plans_learning_notes_005",
+      "title": "戶外活動文章",
+      "content_zh": "四項活動為 canoë-kayak、stand-up paddle、vélo、via ferrata。划艇鍛鍊肩膀，立式划槳訓練平衡，騎車適合不喜歡水上運動者，鐵索攀登結合健行及攀岩。",
+      "examples": [
+        "Le stand-up paddle est bon pour l’équilibre."
+      ],
+      "source_type": [
+        "textbook",
+        "teacher",
+        "assistant"
+      ]
+    },
+    {
+      "id": "travel_leisure_and_future_plans_learning_notes_006",
+      "title": "日期",
+      "content_zh": "日期用 le + 數字，例如 le 5 novembre、le 10 décembre。",
+      "examples": [],
+      "source_type": "assistant"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_learning_notes_007",
+      "title": "entier 與全名",
+      "content_zh": "entier / entière 表整個；entièrement 是副詞。若想表達全名，nom complet 較自然；Ontier 原聽音仍未確認。",
+      "examples": [
+        "le monde entier",
+        "en classe entière",
+        "en entier"
+      ],
+      "source_type": "assistant"
+    }
+  ],
+  "unverified_content": [
+    {
+      "id": "travel_leisure_and_future_plans_unverified_content_001",
+      "original": "Du shopping serait gratuit.",
+      "reason": "可能是 Le shopping serait gratuit，無法確認老師原話。",
+      "source_type": "user"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_unverified_content_002",
+      "original": "Ontier（全名）",
+      "reason": "可能為 entier，但語境不足。",
+      "source_type": "user"
+    },
+    {
+      "id": "travel_leisure_and_future_plans_unverified_content_003",
+      "original": "為什麼條件式／這個文法",
+      "reason": "原問題未附指涉句，先前回答自行選句，不能確認使用者原指涉。",
+      "source_type": "user"
+    }
+  ]
+}

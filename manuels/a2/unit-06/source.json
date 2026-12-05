@@ -1,0 +1,1158 @@
+{
+  "schema_version": "1.0.0",
+  "unit_id": "06",
+  "title_fr": "En cuisine",
+  "level": "A2",
+  "learning_objectives": [
+    "理解料理指示",
+    "提醒注意",
+    "餐廳溝通",
+    "表達滿意與不滿意"
+  ],
+  "grammar": [
+    {
+      "id": "u06-g01",
+      "title_fr": "Les quantités et le pronom en",
+      "title_en": "Quantities and en",
+      "title_zh_tw": "數量與代名詞 en",
+      "explanation_zh_tw": "en 可代換部分冠詞、不定冠詞或數量詞後的名詞；數量本身保留。",
+      "rules": [
+        {
+          "pattern": "du / de la / de l’ / des + nom",
+          "explanation_zh_tw": "不可數或不特定數量。"
+        },
+        {
+          "pattern": "beaucoup de / un kilo de / un peu de + nom",
+          "explanation_zh_tw": "數量詞後用 de。"
+        },
+        {
+          "pattern": "en + verbe + quantité",
+          "explanation_zh_tw": "代換名詞，數字或數量仍保留。"
+        },
+        {
+          "pattern": "ne + en + verbe + pas",
+          "explanation_zh_tw": "否定句中 en 在動詞之前。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Tu veux du pain ? Oui, j’en veux.",
+          "en": "Do you want some bread? Yes, I do.",
+          "zh_tw": "你要麵包嗎？我要。"
+        },
+        {
+          "fr": "Tu as des œufs ? J’en ai trois.",
+          "en": "Do you have eggs? I have three.",
+          "zh_tw": "你有雞蛋嗎？我有三顆。"
+        },
+        {
+          "fr": "Je n’en mange pas.",
+          "en": "I don’t eat any.",
+          "zh_tw": "我不吃。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "J’ai en trois.",
+          "correct": "J’en ai trois.",
+          "why_zh_tw": "en 在變位動詞前。"
+        }
+      ],
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u06-g02",
+      "title_fr": "L’obligation et l’interdiction",
+      "title_en": "Obligation and prohibition",
+      "title_zh_tw": "義務與禁止",
+      "explanation_zh_tw": "用非人稱句型、devoir 和命令式表達規定或提醒。",
+      "rules": [
+        {
+          "pattern": "il faut + infinitif / devoir + infinitif",
+          "explanation_zh_tw": "必須做……。"
+        },
+        {
+          "pattern": "il est nécessaire / indispensable de + infinitif",
+          "explanation_zh_tw": "有必要做……。"
+        },
+        {
+          "pattern": "il est interdit / défendu de + infinitif",
+          "explanation_zh_tw": "禁止做……。"
+        },
+        {
+          "pattern": "impératif positif / négatif",
+          "explanation_zh_tw": "直接命令或禁止：Faites ! / Ne faites pas !"
+        },
+        {
+          "pattern": "verbe pronominal à l’impératif",
+          "explanation_zh_tw": "肯定放反身代名詞於動詞後：Lavez-vous. 否定放前：Ne vous inquiétez pas.。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Il faut laver les légumes.",
+          "en": "You must wash the vegetables.",
+          "zh_tw": "蔬菜必須洗乾淨。"
+        },
+        {
+          "fr": "Il est interdit de fumer ici.",
+          "en": "Smoking is prohibited here.",
+          "zh_tw": "這裡禁止吸菸。"
+        },
+        {
+          "fr": "Lavez-vous les mains !",
+          "en": "Wash your hands!",
+          "zh_tw": "洗手！"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Il faut de laver les légumes.",
+          "correct": "Il faut laver les légumes.",
+          "why_zh_tw": "il faut 直接接原形動詞。"
+        }
+      ],
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u06-g03",
+      "title_fr": "La restriction : ne… que",
+      "title_en": "Restriction: only",
+      "title_zh_tw": "限制句 ne…que",
+      "explanation_zh_tw": "表示「只有」，並非一般否定；que 置於被限制的元素之前。",
+      "rules": [
+        {
+          "pattern": "ne + verbe + que + élément limité",
+          "explanation_zh_tw": "只做、只有特定事物。"
+        },
+        {
+          "pattern": "ne + auxiliaire + participe passé + que + complément",
+          "explanation_zh_tw": "複合過去式中 que 仍在被限制成分前。"
+        },
+        {
+          "pattern": "seulement = ne…que",
+          "explanation_zh_tw": "常見同義改寫。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Je ne mange que des légumes.",
+          "en": "I only eat vegetables.",
+          "zh_tw": "我只吃蔬菜。"
+        },
+        {
+          "fr": "Il n’a commandé qu’un dessert.",
+          "en": "He ordered only one dessert.",
+          "zh_tw": "他只點了一份甜點。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Je ne mange que de légumes.",
+          "correct": "Je ne mange que des légumes.",
+          "why_zh_tw": "ne…que 不是一般否定，不自動改冠詞為 de。"
+        }
+      ],
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "readings": [
+    {
+      "id": "u06-a",
+      "document_label": "A",
+      "title_fr": "Manger des légumes du jardin",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Guylaine Goulfier a écrit Guide de survie joyeuse pour donner des conseils et expliquer comment cultiver son jardin. Témoignage : « Avant, je faisais ma liste de courses chaque semaine et j’achetais des produits que je cuisinais. Mais, j’ai eu des problèmes d’argent, alors j’ai commencé à jardiner. Par exemple, j’ai arrêté d’acheter de la salade et j’en ai mis dans mon jardin.",
+          "en": "Guylaine Goulfier wrote Guide de survie joyeuse to give advice and explain how to grow a garden. Testimony: “Before, I made my shopping list every week and bought products to cook. But I had money problems, so I started gardening. For example, I stopped buying lettuce and planted some in my garden.",
+          "zh_tw": "en 取代 de la salade；imparfait 描述過去習慣。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Aujourd’hui, bien sûr, je ne produis pas tous mes légumes. Je continue d’acheter les pommes de terre et les bottes d’oignons. Mais, je cultive des tomates, des courges, des haricots, parce que j’en consomme beaucoup. J’ai aussi une grande quantité d’herbes aromatiques.",
+          "en": "Today, of course, I don’t grow all my vegetables. I still buy potatoes and bunches of onions. But I grow tomatoes, squash and beans because I eat a lot of them. I also have a large quantity of aromatic herbs.",
+          "zh_tw": "en consommer beaucoup：en 替代前面提及的蔬菜，保留數量 beaucoup。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "De juillet à septembre, je plante plein de légumes qui vont occuper le terrain jusqu’en mars de l’année suivante : des poireaux, des choux, des carottes, des betteraves, des radis noirs et des endives.",
+          "en": "From July to September, I plant lots of vegetables that will occupy the land until March of the following year: leeks, cabbages, carrots, beetroot, black radishes and endives.",
+          "zh_tw": "plein de 是口語的很多；jusqu’en + 月份。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Je cuisine mes légumes avec les œufs de mon poulailler, avec des yaourts et des fromages que je fais, avec des céréales (du riz), des légumes secs (des lentilles), un peu de miel et de la viande que j’achète.",
+          "en": "I cook my vegetables with eggs from my chicken coop, yoghurts and cheeses I make, cereals (rice), pulses (lentils), a little honey and meat I buy.",
+          "zh_tw": "部分冠詞 du、de la；un peu de 表少量。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "En bref, j’aime être plus indépendante sur le plan alimentaire. Et si on habite en ville sans jardin, on peut aussi arrêter d’acheter des plats transformés, cuisiner et faire des conserves avec des produits de saison. »",
+          "en": "In short, I like being more self-sufficient when it comes to food. And if you live in a city without a garden, you can also stop buying processed meals, cook and make preserves using seasonal produce.”",
+          "zh_tw": "en bref 總之；sur le plan alimentaire 在飲食方面。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "imparfait",
+        "quantités"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u06-b",
+      "document_label": "B",
+      "title_fr": "De délicieux couscous",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Le document aborde les différentes recettes de couscous et leurs ingrédients.",
+          "en": "The document discusses different couscous recipes and ingredients.",
+          "zh_tw": "聽力介紹不同的庫斯庫斯料理及食材。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "en"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u06-c",
+      "document_label": "C",
+      "title_fr": "Une recette sucrée",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Clafoutis aux fruits rouges. Ingrédients pour 4 personnes : 20 cl de lait ; 1 petit pot de crème liquide (20 cl) ; 75 g de farine ; 50 g de sucre en poudre ; 1 g de sel (1 pincée) ; 1 barquette de framboises (150 g) ; 1 barquette de mûres (150 g) ; 1 barquette de myrtilles (150 g) ; 25 g de beurre ; des groseilles ou un bouquet de menthe ; de la glace à la vanille ou de la crème chantilly.",
+          "en": "Red berry clafoutis. Ingredients for four: 200 ml milk; one small pot of liquid cream (200 ml); 75 g flour; 50 g granulated sugar; 1 g salt (one pinch); a punnet of raspberries (150 g); a punnet of blackberries (150 g); a punnet of blueberries (150 g); 25 g butter; redcurrants or a bunch of mint; vanilla ice cream or whipped cream.",
+          "zh_tw": "數量 + de + 名詞；barquette 指小盒。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "1. Préchauffez le four à 200°C. 2. Lavez et séchez les fruits rouges. 3. Dans un saladier, mélangez le lait avec la crème liquide, la farine, le sucre en poudre et une pincée de sel. 4. Mettez les framboises, les mûres et les myrtilles dans un plat beurré. 5. Versez la pâte sur les fruits.",
+          "en": "1. Preheat the oven to 200°C. 2. Wash and dry the berries. 3. In a mixing bowl, mix the milk with the liquid cream, flour, sugar and a pinch of salt. 4. Put the raspberries, blackberries and blueberries into a buttered dish. 5. Pour the batter over the fruit.",
+          "zh_tw": "食譜使用 vous 的命令式；mélanger A avec B。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "6. Coupez le beurre en petits morceaux et posez-les dessus. 7. Enfournez le clafoutis et faites-le cuire pendant 35-40 minutes. 8. Sortez le gâteau du four quand le dessus est doré et laissez refroidir. 9. Ajoutez des feuilles de menthe ou des groseilles pour décorer. 10. Servez tiède avec une boule de glace à la vanille ou de la crème chantilly.",
+          "en": "6. Cut the butter into small pieces and place them on top. 7. Put the clafoutis in the oven and bake for 35–40 minutes. 8. Remove the cake when the top is golden and let it cool. 9. Add mint leaves or redcurrants to decorate. 10. Serve lukewarm with a scoop of vanilla ice cream or whipped cream.",
+          "zh_tw": "肯定命令式受詞代名詞放在動詞後；laisser refroidir 是放涼。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Variantes : Vous pouvez remplacer les fruits rouges par des poires, des prunes, des kiwis ou des bananes.",
+          "en": "Variations: You can replace the berries with pears, plums, kiwis or bananas.",
+          "zh_tw": "remplacer A par B：用 B 代替 A。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "impératif"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u06-d",
+      "document_label": "D",
+      "title_fr": "La charte Locmiam",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Locmiam est une application qui permet de commander des plats faits maison à des cuisiniers passionnés mais non professionnels qui vivent près de chez vous. Si vous voulez être cuisinier ou cuisinière Locmiam, vous devez respecter notre charte.",
+          "en": "Locmiam is an app that allows you to order homemade dishes from passionate but non-professional cooks living near you. If you want to be a Locmiam cook, you must comply with our charter.",
+          "zh_tw": "charte 是規章；devoir + 原形動詞表示義務。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Vous ne devez pas être cuisinier ou cuisinière de métier. Vous avez l’obligation de préparer uniquement des plats « faits maison ». Il est interdit de vendre vos plats de manière régulière. La vente doit rester occasionnelle.",
+          "en": "You must not be a professional cook. You are required to prepare only homemade dishes. Selling your dishes regularly is prohibited. Sales must remain occasional.",
+          "zh_tw": "義務與禁止：avoir l’obligation de；il est interdit de。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Utilisez toujours de l’eau potable. Il est indispensable de cuisiner des produits frais et de qualité. Faites attention aux températures de conservation des aliments.",
+          "en": "Always use drinking water. It is essential to cook with fresh, quality products. Pay attention to food storage temperatures.",
+          "zh_tw": "il est indispensable de 表不可或缺；faire attention à 表注意。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Il faut avoir une bonne hygiène personnelle. Quand vous cuisinez, portez un tablier propre, attachez-vous les cheveux et lavez-vous souvent les mains. Il est défendu de cuisiner dans des conditions non hygiéniques et non sécuritaires. Votre espace de travail doit être propre et ordonné. Attention ! Ne laissez pas d’animal entrer dans votre cuisine, c’est dangereux.",
+          "en": "You must maintain good personal hygiene. When cooking, wear a clean apron, tie your hair back and wash your hands often. Cooking in unhygienic or unsafe conditions is forbidden. Your workspace must be clean and orderly. Warning! Do not let animals into your kitchen; it is dangerous.",
+          "zh_tw": "反身動詞命令式；il est défendu de 與 il est interdit de 類似。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Il faut donner un maximum d’informations utiles sur vos plats. Fixez toujours un prix juste. Respectez vos engagements (plats, quantités, prix, horaires). Oui, je m’engage à respecter la charte Locmiam.",
+          "en": "You must provide as much useful information as possible about your dishes. Always set a fair price. Honour your commitments (dishes, quantities, prices, times). Yes, I agree to comply with the Locmiam charter.",
+          "zh_tw": "s’engager à 表承諾做……；respecter ses engagements 遵守承諾。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "obligation",
+        "interdiction"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u06-e",
+      "document_label": "E",
+      "title_fr": "On mange où ?",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Des personnes discutent du choix d’un repas, de leurs goûts et de leurs expériences, puis envisagent de cuisiner elles-mêmes.",
+          "en": "People discuss meal choices, tastes and experiences, then consider cooking themselves.",
+          "zh_tw": "對話討論吃什麼、口味與經驗，最後考慮自行料理。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "goûts"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u06-f",
+      "document_label": "F",
+      "title_fr": "Au bistrot",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Quand on vous dit « bistrot » vous pensez à quoi ? À Paris bien sûr ! Il y a des crêpes en Bretagne, des tartiflettes à la montagne, des saucisses en Alsace, du confit de canard dans le Sud et des bistrots à Paris.",
+          "en": "When someone says “bistro” to you, what do you think of? Paris, of course! There are crêpes in Brittany, tartiflettes in the mountains, sausages in Alsace, duck confit in the South and bistros in Paris.",
+          "zh_tw": "地方特色料理；penser à + 名詞。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Dans ces cafés-bars-restaurants aussi appelés brasseries, on boit un verre, on grignote et on mange des plats traditionnels. Des nappes à carreaux rouges et blancs, un service rapide, une ambiance populaire et familiale, voilà pourquoi les bistrots parisiens ont du succès !",
+          "en": "In these café-bar-restaurants, also called brasseries, people have a drink, a snack and traditional meals. Red-and-white checked tablecloths, quick service and an informal, family atmosphere: that is why Parisian bistros are successful!",
+          "zh_tw": "boire un verre 是喝一杯；avoir du succès 是受歡迎。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "On y retrouve souvent les mêmes entrées et des plats simples mais goûteux, comme le pâté, le croque-monsieur, les petites salades, le poulet rôti avec ses frites ou sa purée, le bœuf bourguignon, le pot-au-feu, la choucroute ou le très classique poireaux-vinaigrette.",
+          "en": "You often find the same starters and simple but tasty dishes there, such as pâté, croque-monsieur, small salads, roast chicken with fries or mashed potatoes, beef bourguignon, pot-au-feu, sauerkraut or the classic leeks in vinaigrette.",
+          "zh_tw": "y 代指小餐館；goûteux 表美味的。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "restauration"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u06-g",
+      "document_label": "G",
+      "title_fr": "ONA : végan et étoilé",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Le restaurant ONA de la cheffe Claire Vallée illustre une cuisine végane reconnue par le monde de la gastronomie.",
+          "en": "Chef Claire Vallée’s restaurant ONA illustrates vegan cuisine recognised by the gastronomic world.",
+          "zh_tw": "介紹主廚 Claire Vallée 的星級純素料理。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "ne…que"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u06-h",
+      "document_label": "H",
+      "title_fr": "Dans un restaurant antillais",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Un client demande des explications au serveur sur les plats et les sauces avant de commander, notamment sur le goût et le caractère épicé.",
+          "en": "A customer asks the waiter about dishes and sauces before ordering, particularly their taste and spiciness.",
+          "zh_tw": "客人點餐前詢問料理、醬汁和辣度。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "commander"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u06-i",
+      "document_label": "I",
+      "title_fr": "Ça vous a plu ?",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Teamclassique : Le cadre avec vue sur la mer est agréable. Le personnel est sympathique et professionnel. Mais je ne donne que quatre étoiles sur cinq parce que, ce soir, les plats étaient un peu trop épicés pour moi.",
+          "en": "Teamclassique: The setting with a sea view is pleasant. The staff are friendly and professional. But I am giving only four out of five stars because tonight the dishes were a little too spicy for me.",
+          "zh_tw": "ne… que 表限制；épicé 是辛香料多、辣的。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Papygrognon : Je n’aime pas attendre et, dans ce restaurant, le service est trop lent. Il faut patienter une demi-heure entre chaque plat. C’est une honte ! Et en plus, les plats sont mauvais. Dans ces conditions, c’est scandaleux de payer aussi cher ! Je ne mets qu’une étoile, et encore, je suis gentil.",
+          "en": "Papygrognon: I don’t like waiting, and service in this restaurant is too slow. You have to wait half an hour between each course. It’s a disgrace! What’s more, the dishes are bad. Under these circumstances, it’s outrageous to pay so much! I’m giving only one star, and even that is generous of me.",
+          "zh_tw": "負面評論；patienter 是耐心等候；dans ces conditions 在這種情況下。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Miam-miam : Un régal ! La cuisine est délicieuse, les desserts sont excellents et les prix sont très corrects. J’ai eu un coup de cœur pour ce restaurant. Je suis ravie de cette expérience ; je ne peux en dire que du bien.",
+          "en": "Miam-miam: A delight! The food is delicious, the desserts excellent and the prices very reasonable. I fell in love with this restaurant. I am delighted with this experience; I can only say good things about it.",
+          "zh_tw": "coup de cœur 是一眼喜歡的事物；en dire du bien 是稱讚它。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "satisfaction"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u06-j",
+      "document_label": "J",
+      "title_fr": "Une roulotte à Tahiti",
+      "type": "video_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Le reportage présente la restauration en roulotte à Tahiti et des plats proposés dans ce cadre.",
+          "en": "The report presents food trucks in Tahiti and the dishes offered there.",
+          "zh_tw": "影片介紹大溪地的餐車飲食。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "restauration"
+      ],
+      "translation_status": "summary_only"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "u06-v001",
+      "category": "Les aliments",
+      "fr": "l’aubergine",
+      "en": "aubergine",
+      "zh_tw": "茄子",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u06-v002",
+      "category": "Les aliments",
+      "fr": "la courgette",
+      "en": "courgette",
+      "zh_tw": "櫛瓜",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u06-v003",
+      "category": "Les aliments",
+      "fr": "la carotte",
+      "en": "carrot",
+      "zh_tw": "胡蘿蔔",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u06-v004",
+      "category": "Les aliments",
+      "fr": "le poireau",
+      "en": "leek",
+      "zh_tw": "韭蔥",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u06-v005",
+      "category": "Les aliments",
+      "fr": "l’endive",
+      "en": "endive",
+      "zh_tw": "菊苣",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u06-v006",
+      "category": "Les aliments",
+      "fr": "le chou",
+      "en": "cabbage",
+      "zh_tw": "高麗菜",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u06-v007",
+      "category": "Les aliments",
+      "fr": "le poivron",
+      "en": "bell pepper",
+      "zh_tw": "甜椒",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u06-v008",
+      "category": "Les aliments",
+      "fr": "la tomate",
+      "en": "tomato",
+      "zh_tw": "番茄",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u06-v009",
+      "category": "Les aliments",
+      "fr": "l’oignon",
+      "en": "onion",
+      "zh_tw": "洋蔥",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u06-v010",
+      "category": "Les aliments",
+      "fr": "l’ail",
+      "en": "garlic",
+      "zh_tw": "大蒜",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u06-v011",
+      "category": "Les aliments",
+      "fr": "le citron",
+      "en": "lemon",
+      "zh_tw": "檸檬",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u06-v012",
+      "category": "Les aliments",
+      "fr": "la framboise",
+      "en": "raspberry",
+      "zh_tw": "覆盆莓",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u06-v013",
+      "category": "Les aliments",
+      "fr": "la myrtille",
+      "en": "blueberry",
+      "zh_tw": "藍莓",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u06-v014",
+      "category": "Les aliments",
+      "fr": "la fraise",
+      "en": "strawberry",
+      "zh_tw": "草莓",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u06-v015",
+      "category": "Les aliments",
+      "fr": "l’abricot",
+      "en": "apricot",
+      "zh_tw": "杏桃",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u06-v016",
+      "category": "Les aliments",
+      "fr": "la figue",
+      "en": "fig",
+      "zh_tw": "無花果",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u06-v017",
+      "category": "Les aliments",
+      "fr": "les céréales",
+      "en": "cereals",
+      "zh_tw": "穀物",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u06-v018",
+      "category": "Les aliments",
+      "fr": "le riz",
+      "en": "rice",
+      "zh_tw": "米飯",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u06-v019",
+      "category": "Les aliments",
+      "fr": "la semoule",
+      "en": "semolina",
+      "zh_tw": "粗麥粉",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u06-v020",
+      "category": "Les aliments",
+      "fr": "la farine",
+      "en": "flour",
+      "zh_tw": "麵粉",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u06-v021",
+      "category": "Les aliments",
+      "fr": "le bœuf",
+      "en": "beef",
+      "zh_tw": "牛肉",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u06-v022",
+      "category": "Les aliments",
+      "fr": "l’agneau",
+      "en": "lamb",
+      "zh_tw": "羊肉",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u06-v023",
+      "category": "Les aliments",
+      "fr": "le poulet",
+      "en": "chicken",
+      "zh_tw": "雞肉",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u06-v024",
+      "category": "Les aliments",
+      "fr": "le saumon",
+      "en": "salmon",
+      "zh_tw": "鮭魚",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u06-v025",
+      "category": "Les aliments",
+      "fr": "le colin",
+      "en": "hake",
+      "zh_tw": "無鬚鱈",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u06-v026",
+      "category": "Les aliments",
+      "fr": "la crevette",
+      "en": "shrimp",
+      "zh_tw": "蝦",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u06-v027",
+      "category": "Les aliments",
+      "fr": "le sel",
+      "en": "salt",
+      "zh_tw": "鹽",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u06-v028",
+      "category": "Les aliments",
+      "fr": "le poivre",
+      "en": "pepper",
+      "zh_tw": "胡椒",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u06-v029",
+      "category": "Les aliments",
+      "fr": "le beurre",
+      "en": "butter",
+      "zh_tw": "奶油",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u06-v030",
+      "category": "Les aliments",
+      "fr": "l’œuf",
+      "en": "egg",
+      "zh_tw": "雞蛋",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u06-v031",
+      "category": "Les aliments",
+      "fr": "la cannelle",
+      "en": "cinnamon",
+      "zh_tw": "肉桂",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u06-v032",
+      "category": "Les aliments",
+      "fr": "le thym",
+      "en": "thyme",
+      "zh_tw": "百里香",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u06-v033",
+      "category": "Les aliments",
+      "fr": "le persil",
+      "en": "parsley",
+      "zh_tw": "巴西里",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u06-v034",
+      "category": "Cuisiner et la restauration",
+      "fr": "l’ingrédient",
+      "en": "ingredient",
+      "zh_tw": "食材",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u06-v035",
+      "category": "Cuisiner et la restauration",
+      "fr": "la recette",
+      "en": "recipe",
+      "zh_tw": "食譜",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u06-v036",
+      "category": "Cuisiner et la restauration",
+      "fr": "le four",
+      "en": "oven",
+      "zh_tw": "烤箱",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u06-v037",
+      "category": "Cuisiner et la restauration",
+      "fr": "la cuisson",
+      "en": "cooking",
+      "zh_tw": "烹調、熟度",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u06-v038",
+      "category": "Cuisiner et la restauration",
+      "fr": "préchauffer",
+      "en": "to preheat",
+      "zh_tw": "預熱",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u06-v039",
+      "category": "Cuisiner et la restauration",
+      "fr": "mélanger",
+      "en": "to mix",
+      "zh_tw": "混合",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u06-v040",
+      "category": "Cuisiner et la restauration",
+      "fr": "éplucher",
+      "en": "to peel",
+      "zh_tw": "去皮",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u06-v041",
+      "category": "Cuisiner et la restauration",
+      "fr": "couper",
+      "en": "to cut",
+      "zh_tw": "切",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u06-v042",
+      "category": "Cuisiner et la restauration",
+      "fr": "verser",
+      "en": "to pour",
+      "zh_tw": "倒入",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u06-v043",
+      "category": "Cuisiner et la restauration",
+      "fr": "faire cuire",
+      "en": "to cook",
+      "zh_tw": "煮熟",
+      "part_of_speech": "expression",
+      "gender": null
+    },
+    {
+      "id": "u06-v044",
+      "category": "Cuisiner et la restauration",
+      "fr": "la cuillère à soupe",
+      "en": "tablespoon",
+      "zh_tw": "大匙",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u06-v045",
+      "category": "Cuisiner et la restauration",
+      "fr": "la cuillère à café",
+      "en": "teaspoon",
+      "zh_tw": "茶匙",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u06-v046",
+      "category": "Cuisiner et la restauration",
+      "fr": "le bistrot",
+      "en": "bistro",
+      "zh_tw": "小餐館",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u06-v047",
+      "category": "Cuisiner et la restauration",
+      "fr": "le serveur, la serveuse",
+      "en": "waiter, waitress",
+      "zh_tw": "服務生",
+      "part_of_speech": "noun",
+      "gender": "masculine/feminine"
+    },
+    {
+      "id": "u06-v048",
+      "category": "Cuisiner et la restauration",
+      "fr": "l’entrée",
+      "en": "starter",
+      "zh_tw": "前菜",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u06-v049",
+      "category": "Cuisiner et la restauration",
+      "fr": "le plat principal",
+      "en": "main course",
+      "zh_tw": "主菜",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u06-v050",
+      "category": "Cuisiner et la restauration",
+      "fr": "le dessert",
+      "en": "dessert",
+      "zh_tw": "甜點",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u06-v051",
+      "category": "Cuisiner et la restauration",
+      "fr": "l’addition",
+      "en": "bill",
+      "zh_tw": "帳單",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u06-v052",
+      "category": "Cuisiner et la restauration",
+      "fr": "saignant",
+      "en": "rare",
+      "zh_tw": "偏生的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u06-v053",
+      "category": "Cuisiner et la restauration",
+      "fr": "à point",
+      "en": "medium",
+      "zh_tw": "適中熟度",
+      "part_of_speech": "expression",
+      "gender": null
+    },
+    {
+      "id": "u06-v054",
+      "category": "Cuisiner et la restauration",
+      "fr": "bien cuit",
+      "en": "well done",
+      "zh_tw": "全熟",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u06-v055",
+      "category": "Cuisiner et la restauration",
+      "fr": "amer, amère",
+      "en": "bitter",
+      "zh_tw": "苦的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u06-v056",
+      "category": "Cuisiner et la restauration",
+      "fr": "acide",
+      "en": "sour",
+      "zh_tw": "酸的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u06-v057",
+      "category": "Cuisiner et la restauration",
+      "fr": "pimenté",
+      "en": "spicy",
+      "zh_tw": "辣的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u06-v058",
+      "category": "Cuisiner et la restauration",
+      "fr": "doux, douce",
+      "en": "mild",
+      "zh_tw": "溫和的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u06-v059",
+      "category": "Cuisiner et la restauration",
+      "fr": "sucré",
+      "en": "sweet",
+      "zh_tw": "甜的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u06-v060",
+      "category": "Cuisiner et la restauration",
+      "fr": "salé",
+      "en": "salty",
+      "zh_tw": "鹹的",
+      "part_of_speech": "adjective",
+      "gender": null
+    }
+  ],
+  "expressions": [
+    {
+      "id": "u06-e001",
+      "fr": "avoir faim",
+      "en": "to be hungry",
+      "zh_tw": "肚子餓",
+      "example": {
+        "fr": "J’ai faim.",
+        "en": "I’m hungry.",
+        "zh_tw": "我餓了。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u06-e002",
+      "fr": "faire attention à",
+      "en": "to be careful about",
+      "zh_tw": "注意",
+      "example": {
+        "fr": "Fais attention au four.",
+        "en": "Be careful with the oven.",
+        "zh_tw": "小心烤箱。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u06-e003",
+      "fr": "fait maison",
+      "en": "homemade",
+      "zh_tw": "自製的",
+      "example": {
+        "fr": "Le dessert est fait maison.",
+        "en": "The dessert is homemade.",
+        "zh_tw": "甜點是自製的。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u06-e004",
+      "fr": "une pincée de",
+      "en": "a pinch of",
+      "zh_tw": "一小撮",
+      "example": {
+        "fr": "Ajoutez une pincée de sel.",
+        "en": "Add a pinch of salt.",
+        "zh_tw": "加入一小撮鹽。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u06-e005",
+      "fr": "à feu doux",
+      "en": "over low heat",
+      "zh_tw": "小火",
+      "example": {
+        "fr": "Faites cuire à feu doux.",
+        "en": "Cook over low heat.",
+        "zh_tw": "用小火烹煮。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u06-e006",
+      "fr": "prendre la commande",
+      "en": "to take an order",
+      "zh_tw": "點餐服務",
+      "example": {
+        "fr": "Le serveur prend la commande.",
+        "en": "The waiter takes the order.",
+        "zh_tw": "服務生幫客人點餐。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u06-e007",
+      "fr": "être satisfait de",
+      "en": "to be satisfied with",
+      "zh_tw": "對…滿意",
+      "example": {
+        "fr": "Je suis satisfaite du service.",
+        "en": "I am satisfied with the service.",
+        "zh_tw": "我對服務滿意。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u06-e008",
+      "fr": "ça vous a plu ?",
+      "en": "did you enjoy it?",
+      "zh_tw": "您喜歡嗎",
+      "example": {
+        "fr": "Ça vous a plu ?",
+        "en": "Did you enjoy it?",
+        "zh_tw": "您喜歡這餐嗎？"
+      },
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "communication": [
+    {
+      "id": "u06-c01",
+      "function_fr": "Comprendre des instructions de cuisine",
+      "function_zh_tw": "理解料理指示",
+      "patterns": [
+        {
+          "fr": "Mélangez les ingrédients.",
+          "en": "Mix the ingredients.",
+          "zh_tw": "混合食材。"
+        },
+        {
+          "fr": "Faites cuire pendant vingt minutes.",
+          "en": "Cook for twenty minutes.",
+          "zh_tw": "煮二十分鐘。"
+        }
+      ]
+    },
+    {
+      "id": "u06-c02",
+      "function_fr": "Mettre en garde",
+      "function_zh_tw": "提醒",
+      "patterns": [
+        {
+          "fr": "Attention, c’est chaud !",
+          "en": "Careful, it’s hot!",
+          "zh_tw": "小心，很燙！"
+        },
+        {
+          "fr": "Il ne faut pas oublier le sel.",
+          "en": "Don’t forget the salt.",
+          "zh_tw": "不要忘記鹽。"
+        }
+      ]
+    },
+    {
+      "id": "u06-c03",
+      "function_fr": "Communiquer au restaurant",
+      "function_zh_tw": "餐廳溝通",
+      "patterns": [
+        {
+          "fr": "Je vais prendre le plat du jour.",
+          "en": "I’ll have the dish of the day.",
+          "zh_tw": "我要今日特餐。"
+        },
+        {
+          "fr": "Est-ce que c’est pimenté ?",
+          "en": "Is it spicy?",
+          "zh_tw": "這個會辣嗎？"
+        },
+        {
+          "fr": "L’addition, s’il vous plaît.",
+          "en": "The bill, please.",
+          "zh_tw": "麻煩結帳。"
+        }
+      ]
+    },
+    {
+      "id": "u06-c04",
+      "function_fr": "Exprimer sa satisfaction et son insatisfaction",
+      "function_zh_tw": "表達滿意與不滿意",
+      "patterns": [
+        {
+          "fr": "C’était délicieux !",
+          "en": "It was delicious!",
+          "zh_tw": "很好吃！"
+        },
+        {
+          "fr": "Je suis un peu déçu(e).",
+          "en": "I’m a little disappointed.",
+          "zh_tw": "我有點失望。"
+        }
+      ]
+    }
+  ]
+}

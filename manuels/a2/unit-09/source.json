@@ -1,0 +1,995 @@
+{
+  "schema_version": "1.0.0",
+  "unit_id": "09",
+  "title_fr": "Consommer responsable",
+  "level": "A2",
+  "learning_objectives": [
+    "表達願望",
+    "給予建議",
+    "請求與提供服務"
+  ],
+  "grammar": [
+    {
+      "id": "u09-g01",
+      "title_fr": "Le conditionnel présent (1)",
+      "title_en": "Present conditional (1)",
+      "title_zh_tw": "現在條件式：形成與用法",
+      "explanation_zh_tw": "用於委婉請求、表達願望或建議。英文常對應 would、could、should。",
+      "rules": [
+        {
+          "pattern": "radical du futur + ais, ais, ait, ions, iez, aient",
+          "explanation_zh_tw": "未來式字幹加 imparfait 詞尾。"
+        },
+        {
+          "pattern": "voudrais / aimerais / souhaiterais + infinitif",
+          "explanation_zh_tw": "表達願望，較委婉。"
+        },
+        {
+          "pattern": "pourrais / pourriez + infinitif",
+          "explanation_zh_tw": "禮貌提出請求。"
+        },
+        {
+          "pattern": "devrais / devriez + infinitif",
+          "explanation_zh_tw": "提出建議。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Je voudrais acheter d’occasion.",
+          "en": "I would like to buy second-hand.",
+          "zh_tw": "我想買二手商品。"
+        },
+        {
+          "fr": "Pourriez-vous m’aider ?",
+          "en": "Could you help me?",
+          "zh_tw": "您可以幫我嗎？"
+        },
+        {
+          "fr": "Tu devrais réparer cet objet.",
+          "en": "You should repair this item.",
+          "zh_tw": "你應該修理這個物品。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Je voudrai un café (demande polie).",
+          "correct": "Je voudrais un café.",
+          "why_zh_tw": "voudrai 是未來式；voudrais 是禮貌條件式。"
+        }
+      ],
+      "conjugations": {
+        "vouloir": [
+          "voudrais",
+          "voudrais",
+          "voudrait",
+          "voudrions",
+          "voudriez",
+          "voudraient"
+        ],
+        "pouvoir": [
+          "pourrais",
+          "pourrais",
+          "pourrait",
+          "pourrions",
+          "pourriez",
+          "pourraient"
+        ],
+        "devoir": [
+          "devrais",
+          "devrais",
+          "devrait",
+          "devrions",
+          "devriez",
+          "devraient"
+        ]
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u09-g02",
+      "title_fr": "Le gérondif",
+      "title_en": "The gerund",
+      "title_zh_tw": "副動詞",
+      "explanation_zh_tw": "en + 現在分詞用來說明同時進行的動作、方式或手段；通常兩個動作主詞相同。",
+      "rules": [
+        {
+          "pattern": "en + radical de nous sans -ons + ant",
+          "explanation_zh_tw": "以 nous 現在式字幹形成。"
+        },
+        {
+          "pattern": "être → en étant ; avoir → en ayant ; savoir → en sachant",
+          "explanation_zh_tw": "三個不規則形式。"
+        },
+        {
+          "pattern": "en + participe présent",
+          "explanation_zh_tw": "表示藉由、在做……時。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "On économise de l’argent en achetant d’occasion.",
+          "en": "We save money by buying second-hand.",
+          "zh_tw": "買二手物品能省錢。"
+        },
+        {
+          "fr": "J’écoute un podcast en cuisinant.",
+          "en": "I listen to a podcast while cooking.",
+          "zh_tw": "我邊做飯邊聽 Podcast。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "En je cuisine, j’écoute la radio.",
+          "correct": "En cuisinant, j’écoute la radio.",
+          "why_zh_tw": "en 後接現在分詞，不接完整子句。"
+        }
+      ],
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u09-g03",
+      "title_fr": "Le conditionnel présent (2)",
+      "title_en": "Present conditional (2)",
+      "title_zh_tw": "現在條件式：服務與建議",
+      "explanation_zh_tw": "複習條件式的實際溝通功能，特別是服務交換、提出想法及建議。",
+      "rules": [
+        {
+          "pattern": "je pourrais / nous pourrions + infinitif",
+          "explanation_zh_tw": "提出可行的方案。"
+        },
+        {
+          "pattern": "tu devrais / à ta place, je + conditionnel",
+          "explanation_zh_tw": "委婉建議。"
+        },
+        {
+          "pattern": "pourriez-vous… ?",
+          "explanation_zh_tw": "禮貌請求。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Je pourrais t’aider à bricoler.",
+          "en": "I could help you with DIY.",
+          "zh_tw": "我可以幫你做手工修繕。"
+        },
+        {
+          "fr": "À ta place, je garderais ce meuble.",
+          "en": "If I were you, I would keep this furniture.",
+          "zh_tw": "如果我是你，我會留下這件家具。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "À ta place, je garde ce meuble.",
+          "correct": "À ta place, je garderais ce meuble.",
+          "why_zh_tw": "假設建議常用條件式。"
+        }
+      ],
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "readings": [
+    {
+      "id": "u09-a",
+      "document_label": "A",
+      "title_fr": "Réduisons nos achats !",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Le principe du défi « Rien de neuf » est d’essayer de réduire au maximum ses achats d’objets neufs (électroménager, meubles, vêtements...) pendant un an. Ça ne concerne pas l’alimentation ou les produits de beauté. Ça permet de réfléchir à sa consommation et de découvrir des alternatives au neuf (achat d’occasion, don, partage...). C’est un défi écologique, économique et stimulant !",
+          "en": "The principle of the “Nothing New” challenge is to try to reduce purchases of new items (household appliances, furniture, clothes...) as much as possible for a year. This does not concern food or beauty products. It allows people to reflect on their consumption and discover alternatives to buying new (second-hand purchases, donations, sharing...). It is an ecological, economical and stimulating challenge!",
+          "zh_tw": "réduire au maximum 盡可能減少；réfléchir à 思考。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Lina_712 : Ma liste de souhaits du défi « Rien de neuf ». Des millions d’objets existent déjà. Utilisons-les et arrêtons d’acheter des objets neufs ! Je voudrais emprunter plus de livres à la bibliothèque. En général, je ne les relis pas et ils restent sur une étagère. FAIT.",
+          "en": "Lina_712: My wish list for the “Nothing New” challenge. Millions of items already exist. Let’s use them and stop buying new ones! I would like to borrow more books from the library. Generally, I don’t reread them and they stay on a shelf. DONE.",
+          "zh_tw": "je voudrais 為禮貌或願望的 conditionnel。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "J’aimerais arrêter d’acheter du matériel de sport. C’est cher et je dépense trop d’argent pour mes loisirs. (PRESQUE) Je souhaiterais économiser de l’argent mais je suis toujours attirée par les soldes et les produits en promotion. J’espère que je vais apprendre à résister ! À FAIRE !",
+          "en": "I would like to stop buying sports equipment. It is expensive and I spend too much money on my leisure activities. (ALMOST DONE.) I would like to save money but I am always attracted by sales and discounted products. I hope I will learn to resist! TO DO!",
+          "zh_tw": "j’aimerais、je souhaiterais 表願望；être attiré par 受到……吸引。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Renato_à_Paris : J’ai envie d’essayer ce défi. Tu pourrais me donner plus d’informations s’il te plaît ? Pat_bouquine : Tu peux aussi partager tes livres avec tes amis.",
+          "en": "Renato_à_Paris: I feel like trying this challenge. Could you give me more information, please? Pat_bouquine: You can also share your books with friends.",
+          "zh_tw": "tu pourrais 表委婉請求。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Jo_le_sportif : Tu as pensé à la location ? Beaucoup de magasins louent du matériel de sport (vélos, tentes, kayaks...). C’est un bon moyen d’économiser. Sam_Eddie : Je te comprends ! Avant, j’avais le même problème avec les offres « un produit acheté = un produit gratuit ». Ça te dirait d’en discuter ?",
+          "en": "Jo_le_sportif: Have you thought about renting? Many shops rent out sports equipment (bicycles, tents, kayaks...). It is a good way to save money. Sam_Eddie: I understand! I used to have the same problem with “buy one, get one free” offers. Would you like to discuss it?",
+          "zh_tw": "penser à；ça te dirait de 是邀請某人。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "conditionnel"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u09-b",
+      "document_label": "B",
+      "title_fr": "Neuf ou d’occasion ?",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Le reportage s’intéresse au développement du marché de l’occasion et aux habitudes des consommateurs.",
+          "en": "The report looks at the growth of the second-hand market and consumers’ habits.",
+          "zh_tw": "報導探討二手市場與消費習慣。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "consommation"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u09-c",
+      "document_label": "C",
+      "title_fr": "À vendre !",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Lou : Bonjour ! J’essaie de vendre des vêtements sur Leboncoin mais sans succès. Est-ce que vous auriez des conseils à me donner ?",
+          "en": "Lou: Hello! I’m trying to sell clothes on Leboncoin but without success. Would you have any advice for me?",
+          "zh_tw": "sans succès 沒有成功；auriez 表委婉詢問。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Clem : Salut Lou ! Déjà, ton annonce doit être complète. Il faut préciser la marque, la taille et la couleur de chaque vêtement. Et pour les photos, il y a quelques trucs pour mettre tes vêtements en valeur. Par exemple, c’est mieux de porter les vêtements pour les photographier.",
+          "en": "Clem: Hi Lou! First of all, your listing must be complete. You need to specify the brand, size and colour of each garment. As for the photos, there are a few tricks to make your clothes look their best. For example, it’s better to wear the clothes when photographing them.",
+          "zh_tw": "mettre en valeur 突顯優點；préciser 詳細說明。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Lou : C’est vrai que mes photos ne sont pas géniales... Clem : Tu devrais les refaire ! Et pour avoir une belle lumière, je te conseille de les prendre vers midi.",
+          "en": "Lou: It’s true that my photos aren’t great... Clem: You should redo them! And to get good light, I recommend taking them around noon.",
+          "zh_tw": "tu devrais 給建議；vers midi 大約中午。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Greg : Le prix aussi est important. Tu pourrais lire Je saute sur l’occasion de Pascal Poulin. Dans la deuxième partie, il donne des conseils pour choisir son prix et négocier. Regarde aussi les annonces proposées par les autres vendeurs ! C’est sûr que, pour le même article, les acheteurs paieront toujours le minimum...",
+          "en": "Greg: The price is important too. You could read Je saute sur l’occasion by Pascal Poulin. In the second part, he gives advice on setting your price and negotiating. Also look at other sellers’ listings! Of course, for the same item, buyers will always pay as little as possible...",
+          "zh_tw": "négocier 議價；le même article 同一商品。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Lou : Merci pour vos conseils ! J’ai modifié mon annonce et j’ai déjà trouvé une cliente pour une robe !!",
+          "en": "Lou: Thanks for your advice! I changed my listing and have already found a buyer for a dress!!",
+          "zh_tw": "modifier 修改；une cliente 女顧客。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "conditionnel"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u09-d",
+      "document_label": "D",
+      "title_fr": "Le fait maison, c’est tendance",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Depuis quelques années, les Français ont une grande passion pour les activités créatives et le fait maison. Ils sont de plus en plus nombreux à pratiquer la cuisine, le jardinage, le bricolage, la décoration d’intérieur ou la mécanique.",
+          "en": "For several years, French people have been passionate about creative activities and making things at home. More and more of them cook, garden, do DIY, decorate their homes or do mechanical work.",
+          "zh_tw": "être nombreux à 有許多人做……；le fait maison 自製。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Alors comment expliquer cette nouvelle tendance ? D’abord, beaucoup de personnes aiment créer. Elles font ça par plaisir. Elles cuisinent en écoutant de la musique, elles tricotent en regardant la télévision et elles se détendent. D’autres personnes choisissent le fait maison pour des raisons économiques. Ça coûte souvent moins cher de fabriquer un objet ou de réparer un objet cassé plutôt que de l’acheter dans un magasin. Enfin, c’est aussi une pratique écologique, meilleure pour la planète.",
+          "en": "So how can this new trend be explained? First, many people like creating things. They do it for pleasure. They cook while listening to music, knit while watching television and relax. Others choose homemade products for economic reasons. It is often cheaper to make something or repair a broken item rather than buy it in a shop. Finally, it is also an environmentally friendly practice, better for the planet.",
+          "zh_tw": "en + participe présent 為 gérondif，表示同時進行；plutôt que 而不是。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Les fans du fait maison s’échangent des idées en mettant en ligne des milliers de tutoriels et d’articles de blog chaque jour. Les magasins de bricolage et de loisirs créatifs connaissent aussi beaucoup de succès. De nombreuses merceries ouvrent pour vendre du matériel de couture et de tricot. Elles proposent aussi souvent des ateliers créatifs (fabrication de mouchoirs en tissu, d’écharpe en laine, etc.). Pour finir, le fait maison se développe aussi dans les grands magasins. Ils s’adaptent à cette pratique en vendant des kits pour fabriquer ses repas, ses produits de beauté et ses produits ménagers.",
+          "en": "Fans of homemade products exchange ideas by posting thousands of tutorials and blog articles online every day. DIY and craft shops are also very successful. Many haberdashery shops are opening to sell sewing and knitting supplies. They often offer creative workshops too (making fabric handkerchiefs, wool scarves, etc.). Finally, the homemade trend is also developing in department stores. They are adapting to this practice by selling kits for making meals, beauty products and household products.",
+          "zh_tw": "en mettant、en vendant 表方法；s’adapter à 適應。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "gérondif"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u09-e",
+      "document_label": "E",
+      "title_fr": "Atelier créatif",
+      "type": "video_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Le reportage présente un atelier de recyclage textile et de création à partir de matériaux récupérés.",
+          "en": "The report presents a textile recycling and creative workshop using reclaimed materials.",
+          "zh_tw": "影片介紹紡織回收及手作工坊。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "gérondif"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u09-f",
+      "document_label": "F",
+      "title_fr": "Les bricothèques",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Vous devez monter un meuble ? Installer une étagère ? Poncer une table en bois ? Mais vous manquez d’outils et, surtout, vous n’avez pas envie de dépenser de l’argent… Empruntez-les !",
+          "en": "Do you need to assemble furniture? Install a shelf? Sand a wooden table? But you are short of tools and, above all, don’t want to spend money… Borrow them!",
+          "zh_tw": "manquer de 缺少；empruntez-les 命令式。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Une bricothèque fonctionne un peu comme une bibliothèque, avec une grosse différence : ici pas de romans sur les étagères, mais des outils, plein d’outils ! Scie, ponceuse, échelle, tondeuse… Vous avez l’embarras du choix ! Il suffit de prendre un abonnement annuel (une dizaine d’euros en général) et de verser une caution. La durée de l’emprunt est en général de trois à quatre jours. Certaines bricothèques proposent même des ateliers gratuits animés par des bénévoles.",
+          "en": "A tool library works a little like a book library, with one big difference: here there are no novels on the shelves, but tools, lots of tools! Saw, sander, ladder, lawnmower… You are spoilt for choice! All you have to do is take out an annual subscription (generally around ten euros) and pay a deposit. The borrowing period is generally three to four days. Some tool libraries even offer free workshops run by volunteers.",
+          "zh_tw": "avoir l’embarras du choix 選擇太多；verser une caution 支付押金。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Si vous vivez trop loin d’une bricothèque, pourquoi ne pas emprunter ou louer des outils à vos voisins ? Et vous pouvez aussi mettre votre matériel en location. Une façon simple d’éviter de grosses dépenses inutiles !",
+          "en": "If you live too far from a tool library, why not borrow or rent tools from your neighbours? You can also rent out your own equipment. A simple way to avoid large, unnecessary expenses!",
+          "zh_tw": "mettre en location 出租；éviter de 避免。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "emprunter"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u09-g",
+      "document_label": "G",
+      "title_fr": "Réparer, c’est facile !",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Le service Spareka aide les personnes à réparer des appareils et à trouver des pièces de rechange.",
+          "en": "Spareka helps people repair appliances and find spare parts.",
+          "zh_tw": "Spareka 協助修理家電及尋找零件。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "réparation"
+      ],
+      "translation_status": "summary_only"
+    },
+    {
+      "id": "u09-h",
+      "document_label": "H",
+      "title_fr": "Échangez des services",
+      "type": "reading",
+      "content_origin": "source_transcription",
+      "segments": [
+        {
+          "fr": "Bonjour, J’ai lu un article sur votre accorderie et je suis très intéressée par son fonctionnement. Moi aussi, je souhaiterais échanger des services avec d’autres habitants de la ville. Pourriez-vous m’expliquer comment faire ?",
+          "en": "Hello, I read an article about your time-banking association and am very interested in how it works. I too would like to exchange services with other residents of the city. Could you explain how to do it?",
+          "zh_tw": "正式郵件中的 conditionnel：souhaiterais、pourriez-vous。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "Pour me présenter en quelques mots, je m’appelle Fanny, j’ai 28 ans et je viens d’arriver dans la région. Avant je vivais à la campagne dans une maison avec un grand jardin. Maintenant, j’habite dans un appartement en ville et le jardinage me manque. J’adore ça et j’ai la main verte ! Je propose donc de faire du jardinage le soir et le week-end.",
+          "en": "To introduce myself briefly, my name is Fanny, I’m 28 and I have just arrived in the region. I used to live in the countryside in a house with a large garden. Now I live in an apartment in the city and I miss gardening. I love it and have green fingers! So I offer to do gardening in the evenings and on weekends.",
+          "zh_tw": "venir de + inf 表剛剛；avoir la main verte 園藝很在行。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "En plus de ça, j’aime aussi conduire et j’utilise souvent ma voiture pour visiter la région. Donc je peux faire du covoiturage. C’est sympa de voyager à plusieurs !",
+          "en": "In addition, I also like driving and often use my car to explore the region. So I can offer carpooling. It’s nice to travel together!",
+          "zh_tw": "faire du covoiturage 共乘；à plusieurs 多人一起。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "En échange, j’ai besoin d’aide en allemand parce que je travaille pour une entreprise allemande. J’ai un très bon niveau en grammaire et à l’écrit, mais j’aimerais améliorer l’oral. Je cherche donc quelqu’un avec qui pratiquer cette langue.",
+          "en": "In exchange, I need help with German because I work for a German company. My grammar and writing are very good, but I would like to improve my speaking. So I am looking for someone to practise this language with.",
+          "zh_tw": "à l’écrit 書面上；à l’oral 口語上；avec qui 與某人一起。",
+          "content_origin": "source_transcription"
+        },
+        {
+          "fr": "J’attends votre réponse avec impatience. J’ai très envie de rejoindre votre accorderie ! Bien cordialement, Fanny Latour.",
+          "en": "I look forward to your reply. I am very keen to join your time-banking association! Kind regards, Fanny Latour.",
+          "zh_tw": "avec impatience 迫不及待；bien cordialement 正式結尾。",
+          "content_origin": "source_transcription"
+        }
+      ],
+      "key_grammar": [
+        "conditionnel de politesse"
+      ],
+      "translation_status": "full_text_translated"
+    },
+    {
+      "id": "u09-i",
+      "document_label": "I",
+      "title_fr": "Un monde de troc",
+      "type": "audio_transcript",
+      "content_origin": "source_summary",
+      "segments": [
+        {
+          "fr": "Une organisatrice explique le fonctionnement d’une Troc Party, où les participants échangent des objets sans les acheter.",
+          "en": "An organiser explains how a swap party works, where participants exchange items without buying them.",
+          "zh_tw": "主辦者說明以物易物聚會的運作。",
+          "content_origin": "source_summary"
+        }
+      ],
+      "key_grammar": [
+        "troc"
+      ],
+      "translation_status": "summary_only"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "u09-v001",
+      "category": "La consommation",
+      "fr": "le produit",
+      "en": "product",
+      "zh_tw": "產品",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u09-v002",
+      "category": "La consommation",
+      "fr": "l’achat",
+      "en": "purchase",
+      "zh_tw": "購買",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u09-v003",
+      "category": "La consommation",
+      "fr": "le consommateur, la consommatrice",
+      "en": "consumer",
+      "zh_tw": "消費者",
+      "part_of_speech": "noun",
+      "gender": "masculine/feminine"
+    },
+    {
+      "id": "u09-v004",
+      "category": "La consommation",
+      "fr": "le vendeur, la vendeuse",
+      "en": "seller",
+      "zh_tw": "賣家",
+      "part_of_speech": "noun",
+      "gender": "masculine/feminine"
+    },
+    {
+      "id": "u09-v005",
+      "category": "La consommation",
+      "fr": "l’acheteur, l’acheteuse",
+      "en": "buyer",
+      "zh_tw": "買家",
+      "part_of_speech": "noun",
+      "gender": "masculine/feminine"
+    },
+    {
+      "id": "u09-v006",
+      "category": "La consommation",
+      "fr": "neuf, neuve",
+      "en": "new",
+      "zh_tw": "全新的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u09-v007",
+      "category": "La consommation",
+      "fr": "d’occasion",
+      "en": "second-hand",
+      "zh_tw": "二手的",
+      "part_of_speech": "expression",
+      "gender": null
+    },
+    {
+      "id": "u09-v008",
+      "category": "La consommation",
+      "fr": "acheter",
+      "en": "to buy",
+      "zh_tw": "買",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u09-v009",
+      "category": "La consommation",
+      "fr": "vendre",
+      "en": "to sell",
+      "zh_tw": "賣",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u09-v010",
+      "category": "La consommation",
+      "fr": "payer",
+      "en": "to pay",
+      "zh_tw": "付款",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u09-v011",
+      "category": "La consommation",
+      "fr": "négocier",
+      "en": "to negotiate",
+      "zh_tw": "議價",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u09-v012",
+      "category": "La consommation",
+      "fr": "économiser",
+      "en": "to save",
+      "zh_tw": "節省",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u09-v013",
+      "category": "La consommation",
+      "fr": "emprunter",
+      "en": "to borrow",
+      "zh_tw": "借入",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u09-v014",
+      "category": "La consommation",
+      "fr": "prêter",
+      "en": "to lend",
+      "zh_tw": "借出",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u09-v015",
+      "category": "La consommation",
+      "fr": "louer",
+      "en": "to rent",
+      "zh_tw": "租用",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u09-v016",
+      "category": "La consommation",
+      "fr": "échanger",
+      "en": "to exchange",
+      "zh_tw": "交換",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u09-v017",
+      "category": "La consommation",
+      "fr": "partager",
+      "en": "to share",
+      "zh_tw": "分享",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u09-v018",
+      "category": "La consommation",
+      "fr": "donner",
+      "en": "to give",
+      "zh_tw": "給予",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u09-v019",
+      "category": "La consommation",
+      "fr": "jeter",
+      "en": "to throw away",
+      "zh_tw": "丟棄",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u09-v020",
+      "category": "La consommation",
+      "fr": "le troc",
+      "en": "barter",
+      "zh_tw": "以物易物",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u09-v021",
+      "category": "La consommation",
+      "fr": "la dépense",
+      "en": "expense",
+      "zh_tw": "開銷",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u09-v022",
+      "category": "La consommation",
+      "fr": "le prix",
+      "en": "price",
+      "zh_tw": "價格",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u09-v023",
+      "category": "La consommation",
+      "fr": "le vêtement",
+      "en": "clothing item",
+      "zh_tw": "衣物",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u09-v024",
+      "category": "Le travail manuel",
+      "fr": "le bricolage",
+      "en": "DIY",
+      "zh_tw": "居家修繕",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u09-v025",
+      "category": "Le travail manuel",
+      "fr": "bricoler",
+      "en": "to do DIY",
+      "zh_tw": "做修繕",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u09-v026",
+      "category": "Le travail manuel",
+      "fr": "le fait maison",
+      "en": "homemade goods",
+      "zh_tw": "自製品",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u09-v027",
+      "category": "Le travail manuel",
+      "fr": "le bois",
+      "en": "wood",
+      "zh_tw": "木材",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u09-v028",
+      "category": "Le travail manuel",
+      "fr": "le métal",
+      "en": "metal",
+      "zh_tw": "金屬",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u09-v029",
+      "category": "Le travail manuel",
+      "fr": "le tissu",
+      "en": "fabric",
+      "zh_tw": "布料",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u09-v030",
+      "category": "Le travail manuel",
+      "fr": "le plastique",
+      "en": "plastic",
+      "zh_tw": "塑膠",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u09-v031",
+      "category": "Le travail manuel",
+      "fr": "le matériel",
+      "en": "equipment",
+      "zh_tw": "器材",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u09-v032",
+      "category": "Le travail manuel",
+      "fr": "l’outil",
+      "en": "tool",
+      "zh_tw": "工具",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u09-v033",
+      "category": "Le travail manuel",
+      "fr": "le marteau",
+      "en": "hammer",
+      "zh_tw": "鎚子",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u09-v034",
+      "category": "Le travail manuel",
+      "fr": "le tournevis",
+      "en": "screwdriver",
+      "zh_tw": "螺絲起子",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u09-v035",
+      "category": "Le travail manuel",
+      "fr": "la perceuse",
+      "en": "drill",
+      "zh_tw": "電鑽",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u09-v036",
+      "category": "Le travail manuel",
+      "fr": "le clou",
+      "en": "nail",
+      "zh_tw": "釘子",
+      "part_of_speech": "noun",
+      "gender": "masculine"
+    },
+    {
+      "id": "u09-v037",
+      "category": "Le travail manuel",
+      "fr": "la vis",
+      "en": "screw",
+      "zh_tw": "螺絲",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u09-v038",
+      "category": "Le travail manuel",
+      "fr": "la panne",
+      "en": "breakdown",
+      "zh_tw": "故障",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u09-v039",
+      "category": "Le travail manuel",
+      "fr": "la pièce",
+      "en": "part",
+      "zh_tw": "零件",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u09-v040",
+      "category": "Le travail manuel",
+      "fr": "la réparation",
+      "en": "repair",
+      "zh_tw": "修理",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u09-v041",
+      "category": "Le travail manuel",
+      "fr": "réparer",
+      "en": "to repair",
+      "zh_tw": "修理",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "u09-v042",
+      "category": "Le travail manuel",
+      "fr": "cassé",
+      "en": "broken",
+      "zh_tw": "壞掉的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "u09-v043",
+      "category": "Le travail manuel",
+      "fr": "le technicien, la technicienne",
+      "en": "technician",
+      "zh_tw": "技術人員",
+      "part_of_speech": "noun",
+      "gender": "masculine/feminine"
+    },
+    {
+      "id": "u09-v044",
+      "category": "Le travail manuel",
+      "fr": "la bricothèque",
+      "en": "tool library",
+      "zh_tw": "工具借用站",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u09-v045",
+      "category": "Le travail manuel",
+      "fr": "la couture",
+      "en": "sewing",
+      "zh_tw": "縫紉",
+      "part_of_speech": "noun",
+      "gender": "feminine"
+    },
+    {
+      "id": "u09-v046",
+      "category": "Le travail manuel",
+      "fr": "coudre",
+      "en": "to sew",
+      "zh_tw": "縫",
+      "part_of_speech": "verb",
+      "gender": null
+    }
+  ],
+  "expressions": [
+    {
+      "id": "u09-e001",
+      "fr": "acheter d’occasion",
+      "en": "to buy second-hand",
+      "zh_tw": "購買二手",
+      "example": {
+        "fr": "J’achète mes meubles d’occasion.",
+        "en": "I buy my furniture second-hand.",
+        "zh_tw": "我買二手家具。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u09-e002",
+      "fr": "être en panne",
+      "en": "to be broken down",
+      "zh_tw": "故障",
+      "example": {
+        "fr": "La machine est en panne.",
+        "en": "The machine has broken down.",
+        "zh_tw": "機器故障了。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u09-e003",
+      "fr": "changer une pièce",
+      "en": "to replace a part",
+      "zh_tw": "換零件",
+      "example": {
+        "fr": "Il faut changer une pièce.",
+        "en": "A part needs replacing.",
+        "zh_tw": "需要換零件。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u09-e004",
+      "fr": "faire des économies",
+      "en": "to save money",
+      "zh_tw": "省錢",
+      "example": {
+        "fr": "On fait des économies en réparant.",
+        "en": "We save money by repairing things.",
+        "zh_tw": "透過修理可以省錢。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u09-e005",
+      "fr": "rendre service à",
+      "en": "to do someone a favour",
+      "zh_tw": "幫忙",
+      "example": {
+        "fr": "Je peux te rendre service.",
+        "en": "I can do you a favour.",
+        "zh_tw": "我可以幫你。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u09-e006",
+      "fr": "à la place de",
+      "en": "instead of",
+      "zh_tw": "取代、而非",
+      "example": {
+        "fr": "Je répare à la place d’acheter.",
+        "en": "I repair instead of buying.",
+        "zh_tw": "我修理而不是購買。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "u09-e007",
+      "fr": "être intéressé par",
+      "en": "to be interested in",
+      "zh_tw": "對…感興趣",
+      "example": {
+        "fr": "Je suis intéressée par votre offre.",
+        "en": "I’m interested in your offer.",
+        "zh_tw": "我對您的提議感興趣。"
+      },
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "communication": [
+    {
+      "id": "u09-c01",
+      "function_fr": "Exprimer un souhait, un désir",
+      "function_zh_tw": "表達願望",
+      "patterns": [
+        {
+          "fr": "J’aimerais consommer moins.",
+          "en": "I would like to consume less.",
+          "zh_tw": "我想減少消費。"
+        },
+        {
+          "fr": "Je souhaiterais participer.",
+          "en": "I would like to take part.",
+          "zh_tw": "我希望參與。"
+        }
+      ]
+    },
+    {
+      "id": "u09-c02",
+      "function_fr": "Donner un conseil",
+      "function_zh_tw": "提供建議",
+      "patterns": [
+        {
+          "fr": "Tu pourrais acheter d’occasion.",
+          "en": "You could buy second-hand.",
+          "zh_tw": "你可以買二手的。"
+        },
+        {
+          "fr": "À ta place, je réparerais cet objet.",
+          "en": "If I were you, I would repair this item.",
+          "zh_tw": "如果我是你會修理它。"
+        }
+      ]
+    },
+    {
+      "id": "u09-c03",
+      "function_fr": "Demander et proposer un service",
+      "function_zh_tw": "請求與提供服務",
+      "patterns": [
+        {
+          "fr": "Pourriez-vous m’expliquer ?",
+          "en": "Could you explain it to me?",
+          "zh_tw": "您能解釋給我聽嗎？"
+        },
+        {
+          "fr": "Je pourrais vous aider.",
+          "en": "I could help you.",
+          "zh_tw": "我可以幫您。"
+        }
+      ]
+    }
+  ]
+}
