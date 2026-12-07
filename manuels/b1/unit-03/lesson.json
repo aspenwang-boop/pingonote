@@ -1,0 +1,2586 @@
+{
+  "schema_version": "1.0.0",
+  "unit_id": "03",
+  "title_fr": "Cultivons les arts",
+  "level": "B1",
+  "learning_objectives": [
+    "說明原因與選擇",
+    "尋求與提供建議",
+    "表達觀點",
+    "描述劇情",
+    "談論藝術作品"
+  ],
+  "grammar": [
+    {
+      "id": "b1-u03-g01",
+      "title_fr": "Le conditionnel présent",
+      "title_en": "Present conditional",
+      "title_zh_tw": "現在條件式",
+      "explanation_zh_tw": "用於禮貌請求、可能性、願望、建議、推測及想像情境。詞幹同 futur simple。",
+      "rules": [
+        {
+          "pattern": "radical du futur + -ais, -ais, -ait, -ions, -iez, -aient",
+          "explanation_zh_tw": "用於禮貌請求、可能性、願望、建議、推測及想像情境。詞幹同 futur simple。"
+        },
+        {
+          "pattern": "être → ser- ; avoir → aur- ; aller → ir- ; faire → fer- ; pouvoir → pourr- ; devoir → devr- ; vouloir → voudr- ; savoir → saur-",
+          "explanation_zh_tw": "不規則詞幹加同樣詞尾。si + imparfait，主要子句用 conditionnel présent。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Pourriez-vous m’aider ?",
+          "en": "Could you help me?",
+          "zh_tw": "您能幫我嗎？",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "Pourriez"
+            }
+          ]
+        },
+        {
+          "fr": "J’aimerais voir cette exposition.",
+          "en": "I would like to see this exhibition.",
+          "zh_tw": "我想看這個展覽。",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "aimerais"
+            }
+          ]
+        },
+        {
+          "fr": "Tu devrais réserver.",
+          "en": "You should book.",
+          "zh_tw": "你應該預訂。",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "devrais"
+            }
+          ]
+        },
+        {
+          "fr": "Si j’avais le temps, j’irais au festival.",
+          "en": "If I had time, I would go to the festival.",
+          "zh_tw": "如果我有時間，我就會去音樂節。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Si"
+            },
+            {
+              "kind": "form",
+              "text": "avais"
+            },
+            {
+              "kind": "form",
+              "text": "irais"
+            }
+          ]
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Si j’aurais le temps…",
+          "correct": "Si j’avais le temps…",
+          "why_zh_tw": "假設條件的 si 子句使用 imparfait。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u03-g02",
+      "title_fr": "La restriction",
+      "title_en": "Restriction",
+      "title_zh_tw": "限制表達",
+      "explanation_zh_tw": "ne…que = seulement / uniquement，表示只有，不是真正否定。",
+      "rules": [
+        {
+          "pattern": "ne + verbe + que + élément limité",
+          "explanation_zh_tw": "ne…que = seulement / uniquement，表示只有，不是真正否定。"
+        },
+        {
+          "pattern": "ne + pronom + auxiliaire + que + complément",
+          "explanation_zh_tw": "que 放在被限定的元素前；複合時態依限制對象而定。"
+        },
+        {
+          "pattern": "ne + infinitif + que ; n’y + infinitif + que",
+          "explanation_zh_tw": "限制句用在不定詞時，ne 放在不定詞前；若有 y，放在 ne 與動詞之間。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Je ne bois que de l’eau.",
+          "en": "I only drink water.",
+          "zh_tw": "我只喝水。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "ne"
+            },
+            {
+              "kind": "structure",
+              "text": "que"
+            }
+          ]
+        },
+        {
+          "fr": "Je n’en ai acheté qu’un.",
+          "en": "I bought only one.",
+          "zh_tw": "我只買了一個。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "n’"
+            },
+            {
+              "kind": "structure",
+              "text": "qu’"
+            }
+          ]
+        },
+        {
+          "fr": "Elle ne viendra que demain.",
+          "en": "She will only come tomorrow.",
+          "zh_tw": "她明天才來。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "ne"
+            },
+            {
+              "kind": "structure",
+              "text": "que"
+            }
+          ]
+        },
+        {
+          "fr": "Je pense n’y aller qu’une fois par mois.",
+          "en": "I think I’ll only go there once a month.",
+          "zh_tw": "我想我每月只會去那裡一次。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "n’"
+            },
+            {
+              "kind": "structure",
+              "text": "qu’"
+            }
+          ]
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Je ne bois pas que de l’eau. (si on veut dire only)",
+          "correct": "Je ne bois que de l’eau.",
+          "why_zh_tw": "pas que 意為不只是，與限制句不同。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u03-g03",
+      "title_fr": "La cause et la conséquence",
+      "title_en": "Cause and consequence",
+      "title_zh_tw": "原因與結果",
+      "explanation_zh_tw": "parce que 一般原因；puisque 已知或顯然原因；comme 放句首；car 偏書面。",
+      "rules": [
+        {
+          "pattern": "parce que, car, puisque, comme, étant donné que + indicatif",
+          "explanation_zh_tw": "parce que 一般原因；puisque 已知或顯然原因；comme 放句首；car 偏書面。"
+        },
+        {
+          "pattern": "à cause de, grâce à, en raison de, étant donné + nom",
+          "explanation_zh_tw": "à cause de 常偏負面；grâce à 常偏正面；en raison de 中性正式。"
+        },
+        {
+          "pattern": "donc, alors, c’est pourquoi, par conséquent, du coup, ce qui fait que",
+          "explanation_zh_tw": "表達結果；du coup 常用於口語。"
+        },
+        {
+          "pattern": "être à l’origine de / s’expliquer par / étant donné",
+          "explanation_zh_tw": "être à l’origine de 表示造成結果的原因；s’expliquer par 表示由……解釋；étant donné 作連接語時通常不變化。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Comme il pleuvait, nous sommes restés chez nous.",
+          "en": "As it was raining, we stayed home.",
+          "zh_tw": "因為下雨，我們留在家。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Comme"
+            }
+          ]
+        },
+        {
+          "fr": "Grâce à toi, j’ai réussi.",
+          "en": "Thanks to you, I succeeded.",
+          "zh_tw": "多虧你，我成功了。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Grâce à"
+            }
+          ]
+        },
+        {
+          "fr": "Le train est annulé ; par conséquent, nous serons en retard.",
+          "en": "The train is cancelled; consequently, we will be late.",
+          "zh_tw": "火車取消，因此我們會遲到。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "par conséquent"
+            }
+          ]
+        },
+        {
+          "fr": "Le retard s’explique par la grève.",
+          "en": "The delay is explained by the strike.",
+          "zh_tw": "延誤是罷工造成的。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "s’explique par"
+            }
+          ]
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Grâce à il est venu…",
+          "correct": "Grâce à son aide… / Parce qu’il est venu…",
+          "why_zh_tw": "grâce à 接名詞，不接完整子句。"
+        }
+      ]
+    }
+  ],
+  "readings": [
+    {
+      "id": "b1-u03-a",
+      "document_label": "A",
+      "title_fr": "Les festivals soufflent le show et le froid",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Des litres d’eau déversés pour rafraîchir les spectateurs alors qu’au même moment les agriculteurs des environs sont, eux, rationnés* : les images du Hellfest, le festival de metal qui s’est tenu en juin dernier à Clisson (Loire-Atlantique), ont choqué. D’autant que « cette manifestation fait arracher des mètres carrés de vignes pour pouvoir accueillir le public », dénonce Cyril Delfosse, fondateur du Bureau des acclimatations, une organisation dédiée à la transformation écologique des organisations culturelles. Refus de l’avion Le Sarcus festival (Indre-et-Loire), dédié à la musique électro, interdit aux artistes tout déplacement en avion. « Ils viennent en train de Grande-Bretagne, de Belgique, d’Italie », nous explique Noé Thoraval, dont l’agence Bleue nuit produit ce festival. Responsabilité écologique et programmation artistique sont ici étroitement liées. Il s’agit de privilégier une dimension plus locale, quitte à faire l’impasse sur des artistes vivant en dehors d’Europe de l’Ouest. Sensibilisation En matière d’alimentation, certaines manifestations commencent à faire davantage attention à l’impact écologique. Au festival de théâtre de Gavarnie (Hautes-Pyrénées), « nous avons repris la gestion en direct de la restauration, ce qui nous permet d’avoir la main et de fonctionner en circuit court. Et surtout nous avons simplifié l’offre pour éviter le gâchis alimentaire », explique Nassim Ourami, son directeur technique, avant d’insister : « Comme nous sommes situés dans le parc national des Pyrénées, nous devons encore plus être porteurs d’un message écologique. » Modèle des gros festivals à revoir Ces derniers sont de plus en plus mis à contribution. Au festival Arte Flamenco (Landes), en marge des spectacles, des débats sont organisés sur la question de l’écologie : « Il faut profiter du temps du festival pour questionner nos comportements. Nous avons un rôle à jouer dans l’éducation à l’environnement », explique son directeur Lionel Niedzwiecki. Au Sarcus, les spectateurs ne peuvent pas utiliser leurs téléphones portables. Ils doivent mettre leur appareil dans une pochette zippée, et ne peuvent l’ouvrir que dans un seul point du festival, pour des appels d’urgence. « La sobriété numérique nous semble cruciale pour le monde culturel, d’autant plus au moment où certains veulent nous faire croire que l’avenir de notre secteur sera sur le métavers », souligne Noé Thoraval, avant de préciser : « Notre festival accueille 3 000 spectateurs. On peut donc fonctionner comme un laboratoire ».",
+          "en": "Litres of water were poured out to cool spectators, while farmers in the surrounding area were being rationed at the very same time: images of Hellfest, the metal festival held last June in Clisson (Loire-Atlantique), caused shock. All the more so because, according to Cyril Delfosse, founder of the Bureau des acclimatations, an organisation dedicated to the ecological transformation of cultural organisations, the event has square metres of vineyards uprooted to accommodate the public. Refusing air travel: the Sarcus electronic music festival (Indre-et-Loire) prohibits artists from travelling by plane. “They come by train from Britain, Belgium and Italy,” explains Noé Thoraval, whose agency Bleue nuit produces the festival. Environmental responsibility and artistic programming are closely linked here. The idea is to favour a more local dimension, even if it means doing without artists living outside Western Europe. Raising awareness: with regard to food, some events are starting to pay more attention to their environmental impact. At the Gavarnie theatre festival (Hautes-Pyrénées), “we have taken direct control of catering again, allowing us to stay in charge and use short supply chains. Above all, we have simplified the menu to avoid food waste,” explains technical director Nassim Ourami, emphasising: “Since we are in the Pyrenees national park, we must convey an ecological message even more strongly.” The major festival model needs rethinking. These festivals are increasingly called upon to contribute. At the Arte Flamenco festival (Landes), alongside the performances, discussions are organised on ecology: “We must use the festival as an opportunity to question our behaviour. We have a role to play in environmental education,” explains director Lionel Niedzwiecki. At Sarcus, spectators cannot use mobile phones. They have to put their devices in zipped pouches and can open them only at one point in the festival, for emergency calls. “Digital restraint seems crucial to the cultural world, particularly when some people want us to believe our sector’s future lies in the metaverse,” says Noé Thoraval, adding: “Our festival welcomes 3,000 spectators, so we can operate like a laboratory.”",
+          "zh_tw": "從用水、交通到餐飲，節慶活動面臨環境責任；quitte à＝即使必須付出某種代價。 節慶可用來推廣環境教育，並限制手機使用以實踐數位節制。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread",
+      "pairs": [
+        [
+          "Des litres d’eau déversés pour rafraîchir les spectateurs alors qu’au même moment les agriculteurs des environs sont, eux, rationnés* : les images du Hellfest, le festival de metal qui s’est tenu en juin dernier à Clisson (Loire-Atlantique), ont choqué. D’autant que « cette manifestation fait arracher des mètres carrés de vignes pour pouvoir accueillir le public », dénonce Cyril Delfosse, fondateur du Bureau des acclimatations, une organisation dédiée à la transformation écologique des organisations culturelles. Refus de l’avion Le Sarcus festival (Indre-et-Loire), dédié à la musique électro, interdit aux artistes tout déplacement en avion. « Ils viennent en train de Grande-Bretagne, de Belgique, d’Italie », nous explique Noé Thoraval, dont l’agence Bleue nuit produit ce festival. Responsabilité écologique et programmation artistique sont ici étroitement liées. Il s’agit de privilégier une dimension plus locale, quitte à faire l’impasse sur des artistes vivant en dehors d’Europe de l’Ouest. Sensibilisation En matière d’alimentation, certaines manifestations commencent à faire davantage attention à l’impact écologique. Au festival de théâtre de Gavarnie (Hautes-Pyrénées), « nous avons repris la gestion en direct de la restauration, ce qui nous permet d’avoir la main et de fonctionner en circuit court. Et surtout nous avons simplifié l’offre pour éviter le gâchis alimentaire », explique Nassim Ourami, son directeur technique, avant d’insister : « Comme nous sommes situés dans le parc national des Pyrénées, nous devons encore plus être porteurs d’un message écologique. » Modèle des gros festivals à revoir Ces derniers sont de plus en plus mis à contribution. Au festival Arte Flamenco (Landes), en marge des spectacles, des débats sont organisés sur la question de l’écologie : « Il faut profiter du temps du festival pour questionner nos comportements. Nous avons un rôle à jouer dans l’éducation à l’environnement », explique son directeur Lionel Niedzwiecki. Au Sarcus, les spectateurs ne peuvent pas utiliser leurs téléphones portables. Ils doivent mettre leur appareil dans une pochette zippée, et ne peuvent l’ouvrir que dans un seul point du festival, pour des appels d’urgence. « La sobriété numérique nous semble cruciale pour le monde culturel, d’autant plus au moment où certains veulent nous faire croire que l’avenir de notre secteur sera sur le métavers », souligne Noé Thoraval, avant de préciser : « Notre festival accueille 3 000 spectateurs. On peut donc fonctionner comme un laboratoire ».",
+          "Litres of water were poured out to cool spectators, while farmers in the surrounding area were being rationed at the very same time: images of Hellfest, the metal festival held last June in Clisson (Loire-Atlantique), caused shock. All the more so because, according to Cyril Delfosse, founder of the Bureau des acclimatations, an organisation dedicated to the ecological transformation of cultural organisations, the event has square metres of vineyards uprooted to accommodate the public. Refusing air travel: the Sarcus electronic music festival (Indre-et-Loire) prohibits artists from travelling by plane. “They come by train from Britain, Belgium and Italy,” explains Noé Thoraval, whose agency Bleue nuit produces the festival. Environmental responsibility and artistic programming are closely linked here. The idea is to favour a more local dimension, even if it means doing without artists living outside Western Europe. Raising awareness: with regard to food, some events are starting to pay more attention to their environmental impact. At the Gavarnie theatre festival (Hautes-Pyrénées), “we have taken direct control of catering again, allowing us to stay in charge and use short supply chains. Above all, we have simplified the menu to avoid food waste,” explains technical director Nassim Ourami, emphasising: “Since we are in the Pyrenees national park, we must convey an ecological message even more strongly.” The major festival model needs rethinking. These festivals are increasingly called upon to contribute. At the Arte Flamenco festival (Landes), alongside the performances, discussions are organised on ecology: “We must use the festival as an opportunity to question our behaviour. We have a role to play in environmental education,” explains director Lionel Niedzwiecki. At Sarcus, spectators cannot use mobile phones. They have to put their devices in zipped pouches and can open them only at one point in the festival, for emergency calls. “Digital restraint seems crucial to the cultural world, particularly when some people want us to believe our sector’s future lies in the metaverse,” says Noé Thoraval, adding: “Our festival welcomes 3,000 spectators, so we can operate like a laboratory.”"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Des litres d’eau déversés pour rafraîchir les spectateurs alors qu’au même moment les agriculteurs des environs sont, eux, rationnés* : les images du Hellfest, le festival de metal qui s’est tenu en juin dernier à Clisson (Loire-Atlantique), ont choqué. ",
+            "Litres of water were poured out to cool spectators, while farmers in the surrounding area were being rationed at the very same time: images of Hellfest, the metal festival held last June in Clisson (Loire-Atlantique), caused shock. "
+          ],
+          [
+            "D’autant que « cette manifestation fait arracher des mètres carrés de vignes pour pouvoir accueillir le public », dénonce Cyril Delfosse, fondateur du Bureau des acclimatations, une organisation dédiée à la transformation écologique des organisations culturelles. ",
+            "All the more so because, according to Cyril Delfosse, founder of the Bureau des acclimatations, an organisation dedicated to the ecological transformation of cultural organisations, the event has square metres of vineyards uprooted to accommodate the public. "
+          ],
+          [
+            "Refus de l’avion Le Sarcus festival (Indre-et-Loire), dédié à la musique électro, interdit aux artistes tout déplacement en avion. ",
+            "Refusing air travel: the Sarcus electronic music festival (Indre-et-Loire) prohibits artists from travelling by plane. "
+          ],
+          [
+            "« Ils viennent en train de Grande-Bretagne, de Belgique, d’Italie », nous explique Noé Thoraval, dont l’agence Bleue nuit produit ce festival. ",
+            "“They come by train from Britain, Belgium and Italy,” explains Noé Thoraval, whose agency Bleue nuit produces the festival. "
+          ],
+          [
+            "Responsabilité écologique et programmation artistique sont ici étroitement liées. ",
+            "Environmental responsibility and artistic programming are closely linked here. "
+          ],
+          [
+            "Il s’agit de privilégier une dimension plus locale, quitte à faire l’impasse sur des artistes vivant en dehors d’Europe de l’Ouest. ",
+            "The idea is to favour a more local dimension, even if it means doing without artists living outside Western Europe. "
+          ],
+          [
+            "Sensibilisation En matière d’alimentation, certaines manifestations commencent à faire davantage attention à l’impact écologique. ",
+            "Raising awareness: with regard to food, some events are starting to pay more attention to their environmental impact. "
+          ],
+          [
+            "Au festival de théâtre de Gavarnie (Hautes-Pyrénées), « nous avons repris la gestion en direct de la restauration, ce qui nous permet d’avoir la main et de fonctionner en circuit court. ",
+            "At the Gavarnie theatre festival (Hautes-Pyrénées), “we have taken direct control of catering again, allowing us to stay in charge and use short supply chains. "
+          ],
+          [
+            "Et surtout nous avons simplifié l’offre pour éviter le gâchis alimentaire », explique Nassim Ourami, son directeur technique, avant d’insister : « Comme nous sommes situés dans le parc national des Pyrénées, nous devons encore plus être porteurs d’un message écologique. » ",
+            "Above all, we have simplified the menu to avoid food waste,” explains technical director Nassim Ourami, emphasising: “Since we are in the Pyrenees national park, we must convey an ecological message even more strongly.” "
+          ],
+          [
+            "Modèle des gros festivals à revoir ",
+            "The major festival model needs rethinking. "
+          ],
+          [
+            "Ces derniers sont de plus en plus mis à contribution. ",
+            "These festivals are increasingly called upon to contribute. "
+          ],
+          [
+            "Au festival Arte Flamenco (Landes), en marge des spectacles, des débats sont organisés sur la question de l’écologie : « Il faut profiter du temps du festival pour questionner nos comportements. ",
+            "At the Arte Flamenco festival (Landes), alongside the performances, discussions are organised on ecology: “We must use the festival as an opportunity to question our behaviour. "
+          ],
+          [
+            "Nous avons un rôle à jouer dans l’éducation à l’environnement », explique son directeur Lionel Niedzwiecki. ",
+            "We have a role to play in environmental education,” explains director Lionel Niedzwiecki. "
+          ],
+          [
+            "Au Sarcus, les spectateurs ne peuvent pas utiliser leurs téléphones portables. ",
+            "At Sarcus, spectators cannot use mobile phones. "
+          ],
+          [
+            "Ils doivent mettre leur appareil dans une pochette zippée, et ne peuvent l’ouvrir que dans un seul point du festival, pour des appels d’urgence. ",
+            "They have to put their devices in zipped pouches and can open them only at one point in the festival, for emergency calls. "
+          ],
+          [
+            "« La sobriété numérique nous semble cruciale pour le monde culturel, d’autant plus au moment où certains veulent nous faire croire que l’avenir de notre secteur sera sur le métavers », souligne Noé Thoraval, avant de préciser : « ",
+            "“Digital restraint seems crucial to the cultural world, particularly when some people want us to believe our sector’s future lies in the metaverse,” says Noé Thoraval, adding: “"
+          ],
+          [
+            "Notre festival accueille 3 000 spectateurs. ",
+            "Our festival welcomes 3,000 spectators, "
+          ],
+          [
+            "On peut donc fonctionner comme un laboratoire ».",
+            "so we can operate like a laboratory.”"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u03-b",
+      "document_label": "B",
+      "title_fr": "La francophonie en fête",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Charlotte : Allô ! Mariam ? C’est Charlotte, ça va ?",
+          "en": "Charlotte : Hello! Mariam? It's Charlotte. How are you?",
+          "zh_tw": "Charlotte : 喂！Mariam 嗎？我是 Charlotte，你好嗎？",
+          "speaker": "Charlotte"
+        },
+        {
+          "fr": "Mariam : Ah salut Charlotte, comment vas-tu ?",
+          "en": "Mariam : Oh, hi Charlotte, how are you?",
+          "zh_tw": "Mariam : 嗨，你好嗎？",
+          "speaker": "Mariam"
+        },
+        {
+          "fr": "Charlotte : Très bien ! Tu es au courant pour le festival de la francophonie ? Le programme est enfin sorti !",
+          "en": "Charlotte : Very well! Have you heard about the Francophonie festival? The program is finally out!",
+          "zh_tw": "Charlotte : 法語文化節的節目表終於公布了。",
+          "speaker": "Charlotte"
+        },
+        {
+          "fr": "Mariam : Ah oui, j’ai vu une affiche hier dans la rue. C’est dommage qu’il n’y ait pas de troupe de théâtre cette année. Tu te souviens de la pièce de Molière l’année dernière ? J’avais adoré ! Du lever de rideau à la fin.",
+          "en": "Mariam : Oh yes, I saw a poster in the street yesterday. It's a shame there isn't a theatre company this year. Do you remember last year's Molière play? I loved it! From the moment the curtain rose to the end.",
+          "zh_tw": "Mariam : 今年沒有劇團很可惜，她很喜歡去年的莫里哀戲劇。",
+          "speaker": "Mariam"
+        },
+        {
+          "fr": "Charlotte : C’est vrai ! Mais bon, le programme est quand même varié, il y en a pour tous les goûts. Ça te dirait d’y faire un tour ?",
+          "en": "Charlotte : True! Still, the program is varied, with something for everyone. Would you like to go and have a look?",
+          "zh_tw": "Charlotte : 節目仍很豐富，要不要去逛逛？",
+          "speaker": "Charlotte"
+        },
+        {
+          "fr": "Mariam : Volontiers. Qu’est-ce que tu voudrais aller voir ? Et surtout, qu’est-ce que tu me conseilles d’aller voir ?",
+          "en": "Mariam : I'd love to. What would you like to see? And above all, what would you recommend I see?",
+          "zh_tw": "Mariam : 很樂意。你想看什麼？又推薦我看什麼？",
+          "speaker": "Mariam"
+        },
+        {
+          "fr": "Charlotte : Ben, surtout le concert de samedi, j’aime beaucoup Ours et Natasha St-Pier, je l’ai vue sur scène l’été dernier et c’était vraiment bien, elle avait reçu des tonnerres d’applaudissements. J’avais même pu lui parler grâce à un ami qui s’occupait de l’éclairage du concert. Il m’avait fait visiter les coulisses. C’était génial ! Il y a aussi Bassey Ebong. Je ne connais pas mais je suis curieuse de découvrir.",
+          "en": "Charlotte : Well, especially Saturday's concert. I really like Ours and Natasha St-Pier. I saw her onstage last summer and it was really good; she received thunderous applause. I had even been able to speak to her thanks to a friend who handled the lighting at the concert. He had shown me backstage. It was great! There's also Bassey Ebong. I don't know him, but I'm curious to discover him.",
+          "zh_tw": "Charlotte : 她特別想看週六演唱會，曾透過負責燈光的朋友參觀後台、與歌手交談。",
+          "speaker": "Charlotte"
+        },
+        {
+          "fr": "Mariam : Ah, super ! Par contre j’aimerais aussi aller au concert du vendredi, je ne sais pas quelles seront les œuvres jouées mais il y aura deux orchestres philharmoniques, c’est vraiment une occasion en or d’écouter de la grande musique.",
+          "en": "Mariam : Oh, great! But I'd also like to go to Friday's concert. I don't know which works will be played, but there will be two philharmonic orchestras. It's a golden opportunity to listen to great music.",
+          "zh_tw": "Mariam : 週五有兩個愛樂樂團，是欣賞古典音樂的絕佳機會。",
+          "speaker": "Mariam"
+        },
+        {
+          "fr": "Charlotte : Mouais, moi c’est pas trop mon style la musique classique. Tu ferais mieux d’y aller avec quelqu’un qui aime ça. Marthe, peut-être ?",
+          "en": "Charlotte : Well, classical music isn't really my thing. You'd be better off going with someone who likes it. Marthe, maybe?",
+          "zh_tw": "Charlotte : 古典樂不是我的菜，你最好找喜歡的人一起去。",
+          "speaker": "Charlotte"
+        },
+        {
+          "fr": "Mariam : Ok, j’ai compris. Je vais voir s’il reste des places au premier rang, ça change tout quand on voit les instruments de près. Et puis ben nous, on peut se retrouver samedi soir avant les concerts.",
+          "en": "Mariam : Okay, I get it. I'll see if there are any front-row seats left; being able to see the instruments up close makes all the difference. Then the two of us can meet on Saturday evening before the concerts.",
+          "zh_tw": "Mariam : 我看看前排還有沒有位子，週六演唱會前再碰面。",
+          "speaker": "Mariam"
+        },
+        {
+          "fr": "Charlotte : Super ! Tu as vu qu’il y a aussi des animations ? Les vols de rapaces, ça pourrait t’intéresser, toi qui adores les oiseaux. Pourquoi tu n’emmènes pas tes neveux ?",
+          "en": "Charlotte : Great! Did you see there are other activities too? The birds of prey flying displays might interest you, since you love birds. Why don't you take your nephews?",
+          "zh_tw": "Charlotte : 有猛禽飛行表演，或許可以帶姪子去。",
+          "speaker": "Charlotte"
+        },
+        {
+          "fr": "Mariam : Ah oui, ça leur plairait certainement.",
+          "en": "Mariam : Oh yes, they'd certainly like that.",
+          "zh_tw": "Mariam : 他們一定會喜歡。",
+          "speaker": "Mariam"
+        },
+        {
+          "fr": "Charlotte : Pour le concert classique, à ta place, je me dépêcherais, il paraît que les places se sont vendues très vite l’année dernière. Pourtant c’est assez cher.",
+          "en": "Charlotte : As for the classical concert, if I were you, I'd hurry. Apparently the seats sold very quickly last year, even though they're quite expensive.",
+          "zh_tw": "Charlotte : 如果我是你會趕快買票，即使票價高，去年也很快售完。",
+          "speaker": "Charlotte"
+        },
+        {
+          "fr": "Mariam : Dans un monde idéal, les événements culturels seraient gratuits...",
+          "en": "Mariam : In an ideal world, cultural events would be free...",
+          "zh_tw": "Mariam : 理想世界裡文化活動應該免費。",
+          "speaker": "Mariam"
+        },
+        {
+          "fr": "Charlotte : Au fait, ça t’ennuierait de t’occuper des places pour nous deux ? Je vais être assez occupée ces jours-ci. Pour les concerts de samedi je veux dire.",
+          "en": "Charlotte : By the way, would you mind taking care of the tickets for both of us? I'm going to be quite busy over the next few days. I mean for Saturday's concerts.",
+          "zh_tw": "Charlotte : 可以幫我們兩個買週六的票嗎？我最近會很忙。",
+          "speaker": "Charlotte"
+        },
+        {
+          "fr": "Mariam : Pas de problème. Je regarde ça et je te tiens au courant.",
+          "en": "Mariam : No problem. I'll look into it and keep you posted.",
+          "zh_tw": "Mariam : 沒問題，我確認後再通知你。",
+          "speaker": "Mariam"
+        },
+        {
+          "fr": "Charlotte : Et propose à Marthe de venir ! Au cas où elle serait intéressée par le festival !",
+          "en": "Charlotte : And ask Marthe to come! In case she's interested in the festival!",
+          "zh_tw": "Charlotte : 也邀請 Marthe，說不定她感興趣！",
+          "speaker": "Charlotte"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread",
+      "pairs": [
+        [
+          "Charlotte : Allô ! Mariam ? C’est Charlotte, ça va ?",
+          "Charlotte : Hello! Mariam? It's Charlotte. How are you?"
+        ],
+        [
+          "Mariam : Ah salut Charlotte, comment vas-tu ?",
+          "Mariam : Oh, hi Charlotte, how are you?"
+        ],
+        [
+          "Charlotte : Très bien ! Tu es au courant pour le festival de la francophonie ? Le programme est enfin sorti !",
+          "Charlotte : Very well! Have you heard about the Francophonie festival? The program is finally out!"
+        ],
+        [
+          "Mariam : Ah oui, j’ai vu une affiche hier dans la rue. C’est dommage qu’il n’y ait pas de troupe de théâtre cette année. Tu te souviens de la pièce de Molière l’année dernière ? J’avais adoré ! Du lever de rideau à la fin.",
+          "Mariam : Oh yes, I saw a poster in the street yesterday. It's a shame there isn't a theatre company this year. Do you remember last year's Molière play? I loved it! From the moment the curtain rose to the end."
+        ],
+        [
+          "Charlotte : C’est vrai ! Mais bon, le programme est quand même varié, il y en a pour tous les goûts. Ça te dirait d’y faire un tour ?",
+          "Charlotte : True! Still, the program is varied, with something for everyone. Would you like to go and have a look?"
+        ],
+        [
+          "Mariam : Volontiers. Qu’est-ce que tu voudrais aller voir ? Et surtout, qu’est-ce que tu me conseilles d’aller voir ?",
+          "Mariam : I'd love to. What would you like to see? And above all, what would you recommend I see?"
+        ],
+        [
+          "Charlotte : Ben, surtout le concert de samedi, j’aime beaucoup Ours et Natasha St-Pier, je l’ai vue sur scène l’été dernier et c’était vraiment bien, elle avait reçu des tonnerres d’applaudissements. J’avais même pu lui parler grâce à un ami qui s’occupait de l’éclairage du concert. Il m’avait fait visiter les coulisses. C’était génial ! Il y a aussi Bassey Ebong. Je ne connais pas mais je suis curieuse de découvrir.",
+          "Charlotte : Well, especially Saturday's concert. I really like Ours and Natasha St-Pier. I saw her onstage last summer and it was really good; she received thunderous applause. I had even been able to speak to her thanks to a friend who handled the lighting at the concert. He had shown me backstage. It was great! There's also Bassey Ebong. I don't know him, but I'm curious to discover him."
+        ],
+        [
+          "Mariam : Ah, super ! Par contre j’aimerais aussi aller au concert du vendredi, je ne sais pas quelles seront les œuvres jouées mais il y aura deux orchestres philharmoniques, c’est vraiment une occasion en or d’écouter de la grande musique.",
+          "Mariam : Oh, great! But I'd also like to go to Friday's concert. I don't know which works will be played, but there will be two philharmonic orchestras. It's a golden opportunity to listen to great music."
+        ],
+        [
+          "Charlotte : Mouais, moi c’est pas trop mon style la musique classique. Tu ferais mieux d’y aller avec quelqu’un qui aime ça. Marthe, peut-être ?",
+          "Charlotte : Well, classical music isn't really my thing. You'd be better off going with someone who likes it. Marthe, maybe?"
+        ],
+        [
+          "Mariam : Ok, j’ai compris. Je vais voir s’il reste des places au premier rang, ça change tout quand on voit les instruments de près. Et puis ben nous, on peut se retrouver samedi soir avant les concerts.",
+          "Mariam : Okay, I get it. I'll see if there are any front-row seats left; being able to see the instruments up close makes all the difference. Then the two of us can meet on Saturday evening before the concerts."
+        ],
+        [
+          "Charlotte : Super ! Tu as vu qu’il y a aussi des animations ? Les vols de rapaces, ça pourrait t’intéresser, toi qui adores les oiseaux. Pourquoi tu n’emmènes pas tes neveux ?",
+          "Charlotte : Great! Did you see there are other activities too? The birds of prey flying displays might interest you, since you love birds. Why don't you take your nephews?"
+        ],
+        [
+          "Mariam : Ah oui, ça leur plairait certainement.",
+          "Mariam : Oh yes, they'd certainly like that."
+        ],
+        [
+          "Charlotte : Pour le concert classique, à ta place, je me dépêcherais, il paraît que les places se sont vendues très vite l’année dernière. Pourtant c’est assez cher.",
+          "Charlotte : As for the classical concert, if I were you, I'd hurry. Apparently the seats sold very quickly last year, even though they're quite expensive."
+        ],
+        [
+          "Mariam : Dans un monde idéal, les événements culturels seraient gratuits...",
+          "Mariam : In an ideal world, cultural events would be free..."
+        ],
+        [
+          "Charlotte : Au fait, ça t’ennuierait de t’occuper des places pour nous deux ? Je vais être assez occupée ces jours-ci. Pour les concerts de samedi je veux dire.",
+          "Charlotte : By the way, would you mind taking care of the tickets for both of us? I'm going to be quite busy over the next few days. I mean for Saturday's concerts."
+        ],
+        [
+          "Mariam : Pas de problème. Je regarde ça et je te tiens au courant.",
+          "Mariam : No problem. I'll look into it and keep you posted."
+        ],
+        [
+          "Charlotte : Et propose à Marthe de venir ! Au cas où elle serait intéressée par le festival !",
+          "Charlotte : And ask Marthe to come! In case she's interested in the festival!"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Charlotte : Allô ! ",
+            "Charlotte : Hello! "
+          ],
+          [
+            "Mariam ? ",
+            "Mariam? "
+          ],
+          [
+            "C’est Charlotte, ",
+            "It's Charlotte. "
+          ],
+          [
+            "ça va ?",
+            "How are you?"
+          ]
+        ],
+        [
+          [
+            "Mariam : Ah salut Charlotte, comment vas-tu ?",
+            "Mariam : Oh, hi Charlotte, how are you?"
+          ]
+        ],
+        [
+          [
+            "Charlotte : Très bien ! ",
+            "Charlotte : Very well! "
+          ],
+          [
+            "Tu es au courant pour le festival de la francophonie ? ",
+            "Have you heard about the Francophonie festival? "
+          ],
+          [
+            "Le programme est enfin sorti !",
+            "The program is finally out!"
+          ]
+        ],
+        [
+          [
+            "Mariam : Ah oui, j’ai vu une affiche hier dans la rue. ",
+            "Mariam : Oh yes, I saw a poster in the street yesterday. "
+          ],
+          [
+            "C’est dommage qu’il n’y ait pas de troupe de théâtre cette année. ",
+            "It's a shame there isn't a theatre company this year. "
+          ],
+          [
+            "Tu te souviens de la pièce de Molière l’année dernière ? ",
+            "Do you remember last year's Molière play? "
+          ],
+          [
+            "J’avais adoré ! ",
+            "I loved it! "
+          ],
+          [
+            "Du lever de rideau à la fin.",
+            "From the moment the curtain rose to the end."
+          ]
+        ],
+        [
+          [
+            "Charlotte : C’est vrai ! ",
+            "Charlotte : True! "
+          ],
+          [
+            "Mais bon, le programme est quand même varié, il y en a pour tous les goûts. ",
+            "Still, the program is varied, with something for everyone. "
+          ],
+          [
+            "Ça te dirait d’y faire un tour ?",
+            "Would you like to go and have a look?"
+          ]
+        ],
+        [
+          [
+            "Mariam : Volontiers. ",
+            "Mariam : I'd love to. "
+          ],
+          [
+            "Qu’est-ce que tu voudrais aller voir ? ",
+            "What would you like to see? "
+          ],
+          [
+            "Et surtout, qu’est-ce que tu me conseilles d’aller voir ?",
+            "And above all, what would you recommend I see?"
+          ]
+        ],
+        [
+          [
+            "Charlotte : Ben, surtout le concert de samedi, ",
+            "Charlotte : Well, especially Saturday's concert. "
+          ],
+          [
+            "j’aime beaucoup Ours et Natasha St-Pier, ",
+            "I really like Ours and Natasha St-Pier. "
+          ],
+          [
+            "je l’ai vue sur scène l’été dernier et c’était vraiment bien, ",
+            "I saw her onstage last summer and it was really good; "
+          ],
+          [
+            "elle avait reçu des tonnerres d’applaudissements. ",
+            "she received thunderous applause. "
+          ],
+          [
+            "J’avais même pu lui parler grâce à un ami qui s’occupait de l’éclairage du concert. ",
+            "I had even been able to speak to her thanks to a friend who handled the lighting at the concert. "
+          ],
+          [
+            "Il m’avait fait visiter les coulisses. ",
+            "He had shown me backstage. "
+          ],
+          [
+            "C’était génial ! ",
+            "It was great! "
+          ],
+          [
+            "Il y a aussi Bassey Ebong. ",
+            "There's also Bassey Ebong. "
+          ],
+          [
+            "Je ne connais pas mais je suis curieuse de découvrir.",
+            "I don't know him, but I'm curious to discover him."
+          ]
+        ],
+        [
+          [
+            "Mariam : Ah, super ! ",
+            "Mariam : Oh, great! "
+          ],
+          [
+            "Par contre j’aimerais aussi aller au concert du vendredi, ",
+            "But I'd also like to go to Friday's concert. "
+          ],
+          [
+            "je ne sais pas quelles seront les œuvres jouées mais il y aura deux orchestres philharmoniques, ",
+            "I don't know which works will be played, but there will be two philharmonic orchestras. "
+          ],
+          [
+            "c’est vraiment une occasion en or d’écouter de la grande musique.",
+            "It's a golden opportunity to listen to great music."
+          ]
+        ],
+        [
+          [
+            "Charlotte : Mouais, moi c’est pas trop mon style la musique classique. ",
+            "Charlotte : Well, classical music isn't really my thing. "
+          ],
+          [
+            "Tu ferais mieux d’y aller avec quelqu’un qui aime ça. ",
+            "You'd be better off going with someone who likes it. "
+          ],
+          [
+            "Marthe, peut-être ?",
+            "Marthe, maybe?"
+          ]
+        ],
+        [
+          [
+            "Mariam : Ok, j’ai compris. ",
+            "Mariam : Okay, I get it. "
+          ],
+          [
+            "Je vais voir s’il reste des places au premier rang, ",
+            "I'll see if there are any front-row seats left; "
+          ],
+          [
+            "ça change tout quand on voit les instruments de près. ",
+            "being able to see the instruments up close makes all the difference. "
+          ],
+          [
+            "Et puis ben nous, on peut se retrouver samedi soir avant les concerts.",
+            "Then the two of us can meet on Saturday evening before the concerts."
+          ]
+        ],
+        [
+          [
+            "Charlotte : Super ! ",
+            "Charlotte : Great! "
+          ],
+          [
+            "Tu as vu qu’il y a aussi des animations ? ",
+            "Did you see there are other activities too? "
+          ],
+          [
+            "Les vols de rapaces, ça pourrait t’intéresser, toi qui adores les oiseaux. ",
+            "The birds of prey flying displays might interest you, since you love birds. "
+          ],
+          [
+            "Pourquoi tu n’emmènes pas tes neveux ?",
+            "Why don't you take your nephews?"
+          ]
+        ],
+        [
+          [
+            "Mariam : Ah oui, ça leur plairait certainement.",
+            "Mariam : Oh yes, they'd certainly like that."
+          ]
+        ],
+        [
+          [
+            "Charlotte : Pour le concert classique, à ta place, je me dépêcherais, il paraît que les places se sont vendues très vite l’année dernière. ",
+            "Charlotte : As for the classical concert, if I were you, I'd hurry. "
+          ],
+          [
+            "Pourtant c’est assez cher.",
+            "Apparently the seats sold very quickly last year, even though they're quite expensive."
+          ]
+        ],
+        [
+          [
+            "Mariam : Dans un monde idéal, les événements culturels seraient gratuits...",
+            "Mariam : In an ideal world, cultural events would be free..."
+          ]
+        ],
+        [
+          [
+            "Charlotte : Au fait, ça t’ennuierait de t’occuper des places pour nous deux ? ",
+            "Charlotte : By the way, would you mind taking care of the tickets for both of us? "
+          ],
+          [
+            "Je vais être assez occupée ces jours-ci. ",
+            "I'm going to be quite busy over the next few days. "
+          ],
+          [
+            "Pour les concerts de samedi je veux dire.",
+            "I mean for Saturday's concerts."
+          ]
+        ],
+        [
+          [
+            "Mariam : Pas de problème. ",
+            "Mariam : No problem. "
+          ],
+          [
+            "Je regarde ça et je te tiens au courant.",
+            "I'll look into it and keep you posted."
+          ]
+        ],
+        [
+          [
+            "Charlotte : Et propose à Marthe de venir ! ",
+            "Charlotte : And ask Marthe to come! "
+          ],
+          [
+            "Au cas où elle serait intéressée par le festival !",
+            "In case she's interested in the festival!"
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Charlotte",
+          "Mariam"
+        ],
+        "en": [
+          "Charlotte",
+          "Mariam"
+        ]
+      }
+    },
+    {
+      "id": "b1-u03-c",
+      "document_label": "C",
+      "title_fr": "Le cirque en héritage",
+      "type": "video_transcript",
+      "segments": [
+        {
+          "fr": "Le journaliste : Le cirque Piédon, c’est avant tout une histoire de famille. Depuis cinq générations déjà le chapiteau se transmet de père en fils.",
+          "en": "Le journaliste : The Piédon circus is above all a family story. The big top has been passed down from father to son for five generations already.",
+          "zh_tw": "Le journaliste : 馬戲團已傳承五代。",
+          "speaker": "Le journaliste"
+        },
+        {
+          "fr": "Anthony Piédon : Ben, le cirque Piédon ça a démarré aux alentours de 1920. C’étaient deux frères, Julien et Juanes, qui travaillaient à la mine. Ils avaient quelques notions de gymnastique et du coup il se sont décidés à partir, parce qu’ils rêvaient de poésie, de voyages, d’itinérance, de vie de bohème, à partir un petit peu sur les routes en tant que saltimbanques avec leurs deux-trois numéros de gymnastique.",
+          "en": "Anthony Piédon : Well, the Piédon circus began around 1920. Two brothers, Julien and Juanes, worked in a mine. They knew some gymnastics, and because they dreamed of poetry, travel, a wandering and bohemian life, they decided to set off on the road as itinerant performers with their two or three gymnastics acts.",
+          "zh_tw": "Anthony Piédon : 兩兄弟原是礦工，因嚮往自由旅行與藝術生活而成為巡迴表演者。",
+          "speaker": "Anthony Piédon"
+        },
+        {
+          "fr": "Wiliam Piédon : Moi je suis né en 1961, en 66 je rentrais en piste. L’histoire du cirque, c’est une histoire de famille. Voilà si on n’est pas en famille, c’est pas... c’est moins plaisant. Mais moi je suis la quatrième et mon fils c’est la cinquième génération.",
+          "en": "Wiliam Piédon : I was born in 1961 and entered the ring in 1966. The story of the circus is a family story. If we're not together as a family, it's not... it's less enjoyable. I'm the fourth generation, and my son is the fifth.",
+          "zh_tw": "Wiliam Piédon : 他五歲開始表演，自己是第四代、兒子是第五代。",
+          "speaker": "Wiliam Piédon"
+        },
+        {
+          "fr": "Le journaliste : À travers leurs numéros, les Piédon cherchent aussi à faire vivre leur héritage familial.",
+          "en": "Le journaliste : Through their acts, the Piédons also seek to keep their family heritage alive.",
+          "zh_tw": "Le journaliste : 透過表演延續家族傳承。",
+          "speaker": "Le journaliste"
+        },
+        {
+          "fr": "Freddy : Pour le numéro en commun, on fait un numéro de patin à roulettes. Ce numéro on l’a choisi parce que le père de Romy le faisait à l’époque et du coup et ben, comme elle a toujours adoré ça et qu’il faut toujours donner aux femmes ce qu’elles veulent, et ben j’ai décidé de faire un numéro de patin avec elle.",
+          "en": "Freddy : For our joint act, we do a roller-skating number. We chose it because Romy's father used to do it, and since she has always loved it and you must always give women what they want, well, I decided to do a skating act with her.",
+          "zh_tw": "Freddy : 兩人選擇溜冰表演，延續 Romy 父親的傳統，也是她喜歡的項目。",
+          "speaker": "Freddy"
+        },
+        {
+          "fr": "Le journaliste : La famille, c’est aussi leurs animaux. Après un accident avec un ours au début du siècle, les Piédon ont toujours refusé de travailler avec des animaux sauvages. Désormais leur chat et leur chien s’invitent dans le chapiteau.",
+          "en": "Le journaliste : Their animals are part of the family too. After an accident with a bear at the beginning of the century, the Piédons always refused to work with wild animals. Now their cat and dog join them in the big top.",
+          "zh_tw": "Le journaliste : 發生熊的意外後不再使用野生動物，改由家中的貓狗參與。",
+          "speaker": "Le journaliste"
+        },
+        {
+          "fr": "Anthony Piédon : Alors on ne travaille pas avec d’animaux sauvages depuis pas mal d’années, enfin même, depuis même plusieurs générations. On travaille avec des animaux domestiques, effectivement les animaux domestiques jouent. Ils font partie avant tout de notre famille et comme notre famille est mise en scène, chaque membre est mis en scène au sein de notre cirque.",
+          "en": "Anthony Piédon : We haven't worked with wild animals for quite a number of years, actually for several generations. We work with pets; the pets do perform. Above all they are part of our family, and since our family is put onstage, every member is featured in our circus.",
+          "zh_tw": "Anthony Piédon : 家養動物是家庭成員，也會參與馬戲表演。",
+          "speaker": "Anthony Piédon"
+        },
+        {
+          "fr": "Le journaliste : Un spectacle de cirque traditionnel avec des jongleurs et des clowns mais aussi quelques nouveautés impulsées par les différents membres de la famille.",
+          "en": "Le journaliste : A traditional circus show with jugglers and clowns, but also a few innovations introduced by the different members of the family.",
+          "zh_tw": "Le journaliste : 傳統雜耍、小丑，加上家族成員的新創意。",
+          "speaker": "Le journaliste"
+        },
+        {
+          "fr": "Charlotte Piédon : Alors moi je fais du speedpainting. Ça consiste en fait à peindre une célébrité en deux-trois minutes. Ça change un petit peu de ce qu’on a l’habitude de voir dans les spectacles traditionnels de cirque et c’est quelque chose qui me correspond bien le dessin, c’est assez rythmé.",
+          "en": "Charlotte Piédon : I do speed painting. It basically consists of painting a celebrity in two or three minutes. It's a bit different from what we're used to seeing in traditional circus shows, and drawing suits me well; it's quite fast-paced.",
+          "zh_tw": "Charlotte Piédon : 她在兩三分鐘內畫出名人肖像，是不同於傳統馬戲的快節奏表演。",
+          "speaker": "Charlotte Piédon"
+        },
+        {
+          "fr": "Une spectatrice : C’était formidable formidable. Ça me rappelait mes souvenirs d’enfance quand j’étais toute petite. C’était... je suis très très émue d’avoir vu ce spectacle.",
+          "en": "Une spectatrice : It was wonderful, wonderful. It brought back childhood memories from when I was very little. It was... I'm very, very moved to have seen this show.",
+          "zh_tw": "Une spectatrice : 表演讓觀眾想起童年，非常感動。",
+          "speaker": "Une spectatrice"
+        },
+        {
+          "fr": "Un enfant : Oui mon spectacle préféré c’était le patin à roulettes.",
+          "en": "Un enfant : Yes, my favorite act was roller skating.",
+          "zh_tw": "Un enfant : 我最喜歡溜冰表演。",
+          "speaker": "Un enfant"
+        },
+        {
+          "fr": "Une petite fille : Quand le clown il a dit « avec charme et élégance » parce que c’était rigolo.",
+          "en": "Une petite fille : When the clown said “with charm and elegance,” because it was funny.",
+          "zh_tw": "Une petite fille : 小丑的那句話很好笑。",
+          "speaker": "Une petite fille"
+        },
+        {
+          "fr": "Le journaliste : Le public semble conquis à la sortie du spectacle. Une réussite donc pour la famille Piédon qui continue de faire rire petits et grands. Télégrenoble, 17/11/2022",
+          "en": "Le journaliste : The audience seems won over as they leave the show. A success, then, for the Piédon family, who continue to make both young and old laugh. (Télégrenoble, 17 November 2022)",
+          "zh_tw": "Le journaliste : 觀眾非常喜歡，馬戲團持續帶給老少歡笑。",
+          "speaker": "Le journaliste"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread",
+      "pairs": [
+        [
+          "Le journaliste : Le cirque Piédon, c’est avant tout une histoire de famille. Depuis cinq générations déjà le chapiteau se transmet de père en fils.",
+          "Le journaliste : The Piédon circus is above all a family story. The big top has been passed down from father to son for five generations already."
+        ],
+        [
+          "Anthony Piédon : Ben, le cirque Piédon ça a démarré aux alentours de 1920. C’étaient deux frères, Julien et Juanes, qui travaillaient à la mine. Ils avaient quelques notions de gymnastique et du coup il se sont décidés à partir, parce qu’ils rêvaient de poésie, de voyages, d’itinérance, de vie de bohème, à partir un petit peu sur les routes en tant que saltimbanques avec leurs deux-trois numéros de gymnastique.",
+          "Anthony Piédon : Well, the Piédon circus began around 1920. Two brothers, Julien and Juanes, worked in a mine. They knew some gymnastics, and because they dreamed of poetry, travel, a wandering and bohemian life, they decided to set off on the road as itinerant performers with their two or three gymnastics acts."
+        ],
+        [
+          "Wiliam Piédon : Moi je suis né en 1961, en 66 je rentrais en piste. L’histoire du cirque, c’est une histoire de famille. Voilà si on n’est pas en famille, c’est pas... c’est moins plaisant. Mais moi je suis la quatrième et mon fils c’est la cinquième génération.",
+          "Wiliam Piédon : I was born in 1961 and entered the ring in 1966. The story of the circus is a family story. If we're not together as a family, it's not... it's less enjoyable. I'm the fourth generation, and my son is the fifth."
+        ],
+        [
+          "Le journaliste : À travers leurs numéros, les Piédon cherchent aussi à faire vivre leur héritage familial.",
+          "Le journaliste : Through their acts, the Piédons also seek to keep their family heritage alive."
+        ],
+        [
+          "Freddy : Pour le numéro en commun, on fait un numéro de patin à roulettes. Ce numéro on l’a choisi parce que le père de Romy le faisait à l’époque et du coup et ben, comme elle a toujours adoré ça et qu’il faut toujours donner aux femmes ce qu’elles veulent, et ben j’ai décidé de faire un numéro de patin avec elle.",
+          "Freddy : For our joint act, we do a roller-skating number. We chose it because Romy's father used to do it, and since she has always loved it and you must always give women what they want, well, I decided to do a skating act with her."
+        ],
+        [
+          "Le journaliste : La famille, c’est aussi leurs animaux. Après un accident avec un ours au début du siècle, les Piédon ont toujours refusé de travailler avec des animaux sauvages. Désormais leur chat et leur chien s’invitent dans le chapiteau.",
+          "Le journaliste : Their animals are part of the family too. After an accident with a bear at the beginning of the century, the Piédons always refused to work with wild animals. Now their cat and dog join them in the big top."
+        ],
+        [
+          "Anthony Piédon : Alors on ne travaille pas avec d’animaux sauvages depuis pas mal d’années, enfin même, depuis même plusieurs générations. On travaille avec des animaux domestiques, effectivement les animaux domestiques jouent. Ils font partie avant tout de notre famille et comme notre famille est mise en scène, chaque membre est mis en scène au sein de notre cirque.",
+          "Anthony Piédon : We haven't worked with wild animals for quite a number of years, actually for several generations. We work with pets; the pets do perform. Above all they are part of our family, and since our family is put onstage, every member is featured in our circus."
+        ],
+        [
+          "Le journaliste : Un spectacle de cirque traditionnel avec des jongleurs et des clowns mais aussi quelques nouveautés impulsées par les différents membres de la famille.",
+          "Le journaliste : A traditional circus show with jugglers and clowns, but also a few innovations introduced by the different members of the family."
+        ],
+        [
+          "Charlotte Piédon : Alors moi je fais du speedpainting. Ça consiste en fait à peindre une célébrité en deux-trois minutes. Ça change un petit peu de ce qu’on a l’habitude de voir dans les spectacles traditionnels de cirque et c’est quelque chose qui me correspond bien le dessin, c’est assez rythmé.",
+          "Charlotte Piédon : I do speed painting. It basically consists of painting a celebrity in two or three minutes. It's a bit different from what we're used to seeing in traditional circus shows, and drawing suits me well; it's quite fast-paced."
+        ],
+        [
+          "Une spectatrice : C’était formidable formidable. Ça me rappelait mes souvenirs d’enfance quand j’étais toute petite. C’était... je suis très très émue d’avoir vu ce spectacle.",
+          "Une spectatrice : It was wonderful, wonderful. It brought back childhood memories from when I was very little. It was... I'm very, very moved to have seen this show."
+        ],
+        [
+          "Un enfant : Oui mon spectacle préféré c’était le patin à roulettes.",
+          "Un enfant : Yes, my favorite act was roller skating."
+        ],
+        [
+          "Une petite fille : Quand le clown il a dit « avec charme et élégance » parce que c’était rigolo.",
+          "Une petite fille : When the clown said “with charm and elegance,” because it was funny."
+        ],
+        [
+          "Le journaliste : Le public semble conquis à la sortie du spectacle. Une réussite donc pour la famille Piédon qui continue de faire rire petits et grands. Télégrenoble, 17/11/2022",
+          "Le journaliste : The audience seems won over as they leave the show. A success, then, for the Piédon family, who continue to make both young and old laugh. (Télégrenoble, 17 November 2022)"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Le journaliste : Le cirque Piédon, c’est avant tout une histoire de famille. ",
+            "Le journaliste : The Piédon circus is above all a family story. "
+          ],
+          [
+            "Depuis cinq générations déjà le chapiteau se transmet de père en fils.",
+            "The big top has been passed down from father to son for five generations already."
+          ]
+        ],
+        [
+          [
+            "Anthony Piédon : Ben, le cirque Piédon ça a démarré aux alentours de 1920. ",
+            "Anthony Piédon : Well, the Piédon circus began around 1920. "
+          ],
+          [
+            "C’étaient deux frères, Julien et Juanes, qui travaillaient à la mine. ",
+            "Two brothers, Julien and Juanes, worked in a mine. "
+          ],
+          [
+            "Ils avaient quelques notions de gymnastique et du coup il se sont décidés à partir, parce qu’ils rêvaient de poésie, de voyages, d’itinérance, de vie de bohème, à partir un petit peu sur les routes en tant que saltimbanques avec leurs deux-trois numéros de gymnastique.",
+            "They knew some gymnastics, and because they dreamed of poetry, travel, a wandering and bohemian life, they decided to set off on the road as itinerant performers with their two or three gymnastics acts."
+          ]
+        ],
+        [
+          [
+            "Wiliam Piédon : Moi je suis né en 1961, en 66 je rentrais en piste. ",
+            "Wiliam Piédon : I was born in 1961 and entered the ring in 1966. "
+          ],
+          [
+            "L’histoire du cirque, c’est une histoire de famille. ",
+            "The story of the circus is a family story. "
+          ],
+          [
+            "Voilà si on n’est pas en famille, c’est pas... c’est moins plaisant. ",
+            "If we're not together as a family, it's not... it's less enjoyable. "
+          ],
+          [
+            "Mais moi je suis la quatrième et mon fils c’est la cinquième génération.",
+            "I'm the fourth generation, and my son is the fifth."
+          ]
+        ],
+        [
+          [
+            "Le journaliste : À travers leurs numéros, les Piédon cherchent aussi à faire vivre leur héritage familial.",
+            "Le journaliste : Through their acts, the Piédons also seek to keep their family heritage alive."
+          ]
+        ],
+        [
+          [
+            "Freddy : Pour le numéro en commun, on fait un numéro de patin à roulettes. ",
+            "Freddy : For our joint act, we do a roller-skating number. "
+          ],
+          [
+            "Ce numéro on l’a choisi parce que le père de Romy le faisait à l’époque et du coup et ben, comme elle a toujours adoré ça et qu’il faut toujours donner aux femmes ce qu’elles veulent, et ben j’ai décidé de faire un numéro de patin avec elle.",
+            "We chose it because Romy's father used to do it, and since she has always loved it and you must always give women what they want, well, I decided to do a skating act with her."
+          ]
+        ],
+        [
+          [
+            "Le journaliste : La famille, c’est aussi leurs animaux. ",
+            "Le journaliste : Their animals are part of the family too. "
+          ],
+          [
+            "Après un accident avec un ours au début du siècle, les Piédon ont toujours refusé de travailler avec des animaux sauvages. ",
+            "After an accident with a bear at the beginning of the century, the Piédons always refused to work with wild animals. "
+          ],
+          [
+            "Désormais leur chat et leur chien s’invitent dans le chapiteau.",
+            "Now their cat and dog join them in the big top."
+          ]
+        ],
+        [
+          [
+            "Anthony Piédon : Alors on ne travaille pas avec d’animaux sauvages depuis pas mal d’années, enfin même, depuis même plusieurs générations. ",
+            "Anthony Piédon : We haven't worked with wild animals for quite a number of years, actually for several generations. "
+          ],
+          [
+            "On travaille avec des animaux domestiques, ",
+            "We work with pets; "
+          ],
+          [
+            "effectivement les animaux domestiques jouent. ",
+            "the pets do perform. "
+          ],
+          [
+            "Ils font partie avant tout de notre famille et comme notre famille est mise en scène, chaque membre est mis en scène au sein de notre cirque.",
+            "Above all they are part of our family, and since our family is put onstage, every member is featured in our circus."
+          ]
+        ],
+        [
+          [
+            "Le journaliste : Un spectacle de cirque traditionnel avec des jongleurs et des clowns mais aussi quelques nouveautés impulsées par les différents membres de la famille.",
+            "Le journaliste : A traditional circus show with jugglers and clowns, but also a few innovations introduced by the different members of the family."
+          ]
+        ],
+        [
+          [
+            "Charlotte Piédon : Alors moi je fais du speedpainting. ",
+            "Charlotte Piédon : I do speed painting. "
+          ],
+          [
+            "Ça consiste en fait à peindre une célébrité en deux-trois minutes. ",
+            "It basically consists of painting a celebrity in two or three minutes. "
+          ],
+          [
+            "Ça change un petit peu de ce qu’on a l’habitude de voir dans les spectacles traditionnels de cirque et c’est quelque chose qui me correspond bien le dessin, ",
+            "It's a bit different from what we're used to seeing in traditional circus shows, and drawing suits me well; "
+          ],
+          [
+            "c’est assez rythmé.",
+            "it's quite fast-paced."
+          ]
+        ],
+        [
+          [
+            "Une spectatrice : C’était formidable formidable. ",
+            "Une spectatrice : It was wonderful, wonderful. "
+          ],
+          [
+            "Ça me rappelait mes souvenirs d’enfance quand j’étais toute petite. ",
+            "It brought back childhood memories from when I was very little. "
+          ],
+          [
+            "C’était... ",
+            "It was... "
+          ],
+          [
+            "je suis très très émue d’avoir vu ce spectacle.",
+            "I'm very, very moved to have seen this show."
+          ]
+        ],
+        [
+          [
+            "Un enfant : Oui mon spectacle préféré c’était le patin à roulettes.",
+            "Un enfant : Yes, my favorite act was roller skating."
+          ]
+        ],
+        [
+          [
+            "Une petite fille : Quand le clown il a dit « avec charme et élégance » parce que c’était rigolo.",
+            "Une petite fille : When the clown said “with charm and elegance,” because it was funny."
+          ]
+        ],
+        [
+          [
+            "Le journaliste : Le public semble conquis à la sortie du spectacle. ",
+            "Le journaliste : The audience seems won over as they leave the show. "
+          ],
+          [
+            "Une réussite donc pour la famille Piédon qui continue de faire rire petits et grands. ",
+            "A success, then, for the Piédon family, who continue to make both young and old laugh. "
+          ],
+          [
+            "Télégrenoble, 17/11/2022",
+            "(Télégrenoble, 17 November 2022)"
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Le journaliste",
+          "Anthony Piédon",
+          "Wiliam Piédon",
+          "Freddy",
+          "Charlotte Piédon",
+          "Une spectatrice",
+          "Un enfant",
+          "Une petite fille"
+        ],
+        "en": [
+          "Le journaliste",
+          "Anthony Piédon",
+          "Wiliam Piédon",
+          "Freddy",
+          "Charlotte Piédon",
+          "Une spectatrice",
+          "Un enfant",
+          "Une petite fille"
+        ]
+      }
+    },
+    {
+      "id": "b1-u03-d",
+      "document_label": "D",
+      "title_fr": "Le rap côté féminin",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Keny Arkana Née en 1982 à Marseille, elle commence à rapper dès l’âge de 12 ans. Elle démarre une carrière solo en 2003 et sort son premier album Le missile est lancé en 2004. Elle a fait partie de plusieurs collectifs de rappeurs. Ses textes sont marqués par son engagement altermondialiste et écologiste.",
+          "en": "Keny Arkana. Born in 1982 in Marseille, she began rapping at the age of twelve. She started a solo career in 2003 and released her first album Le missile est lancé in 2004. She has been part of several rap collectives. Her lyrics are marked by her alter-globalisation and environmental activism.",
+          "zh_tw": "從小開始饒舌，作品反映另類全球化及環保理念。"
+        },
+        {
+          "fr": "Chilla De son vrai nom Maréva Ranarivelo et d’origine franco-malgache, Chilla est une rappeuse suisse née en 1994. Élève du conservatoire d’Annecy en violon, elle se lance dans le rap à l’âge de 17 ans et se fait très vite remarquer. Elle sort son premier album en 2019 avec des textes souvent engagés mais aussi parfois plus personnels. Elle est reconnue pour la qualité de ses freestyles.",
+          "en": "Chilla. Her real name is Maréva Ranarivelo. Of French-Malagasy origin, Chilla is a Swiss rapper born in 1994. A violin student at the Annecy conservatory, she started rapping at seventeen and quickly attracted attention. She released her first album in 2019, with lyrics that are often socially engaged but sometimes more personal. She is recognised for the quality of her freestyles.",
+          "zh_tw": "具有古典音樂背景，後進入饒舌界。"
+        },
+        {
+          "fr": "Shay Née en 1992 à Bruxelles en Belgique, Vanessa Lesnicki, alias Shay, est révélée au grand public en 2011. Elle sort un premier album en 2016 qui devient rapidement disque d’or et un autre en 2019. Ses singles sont des tubes. Shay est aussi mannequin pour des marques de sport et de luxe.",
+          "en": "Shay. Born in 1992 in Brussels, Belgium, Vanessa Lesnicki, alias Shay, became known to the general public in 2011. She released a first album in 2016, which quickly went gold, and another in 2019. Her singles are hits. Shay also models for sports and luxury brands.",
+          "zh_tw": "比利時歌手，專輯獲金唱片認證，也從事模特工作。"
+        },
+        {
+          "fr": "Moona Moona est une rappeuse française d’origine marocaine née en 1995. Elle commence à écrire des textes dès l’âge de 9 ans. Elle a joué le rôle principal de la série Diana Boss qui raconte l’histoire d’une jeune rappeuse qui termine ses études d’avocate et cherche à trouver sa place.",
+          "en": "Moona. Moona is a French rapper of Moroccan origin born in 1995. She began writing lyrics at nine. She played the main role in the series Diana Boss, about a young rapper who is finishing her law studies and trying to find her place.",
+          "zh_tw": "從九歲開始寫詞，亦演出探討年輕饒舌歌手的影集。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread",
+      "pairs": [
+        [
+          "Keny Arkana Née en 1982 à Marseille, elle commence à rapper dès l’âge de 12 ans. Elle démarre une carrière solo en 2003 et sort son premier album Le missile est lancé en 2004. Elle a fait partie de plusieurs collectifs de rappeurs. Ses textes sont marqués par son engagement altermondialiste et écologiste.",
+          "Keny Arkana. Born in 1982 in Marseille, she began rapping at the age of twelve. She started a solo career in 2003 and released her first album Le missile est lancé in 2004. She has been part of several rap collectives. Her lyrics are marked by her alter-globalisation and environmental activism."
+        ],
+        [
+          "Chilla De son vrai nom Maréva Ranarivelo et d’origine franco-malgache, Chilla est une rappeuse suisse née en 1994. Élève du conservatoire d’Annecy en violon, elle se lance dans le rap à l’âge de 17 ans et se fait très vite remarquer. Elle sort son premier album en 2019 avec des textes souvent engagés mais aussi parfois plus personnels. Elle est reconnue pour la qualité de ses freestyles.",
+          "Chilla. Her real name is Maréva Ranarivelo. Of French-Malagasy origin, Chilla is a Swiss rapper born in 1994. A violin student at the Annecy conservatory, she started rapping at seventeen and quickly attracted attention. She released her first album in 2019, with lyrics that are often socially engaged but sometimes more personal. She is recognised for the quality of her freestyles."
+        ],
+        [
+          "Shay Née en 1992 à Bruxelles en Belgique, Vanessa Lesnicki, alias Shay, est révélée au grand public en 2011. Elle sort un premier album en 2016 qui devient rapidement disque d’or et un autre en 2019. Ses singles sont des tubes. Shay est aussi mannequin pour des marques de sport et de luxe.",
+          "Shay. Born in 1992 in Brussels, Belgium, Vanessa Lesnicki, alias Shay, became known to the general public in 2011. She released a first album in 2016, which quickly went gold, and another in 2019. Her singles are hits. Shay also models for sports and luxury brands."
+        ],
+        [
+          "Moona Moona est une rappeuse française d’origine marocaine née en 1995. Elle commence à écrire des textes dès l’âge de 9 ans. Elle a joué le rôle principal de la série Diana Boss qui raconte l’histoire d’une jeune rappeuse qui termine ses études d’avocate et cherche à trouver sa place.",
+          "Moona. Moona is a French rapper of Moroccan origin born in 1995. She began writing lyrics at nine. She played the main role in the series Diana Boss, about a young rapper who is finishing her law studies and trying to find her place."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Keny Arkana ",
+            "Keny Arkana. "
+          ],
+          [
+            "Née en 1982 à Marseille, elle commence à rapper dès l’âge de 12 ans. ",
+            "Born in 1982 in Marseille, she began rapping at the age of twelve. "
+          ],
+          [
+            "Elle démarre une carrière solo en 2003 et sort son premier album Le missile est lancé en 2004. ",
+            "She started a solo career in 2003 and released her first album Le missile est lancé in 2004. "
+          ],
+          [
+            "Elle a fait partie de plusieurs collectifs de rappeurs. ",
+            "She has been part of several rap collectives. "
+          ],
+          [
+            "Ses textes sont marqués par son engagement altermondialiste et écologiste.",
+            "Her lyrics are marked by her alter-globalisation and environmental activism."
+          ]
+        ],
+        [
+          [
+            "Chilla ",
+            "Chilla. "
+          ],
+          [
+            "De son vrai nom Maréva Ranarivelo ",
+            "Her real name is Maréva Ranarivelo. "
+          ],
+          [
+            "et d’origine franco-malgache, Chilla est une rappeuse suisse née en 1994. ",
+            "Of French-Malagasy origin, Chilla is a Swiss rapper born in 1994. "
+          ],
+          [
+            "Élève du conservatoire d’Annecy en violon, elle se lance dans le rap à l’âge de 17 ans et se fait très vite remarquer. ",
+            "A violin student at the Annecy conservatory, she started rapping at seventeen and quickly attracted attention. "
+          ],
+          [
+            "Elle sort son premier album en 2019 avec des textes souvent engagés mais aussi parfois plus personnels. ",
+            "She released her first album in 2019, with lyrics that are often socially engaged but sometimes more personal. "
+          ],
+          [
+            "Elle est reconnue pour la qualité de ses freestyles.",
+            "She is recognised for the quality of her freestyles."
+          ]
+        ],
+        [
+          [
+            "Shay ",
+            "Shay. "
+          ],
+          [
+            "Née en 1992 à Bruxelles en Belgique, Vanessa Lesnicki, alias Shay, est révélée au grand public en 2011. ",
+            "Born in 1992 in Brussels, Belgium, Vanessa Lesnicki, alias Shay, became known to the general public in 2011. "
+          ],
+          [
+            "Elle sort un premier album en 2016 qui devient rapidement disque d’or et un autre en 2019. ",
+            "She released a first album in 2016, which quickly went gold, and another in 2019. "
+          ],
+          [
+            "Ses singles sont des tubes. ",
+            "Her singles are hits. "
+          ],
+          [
+            "Shay est aussi mannequin pour des marques de sport et de luxe.",
+            "Shay also models for sports and luxury brands."
+          ]
+        ],
+        [
+          [
+            "Moona ",
+            "Moona. "
+          ],
+          [
+            "Moona est une rappeuse française d’origine marocaine née en 1995. ",
+            "Moona is a French rapper of Moroccan origin born in 1995. "
+          ],
+          [
+            "Elle commence à écrire des textes dès l’âge de 9 ans. ",
+            "She began writing lyrics at nine. "
+          ],
+          [
+            "Elle a joué le rôle principal de la série Diana Boss qui raconte l’histoire d’une jeune rappeuse qui termine ses études d’avocate et cherche à trouver sa place.",
+            "She played the main role in the series Diana Boss, about a young rapper who is finishing her law studies and trying to find her place."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u03-e",
+      "document_label": "E",
+      "title_fr": "Soprano, un rappeur en or",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Soprano : À tout à l’heure, merci.",
+          "en": "Soprano : See you in a little while, thanks.",
+          "zh_tw": "Soprano : 待會見，謝謝。",
+          "speaker": "Soprano"
+        },
+        {
+          "fr": "Voix off : Bonnet sur la tête et baskets aux pieds, avec son allure d’adolescent, Soprano est l’un des chanteurs français les plus écoutés.",
+          "en": "Voix off : Wearing a beanie and sneakers, with his teenage appearance, Soprano is one of the most listened-to French singers.",
+          "zh_tw": "Voix off : 戴毛帽、穿球鞋的 Soprano 是法國最受歡迎的歌手之一。",
+          "speaker": "Voix off"
+        },
+        {
+          "fr": "Camacho : Salut, Camacho, bienvenue.",
+          "en": "Camacho : Hi, Camacho, welcome.",
+          "zh_tw": "Camacho : 嗨，Camacho，歡迎。",
+          "speaker": "Camacho"
+        },
+        {
+          "fr": "Soprano : Salut, Soprano, enchanté.",
+          "en": "Soprano : Hi, Soprano, nice to meet you.",
+          "zh_tw": "Soprano : 嗨，Soprano，很高興認識你。",
+          "speaker": "Soprano"
+        },
+        {
+          "fr": "Camacho : Bienvenue les gars.",
+          "en": "Camacho : Welcome, guys.",
+          "zh_tw": "Camacho : 歡迎各位。",
+          "speaker": "Camacho"
+        },
+        {
+          "fr": "Voix off : Ce soir, il est à Lausanne pour un concert organisé par une grande radio suisse. C’est la première fois qu’il va chanter les titres de son nouvel album. Dont un duo avec la chanteuse Marina Kaye.",
+          "en": "Voix off : Tonight he's in Lausanne for a concert organized by a major Swiss radio station. For the first time, he will sing tracks from his new album, including a duet with singer Marina Kaye.",
+          "zh_tw": "Voix off : 他在洛桑首次演唱新專輯歌曲，包括與 Marina Kaye 的合唱。",
+          "speaker": "Voix off"
+        },
+        {
+          "fr": "Soprano : Ça va ou quoi ?",
+          "en": "Soprano : How's it going?",
+          "zh_tw": "Soprano : 你好嗎？",
+          "speaker": "Soprano"
+        },
+        {
+          "fr": "Marina Kaye : Ouais, ça va.",
+          "en": "Marina Kaye : Yeah, fine.",
+          "zh_tw": "Marina Kaye : 嗯，很好。",
+          "speaker": "Marina Kaye"
+        },
+        {
+          "fr": "Soprano : Tranquille, pas trop fatiguée ? (...)",
+          "en": "Soprano : All good, not too tired? (...)",
+          "zh_tw": "Soprano : 還好吧，不會太累？",
+          "speaker": "Soprano"
+        },
+        {
+          "fr": "Marina Kaye : Je l’ai écouté quand j’étais toute petite, parce que je viens de Marseille. Et voilà, chez nous c’est, enfin là-bas c’est vraiment, c’est vraiment Sopra super star. (...)",
+          "en": "Marina Kaye : I listened to him when I was very little, because I'm from Marseille. And there, well, back home he's really, really Sopra the superstar. (...)",
+          "zh_tw": "Marina Kaye : 她來自馬賽，從小就聽他的音樂；他在當地是巨星。",
+          "speaker": "Marina Kaye"
+        },
+        {
+          "fr": "Voix off : Si depuis quelque temps, le rappeur a autant de succès, c’est parce qu’il a mis dans sa musique des rythmes plus festifs, loin des clichés négatifs qui collent parfois au rap. Des chansons dansantes dans lesquelles il raconte ses origines modestes et sa soif de réussite. (...) À 37 ans, Soprano est au sommet. Il vient d’être nommé artiste francophone de l’année par une grande radio, et pourtant le chanteur n’est pas un petit nouveau dans le monde de la musique. Il a plus de 20 ans de carrière derrière lui et deux millions de disques vendus. De son vrai nom Saïd M’Roumbaba, le chanteur est d’origine comorienne. Sa maman est femme de ménage, son père ouvrier. Il commence dans le rap avec trois amis d’enfance. Lui qui a toujours aimé chanter se fait appeler Soprano. (BLING !, 03/06/2021)",
+          "en": "Voix off : If the rapper has enjoyed such success for some time, it is because he has introduced more festive rhythms into his music, far from the negative stereotypes sometimes attached to rap. Danceable songs in which he tells of his humble origins and thirst for success. (...) At 37, Soprano is at the top. He has just been named Francophone artist of the year by a major radio station, yet the singer is no newcomer to music. He has more than twenty years of career behind him and two million records sold. His real name is Saïd M'Roumbaba, and he is of Comorian origin. His mother is a cleaner and his father a worker. He started rapping with three childhood friends. Having always loved singing, he calls himself Soprano. (BLING!, 3 June 2021)",
+          "zh_tw": "Voix off : 以歡快節奏打破饒舌刻板印象，歌詞談平凡出身與成功渴望；他出身葛摩裔家庭，與童年好友開始饒舌，已累積二十多年資歷。",
+          "speaker": "Voix off"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread",
+      "pairs": [
+        [
+          "Soprano : À tout à l’heure, merci.",
+          "Soprano : See you in a little while, thanks."
+        ],
+        [
+          "Voix off : Bonnet sur la tête et baskets aux pieds, avec son allure d’adolescent, Soprano est l’un des chanteurs français les plus écoutés.",
+          "Voix off : Wearing a beanie and sneakers, with his teenage appearance, Soprano is one of the most listened-to French singers."
+        ],
+        [
+          "Camacho : Salut, Camacho, bienvenue.",
+          "Camacho : Hi, Camacho, welcome."
+        ],
+        [
+          "Soprano : Salut, Soprano, enchanté.",
+          "Soprano : Hi, Soprano, nice to meet you."
+        ],
+        [
+          "Camacho : Bienvenue les gars.",
+          "Camacho : Welcome, guys."
+        ],
+        [
+          "Voix off : Ce soir, il est à Lausanne pour un concert organisé par une grande radio suisse. C’est la première fois qu’il va chanter les titres de son nouvel album. Dont un duo avec la chanteuse Marina Kaye.",
+          "Voix off : Tonight he's in Lausanne for a concert organized by a major Swiss radio station. For the first time, he will sing tracks from his new album, including a duet with singer Marina Kaye."
+        ],
+        [
+          "Soprano : Ça va ou quoi ?",
+          "Soprano : How's it going?"
+        ],
+        [
+          "Marina Kaye : Ouais, ça va.",
+          "Marina Kaye : Yeah, fine."
+        ],
+        [
+          "Soprano : Tranquille, pas trop fatiguée ? (...)",
+          "Soprano : All good, not too tired? (...)"
+        ],
+        [
+          "Marina Kaye : Je l’ai écouté quand j’étais toute petite, parce que je viens de Marseille. Et voilà, chez nous c’est, enfin là-bas c’est vraiment, c’est vraiment Sopra super star. (...)",
+          "Marina Kaye : I listened to him when I was very little, because I'm from Marseille. And there, well, back home he's really, really Sopra the superstar. (...)"
+        ],
+        [
+          "Voix off : Si depuis quelque temps, le rappeur a autant de succès, c’est parce qu’il a mis dans sa musique des rythmes plus festifs, loin des clichés négatifs qui collent parfois au rap. Des chansons dansantes dans lesquelles il raconte ses origines modestes et sa soif de réussite. (...) À 37 ans, Soprano est au sommet. Il vient d’être nommé artiste francophone de l’année par une grande radio, et pourtant le chanteur n’est pas un petit nouveau dans le monde de la musique. Il a plus de 20 ans de carrière derrière lui et deux millions de disques vendus. De son vrai nom Saïd M’Roumbaba, le chanteur est d’origine comorienne. Sa maman est femme de ménage, son père ouvrier. Il commence dans le rap avec trois amis d’enfance. Lui qui a toujours aimé chanter se fait appeler Soprano. (BLING !, 03/06/2021)",
+          "Voix off : If the rapper has enjoyed such success for some time, it is because he has introduced more festive rhythms into his music, far from the negative stereotypes sometimes attached to rap. Danceable songs in which he tells of his humble origins and thirst for success. (...) At 37, Soprano is at the top. He has just been named Francophone artist of the year by a major radio station, yet the singer is no newcomer to music. He has more than twenty years of career behind him and two million records sold. His real name is Saïd M'Roumbaba, and he is of Comorian origin. His mother is a cleaner and his father a worker. He started rapping with three childhood friends. Having always loved singing, he calls himself Soprano. (BLING!, 3 June 2021)"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Soprano : À tout à l’heure, merci.",
+            "Soprano : See you in a little while, thanks."
+          ]
+        ],
+        [
+          [
+            "Voix off : Bonnet sur la tête et baskets aux pieds, avec son allure d’adolescent, Soprano est l’un des chanteurs français les plus écoutés.",
+            "Voix off : Wearing a beanie and sneakers, with his teenage appearance, Soprano is one of the most listened-to French singers."
+          ]
+        ],
+        [
+          [
+            "Camacho : Salut, Camacho, bienvenue.",
+            "Camacho : Hi, Camacho, welcome."
+          ]
+        ],
+        [
+          [
+            "Soprano : Salut, Soprano, enchanté.",
+            "Soprano : Hi, Soprano, nice to meet you."
+          ]
+        ],
+        [
+          [
+            "Camacho : Bienvenue les gars.",
+            "Camacho : Welcome, guys."
+          ]
+        ],
+        [
+          [
+            "Voix off : Ce soir, il est à Lausanne pour un concert organisé par une grande radio suisse. ",
+            "Voix off : Tonight he's in Lausanne for a concert organized by a major Swiss radio station. "
+          ],
+          [
+            "C’est la première fois qu’il va chanter les titres de son nouvel album. ",
+            "For the first time, he will sing tracks from his new album, "
+          ],
+          [
+            "Dont un duo avec la chanteuse Marina Kaye.",
+            "including a duet with singer Marina Kaye."
+          ]
+        ],
+        [
+          [
+            "Soprano : Ça va ou quoi ?",
+            "Soprano : How's it going?"
+          ]
+        ],
+        [
+          [
+            "Marina Kaye : Ouais, ça va.",
+            "Marina Kaye : Yeah, fine."
+          ]
+        ],
+        [
+          [
+            "Soprano : Tranquille, pas trop fatiguée ? (...)",
+            "Soprano : All good, not too tired? (...)"
+          ]
+        ],
+        [
+          [
+            "Marina Kaye : Je l’ai écouté quand j’étais toute petite, parce que je viens de Marseille. ",
+            "Marina Kaye : I listened to him when I was very little, because I'm from Marseille. "
+          ],
+          [
+            "Et voilà, chez nous c’est, enfin là-bas c’est vraiment, c’est vraiment Sopra super star. (...)",
+            "And there, well, back home he's really, really Sopra the superstar. (...)"
+          ]
+        ],
+        [
+          [
+            "Voix off : Si depuis quelque temps, le rappeur a autant de succès, c’est parce qu’il a mis dans sa musique des rythmes plus festifs, loin des clichés négatifs qui collent parfois au rap. ",
+            "Voix off : If the rapper has enjoyed such success for some time, it is because he has introduced more festive rhythms into his music, far from the negative stereotypes sometimes attached to rap. "
+          ],
+          [
+            "Des chansons dansantes dans lesquelles il raconte ses origines modestes et sa soif de réussite. (...) À 37 ans, Soprano est au sommet. ",
+            "Danceable songs in which he tells of his humble origins and thirst for success. (...) At 37, Soprano is at the top. "
+          ],
+          [
+            "Il vient d’être nommé artiste francophone de l’année par une grande radio, et pourtant le chanteur n’est pas un petit nouveau dans le monde de la musique. ",
+            "He has just been named Francophone artist of the year by a major radio station, yet the singer is no newcomer to music. "
+          ],
+          [
+            "Il a plus de 20 ans de carrière derrière lui et deux millions de disques vendus. ",
+            "He has more than twenty years of career behind him and two million records sold. "
+          ],
+          [
+            "De son vrai nom Saïd M’Roumbaba, le chanteur est d’origine comorienne. ",
+            "His real name is Saïd M'Roumbaba, and he is of Comorian origin. "
+          ],
+          [
+            "Sa maman est femme de ménage, son père ouvrier. ",
+            "His mother is a cleaner and his father a worker. "
+          ],
+          [
+            "Il commence dans le rap avec trois amis d’enfance. ",
+            "He started rapping with three childhood friends. "
+          ],
+          [
+            "Lui qui a toujours aimé chanter se fait appeler Soprano. (BLING !, 03/06/2021)",
+            "Having always loved singing, he calls himself Soprano. (BLING!, 3 June 2021)"
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Soprano",
+          "Voix off",
+          "Camacho",
+          "Marina Kaye"
+        ],
+        "en": [
+          "Soprano",
+          "Voix off",
+          "Camacho",
+          "Marina Kaye"
+        ]
+      }
+    },
+    {
+      "id": "b1-u03-f",
+      "document_label": "F",
+      "title_fr": "Que savez-vous des geeks ?",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Le/La geek est vu(e) comme quelqu’un qui cherche à échapper à la réalité dans les jeux vidéo en ligne en créant un avatar, un personnage qui le/la représente. Cependant, comme toutes les généralisations, il faut se méfier.",
+          "en": "A geek is seen as someone who tries to escape reality through online video games by creating an avatar, a character that represents them. However, as with all generalizations, one should be cautious.",
+          "zh_tw": "先提出對 geek 的刻板印象，再提醒不要一概而論。"
+        },
+        {
+          "fr": "Ne croyez pas que les geeks passent leur temps à jouer, les geeks sont des personnes qui s’intéressent à l’informatique, aux jeux vidéo et/ou à la science-fiction. Ils/Elles lisent beaucoup, se documentent sur les sujets qui les intéressent et deviennent au fil du temps de véritables spécialistes des nouvelles technologies, des univers fantastiques, des séries télé, etc. Ils échangent aussi beaucoup sur leurs passions dans des communautés ou des groupes de discussion sur des thèmes variés comme les jeux de rôles, les films cultes ou l’avenir d’Internet.",
+          "en": "Do not think that geeks spend all their time playing games. They are people interested in computing, video games and/or science fiction. They read a lot, research subjects that interest them and over time become real specialists in new technologies, fantasy worlds, television series and so on. They also discuss their passions extensively in communities or discussion groups on various topics such as role-playing games, cult films and the future of the Internet.",
+          "zh_tw": "geek 可能深入研究特定興趣並在社群交流；au fil du temps＝隨時間推移。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "main_text_translated_not_fully_proofread",
+      "text_status": "reviewed_main_text_not_line_verified",
+      "pairs": [
+        [
+          "Le/La geek est vu(e) comme quelqu’un qui cherche à échapper à la réalité dans les jeux vidéo en ligne en créant un avatar, un personnage qui le/la représente. Cependant, comme toutes les généralisations, il faut se méfier.",
+          "A geek is seen as someone who tries to escape reality through online video games by creating an avatar, a character that represents them. However, as with all generalizations, one should be cautious."
+        ],
+        [
+          "Ne croyez pas que les geeks passent leur temps à jouer, les geeks sont des personnes qui s’intéressent à l’informatique, aux jeux vidéo et/ou à la science-fiction. Ils/Elles lisent beaucoup, se documentent sur les sujets qui les intéressent et deviennent au fil du temps de véritables spécialistes des nouvelles technologies, des univers fantastiques, des séries télé, etc. Ils échangent aussi beaucoup sur leurs passions dans des communautés ou des groupes de discussion sur des thèmes variés comme les jeux de rôles, les films cultes ou l’avenir d’Internet.",
+          "Do not think that geeks spend all their time playing games. They are people interested in computing, video games and/or science fiction. They read a lot, research subjects that interest them and over time become real specialists in new technologies, fantasy worlds, television series and so on. They also discuss their passions extensively in communities or discussion groups on various topics such as role-playing games, cult films and the future of the Internet."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Le/La geek est vu(e) comme quelqu’un qui cherche à échapper à la réalité dans les jeux vidéo en ligne en créant un avatar, un personnage qui le/la représente. ",
+            "A geek is seen as someone who tries to escape reality through online video games by creating an avatar, a character that represents them. "
+          ],
+          [
+            "Cependant, comme toutes les généralisations, il faut se méfier.",
+            "However, as with all generalizations, one should be cautious."
+          ]
+        ],
+        [
+          [
+            "Ne croyez pas que les geeks passent leur temps à jouer, ",
+            "Do not think that geeks spend all their time playing games. "
+          ],
+          [
+            "les geeks sont des personnes qui s’intéressent à l’informatique, aux jeux vidéo et/ou à la science-fiction. ",
+            "They are people interested in computing, video games and/or science fiction. "
+          ],
+          [
+            "Ils/Elles lisent beaucoup, se documentent sur les sujets qui les intéressent et deviennent au fil du temps de véritables spécialistes des nouvelles technologies, des univers fantastiques, des séries télé, etc. ",
+            "They read a lot, research subjects that interest them and over time become real specialists in new technologies, fantasy worlds, television series and so on. "
+          ],
+          [
+            "Ils échangent aussi beaucoup sur leurs passions dans des communautés ou des groupes de discussion sur des thèmes variés comme les jeux de rôles, les films cultes ou l’avenir d’Internet.",
+            "They also discuss their passions extensively in communities or discussion groups on various topics such as role-playing games, cult films and the future of the Internet."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u03-g",
+      "document_label": "G",
+      "title_fr": "C’est quoi la pop culture ?",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Pierre-Yves Binctin : C’est très compliqué de donner une définition réelle, stricte de la pop culture. Je vais vous donner la mienne qui sera forcément, je pense totalement différente de celle du patron de Rip Pop, du patron du New York Comic Con et d’autres événements en France. Moi qui suis des années 1980, enfin en tout cas qui ai l’âge d’avoir connu les années 1980, pour moi la pop culture, c’est la new wave, c’est le Rubik’s cube, et c’est tous les symboles des années 1980. Aujourd’hui c’est plus du tout ça et je pense que la définition elle-même a bougé, comme un peu la définition du geek d’ailleurs. Pour moi, la pop culture c’est presque la culture de l’entertainment, c’est-à-dire la culture des séries télé, la culture du jeu vidéo, la culture du cinéma pop-corn, pas au sens péjoratif du terme mais au sens entertaining du terme, donc on y va pour se faire plaisir et pour prendre du plaisir et pour avoir un moment de fun. Et c’est ça pour moi la pop culture, c’est vraiment de se dire : les événements, les contenus qui donnent du fun. Voilà. (Le Figaro, 20/12/2016)",
+          "en": "Pierre-Yves Binctin : It's very difficult to give a real, strict definition of pop culture. I'll give you mine, which I think will inevitably be totally different from that of the head of Rip Pop, the head of New York Comic Con and other events in France. As someone from the 1980s, or at least old enough to have experienced them, for me pop culture is new wave, the Rubik's Cube and all the symbols of the 1980s. Today it's no longer that at all, and I think the definition itself has shifted, rather like the definition of a geek. For me, pop culture is almost entertainment culture: television series, video games, popcorn movies, not in a derogatory sense but in the entertaining sense, so we go there to enjoy ourselves, to experience pleasure and have a fun time. That's what pop culture is for me: events and content that provide fun. There you go. (Le Figaro, 20 December 2016)",
+          "zh_tw": "Pierre-Yves Binctin : 流行文化的定義隨時代改變；對他而言從八○年代的音樂、魔術方塊演變到電視劇、遊戲、大眾電影等娛樂文化，核心是帶來樂趣。",
+          "speaker": "Pierre-Yves Binctin"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread",
+      "pairs": [
+        [
+          "Pierre-Yves Binctin : C’est très compliqué de donner une définition réelle, stricte de la pop culture. Je vais vous donner la mienne qui sera forcément, je pense totalement différente de celle du patron de Rip Pop, du patron du New York Comic Con et d’autres événements en France. Moi qui suis des années 1980, enfin en tout cas qui ai l’âge d’avoir connu les années 1980, pour moi la pop culture, c’est la new wave, c’est le Rubik’s cube, et c’est tous les symboles des années 1980. Aujourd’hui c’est plus du tout ça et je pense que la définition elle-même a bougé, comme un peu la définition du geek d’ailleurs. Pour moi, la pop culture c’est presque la culture de l’entertainment, c’est-à-dire la culture des séries télé, la culture du jeu vidéo, la culture du cinéma pop-corn, pas au sens péjoratif du terme mais au sens entertaining du terme, donc on y va pour se faire plaisir et pour prendre du plaisir et pour avoir un moment de fun. Et c’est ça pour moi la pop culture, c’est vraiment de se dire : les événements, les contenus qui donnent du fun. Voilà. (Le Figaro, 20/12/2016)",
+          "Pierre-Yves Binctin : It's very difficult to give a real, strict definition of pop culture. I'll give you mine, which I think will inevitably be totally different from that of the head of Rip Pop, the head of New York Comic Con and other events in France. As someone from the 1980s, or at least old enough to have experienced them, for me pop culture is new wave, the Rubik's Cube and all the symbols of the 1980s. Today it's no longer that at all, and I think the definition itself has shifted, rather like the definition of a geek. For me, pop culture is almost entertainment culture: television series, video games, popcorn movies, not in a derogatory sense but in the entertaining sense, so we go there to enjoy ourselves, to experience pleasure and have a fun time. That's what pop culture is for me: events and content that provide fun. There you go. (Le Figaro, 20 December 2016)"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Pierre-Yves Binctin : C’est très compliqué de donner une définition réelle, stricte de la pop culture. ",
+            "Pierre-Yves Binctin : It's very difficult to give a real, strict definition of pop culture. "
+          ],
+          [
+            "Je vais vous donner la mienne qui sera forcément, je pense totalement différente de celle du patron de Rip Pop, du patron du New York Comic Con et d’autres événements en France. ",
+            "I'll give you mine, which I think will inevitably be totally different from that of the head of Rip Pop, the head of New York Comic Con and other events in France. "
+          ],
+          [
+            "Moi qui suis des années 1980, enfin en tout cas qui ai l’âge d’avoir connu les années 1980, pour moi la pop culture, c’est la new wave, c’est le Rubik’s cube, et c’est tous les symboles des années 1980. ",
+            "As someone from the 1980s, or at least old enough to have experienced them, for me pop culture is new wave, the Rubik's Cube and all the symbols of the 1980s. "
+          ],
+          [
+            "Aujourd’hui c’est plus du tout ça et je pense que la définition elle-même a bougé, comme un peu la définition du geek d’ailleurs. ",
+            "Today it's no longer that at all, and I think the definition itself has shifted, rather like the definition of a geek. "
+          ],
+          [
+            "Pour moi, la pop culture c’est presque la culture de l’entertainment, ",
+            "For me, pop culture is almost entertainment culture: "
+          ],
+          [
+            "c’est-à-dire la culture des séries télé, la culture du jeu vidéo, la culture du cinéma pop-corn, pas au sens péjoratif du terme mais au sens entertaining du terme, ",
+            "television series, video games, popcorn movies, not in a derogatory sense but in the entertaining sense, "
+          ],
+          [
+            "donc on y va pour se faire plaisir et pour prendre du plaisir et pour avoir un moment de fun. ",
+            "so we go there to enjoy ourselves, to experience pleasure and have a fun time. "
+          ],
+          [
+            "Et c’est ça pour moi la pop culture, c’est vraiment de se dire : les événements, les contenus qui donnent du fun. ",
+            "That's what pop culture is for me: events and content that provide fun. "
+          ],
+          [
+            "Voilà. (Le Figaro, 20/12/2016)",
+            "There you go. (Le Figaro, 20 December 2016)"
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Pierre-Yves Binctin"
+        ],
+        "en": [
+          "Pierre-Yves Binctin"
+        ]
+      }
+    },
+    {
+      "id": "b1-u03-h",
+      "document_label": "H",
+      "title_fr": "Comment le dire en français ?",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "BLOCKBUSTER. Quels sont les critères pour définir un blockbuster ? Il n’y en a que trois : grand public, gros budget, forte médiatisation. Ce mot anglo-américain est composé du nom block, « pâté de maisons », et du verbe to bust, « détruire ». Par extension et au figuré, le terme s’est appliqué au théâtre pour désigner une pièce « qui frappe fort », explosive, et enfin au cinéma. Comment le dire en français ? Superproduction, voire grosse machine. Antonyme : le film d’auteur, plus élitiste et à budget limité, qui implique que le scénariste et le réalisateur soient une seule et même personne.",
+          "en": "BLOCKBUSTER. What are the criteria for defining a blockbuster? There are only three: mass appeal, a large budget and extensive media coverage. This Anglo-American word combines block, meaning a city block, and to bust, meaning to destroy. By extension and figuratively, it came to be applied in theatre to an explosive, hard-hitting play and eventually to cinema. How to say it in French? Superproduction, or even grosse machine. Opposite: an auteur film, more elitist and limited in budget, in which the screenwriter and director are one and the same person.",
+          "zh_tw": "商業大片：大眾市場、高預算、高曝光；相反概念為作者電影。原文年份數字擷取不清，尚待確認。"
+        },
+        {
+          "fr": "TEASER. Le teaser montre quelques images du film ou d’une série pour attirer les spectateurs. Généralement, le teaser est diffusé bien avant la sortie du film. Le but : faire marcher l’imagination. Comment le dire en français ? Accroche. À ne pas confondre avec le trailer, traditionnelle bande-annonce, plus construite et qui apparaît généralement après les teasers.",
+          "en": "TEASER. A teaser shows a few images from a film or series to attract viewers. It is generally released well before the film comes out. The aim is to spark the imagination. How to say it in French? Accroche. Do not confuse it with a trailer, a more structured traditional preview that generally appears after teasers.",
+          "zh_tw": "前導預告與正式預告片的差異。"
+        },
+        {
+          "fr": "PREQUEL. Le mot anglais prequel est un mot-valise, formé par le préfixe pre-, « pré- », et le nom sequel, « suite », dont on n’a conservé que la fin -quel. Le prequel sort après le film d’origine, mais traite d’événements se déroulant avant le récit initial. Cet « épisode zéro » explore le passé des personnages, offrant un éclairage nouveau sur l’histoire. Comment le dire en français ? Antépisode, comme disent les Québécois. À ne pas confondre avec le flashback, « retour en arrière » au sein d’un même film.",
+          "en": "PREQUEL. The English word prequel is a blend of the prefix pre- and the noun sequel, of which only the ending -quel is retained. A prequel is released after the original film but deals with events taking place before its story. This episode zero explores the characters’ past, shedding new light on the story. How to say it in French? Antépisode, as Quebecers say. Do not confuse it with a flashback within the same film.",
+          "zh_tw": "前傳獨立成作；倒敘則是在同一作品中回顧過去。"
+        },
+        {
+          "fr": "REBOOT. « Redémarrage » d’une saga qui s’essouffle. L’aventure se poursuit avec un nouveau réalisateur et un nouveau casting. C’est une adaptation libre. Comment le dire en français ? Redémarrage. Désolés, on n’a pas mieux. À ne pas confondre avec le remake, qui est juste une « reprise » d’une œuvre déjà existante.",
+          "en": "REBOOT. A restart of a saga that is running out of steam. The adventure continues with a new director and cast. It is a loose adaptation. How to say it in French? Redémarrage. Sorry, we have nothing better. Do not confuse it with a remake, which is simply a new version of an existing work.",
+          "zh_tw": "重啟系列故事，與重拍不同。"
+        },
+        {
+          "fr": "FOUND FOOTAGE. C’est un genre de fiction réaliste qui se présente comme un documentaire. C’est comme si le réalisateur avait retrouvé des images filmées en caméra amateur et qu’il les avait montées. Ainsi, la frontière entre réalité et fiction est savamment brouillée. Comment le dire en français ? Enregistrement trouvé, images trouvées, séquences trouvées.",
+          "en": "FOUND FOOTAGE. This is a genre of realistic fiction presented as a documentary. It is as if the director had found amateur-camera footage and edited it together. In this way, the boundary between reality and fiction is skilfully blurred. How to say it in French? Enregistrement trouvé, images trouvées, séquences trouvées.",
+          "zh_tw": "偽紀錄片式的拾得影像，模糊虛構與現實。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "main_text_translated",
+      "text_status": "reconstructed_pdf_text_one_date_unverified",
+      "pairs": [
+        [
+          "BLOCKBUSTER. Quels sont les critères pour définir un blockbuster ? Il n’y en a que trois : grand public, gros budget, forte médiatisation. Ce mot anglo-américain est composé du nom block, « pâté de maisons », et du verbe to bust, « détruire ». Par extension et au figuré, le terme s’est appliqué au théâtre pour désigner une pièce « qui frappe fort », explosive, et enfin au cinéma. Comment le dire en français ? Superproduction, voire grosse machine. Antonyme : le film d’auteur, plus élitiste et à budget limité, qui implique que le scénariste et le réalisateur soient une seule et même personne.",
+          "BLOCKBUSTER. What are the criteria for defining a blockbuster? There are only three: mass appeal, a large budget and extensive media coverage. This Anglo-American word combines block, meaning a city block, and to bust, meaning to destroy. By extension and figuratively, it came to be applied in theatre to an explosive, hard-hitting play and eventually to cinema. How to say it in French? Superproduction, or even grosse machine. Opposite: an auteur film, more elitist and limited in budget, in which the screenwriter and director are one and the same person."
+        ],
+        [
+          "TEASER. Le teaser montre quelques images du film ou d’une série pour attirer les spectateurs. Généralement, le teaser est diffusé bien avant la sortie du film. Le but : faire marcher l’imagination. Comment le dire en français ? Accroche. À ne pas confondre avec le trailer, traditionnelle bande-annonce, plus construite et qui apparaît généralement après les teasers.",
+          "TEASER. A teaser shows a few images from a film or series to attract viewers. It is generally released well before the film comes out. The aim is to spark the imagination. How to say it in French? Accroche. Do not confuse it with a trailer, a more structured traditional preview that generally appears after teasers."
+        ],
+        [
+          "PREQUEL. Le mot anglais prequel est un mot-valise, formé par le préfixe pre-, « pré- », et le nom sequel, « suite », dont on n’a conservé que la fin -quel. Le prequel sort après le film d’origine, mais traite d’événements se déroulant avant le récit initial. Cet « épisode zéro » explore le passé des personnages, offrant un éclairage nouveau sur l’histoire. Comment le dire en français ? Antépisode, comme disent les Québécois. À ne pas confondre avec le flashback, « retour en arrière » au sein d’un même film.",
+          "PREQUEL. The English word prequel is a blend of the prefix pre- and the noun sequel, of which only the ending -quel is retained. A prequel is released after the original film but deals with events taking place before its story. This episode zero explores the characters’ past, shedding new light on the story. How to say it in French? Antépisode, as Quebecers say. Do not confuse it with a flashback within the same film."
+        ],
+        [
+          "REBOOT. « Redémarrage » d’une saga qui s’essouffle. L’aventure se poursuit avec un nouveau réalisateur et un nouveau casting. C’est une adaptation libre. Comment le dire en français ? Redémarrage. Désolés, on n’a pas mieux. À ne pas confondre avec le remake, qui est juste une « reprise » d’une œuvre déjà existante.",
+          "REBOOT. A restart of a saga that is running out of steam. The adventure continues with a new director and cast. It is a loose adaptation. How to say it in French? Redémarrage. Sorry, we have nothing better. Do not confuse it with a remake, which is simply a new version of an existing work."
+        ],
+        [
+          "FOUND FOOTAGE. C’est un genre de fiction réaliste qui se présente comme un documentaire. C’est comme si le réalisateur avait retrouvé des images filmées en caméra amateur et qu’il les avait montées. Ainsi, la frontière entre réalité et fiction est savamment brouillée. Comment le dire en français ? Enregistrement trouvé, images trouvées, séquences trouvées.",
+          "FOUND FOOTAGE. This is a genre of realistic fiction presented as a documentary. It is as if the director had found amateur-camera footage and edited it together. In this way, the boundary between reality and fiction is skilfully blurred. How to say it in French? Enregistrement trouvé, images trouvées, séquences trouvées."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "BLOCKBUSTER. ",
+            "BLOCKBUSTER. "
+          ],
+          [
+            "Quels sont les critères pour définir un blockbuster ? ",
+            "What are the criteria for defining a blockbuster? "
+          ],
+          [
+            "Il n’y en a que trois : grand public, gros budget, forte médiatisation. ",
+            "There are only three: mass appeal, a large budget and extensive media coverage. "
+          ],
+          [
+            "Ce mot anglo-américain est composé du nom block, « pâté de maisons », et du verbe to bust, « détruire ». ",
+            "This Anglo-American word combines block, meaning a city block, and to bust, meaning to destroy. "
+          ],
+          [
+            "Par extension et au figuré, le terme s’est appliqué au théâtre pour désigner une pièce « qui frappe fort », explosive, et enfin au cinéma. ",
+            "By extension and figuratively, it came to be applied in theatre to an explosive, hard-hitting play and eventually to cinema. "
+          ],
+          [
+            "Comment le dire en français ? ",
+            "How to say it in French? "
+          ],
+          [
+            "Superproduction, voire grosse machine. ",
+            "Superproduction, or even grosse machine. "
+          ],
+          [
+            "Antonyme : le film d’auteur, plus élitiste et à budget limité, qui implique que le scénariste et le réalisateur soient une seule et même personne.",
+            "Opposite: an auteur film, more elitist and limited in budget, in which the screenwriter and director are one and the same person."
+          ]
+        ],
+        [
+          [
+            "TEASER. ",
+            "TEASER. "
+          ],
+          [
+            "Le teaser montre quelques images du film ou d’une série pour attirer les spectateurs. ",
+            "A teaser shows a few images from a film or series to attract viewers. "
+          ],
+          [
+            "Généralement, le teaser est diffusé bien avant la sortie du film. ",
+            "It is generally released well before the film comes out. "
+          ],
+          [
+            "Le but : faire marcher l’imagination. ",
+            "The aim is to spark the imagination. "
+          ],
+          [
+            "Comment le dire en français ? ",
+            "How to say it in French? "
+          ],
+          [
+            "Accroche. ",
+            "Accroche. "
+          ],
+          [
+            "À ne pas confondre avec le trailer, traditionnelle bande-annonce, plus construite et qui apparaît généralement après les teasers.",
+            "Do not confuse it with a trailer, a more structured traditional preview that generally appears after teasers."
+          ]
+        ],
+        [
+          [
+            "PREQUEL. ",
+            "PREQUEL. "
+          ],
+          [
+            "Le mot anglais prequel est un mot-valise, formé par le préfixe pre-, « pré- », et le nom sequel, « suite », dont on n’a conservé que la fin -quel. ",
+            "The English word prequel is a blend of the prefix pre- and the noun sequel, of which only the ending -quel is retained. "
+          ],
+          [
+            "Le prequel sort après le film d’origine, mais traite d’événements se déroulant avant le récit initial. ",
+            "A prequel is released after the original film but deals with events taking place before its story. "
+          ],
+          [
+            "Cet « épisode zéro » explore le passé des personnages, offrant un éclairage nouveau sur l’histoire. ",
+            "This episode zero explores the characters’ past, shedding new light on the story. "
+          ],
+          [
+            "Comment le dire en français ? ",
+            "How to say it in French? "
+          ],
+          [
+            "Antépisode, comme disent les Québécois. ",
+            "Antépisode, as Quebecers say. "
+          ],
+          [
+            "À ne pas confondre avec le flashback, « retour en arrière » au sein d’un même film.",
+            "Do not confuse it with a flashback within the same film."
+          ]
+        ],
+        [
+          [
+            "REBOOT. ",
+            "REBOOT. "
+          ],
+          [
+            "« Redémarrage » d’une saga qui s’essouffle. ",
+            "A restart of a saga that is running out of steam. "
+          ],
+          [
+            "L’aventure se poursuit avec un nouveau réalisateur et un nouveau casting. ",
+            "The adventure continues with a new director and cast. "
+          ],
+          [
+            "C’est une adaptation libre. ",
+            "It is a loose adaptation. "
+          ],
+          [
+            "Comment le dire en français ? ",
+            "How to say it in French? "
+          ],
+          [
+            "Redémarrage. ",
+            "Redémarrage. "
+          ],
+          [
+            "Désolés, on n’a pas mieux. ",
+            "Sorry, we have nothing better. "
+          ],
+          [
+            "À ne pas confondre avec le remake, qui est juste une « reprise » d’une œuvre déjà existante.",
+            "Do not confuse it with a remake, which is simply a new version of an existing work."
+          ]
+        ],
+        [
+          [
+            "FOUND FOOTAGE. ",
+            "FOUND FOOTAGE. "
+          ],
+          [
+            "C’est un genre de fiction réaliste qui se présente comme un documentaire. ",
+            "This is a genre of realistic fiction presented as a documentary. "
+          ],
+          [
+            "C’est comme si le réalisateur avait retrouvé des images filmées en caméra amateur et qu’il les avait montées. ",
+            "It is as if the director had found amateur-camera footage and edited it together. "
+          ],
+          [
+            "Ainsi, la frontière entre réalité et fiction est savamment brouillée. ",
+            "In this way, the boundary between reality and fiction is skilfully blurred. "
+          ],
+          [
+            "Comment le dire en français ? ",
+            "How to say it in French? "
+          ],
+          [
+            "Enregistrement trouvé, images trouvées, séquences trouvées.",
+            "Enregistrement trouvé, images trouvées, séquences trouvées."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u03-i",
+      "document_label": "I",
+      "title_fr": "Le cinéma français en mal de diversité",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Voix off : Souvenez-vous, c’était en 2018. 16 actrices tout sourire et sous la pluie sur les marches du Festival de Cannes. Des actrices noires venues dénoncer les préjugés racistes dans le cinéma français. Quatre ans plus tard, la diversité peine encore à s’installer sur le grand écran (...) une étude le démontre. Pour la première fois, 115 films sortis en 2019 ont été passés au peigne fin. Le constat est là, implacable.",
+          "en": "Voix off : Remember, it was 2018: sixteen actresses, all smiles in the rain on the steps of the Cannes Film Festival. Black actresses had come to denounce racial prejudice in French cinema. Four years later, diversity is still struggling to establish itself on the big screen (...) a study shows this. For the first time, 115 films released in 2019 were scrutinized. The finding is clear and uncompromising.",
+          "zh_tw": "Voix off : 2018年黑人女演員在坎城抗議種族偏見，四年後多元代表性仍不足，研究分析115部電影。",
+          "speaker": "Voix off"
+        },
+        {
+          "fr": "Sarah Lecossais : Le premier constat qu’on fait, c’est que les personnages qui sont perçus comme non-blancs et en particulier qui sont perçus comme noirs dans ce cinéma de 2019 sont minoritaires puisque c’est près de 80 % des personnages qui sont perçus comme blancs et 9 % environ des personnages qui sont perçus comme noirs. Ce qui les caractérise par rapport au reste de la population de ce corpus, c’est le fait qu’ils soient souvent liés à des activités illégales, marginales. Ce sont des figures de la délinquance.",
+          "en": "Sarah Lecossais : Our first finding is that characters perceived as non-white, particularly those perceived as Black, are a minority in the cinema of 2019, since almost 80% of characters are perceived as white and around 9% as Black. What distinguishes them from the rest of the population in this sample is that they are often associated with illegal or marginal activities. They are portrayed as figures of delinquency.",
+          "zh_tw": "Sarah Lecossais : 樣本約八成角色被視為白人、約9%為黑人，後者常被描繪成犯罪或邊緣人物。",
+          "speaker": "Sarah Lecossais"
+        },
+        {
+          "fr": "Le journaliste : 2012 marque pourtant un tournant dans le cinéma français. Cette année-là, Omar Sy reçoit le César du meilleur acteur pour le film Intouchable. La cause des acteurs noirs avance, elle a trouvé son ambassadeur.",
+          "en": "Le journaliste : Yet 2012 marked a turning point in French cinema. That year, Omar Sy received the César for best actor for the film Intouchables. The cause of Black actors advanced and found its ambassador.",
+          "zh_tw": "Le journaliste : Omar Sy 獲凱撒獎，成為黑人演員代表性的重要象徵。",
+          "speaker": "Le journaliste"
+        },
+        {
+          "fr": "Omar Sy : On aura gagné le jour où être noir en France sera aussi banal qu’être moustachu en France.",
+          "en": "Omar Sy : We'll have won the day being Black in France is as ordinary as having a moustache in France.",
+          "zh_tw": "Omar Sy : 當黑人身分像留鬍子一樣平常時，才是真正的勝利。",
+          "speaker": "Omar Sy"
+        },
+        {
+          "fr": "Le journaliste : Le succès d’Intouchable est incontestable mais contrairement au cinéma américain, en France, les clichés ont la vie dure. (...) Depuis 2007, le Centre national de la cinématographie accompagne financièrement les films qui favorisent la diversité. Un premier pas loin d’être suffisant. Le cinéma demeure un milieu fermé, centralisé et dominé par les hommes blancs. Le changement pourrait venir du public.",
+          "en": "Le journaliste : The success of Intouchables is undeniable, but unlike in American cinema, in France stereotypes die hard. (...) Since 2007, the National Centre for Cinema has financially supported films that promote diversity. A first step that is far from sufficient. Cinema remains a closed, centralized field dominated by white men. Change could come from the public.",
+          "zh_tw": "Le journaliste : 雖然有資金支持多元電影，但產業仍封閉、集中並由白人男性主導；觀眾可能帶來改變。",
+          "speaker": "Le journaliste"
+        },
+        {
+          "fr": "Un homme : On commence à voir un peu en France que quand il y a de la diversité dans nos films, ça marche un peu plus. Parce que le public est largement en avance, le public ne fait pas de différence entre un acteur noir américain ou des États-Unis ou un bon acteur français de couleur noire. Ça n’a aucune importance.",
+          "en": "Un homme : We're beginning to see in France that when there's diversity in our films, they do a little better. Because the audience is well ahead: viewers make no distinction between a Black American actor or one from the United States and a good Black French actor. It doesn't matter at all.",
+          "zh_tw": "Un homme : 觀眾重視演出品質，並不在意演員膚色或國籍，多元電影也能受到歡迎。",
+          "speaker": "Un homme"
+        },
+        {
+          "fr": "Le journaliste : Cette année au Festival de Cannes, aucun acteur noir ne figure dans les rôles principaux des deux films français en sélection officielle. Seule consolation pour la diversité au cinéma : Lucien Jean-Baptiste. L’acteur et réalisateur martiniquais est membre du jury de la Caméra d’or qui récompense le meilleur premier film. (France TV, chaîne 1 Martinique, 18/05/2022)",
+          "en": "Le journaliste : This year at Cannes, no Black actor features in the leading roles of the two French films in the official selection. The only consolation for diversity in cinema is Lucien Jean-Baptiste. The Martinican actor and director is on the jury of the Caméra d'Or, which rewards the best first film. (France TV, Martinique 1, 18 May 2022)",
+          "zh_tw": "Le journaliste : 當年法國入選片缺乏黑人主角，但來自馬丁尼克的演員兼導演擔任金攝影機獎評審。",
+          "speaker": "Le journaliste"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread",
+      "pairs": [
+        [
+          "Voix off : Souvenez-vous, c’était en 2018. 16 actrices tout sourire et sous la pluie sur les marches du Festival de Cannes. Des actrices noires venues dénoncer les préjugés racistes dans le cinéma français. Quatre ans plus tard, la diversité peine encore à s’installer sur le grand écran (...) une étude le démontre. Pour la première fois, 115 films sortis en 2019 ont été passés au peigne fin. Le constat est là, implacable.",
+          "Voix off : Remember, it was 2018: sixteen actresses, all smiles in the rain on the steps of the Cannes Film Festival. Black actresses had come to denounce racial prejudice in French cinema. Four years later, diversity is still struggling to establish itself on the big screen (...) a study shows this. For the first time, 115 films released in 2019 were scrutinized. The finding is clear and uncompromising."
+        ],
+        [
+          "Sarah Lecossais : Le premier constat qu’on fait, c’est que les personnages qui sont perçus comme non-blancs et en particulier qui sont perçus comme noirs dans ce cinéma de 2019 sont minoritaires puisque c’est près de 80 % des personnages qui sont perçus comme blancs et 9 % environ des personnages qui sont perçus comme noirs. Ce qui les caractérise par rapport au reste de la population de ce corpus, c’est le fait qu’ils soient souvent liés à des activités illégales, marginales. Ce sont des figures de la délinquance.",
+          "Sarah Lecossais : Our first finding is that characters perceived as non-white, particularly those perceived as Black, are a minority in the cinema of 2019, since almost 80% of characters are perceived as white and around 9% as Black. What distinguishes them from the rest of the population in this sample is that they are often associated with illegal or marginal activities. They are portrayed as figures of delinquency."
+        ],
+        [
+          "Le journaliste : 2012 marque pourtant un tournant dans le cinéma français. Cette année-là, Omar Sy reçoit le César du meilleur acteur pour le film Intouchable. La cause des acteurs noirs avance, elle a trouvé son ambassadeur.",
+          "Le journaliste : Yet 2012 marked a turning point in French cinema. That year, Omar Sy received the César for best actor for the film Intouchables. The cause of Black actors advanced and found its ambassador."
+        ],
+        [
+          "Omar Sy : On aura gagné le jour où être noir en France sera aussi banal qu’être moustachu en France.",
+          "Omar Sy : We'll have won the day being Black in France is as ordinary as having a moustache in France."
+        ],
+        [
+          "Le journaliste : Le succès d’Intouchable est incontestable mais contrairement au cinéma américain, en France, les clichés ont la vie dure. (...) Depuis 2007, le Centre national de la cinématographie accompagne financièrement les films qui favorisent la diversité. Un premier pas loin d’être suffisant. Le cinéma demeure un milieu fermé, centralisé et dominé par les hommes blancs. Le changement pourrait venir du public.",
+          "Le journaliste : The success of Intouchables is undeniable, but unlike in American cinema, in France stereotypes die hard. (...) Since 2007, the National Centre for Cinema has financially supported films that promote diversity. A first step that is far from sufficient. Cinema remains a closed, centralized field dominated by white men. Change could come from the public."
+        ],
+        [
+          "Un homme : On commence à voir un peu en France que quand il y a de la diversité dans nos films, ça marche un peu plus. Parce que le public est largement en avance, le public ne fait pas de différence entre un acteur noir américain ou des États-Unis ou un bon acteur français de couleur noire. Ça n’a aucune importance.",
+          "Un homme : We're beginning to see in France that when there's diversity in our films, they do a little better. Because the audience is well ahead: viewers make no distinction between a Black American actor or one from the United States and a good Black French actor. It doesn't matter at all."
+        ],
+        [
+          "Le journaliste : Cette année au Festival de Cannes, aucun acteur noir ne figure dans les rôles principaux des deux films français en sélection officielle. Seule consolation pour la diversité au cinéma : Lucien Jean-Baptiste. L’acteur et réalisateur martiniquais est membre du jury de la Caméra d’or qui récompense le meilleur premier film. (France TV, chaîne 1 Martinique, 18/05/2022)",
+          "Le journaliste : This year at Cannes, no Black actor features in the leading roles of the two French films in the official selection. The only consolation for diversity in cinema is Lucien Jean-Baptiste. The Martinican actor and director is on the jury of the Caméra d'Or, which rewards the best first film. (France TV, Martinique 1, 18 May 2022)"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Voix off : Souvenez-vous, c’était en 2018. ",
+            "Voix off : Remember, it was 2018: "
+          ],
+          [
+            "16 actrices tout sourire et sous la pluie sur les marches du Festival de Cannes. ",
+            "sixteen actresses, all smiles in the rain on the steps of the Cannes Film Festival. "
+          ],
+          [
+            "Des actrices noires venues dénoncer les préjugés racistes dans le cinéma français. ",
+            "Black actresses had come to denounce racial prejudice in French cinema. "
+          ],
+          [
+            "Quatre ans plus tard, la diversité peine encore à s’installer sur le grand écran (...) une étude le démontre. ",
+            "Four years later, diversity is still struggling to establish itself on the big screen (...) a study shows this. "
+          ],
+          [
+            "Pour la première fois, 115 films sortis en 2019 ont été passés au peigne fin. ",
+            "For the first time, 115 films released in 2019 were scrutinized. "
+          ],
+          [
+            "Le constat est là, implacable.",
+            "The finding is clear and uncompromising."
+          ]
+        ],
+        [
+          [
+            "Sarah Lecossais : Le premier constat qu’on fait, c’est que les personnages qui sont perçus comme non-blancs et en particulier qui sont perçus comme noirs dans ce cinéma de 2019 sont minoritaires ",
+            "Sarah Lecossais : Our first finding is that characters perceived as non-white, particularly those perceived as Black, are a minority in the cinema of 2019, "
+          ],
+          [
+            "puisque c’est près de 80 % des personnages qui sont perçus comme blancs et 9 % environ des personnages qui sont perçus comme noirs. ",
+            "since almost 80% of characters are perceived as white and around 9% as Black. "
+          ],
+          [
+            "Ce qui les caractérise par rapport au reste de la population de ce corpus, c’est le fait qu’ils soient souvent liés à des activités illégales, marginales. ",
+            "What distinguishes them from the rest of the population in this sample is that they are often associated with illegal or marginal activities. "
+          ],
+          [
+            "Ce sont des figures de la délinquance.",
+            "They are portrayed as figures of delinquency."
+          ]
+        ],
+        [
+          [
+            "Le journaliste : 2012 marque pourtant un tournant dans le cinéma français. ",
+            "Le journaliste : Yet 2012 marked a turning point in French cinema. "
+          ],
+          [
+            "Cette année-là, Omar Sy reçoit le César du meilleur acteur pour le film Intouchable. ",
+            "That year, Omar Sy received the César for best actor for the film Intouchables. "
+          ],
+          [
+            "La cause des acteurs noirs avance, elle a trouvé son ambassadeur.",
+            "The cause of Black actors advanced and found its ambassador."
+          ]
+        ],
+        [
+          [
+            "Omar Sy : On aura gagné le jour où être noir en France sera aussi banal qu’être moustachu en France.",
+            "Omar Sy : We'll have won the day being Black in France is as ordinary as having a moustache in France."
+          ]
+        ],
+        [
+          [
+            "Le journaliste : Le succès d’Intouchable est incontestable mais contrairement au cinéma américain, en France, les clichés ont la vie dure. (...) Depuis 2007, le Centre national de la cinématographie accompagne financièrement les films qui favorisent la diversité. ",
+            "Le journaliste : The success of Intouchables is undeniable, but unlike in American cinema, in France stereotypes die hard. (...) Since 2007, the National Centre for Cinema has financially supported films that promote diversity. "
+          ],
+          [
+            "Un premier pas loin d’être suffisant. ",
+            "A first step that is far from sufficient. "
+          ],
+          [
+            "Le cinéma demeure un milieu fermé, centralisé et dominé par les hommes blancs. ",
+            "Cinema remains a closed, centralized field dominated by white men. "
+          ],
+          [
+            "Le changement pourrait venir du public.",
+            "Change could come from the public."
+          ]
+        ],
+        [
+          [
+            "Un homme : On commence à voir un peu en France que quand il y a de la diversité dans nos films, ça marche un peu plus. ",
+            "Un homme : We're beginning to see in France that when there's diversity in our films, they do a little better. "
+          ],
+          [
+            "Parce que le public est largement en avance, le public ne fait pas de différence entre un acteur noir américain ou des États-Unis ou un bon acteur français de couleur noire. ",
+            "Because the audience is well ahead: viewers make no distinction between a Black American actor or one from the United States and a good Black French actor. "
+          ],
+          [
+            "Ça n’a aucune importance.",
+            "It doesn't matter at all."
+          ]
+        ],
+        [
+          [
+            "Le journaliste : Cette année au Festival de Cannes, aucun acteur noir ne figure dans les rôles principaux des deux films français en sélection officielle. ",
+            "Le journaliste : This year at Cannes, no Black actor features in the leading roles of the two French films in the official selection. "
+          ],
+          [
+            "Seule consolation pour la diversité au cinéma : Lucien Jean-Baptiste. ",
+            "The only consolation for diversity in cinema is Lucien Jean-Baptiste. "
+          ],
+          [
+            "L’acteur et réalisateur martiniquais est membre du jury de la Caméra d’or qui récompense le meilleur premier film. (France TV, chaîne 1 Martinique, 18/05/2022)",
+            "The Martinican actor and director is on the jury of the Caméra d'Or, which rewards the best first film. (France TV, Martinique 1, 18 May 2022)"
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Voix off",
+          "Sarah Lecossais",
+          "Le journaliste",
+          "Omar Sy",
+          "Un homme"
+        ],
+        "en": [
+          "Voix off",
+          "Sarah Lecossais",
+          "Le journaliste",
+          "Omar Sy",
+          "Un homme"
+        ]
+      }
+    },
+    {
+      "id": "b1-u03-j",
+      "document_label": "J",
+      "title_fr": "Un peintre à l’œuvre",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "L’été 1890, Vincent Van Gogh s’installe à Auvers-sur- Oise, au nord de Paris. Comme il est malade, il est suivi par un médecin à la demande de son frère Théo. C’est dans cette petite ville très appréciée des peintres paysagistes et des impressionnistes qu’il rencontre Marguerite, la narratrice du récit. J’aperçois un point lumineux qui avance sur le chemin d’Auvers. C’est lui, qui chemine, sans se presser, indifférent à la morsure du soleil. Vêtu de sa veste bleue, d’une chemise blanche, d’un pantalon noir, protégé par son chapeau en feutre, il porte sur l’épaule un sac en tissu ; de la main gauche, il tient un chevalet de campagne et, sous le bras droit, une toile vierge. Il s’arrête en contrebas de la butte où je me trouve. Il contemple le champ, déplie son chevalet et l’installe en rebord du champ, cale les pieds et pose la toile dessus. De son sac, il sort des brosses, une palette, des tubes de couleur. De là où je me trouve, je ne peux le voir préparer sa palette, ni voir ce qu’il commence à peindre. C’est à peine si je devine la toile qui se colore. Il peint collé à la toile, sans observer le champ, comme s’il avait tout mémorisé ou qu’il savait déjà ce qu’il a l’intention de peindre. (...) Il vient de relever son chapeau en s’essuyant le front et, de côté, il ne ressemble pas à un artiste mais à un oiseau de proie qui s’occupe de sa victime. Je me décide à le rejoindre et descends la butte. Il s’est remis à peindre, absorbé par sa tâche, et il ne m’entend pas approcher. Je suis à quatre mètres de lui, quand la foudre me frappe. Ou une gifle monumentale. Ou un tremblement de terre qui m’engloutirait. Quel mot existe-t-il pour exprimer le choc que j’éprouve en voyant pour la première fois un tableau de Vincent ? Je reste interdite, muette, pétrifiée. (...) Ce fut ma première rencontre avec la peinture de Vincent, et je revois sans cesse cette scène, je me souviens de chaque détail. Ce n’était pas vraiment beau au sens où l’on entendait la beauté alors, mais ça allait le devenir. Jean-Michel Guenassia, La Valse des arbres et du ciel, 2016",
+          "en": "In the summer of 1890, Vincent Van Gogh settled in Auvers-sur-Oise, north of Paris. As he was ill, a doctor looked after him at the request of his brother Théo. In this small town, highly regarded by landscape painters and Impressionists, he meets Marguerite, the narrator. I catch sight of a bright spot moving along the road to Auvers. It is him, walking unhurriedly, indifferent to the sun’s bite. Dressed in a blue jacket, white shirt and black trousers, protected by his felt hat, he carries a cloth bag on his shoulder; in his left hand he holds a portable easel, and beneath his right arm a blank canvas. He stops below the hill where I am standing. He looks at the field, unfolds his easel and sets it up at the edge, steadies its feet and puts the canvas on it. From his bag he takes brushes, a palette and tubes of paint. From where I am, I cannot see him prepare his palette or what he begins to paint. I can barely make out the canvas taking on colour. He paints with his body close to the canvas, without looking at the field, as if he had memorised everything or already knew what he intended to paint. (…) He has just lifted his hat while wiping his forehead, and from the side he looks less like an artist than a bird of prey dealing with its victim. I decide to join him and go down the hill. He has resumed painting, absorbed in his task, and does not hear me approaching. I am four metres away when lightning strikes me. Or a tremendous slap. Or an earthquake that might swallow me up. What word exists to express the shock I feel on seeing a painting by Vincent for the first time? I stand stunned, speechless, petrified. (…) That was my first encounter with Vincent’s painting, and I constantly see that scene again; I remember every detail. It was not truly beautiful in the sense beauty was understood at that time, but it was going to become so. Jean-Michel Guenassia, La Valse des arbres et du ciel, 2016.",
+          "zh_tw": "敘事者從山坡觀察梵谷準備畫具。C’est à peine si＝幾乎不能。 首次看到梵谷畫作受到極大震撼。comme si＋imparfait／plus-que-parfait 表假設。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread",
+      "pairs": [
+        [
+          "L’été 1890, Vincent Van Gogh s’installe à Auvers-sur- Oise, au nord de Paris. Comme il est malade, il est suivi par un médecin à la demande de son frère Théo. C’est dans cette petite ville très appréciée des peintres paysagistes et des impressionnistes qu’il rencontre Marguerite, la narratrice du récit. J’aperçois un point lumineux qui avance sur le chemin d’Auvers. C’est lui, qui chemine, sans se presser, indifférent à la morsure du soleil. Vêtu de sa veste bleue, d’une chemise blanche, d’un pantalon noir, protégé par son chapeau en feutre, il porte sur l’épaule un sac en tissu ; de la main gauche, il tient un chevalet de campagne et, sous le bras droit, une toile vierge. Il s’arrête en contrebas de la butte où je me trouve. Il contemple le champ, déplie son chevalet et l’installe en rebord du champ, cale les pieds et pose la toile dessus. De son sac, il sort des brosses, une palette, des tubes de couleur. De là où je me trouve, je ne peux le voir préparer sa palette, ni voir ce qu’il commence à peindre. C’est à peine si je devine la toile qui se colore. Il peint collé à la toile, sans observer le champ, comme s’il avait tout mémorisé ou qu’il savait déjà ce qu’il a l’intention de peindre. (...) Il vient de relever son chapeau en s’essuyant le front et, de côté, il ne ressemble pas à un artiste mais à un oiseau de proie qui s’occupe de sa victime. Je me décide à le rejoindre et descends la butte. Il s’est remis à peindre, absorbé par sa tâche, et il ne m’entend pas approcher. Je suis à quatre mètres de lui, quand la foudre me frappe. Ou une gifle monumentale. Ou un tremblement de terre qui m’engloutirait. Quel mot existe-t-il pour exprimer le choc que j’éprouve en voyant pour la première fois un tableau de Vincent ? Je reste interdite, muette, pétrifiée. (...) Ce fut ma première rencontre avec la peinture de Vincent, et je revois sans cesse cette scène, je me souviens de chaque détail. Ce n’était pas vraiment beau au sens où l’on entendait la beauté alors, mais ça allait le devenir. Jean-Michel Guenassia, La Valse des arbres et du ciel, 2016",
+          "In the summer of 1890, Vincent Van Gogh settled in Auvers-sur-Oise, north of Paris. As he was ill, a doctor looked after him at the request of his brother Théo. In this small town, highly regarded by landscape painters and Impressionists, he meets Marguerite, the narrator. I catch sight of a bright spot moving along the road to Auvers. It is him, walking unhurriedly, indifferent to the sun’s bite. Dressed in a blue jacket, white shirt and black trousers, protected by his felt hat, he carries a cloth bag on his shoulder; in his left hand he holds a portable easel, and beneath his right arm a blank canvas. He stops below the hill where I am standing. He looks at the field, unfolds his easel and sets it up at the edge, steadies its feet and puts the canvas on it. From his bag he takes brushes, a palette and tubes of paint. From where I am, I cannot see him prepare his palette or what he begins to paint. I can barely make out the canvas taking on colour. He paints with his body close to the canvas, without looking at the field, as if he had memorised everything or already knew what he intended to paint. (…) He has just lifted his hat while wiping his forehead, and from the side he looks less like an artist than a bird of prey dealing with its victim. I decide to join him and go down the hill. He has resumed painting, absorbed in his task, and does not hear me approaching. I am four metres away when lightning strikes me. Or a tremendous slap. Or an earthquake that might swallow me up. What word exists to express the shock I feel on seeing a painting by Vincent for the first time? I stand stunned, speechless, petrified. (…) That was my first encounter with Vincent’s painting, and I constantly see that scene again; I remember every detail. It was not truly beautiful in the sense beauty was understood at that time, but it was going to become so. Jean-Michel Guenassia, La Valse des arbres et du ciel, 2016."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "L’été 1890, Vincent Van Gogh s’installe à Auvers-sur- Oise, au nord de Paris. ",
+            "In the summer of 1890, Vincent Van Gogh settled in Auvers-sur-Oise, north of Paris. "
+          ],
+          [
+            "Comme il est malade, il est suivi par un médecin à la demande de son frère Théo. ",
+            "As he was ill, a doctor looked after him at the request of his brother Théo. "
+          ],
+          [
+            "C’est dans cette petite ville très appréciée des peintres paysagistes et des impressionnistes qu’il rencontre Marguerite, la narratrice du récit. ",
+            "In this small town, highly regarded by landscape painters and Impressionists, he meets Marguerite, the narrator. "
+          ],
+          [
+            "J’aperçois un point lumineux qui avance sur le chemin d’Auvers. ",
+            "I catch sight of a bright spot moving along the road to Auvers. "
+          ],
+          [
+            "C’est lui, qui chemine, sans se presser, indifférent à la morsure du soleil. ",
+            "It is him, walking unhurriedly, indifferent to the sun’s bite. "
+          ],
+          [
+            "Vêtu de sa veste bleue, d’une chemise blanche, d’un pantalon noir, protégé par son chapeau en feutre, il porte sur l’épaule un sac en tissu ; ",
+            "Dressed in a blue jacket, white shirt and black trousers, protected by his felt hat, he carries a cloth bag on his shoulder; "
+          ],
+          [
+            "de la main gauche, il tient un chevalet de campagne et, sous le bras droit, une toile vierge. ",
+            "in his left hand he holds a portable easel, and beneath his right arm a blank canvas. "
+          ],
+          [
+            "Il s’arrête en contrebas de la butte où je me trouve. ",
+            "He stops below the hill where I am standing. "
+          ],
+          [
+            "Il contemple le champ, déplie son chevalet et l’installe en rebord du champ, cale les pieds et pose la toile dessus. ",
+            "He looks at the field, unfolds his easel and sets it up at the edge, steadies its feet and puts the canvas on it. "
+          ],
+          [
+            "De son sac, il sort des brosses, une palette, des tubes de couleur. ",
+            "From his bag he takes brushes, a palette and tubes of paint. "
+          ],
+          [
+            "De là où je me trouve, je ne peux le voir préparer sa palette, ni voir ce qu’il commence à peindre. ",
+            "From where I am, I cannot see him prepare his palette or what he begins to paint. "
+          ],
+          [
+            "C’est à peine si je devine la toile qui se colore. ",
+            "I can barely make out the canvas taking on colour. "
+          ],
+          [
+            "Il peint collé à la toile, sans observer le champ, comme s’il avait tout mémorisé ou qu’il savait déjà ce qu’il a l’intention de peindre. (...) ",
+            "He paints with his body close to the canvas, without looking at the field, as if he had memorised everything or already knew what he intended to paint. (…) "
+          ],
+          [
+            "Il vient de relever son chapeau en s’essuyant le front et, de côté, il ne ressemble pas à un artiste mais à un oiseau de proie qui s’occupe de sa victime. ",
+            "He has just lifted his hat while wiping his forehead, and from the side he looks less like an artist than a bird of prey dealing with its victim. "
+          ],
+          [
+            "Je me décide à le rejoindre et descends la butte. ",
+            "I decide to join him and go down the hill. "
+          ],
+          [
+            "Il s’est remis à peindre, absorbé par sa tâche, et il ne m’entend pas approcher. ",
+            "He has resumed painting, absorbed in his task, and does not hear me approaching. "
+          ],
+          [
+            "Je suis à quatre mètres de lui, quand la foudre me frappe. ",
+            "I am four metres away when lightning strikes me. "
+          ],
+          [
+            "Ou une gifle monumentale. ",
+            "Or a tremendous slap. "
+          ],
+          [
+            "Ou un tremblement de terre qui m’engloutirait. ",
+            "Or an earthquake that might swallow me up. "
+          ],
+          [
+            "Quel mot existe-t-il pour exprimer le choc que j’éprouve en voyant pour la première fois un tableau de Vincent ? ",
+            "What word exists to express the shock I feel on seeing a painting by Vincent for the first time? "
+          ],
+          [
+            "Je reste interdite, muette, pétrifiée. (...) Ce fut ma première rencontre avec la peinture de Vincent, et je revois sans cesse cette scène, ",
+            "I stand stunned, speechless, petrified. (…) That was my first encounter with Vincent’s painting, and I constantly see that scene again; "
+          ],
+          [
+            "je me souviens de chaque détail. ",
+            "I remember every detail. "
+          ],
+          [
+            "Ce n’était pas vraiment beau au sens où l’on entendait la beauté alors, mais ça allait le devenir. ",
+            "It was not truly beautiful in the sense beauty was understood at that time, but it was going to become so. "
+          ],
+          [
+            "Jean-Michel Guenassia, La Valse des arbres et du ciel, 2016",
+            "Jean-Michel Guenassia, La Valse des arbres et du ciel, 2016."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u03-k",
+      "document_label": "K",
+      "title_fr": "Le Cyclop",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Léa Aujal : En plein milieu des bois de Milly-la-Forêt, une immense tête sans corps, étincelante de miroirs avec un seul œil. Le Cyclop mesure plus de 22 mètres de haut et pèse 350 tonnes d’acier. Cette œuvre est la création de plusieurs artistes. Béatrice Salmon, directrice du Centre national des arts plastiques.",
+          "en": "Léa Aujal : In the middle of the woods of Milly-la-Forêt stands an enormous head without a body, glittering with mirrors and with just one eye. Le Cyclop is over 22 meters tall and weighs 350 tonnes of steel. It is the creation of several artists. Here is Béatrice Salmon, director of the National Centre for Visual Arts.",
+          "zh_tw": "Léa Aujal : 森林裡巨大的獨眼鏡面鋼雕，由多位藝術家共同創作。",
+          "speaker": "Léa Aujal"
+        },
+        {
+          "fr": "Béatrice Salmon : Jean Tinguely et Niki de Saint Phalle habitent pas très loin d’ici, de Milly-la-Forêt, et donc ils décident d’acheter un bout de parcelle dans les bois. Ils vont rencontrer un ferrailleur pas très loin d’ici, avec qui ils vont devenir très amis. Et voilà, c’est l’aventure (qui) commence, il y a plein d’autres artistes qui vont venir s’agréger à eux. Ils disaient toujours qu’il fallait que le cueilleur de champignons qui se baladait en forêt, tout d’un coup se redressait et il était confronté à cette chose si étonnante, si surprenante, si magique, si féerique, voilà, qu’il devait en ressentir une émotion extraordinaire.",
+          "en": "Béatrice Salmon : Jean Tinguely and Niki de Saint Phalle live not very far from here, from Milly-la-Forêt, so they decide to buy a little plot in the woods. They meet a scrap-metal dealer nearby, with whom they become very good friends. And that's where the adventure begins; many other artists come and join them. They always said that a mushroom picker walking in the forest should suddenly straighten up and be confronted with something so astonishing, so surprising, magical and enchanting that it would give them an extraordinary feeling.",
+          "zh_tw": "Béatrice Salmon : 兩位藝術家購買森林土地，與廢鐵商及其他藝術家合作，希望偶然遇見作品的人感到驚奇與震撼。",
+          "speaker": "Béatrice Salmon"
+        },
+        {
+          "fr": "Léa Aujal : Après un an de restauration et un budget total de plus d’un million d’euros, on redécouvre dans l’entraille de ce Cyclop un labyrinthe d’œuvres d’art : des sculptures sonores, un petit théâtre automatisé mais aussi un hommage à Yves Klein, artiste et ami proche de Jean Tinguely. François Taillade, président de l’association Le Cyclop.",
+          "en": "Léa Aujal : After a year of restoration and a total budget of over a million euros, we rediscover in the entrails of this Cyclop a labyrinth of artworks: sound sculptures, a small automated theatre and a tribute to Yves Klein, an artist and close friend of Jean Tinguely. Here is François Taillade, president of the Le Cyclop association.",
+          "zh_tw": "Léa Aujal : 修復後重新展現內部的聲音雕塑、自動劇場以及向 Yves Klein 致敬的作品。",
+          "speaker": "Léa Aujal"
+        },
+        {
+          "fr": "François Taillade : C’est un bassin qui doit être recouvert d’eau et qui agit comme un miroir et qui reflète le bleu du ciel. Et donc en le regardant, on est suspendu entre deux ciels, vous voyez à la fois le ciel ici et le ciel qui se reflète dans le bassin.",
+          "en": "François Taillade : It's a pool that is meant to be covered with water and acts like a mirror, reflecting the blue sky. So when you look at it, you are suspended between two skies: you see both the sky here and the sky reflected in the pool.",
+          "zh_tw": "François Taillade : 水池如鏡，讓人彷彿懸浮於兩片天空之間。",
+          "speaker": "François Taillade"
+        },
+        {
+          "fr": "Léa Aujal : L’œuvre la plus saisissante du Cyclop se trouve suspendue à plus de 13 mètres de haut : un ancien wagon des années 1930 symbolise le désastre de la Shoah. (...) Pour mieux découvrir cette imposante création, Le Cyclop est illuminé tous les samedis et dimanches soirs grâce à une performance de l’artiste française Caty Olive. À la tombée de la nuit, une installation lumineuse permet de révéler tous les détails de cette œuvre fascinante. (RFI, 29/05/2022)",
+          "en": "Léa Aujal : The most striking work of Le Cyclop hangs more than thirteen meters above the ground: an old railway carriage from the 1930s symbolizes the catastrophe of the Shoah. (...) To better discover this imposing creation, Le Cyclop is lit up every Saturday and Sunday evening thanks to a performance by French artist Caty Olive. At nightfall, a light installation reveals all the details of this fascinating work. (RFI, 29 May 2022)",
+          "zh_tw": "Léa Aujal : 高處的舊車廂象徵猶太人大屠殺的災難；週末夜間燈光展現作品細節。",
+          "speaker": "Léa Aujal"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread",
+      "pairs": [
+        [
+          "Léa Aujal : En plein milieu des bois de Milly-la-Forêt, une immense tête sans corps, étincelante de miroirs avec un seul œil. Le Cyclop mesure plus de 22 mètres de haut et pèse 350 tonnes d’acier. Cette œuvre est la création de plusieurs artistes. Béatrice Salmon, directrice du Centre national des arts plastiques.",
+          "Léa Aujal : In the middle of the woods of Milly-la-Forêt stands an enormous head without a body, glittering with mirrors and with just one eye. Le Cyclop is over 22 meters tall and weighs 350 tonnes of steel. It is the creation of several artists. Here is Béatrice Salmon, director of the National Centre for Visual Arts."
+        ],
+        [
+          "Béatrice Salmon : Jean Tinguely et Niki de Saint Phalle habitent pas très loin d’ici, de Milly-la-Forêt, et donc ils décident d’acheter un bout de parcelle dans les bois. Ils vont rencontrer un ferrailleur pas très loin d’ici, avec qui ils vont devenir très amis. Et voilà, c’est l’aventure (qui) commence, il y a plein d’autres artistes qui vont venir s’agréger à eux. Ils disaient toujours qu’il fallait que le cueilleur de champignons qui se baladait en forêt, tout d’un coup se redressait et il était confronté à cette chose si étonnante, si surprenante, si magique, si féerique, voilà, qu’il devait en ressentir une émotion extraordinaire.",
+          "Béatrice Salmon : Jean Tinguely and Niki de Saint Phalle live not very far from here, from Milly-la-Forêt, so they decide to buy a little plot in the woods. They meet a scrap-metal dealer nearby, with whom they become very good friends. And that's where the adventure begins; many other artists come and join them. They always said that a mushroom picker walking in the forest should suddenly straighten up and be confronted with something so astonishing, so surprising, magical and enchanting that it would give them an extraordinary feeling."
+        ],
+        [
+          "Léa Aujal : Après un an de restauration et un budget total de plus d’un million d’euros, on redécouvre dans l’entraille de ce Cyclop un labyrinthe d’œuvres d’art : des sculptures sonores, un petit théâtre automatisé mais aussi un hommage à Yves Klein, artiste et ami proche de Jean Tinguely. François Taillade, président de l’association Le Cyclop.",
+          "Léa Aujal : After a year of restoration and a total budget of over a million euros, we rediscover in the entrails of this Cyclop a labyrinth of artworks: sound sculptures, a small automated theatre and a tribute to Yves Klein, an artist and close friend of Jean Tinguely. Here is François Taillade, president of the Le Cyclop association."
+        ],
+        [
+          "François Taillade : C’est un bassin qui doit être recouvert d’eau et qui agit comme un miroir et qui reflète le bleu du ciel. Et donc en le regardant, on est suspendu entre deux ciels, vous voyez à la fois le ciel ici et le ciel qui se reflète dans le bassin.",
+          "François Taillade : It's a pool that is meant to be covered with water and acts like a mirror, reflecting the blue sky. So when you look at it, you are suspended between two skies: you see both the sky here and the sky reflected in the pool."
+        ],
+        [
+          "Léa Aujal : L’œuvre la plus saisissante du Cyclop se trouve suspendue à plus de 13 mètres de haut : un ancien wagon des années 1930 symbolise le désastre de la Shoah. (...) Pour mieux découvrir cette imposante création, Le Cyclop est illuminé tous les samedis et dimanches soirs grâce à une performance de l’artiste française Caty Olive. À la tombée de la nuit, une installation lumineuse permet de révéler tous les détails de cette œuvre fascinante. (RFI, 29/05/2022)",
+          "Léa Aujal : The most striking work of Le Cyclop hangs more than thirteen meters above the ground: an old railway carriage from the 1930s symbolizes the catastrophe of the Shoah. (...) To better discover this imposing creation, Le Cyclop is lit up every Saturday and Sunday evening thanks to a performance by French artist Caty Olive. At nightfall, a light installation reveals all the details of this fascinating work. (RFI, 29 May 2022)"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Léa Aujal : En plein milieu des bois de Milly-la-Forêt, une immense tête sans corps, étincelante de miroirs avec un seul œil. ",
+            "Léa Aujal : In the middle of the woods of Milly-la-Forêt stands an enormous head without a body, glittering with mirrors and with just one eye. "
+          ],
+          [
+            "Le Cyclop mesure plus de 22 mètres de haut et pèse 350 tonnes d’acier. ",
+            "Le Cyclop is over 22 meters tall and weighs 350 tonnes of steel. "
+          ],
+          [
+            "Cette œuvre est la création de plusieurs artistes. ",
+            "It is the creation of several artists. "
+          ],
+          [
+            "Béatrice Salmon, directrice du Centre national des arts plastiques.",
+            "Here is Béatrice Salmon, director of the National Centre for Visual Arts."
+          ]
+        ],
+        [
+          [
+            "Béatrice Salmon : Jean Tinguely et Niki de Saint Phalle habitent pas très loin d’ici, de Milly-la-Forêt, et donc ils décident d’acheter un bout de parcelle dans les bois. ",
+            "Béatrice Salmon : Jean Tinguely and Niki de Saint Phalle live not very far from here, from Milly-la-Forêt, so they decide to buy a little plot in the woods. "
+          ],
+          [
+            "Ils vont rencontrer un ferrailleur pas très loin d’ici, avec qui ils vont devenir très amis. ",
+            "They meet a scrap-metal dealer nearby, with whom they become very good friends. "
+          ],
+          [
+            "Et voilà, c’est l’aventure (qui) commence, ",
+            "And that's where the adventure begins; "
+          ],
+          [
+            "il y a plein d’autres artistes qui vont venir s’agréger à eux. ",
+            "many other artists come and join them. "
+          ],
+          [
+            "Ils disaient toujours qu’il fallait que le cueilleur de champignons qui se baladait en forêt, tout d’un coup se redressait et il était confronté à cette chose si étonnante, si surprenante, si magique, si féerique, voilà, qu’il devait en ressentir une émotion extraordinaire.",
+            "They always said that a mushroom picker walking in the forest should suddenly straighten up and be confronted with something so astonishing, so surprising, magical and enchanting that it would give them an extraordinary feeling."
+          ]
+        ],
+        [
+          [
+            "Léa Aujal : Après un an de restauration et un budget total de plus d’un million d’euros, on redécouvre dans l’entraille de ce Cyclop un labyrinthe d’œuvres d’art : des sculptures sonores, un petit théâtre automatisé mais aussi un hommage à Yves Klein, artiste et ami proche de Jean Tinguely. ",
+            "Léa Aujal : After a year of restoration and a total budget of over a million euros, we rediscover in the entrails of this Cyclop a labyrinth of artworks: sound sculptures, a small automated theatre and a tribute to Yves Klein, an artist and close friend of Jean Tinguely. "
+          ],
+          [
+            "François Taillade, président de l’association Le Cyclop.",
+            "Here is François Taillade, president of the Le Cyclop association."
+          ]
+        ],
+        [
+          [
+            "François Taillade : C’est un bassin qui doit être recouvert d’eau et qui agit comme un miroir et qui reflète le bleu du ciel. ",
+            "François Taillade : It's a pool that is meant to be covered with water and acts like a mirror, reflecting the blue sky. "
+          ],
+          [
+            "Et donc en le regardant, on est suspendu entre deux ciels, vous voyez à la fois le ciel ici et le ciel qui se reflète dans le bassin.",
+            "So when you look at it, you are suspended between two skies: you see both the sky here and the sky reflected in the pool."
+          ]
+        ],
+        [
+          [
+            "Léa Aujal : L’œuvre la plus saisissante du Cyclop se trouve suspendue à plus de 13 mètres de haut : un ancien wagon des années 1930 symbolise le désastre de la Shoah. (...) ",
+            "Léa Aujal : The most striking work of Le Cyclop hangs more than thirteen meters above the ground: an old railway carriage from the 1930s symbolizes the catastrophe of the Shoah. (...) "
+          ],
+          [
+            "Pour mieux découvrir cette imposante création, Le Cyclop est illuminé tous les samedis et dimanches soirs grâce à une performance de l’artiste française Caty Olive. ",
+            "To better discover this imposing creation, Le Cyclop is lit up every Saturday and Sunday evening thanks to a performance by French artist Caty Olive. "
+          ],
+          [
+            "À la tombée de la nuit, une installation lumineuse permet de révéler tous les détails de cette œuvre fascinante. (RFI, 29/05/2022)",
+            "At nightfall, a light installation reveals all the details of this fascinating work. (RFI, 29 May 2022)"
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Léa Aujal",
+          "Béatrice Salmon",
+          "François Taillade"
+        ],
+        "en": [
+          "Léa Aujal",
+          "Béatrice Salmon",
+          "François Taillade"
+        ]
+      }
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "b1-u03-v001",
+      "category": "Les arts et les spectacles",
+      "fr": "le festival",
+      "en": "festival",
+      "zh_tw": "藝術節",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u03-v002",
+      "category": "Les arts et les spectacles",
+      "fr": "le spectacle",
+      "en": "show",
+      "zh_tw": "表演",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u03-v003",
+      "category": "Les arts et les spectacles",
+      "fr": "le chef-d’œuvre",
+      "en": "masterpiece",
+      "zh_tw": "傑作",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u03-v004",
+      "category": "Les arts et les spectacles",
+      "fr": "le cirque",
+      "en": "circus",
+      "zh_tw": "馬戲團",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u03-v005",
+      "category": "Les arts et les spectacles",
+      "fr": "la scène",
+      "en": "stage, scene",
+      "zh_tw": "舞台、場景",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u03-v006",
+      "category": "Les arts et les spectacles",
+      "fr": "le/la rappeur(-euse)",
+      "en": "rapper",
+      "zh_tw": "饒舌歌手",
+      "part_of_speech": "noun",
+      "gender": "m/f"
+    },
+    {
+      "id": "b1-u03-v007",
+      "category": "Les arts et les spectacles",
+      "fr": "l’intrigue",
+      "en": "plot",
+      "zh_tw": "劇情",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u03-v008",
+      "category": "Les arts et les spectacles",
+      "fr": "le/la cinéaste",
+      "en": "filmmaker",
+      "zh_tw": "電影創作者",
+      "part_of_speech": "noun",
+      "gender": "m/f"
+    },
+    {
+      "id": "b1-u03-v009",
+      "category": "Les arts et les spectacles",
+      "fr": "le tournage",
+      "en": "filming",
+      "zh_tw": "拍攝",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u03-v010",
+      "category": "Les arts et les spectacles",
+      "fr": "le genre",
+      "en": "genre",
+      "zh_tw": "類型",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u03-v011",
+      "category": "Les arts et les spectacles",
+      "fr": "la diversité",
+      "en": "diversity",
+      "zh_tw": "多樣性",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u03-v012",
+      "category": "Les arts et les spectacles",
+      "fr": "se documenter",
+      "en": "to research",
+      "zh_tw": "查閱資料",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "b1-u03-v013",
+      "category": "Les arts et les spectacles",
+      "fr": "la science-fiction",
+      "en": "science fiction",
+      "zh_tw": "科幻",
+      "part_of_speech": "noun",
+      "gender": "f"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "b1-u03-e001",
+      "fr": "au fil du temps",
+      "en": "over time",
+      "zh_tw": "隨著時間推移",
+      "example": {
+        "fr": "Au fil du temps, ses goûts ont changé.",
+        "en": "Over time, her tastes changed.",
+        "zh_tw": "隨著時間推移，她的喜好改變了。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u03-e002",
+      "fr": "s’intéresser à",
+      "en": "to be interested in",
+      "zh_tw": "對……感興趣",
+      "example": {
+        "fr": "Je m’intéresse au cinéma.",
+        "en": "I am interested in cinema.",
+        "zh_tw": "我對電影感興趣。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u03-e003",
+      "fr": "mettre en valeur",
+      "en": "to showcase",
+      "zh_tw": "凸顯",
+      "example": {
+        "fr": "Cette exposition met en valeur son travail.",
+        "en": "This exhibition showcases her work.",
+        "zh_tw": "這個展覽凸顯她的作品。"
+      },
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "communication": [
+    {
+      "id": "b1-u03-c01",
+      "function_fr": "Donner une raison, expliquer ses choix",
+      "function_zh_tw": "說明原因與選擇",
+      "patterns": [
+        {
+          "fr": "J’ai choisi ce festival parce que j’aime la musique.",
+          "en": "I chose this festival because I love music.",
+          "zh_tw": "我選這個音樂節因為我喜歡音樂。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u03-c02",
+      "function_fr": "Demander et donner des conseils",
+      "function_zh_tw": "尋求與提供建議",
+      "patterns": [
+        {
+          "fr": "Tu devrais voir ce film.",
+          "en": "You should see this film.",
+          "zh_tw": "你應該看這部片。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u03-c03",
+      "function_fr": "Exprimer son opinion",
+      "function_zh_tw": "表達觀點",
+      "patterns": [
+        {
+          "fr": "À mon avis, cette œuvre est remarquable.",
+          "en": "In my opinion, this work is remarkable.",
+          "zh_tw": "我認為這件作品很出色。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u03-c04",
+      "function_fr": "Raconter l’intrigue d’un film",
+      "function_zh_tw": "描述劇情",
+      "patterns": [
+        {
+          "fr": "Le film raconte l’histoire d’une famille.",
+          "en": "The film tells the story of a family.",
+          "zh_tw": "電影講述一個家庭的故事。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u03-c05",
+      "function_fr": "Parler d’une œuvre d’art",
+      "function_zh_tw": "談論藝術作品",
+      "patterns": [
+        {
+          "fr": "Ce tableau représente une ville.",
+          "en": "This painting depicts a city.",
+          "zh_tw": "這幅畫描繪一座城市。"
+        }
+      ]
+    }
+  ]
+}

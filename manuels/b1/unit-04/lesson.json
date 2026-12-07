@@ -1,0 +1,2515 @@
+{
+  "schema_version": "1.0.0",
+  "unit_id": "04",
+  "title_fr": "La francophonie jusque dans l’assiette",
+  "level": "B1",
+  "learning_objectives": [
+    "重新表述",
+    "介紹地方及居民",
+    "表達意願"
+  ],
+  "grammar": [
+    {
+      "id": "b1-u04-g01",
+      "title_fr": "Les indéfinis (la quantité)",
+      "title_en": "Indefinites of quantity",
+      "title_zh_tw": "不定形容詞與代名詞（數量）",
+      "explanation_zh_tw": "零數量；否定結構不再加 pas。",
+      "rules": [
+        {
+          "pattern": "aucun(e) + nom singulier / aucun(e) ne",
+          "explanation_zh_tw": "零數量；否定結構不再加 pas。"
+        },
+        {
+          "pattern": "chaque + nom singulier / chacun(e)",
+          "explanation_zh_tw": "每一個；chaque 修飾名詞，chacun 獨立。"
+        },
+        {
+          "pattern": "certain(e)s, quelques + nom / quelques-un(e)s",
+          "explanation_zh_tw": "不確定的部分數量；代名詞單獨替代名詞。"
+        },
+        {
+          "pattern": "tout le / toute la / tous les / toutes les ; tout, tous, toutes",
+          "explanation_zh_tw": "全部，依性數配合；代名詞 tous 通常讀出 s。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Aucun étudiant n’est absent.",
+          "en": "No student is absent.",
+          "zh_tw": "沒有學生缺席。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Aucun"
+            },
+            {
+              "kind": "structure",
+              "text": "n’"
+            }
+          ]
+        },
+        {
+          "fr": "Chacun a son avis.",
+          "en": "Everyone has their own opinion.",
+          "zh_tw": "每個人都有自己的看法。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Chacun"
+            }
+          ]
+        },
+        {
+          "fr": "Quelques-uns parlent français.",
+          "en": "Some of them speak French.",
+          "zh_tw": "其中幾個人說法文。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Quelques-uns"
+            }
+          ]
+        },
+        {
+          "fr": "Toutes les réponses sont correctes.",
+          "en": "All the answers are correct.",
+          "zh_tw": "所有答案都正確。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Toutes"
+            }
+          ]
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Chaque étudiants…",
+          "correct": "Chaque étudiant…",
+          "why_zh_tw": "chaque 後為單數名詞。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u04-g02",
+      "title_fr": "Exprimer la volonté, le souhait",
+      "title_en": "Wishes and will",
+      "title_zh_tw": "意願與願望",
+      "explanation_zh_tw": "espérer que 肯定句一般用直陳式，談未來通常用 futur。",
+      "rules": [
+        {
+          "pattern": "espérer que + indicatif",
+          "explanation_zh_tw": "espérer que 肯定句一般用直陳式，談未來通常用 futur。"
+        },
+        {
+          "pattern": "vouloir / souhaiter / préférer / aimer / tenir à ce que + subjonctif",
+          "explanation_zh_tw": "指定其他主詞的希望、意願或要求用虛擬式；條件式可軟化語氣。"
+        },
+        {
+          "pattern": "pourvu que + subjonctif",
+          "explanation_zh_tw": "但願；同主詞時常用 infinitif。"
+        },
+        {
+          "pattern": "souhaiter / vouloir / aimer que + subjonctif",
+          "explanation_zh_tw": "想要、希望另一個主詞採取行動，用虛擬式；同主詞可接不定詞。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "J’espère que tu viendras.",
+          "en": "I hope you will come.",
+          "zh_tw": "希望你會來。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "espère que"
+            },
+            {
+              "kind": "form",
+              "text": "viendras"
+            }
+          ]
+        },
+        {
+          "fr": "Je voudrais que tu viennes.",
+          "en": "I would like you to come.",
+          "zh_tw": "我希望你來。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "voudrais que"
+            },
+            {
+              "kind": "form",
+              "text": "viennes"
+            }
+          ]
+        },
+        {
+          "fr": "Pourvu qu’il fasse beau !",
+          "en": "Let’s hope the weather is nice!",
+          "zh_tw": "但願天氣好！",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Pourvu qu’"
+            },
+            {
+              "kind": "form",
+              "text": "fasse"
+            }
+          ]
+        },
+        {
+          "fr": "J’aimerais que tu viennes avec nous.",
+          "en": "I would like you to come with us.",
+          "zh_tw": "我希望你跟我們一起來。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "aimerais que"
+            },
+            {
+              "kind": "form",
+              "text": "viennes"
+            }
+          ]
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Je veux que tu viens.",
+          "correct": "Je veux que tu viennes.",
+          "why_zh_tw": "vouloir que 後用 subjonctif。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u04-g03",
+      "title_fr": "La négation",
+      "title_en": "Negation",
+      "title_zh_tw": "否定句進階",
+      "explanation_zh_tw": "表示不、不再、沒有東西、從不；personne/rien 可作主詞。",
+      "rules": [
+        {
+          "pattern": "ne… pas/plus/rien/jamais ; personne ne ; rien ne",
+          "explanation_zh_tw": "表示不、不再、沒有東西、從不；personne/rien 可作主詞。"
+        },
+        {
+          "pattern": "ne… pas encore / plus rien / plus jamais",
+          "explanation_zh_tw": "還沒有、再也沒有任何東西、再也不。"
+        },
+        {
+          "pattern": "ne… ni… ni… / ne… pas… ni…",
+          "explanation_zh_tw": "兩個事物都否定；通常不用額外 pas 於雙 ni 結構。"
+        },
+        {
+          "pattern": "ne + auxiliaire + pas/plus/rien/jamais + participe passé",
+          "explanation_zh_tw": "複合時態一般包住助動詞；personne 作受詞放分詞後。"
+        },
+        {
+          "pattern": "ne…pas de / ne…plus de / ne…jamais de",
+          "explanation_zh_tw": "一般情況下否定直接受詞中的不定冠詞或部分冠詞改 de；être 後通常保留原冠詞。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Je n’ai encore rien mangé.",
+          "en": "I have not eaten anything yet.",
+          "zh_tw": "我還什麼都沒吃。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "n’"
+            },
+            {
+              "kind": "structure",
+              "text": "encore rien"
+            }
+          ]
+        },
+        {
+          "fr": "Je ne veux ni café ni thé.",
+          "en": "I want neither coffee nor tea.",
+          "zh_tw": "咖啡和茶我都不要。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "ne"
+            },
+            {
+              "kind": "structure",
+              "text": "ni"
+            },
+            {
+              "kind": "structure",
+              "text": "ni"
+            }
+          ]
+        },
+        {
+          "fr": "Personne ne m’a répondu.",
+          "en": "Nobody answered me.",
+          "zh_tw": "沒有人回覆我。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Personne"
+            },
+            {
+              "kind": "structure",
+              "text": "ne"
+            }
+          ]
+        },
+        {
+          "fr": "Je ne reviendrai plus jamais.",
+          "en": "I will never come back again.",
+          "zh_tw": "我再也不會回來。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "ne"
+            },
+            {
+              "kind": "structure",
+              "text": "plus jamais"
+            }
+          ]
+        },
+        {
+          "fr": "Je n’achète plus de viande.",
+          "en": "I no longer buy meat.",
+          "zh_tw": "我不再買肉。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "n’"
+            },
+            {
+              "kind": "structure",
+              "text": "plus de"
+            }
+          ]
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Je ne veux pas ni thé ni café.",
+          "correct": "Je ne veux ni thé ni café.",
+          "why_zh_tw": "雙 ni 結構不用 pas。"
+        }
+      ]
+    }
+  ],
+  "readings": [
+    {
+      "id": "b1-u04-a",
+      "document_label": "A",
+      "title_fr": "Deux langues, mon cauchemar",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Simon Kuper est un journaliste, écrivain et chroniqueur britannique. Il vit à Paris.",
+          "en": "Simon Kuper is a British journalist, writer and columnist. He lives in Paris.",
+          "zh_tw": "介紹文章作者。"
+        },
+        {
+          "fr": "« Tout comme la plupart des Européens de ma génération, j’ai appris le français à l’école – c’est-à-dire pas bien. Quand je me suis installé à Paris, certains professeurs de français vantaient les mérites de se trouver une petite amie locale pour progresser rapidement. L’idée semblait bonne, mais mon amoureuse, venue, elle, des États-Unis, était moins enthousiaste. Après quelque temps en France, j’ai réussi à glaner çà et là les connaissances nécessaires pour me débrouiller au quotidien, face à l’administration, et même avec des amis. Mais, malgré vingt ans d’efforts, parler en français me fait toujours paraître encore plus stupide et ennuyeux que je ne le suis en anglais. L’instant supplémentaire dont j’ai besoin pour comprendre une phrase me prive de toute spontanéité. Et quand un Français fait une blague, je panique. J’admire la France et sa langue. Alors ne prenez pas l’interrogation suivante pour de l’arrogance : ne suis-je pas l’un des tout derniers étrangers prêts à faire un tel effort linguistique ? Car apprendre le français semble un investissement de moins en moins utile, à l’heure de l’anglais généralisé et de la traduction assistée par ordinateur. Je prédis plutôt une accélération de la domination de l’anglais dans la société française. En vérité, même si c’est difficile à entendre, sauvegarder le rayonnement de la France et des Français à l’échelle de la planète passe nécessairement par ma langue maternelle. Aujourd’hui, l’anglais est “parlé et écrit plus largement qu’aucune autre langue ne l’a jamais été”, selon Robert McCrum et ses coauteurs dans The Story of English. Dans les pays de l’Union européenne, près de 98 % des élèves à l’école élémentaire et au collège apprennent l’anglais. D’autres langues telles que le français, l’allemand ou l’italien se disputent la seconde place, encore faut-il qu’une seconde langue étrangère soit au programme... »",
+          "en": "“Like most Europeans of my generation, I learnt French at school – that is, not very well. When I moved to Paris, some French teachers praised the merits of finding a local girlfriend to improve quickly. The idea seemed good, but my girlfriend, who came from the United States, was less enthusiastic. After some time in France, I managed to pick up here and there the knowledge I needed to get by in everyday life, when dealing with the administration and even with friends. But despite twenty years of effort, speaking French still makes me seem even more stupid and boring than I am in English. The extra instant I need to understand a sentence deprives me of all spontaneity. And when a French person makes a joke, I panic. I admire France and its language. So do not take the following question as arrogance: am I not one of the very last foreigners willing to make such a linguistic effort? Learning French seems an increasingly less useful investment in the age of widespread English and computer-assisted translation. Rather, I predict an acceleration of English dominance in French society. In truth, even if it is difficult to hear, preserving the influence of France and French people on a global scale necessarily involves my mother tongue. Today, English is spoken and written more widely than any language ever has been, according to Robert McCrum and his co-authors in The Story of English. In EU countries, nearly 98% of primary and middle-school pupils learn English. Other languages such as French, German and Italian compete for second place, assuming a second foreign language is even on the curriculum…”",
+          "zh_tw": "作者在法國生活逐漸學會應付日常，卻仍覺得語言限制表達。 作者認為英語的普及與機器翻譯可能降低學法語的實用性；這是文章作者的觀點，不是普遍事實。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread",
+      "pairs": [
+        [
+          "Simon Kuper est un journaliste, écrivain et chroniqueur britannique. Il vit à Paris.",
+          "Simon Kuper is a British journalist, writer and columnist. He lives in Paris."
+        ],
+        [
+          "« Tout comme la plupart des Européens de ma génération, j’ai appris le français à l’école – c’est-à-dire pas bien. Quand je me suis installé à Paris, certains professeurs de français vantaient les mérites de se trouver une petite amie locale pour progresser rapidement. L’idée semblait bonne, mais mon amoureuse, venue, elle, des États-Unis, était moins enthousiaste. Après quelque temps en France, j’ai réussi à glaner çà et là les connaissances nécessaires pour me débrouiller au quotidien, face à l’administration, et même avec des amis. Mais, malgré vingt ans d’efforts, parler en français me fait toujours paraître encore plus stupide et ennuyeux que je ne le suis en anglais. L’instant supplémentaire dont j’ai besoin pour comprendre une phrase me prive de toute spontanéité. Et quand un Français fait une blague, je panique. J’admire la France et sa langue. Alors ne prenez pas l’interrogation suivante pour de l’arrogance : ne suis-je pas l’un des tout derniers étrangers prêts à faire un tel effort linguistique ? Car apprendre le français semble un investissement de moins en moins utile, à l’heure de l’anglais généralisé et de la traduction assistée par ordinateur. Je prédis plutôt une accélération de la domination de l’anglais dans la société française. En vérité, même si c’est difficile à entendre, sauvegarder le rayonnement de la France et des Français à l’échelle de la planète passe nécessairement par ma langue maternelle. Aujourd’hui, l’anglais est “parlé et écrit plus largement qu’aucune autre langue ne l’a jamais été”, selon Robert McCrum et ses coauteurs dans The Story of English. Dans les pays de l’Union européenne, près de 98 % des élèves à l’école élémentaire et au collège apprennent l’anglais. D’autres langues telles que le français, l’allemand ou l’italien se disputent la seconde place, encore faut-il qu’une seconde langue étrangère soit au programme... »",
+          "“Like most Europeans of my generation, I learnt French at school – that is, not very well. When I moved to Paris, some French teachers praised the merits of finding a local girlfriend to improve quickly. The idea seemed good, but my girlfriend, who came from the United States, was less enthusiastic. After some time in France, I managed to pick up here and there the knowledge I needed to get by in everyday life, when dealing with the administration and even with friends. But despite twenty years of effort, speaking French still makes me seem even more stupid and boring than I am in English. The extra instant I need to understand a sentence deprives me of all spontaneity. And when a French person makes a joke, I panic. I admire France and its language. So do not take the following question as arrogance: am I not one of the very last foreigners willing to make such a linguistic effort? Learning French seems an increasingly less useful investment in the age of widespread English and computer-assisted translation. Rather, I predict an acceleration of English dominance in French society. In truth, even if it is difficult to hear, preserving the influence of France and French people on a global scale necessarily involves my mother tongue. Today, English is spoken and written more widely than any language ever has been, according to Robert McCrum and his co-authors in The Story of English. In EU countries, nearly 98% of primary and middle-school pupils learn English. Other languages such as French, German and Italian compete for second place, assuming a second foreign language is even on the curriculum…”"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Simon Kuper est un journaliste, écrivain et chroniqueur britannique. ",
+            "Simon Kuper is a British journalist, writer and columnist. "
+          ],
+          [
+            "Il vit à Paris.",
+            "He lives in Paris."
+          ]
+        ],
+        [
+          [
+            "« Tout comme la plupart des Européens de ma génération, j’ai appris le français à l’école – c’est-à-dire pas bien. ",
+            "“Like most Europeans of my generation, I learnt French at school – that is, not very well. "
+          ],
+          [
+            "Quand je me suis installé à Paris, certains professeurs de français vantaient les mérites de se trouver une petite amie locale pour progresser rapidement. ",
+            "When I moved to Paris, some French teachers praised the merits of finding a local girlfriend to improve quickly. "
+          ],
+          [
+            "L’idée semblait bonne, mais mon amoureuse, venue, elle, des États-Unis, était moins enthousiaste. ",
+            "The idea seemed good, but my girlfriend, who came from the United States, was less enthusiastic. "
+          ],
+          [
+            "Après quelque temps en France, j’ai réussi à glaner çà et là les connaissances nécessaires pour me débrouiller au quotidien, face à l’administration, et même avec des amis. ",
+            "After some time in France, I managed to pick up here and there the knowledge I needed to get by in everyday life, when dealing with the administration and even with friends. "
+          ],
+          [
+            "Mais, malgré vingt ans d’efforts, parler en français me fait toujours paraître encore plus stupide et ennuyeux que je ne le suis en anglais. ",
+            "But despite twenty years of effort, speaking French still makes me seem even more stupid and boring than I am in English. "
+          ],
+          [
+            "L’instant supplémentaire dont j’ai besoin pour comprendre une phrase me prive de toute spontanéité. ",
+            "The extra instant I need to understand a sentence deprives me of all spontaneity. "
+          ],
+          [
+            "Et quand un Français fait une blague, je panique. ",
+            "And when a French person makes a joke, I panic. "
+          ],
+          [
+            "J’admire la France et sa langue. ",
+            "I admire France and its language. "
+          ],
+          [
+            "Alors ne prenez pas l’interrogation suivante pour de l’arrogance : ne suis-je pas l’un des tout derniers étrangers prêts à faire un tel effort linguistique ? ",
+            "So do not take the following question as arrogance: am I not one of the very last foreigners willing to make such a linguistic effort? "
+          ],
+          [
+            "Car apprendre le français semble un investissement de moins en moins utile, à l’heure de l’anglais généralisé et de la traduction assistée par ordinateur. ",
+            "Learning French seems an increasingly less useful investment in the age of widespread English and computer-assisted translation. "
+          ],
+          [
+            "Je prédis plutôt une accélération de la domination de l’anglais dans la société française. ",
+            "Rather, I predict an acceleration of English dominance in French society. "
+          ],
+          [
+            "En vérité, même si c’est difficile à entendre, sauvegarder le rayonnement de la France et des Français à l’échelle de la planète passe nécessairement par ma langue maternelle. ",
+            "In truth, even if it is difficult to hear, preserving the influence of France and French people on a global scale necessarily involves my mother tongue. "
+          ],
+          [
+            "Aujourd’hui, l’anglais est “parlé et écrit plus largement qu’aucune autre langue ne l’a jamais été”, selon Robert McCrum et ses coauteurs dans The Story of English. ",
+            "Today, English is spoken and written more widely than any language ever has been, according to Robert McCrum and his co-authors in The Story of English. "
+          ],
+          [
+            "Dans les pays de l’Union européenne, près de 98 % des élèves à l’école élémentaire et au collège apprennent l’anglais. ",
+            "In EU countries, nearly 98% of primary and middle-school pupils learn English. "
+          ],
+          [
+            "D’autres langues telles que le français, l’allemand ou l’italien se disputent la seconde place, encore faut-il qu’une seconde langue étrangère soit au programme... »",
+            "Other languages such as French, German and Italian compete for second place, assuming a second foreign language is even on the curriculum…”"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u04-b",
+      "document_label": "B",
+      "title_fr": "Bienvenue dans les mots de la francophonie",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Élise : Bonjour à toutes, bonjour à tous ! Cette semaine, on fête la francophonie et, pour l’occasion, je vais vous faire découvrir des particularités du vocabulaire francophone. Dans ce nouveau podcast, mes invités belge, canadien et ivoirien vont vous proposer quelques mots et expressions typiques de leur pays d’origine. Vous verrez, certaines sont très surprenantes, et il arrive parfois qu’un même mot ait des sens différents selon les pays, ce qui peut causer bien des malentendus ! N’est-ce pas Léon ? Vous avez un exemple je crois ?",
+          "en": "Élise : Hello everyone! This week we're celebrating the Francophonie, and for the occasion I'll introduce you to some distinctive features of Francophone vocabulary. In this new podcast, my Belgian, Canadian and Ivorian guests will offer a few words and expressions typical of their home countries. You'll see that some are very surprising, and sometimes the same word has different meanings depending on the country, which can cause many misunderstandings! Isn't that right, Léon? I believe you have an example?",
+          "zh_tw": "Élise : 不同法語地區的詞彙可能同詞異義，造成誤解。",
+          "speaker": "Élise"
+        },
+        {
+          "fr": "Léon : Tout à fait, Élise ! En Belgique, par exemple, si quelqu’un vous invite à dîner au restaurant, à quel moment de la journée devrez-vous le retrouver ? Une idée ? Eh bien, vous devrez le retrouver à midi puisque le soir, nous soupons !",
+          "en": "Léon : Absolutely, Élise! In Belgium, for example, if somebody invites you to dîner at a restaurant, at what time of day should you meet them? Any idea? Well, you should meet them at noon, because in the evening we soupons (have supper)!",
+          "zh_tw": "Léon : 比利時的 dîner 指午餐，晚餐是 souper。",
+          "speaker": "Léon"
+        },
+        {
+          "fr": "Céline : Oui, c’est le même faux ami au Québec ! C’est très drôle : quand des Québécois invitent des Français à dîner sans plus de précisions, ils débarquent le soir et non le midi !",
+          "en": "Céline : Yes, the same false friend exists in Quebec! It's very funny: when Quebecers invite French people to dîner without specifying further, they show up in the evening instead of at noon!",
+          "zh_tw": "Céline : 魁北克也一樣；法國人可能誤以為是晚餐而晚上才到。",
+          "speaker": "Céline"
+        },
+        {
+          "fr": "Élise : Y a-t-il d’autres particularités propres au Québec, Céline ?",
+          "en": "Élise : Are there any other features specific to Quebec, Céline?",
+          "zh_tw": "Élise : 魁北克還有其他特殊用法嗎？",
+          "speaker": "Élise"
+        },
+        {
+          "fr": "Céline : Au Québec, on évite les anglicismes. Alors, on n’hésite pas à inventer des mots-valises pour traduire les mots anglais. Quelques-uns sont très courants comme pourriel, magasinage ou égoportrait. Et on ne « divulgâche » pas ! Par exemple, si je vous divulgue la toute dernière scène d’un film, ça pourrait sans doute gâcher votre plaisir. Vous comprenez ?",
+          "en": "Céline : In Quebec, we avoid Anglicisms. So we don't hesitate to invent portmanteau words to translate English terms. Some are very common, such as pourriel (spam), magasinage (shopping) or égoportrait (selfie). And we don't “divulgâche” (spoil)! For example, if I reveal the very last scene of a film, that could certainly spoil your enjoyment. Do you understand?",
+          "zh_tw": "Céline : 魁北克避免英語借詞，常自行造詞，例如垃圾郵件、購物、自拍、劇透。",
+          "speaker": "Céline"
+        },
+        {
+          "fr": "Moussa : Ah ah, oui oui ! Si j’ai bien compris, cela signifie qu’on révèle trop tôt un élément important du film. Le français est vraiment une langue très imagée. Et moi, si je vous dis « poser sa candidature », ça vous fait penser à quoi ? Vous l’avez ?",
+          "en": "Moussa : Ha ha, yes! If I understand correctly, it means revealing an important part of a movie too early. French really is a very figurative language. And if I say “poser sa candidature” to you, what does that make you think of? Got it?",
+          "zh_tw": "Moussa : 確認劇透的意思，並詢問 poser sa candidature 的含義。",
+          "speaker": "Moussa"
+        },
+        {
+          "fr": "Léon : En Belgique, c’est postuler à un travail.",
+          "en": "Léon : In Belgium, it means applying for a job.",
+          "zh_tw": "Léon : 在比利時是求職申請。",
+          "speaker": "Léon"
+        },
+        {
+          "fr": "Céline : Même chose au Québec.",
+          "en": "Céline : Same thing in Quebec.",
+          "zh_tw": "Céline : 魁北克也是。",
+          "speaker": "Céline"
+        },
+        {
+          "fr": "Moussa : Eh bien, dans mon pays, la Côte d’Ivoire, cela veut dire faire une déclaration d’amour, déclarer sa flamme à quelqu’un, ah ah ! Et qu’est-ce qu’on fait quand on « s’ambiance » en Afrique selon vous ? On peut le déduire assez facilement, non ?",
+          "en": "Moussa : Well, in my country, Côte d'Ivoire, it means declaring one's love, expressing one's passion for someone, ha ha! And what do you think we're doing when we “s'ambiance” in Africa? It's fairly easy to work out, isn't it?",
+          "zh_tw": "Moussa : 在象牙海岸，poser sa candidature 可指向人告白；接著猜測 s'ambiancer 的意思。",
+          "speaker": "Moussa"
+        },
+        {
+          "fr": "Léon : Ça se dit de quelqu’un qui fait la fête ?",
+          "en": "Léon : Is it said of someone who's partying?",
+          "zh_tw": "Léon : 是指正在開派對的人嗎？",
+          "speaker": "Léon"
+        },
+        {
+          "fr": "Moussa : Bravo Léon. Vous êtes un fin connaisseur des expressions africaines... ou de la fête peut-être ?!",
+          "en": "Moussa : Well done, Léon. You're quite an expert on African expressions... or on partying, perhaps?!",
+          "zh_tw": "Moussa : 你真懂非洲用語，或許很懂派對？",
+          "speaker": "Moussa"
+        },
+        {
+          "fr": "Élise : Merci à tous les trois pour votre participation ! Et chers amis auditeurs et auditrices, amoureux et amoureuses de la langue française, à très bientôt pour un autre épisode court mais intense sur les richesses de la langue française !",
+          "en": "Élise : Thank you all three for participating! And dear listeners, lovers of the French language, see you very soon for another short but intense episode about the richness of French!",
+          "zh_tw": "Élise : 感謝三位來賓，下集再探討法語的豐富性。",
+          "speaker": "Élise"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread",
+      "pairs": [
+        [
+          "Élise : Bonjour à toutes, bonjour à tous ! Cette semaine, on fête la francophonie et, pour l’occasion, je vais vous faire découvrir des particularités du vocabulaire francophone. Dans ce nouveau podcast, mes invités belge, canadien et ivoirien vont vous proposer quelques mots et expressions typiques de leur pays d’origine. Vous verrez, certaines sont très surprenantes, et il arrive parfois qu’un même mot ait des sens différents selon les pays, ce qui peut causer bien des malentendus ! N’est-ce pas Léon ? Vous avez un exemple je crois ?",
+          "Élise : Hello everyone! This week we're celebrating the Francophonie, and for the occasion I'll introduce you to some distinctive features of Francophone vocabulary. In this new podcast, my Belgian, Canadian and Ivorian guests will offer a few words and expressions typical of their home countries. You'll see that some are very surprising, and sometimes the same word has different meanings depending on the country, which can cause many misunderstandings! Isn't that right, Léon? I believe you have an example?"
+        ],
+        [
+          "Léon : Tout à fait, Élise ! En Belgique, par exemple, si quelqu’un vous invite à dîner au restaurant, à quel moment de la journée devrez-vous le retrouver ? Une idée ? Eh bien, vous devrez le retrouver à midi puisque le soir, nous soupons !",
+          "Léon : Absolutely, Élise! In Belgium, for example, if somebody invites you to dîner at a restaurant, at what time of day should you meet them? Any idea? Well, you should meet them at noon, because in the evening we soupons (have supper)!"
+        ],
+        [
+          "Céline : Oui, c’est le même faux ami au Québec ! C’est très drôle : quand des Québécois invitent des Français à dîner sans plus de précisions, ils débarquent le soir et non le midi !",
+          "Céline : Yes, the same false friend exists in Quebec! It's very funny: when Quebecers invite French people to dîner without specifying further, they show up in the evening instead of at noon!"
+        ],
+        [
+          "Élise : Y a-t-il d’autres particularités propres au Québec, Céline ?",
+          "Élise : Are there any other features specific to Quebec, Céline?"
+        ],
+        [
+          "Céline : Au Québec, on évite les anglicismes. Alors, on n’hésite pas à inventer des mots-valises pour traduire les mots anglais. Quelques-uns sont très courants comme pourriel, magasinage ou égoportrait. Et on ne « divulgâche » pas ! Par exemple, si je vous divulgue la toute dernière scène d’un film, ça pourrait sans doute gâcher votre plaisir. Vous comprenez ?",
+          "Céline : In Quebec, we avoid Anglicisms. So we don't hesitate to invent portmanteau words to translate English terms. Some are very common, such as pourriel (spam), magasinage (shopping) or égoportrait (selfie). And we don't “divulgâche” (spoil)! For example, if I reveal the very last scene of a film, that could certainly spoil your enjoyment. Do you understand?"
+        ],
+        [
+          "Moussa : Ah ah, oui oui ! Si j’ai bien compris, cela signifie qu’on révèle trop tôt un élément important du film. Le français est vraiment une langue très imagée. Et moi, si je vous dis « poser sa candidature », ça vous fait penser à quoi ? Vous l’avez ?",
+          "Moussa : Ha ha, yes! If I understand correctly, it means revealing an important part of a movie too early. French really is a very figurative language. And if I say “poser sa candidature” to you, what does that make you think of? Got it?"
+        ],
+        [
+          "Léon : En Belgique, c’est postuler à un travail.",
+          "Léon : In Belgium, it means applying for a job."
+        ],
+        [
+          "Céline : Même chose au Québec.",
+          "Céline : Same thing in Quebec."
+        ],
+        [
+          "Moussa : Eh bien, dans mon pays, la Côte d’Ivoire, cela veut dire faire une déclaration d’amour, déclarer sa flamme à quelqu’un, ah ah ! Et qu’est-ce qu’on fait quand on « s’ambiance » en Afrique selon vous ? On peut le déduire assez facilement, non ?",
+          "Moussa : Well, in my country, Côte d'Ivoire, it means declaring one's love, expressing one's passion for someone, ha ha! And what do you think we're doing when we “s'ambiance” in Africa? It's fairly easy to work out, isn't it?"
+        ],
+        [
+          "Léon : Ça se dit de quelqu’un qui fait la fête ?",
+          "Léon : Is it said of someone who's partying?"
+        ],
+        [
+          "Moussa : Bravo Léon. Vous êtes un fin connaisseur des expressions africaines... ou de la fête peut-être ?!",
+          "Moussa : Well done, Léon. You're quite an expert on African expressions... or on partying, perhaps?!"
+        ],
+        [
+          "Élise : Merci à tous les trois pour votre participation ! Et chers amis auditeurs et auditrices, amoureux et amoureuses de la langue française, à très bientôt pour un autre épisode court mais intense sur les richesses de la langue française !",
+          "Élise : Thank you all three for participating! And dear listeners, lovers of the French language, see you very soon for another short but intense episode about the richness of French!"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Élise : Bonjour à toutes, bonjour à tous ! ",
+            "Élise : Hello everyone! "
+          ],
+          [
+            "Cette semaine, on fête la francophonie et, pour l’occasion, je vais vous faire découvrir des particularités du vocabulaire francophone. ",
+            "This week we're celebrating the Francophonie, and for the occasion I'll introduce you to some distinctive features of Francophone vocabulary. "
+          ],
+          [
+            "Dans ce nouveau podcast, mes invités belge, canadien et ivoirien vont vous proposer quelques mots et expressions typiques de leur pays d’origine. ",
+            "In this new podcast, my Belgian, Canadian and Ivorian guests will offer a few words and expressions typical of their home countries. "
+          ],
+          [
+            "Vous verrez, certaines sont très surprenantes, et il arrive parfois qu’un même mot ait des sens différents selon les pays, ce qui peut causer bien des malentendus ! ",
+            "You'll see that some are very surprising, and sometimes the same word has different meanings depending on the country, which can cause many misunderstandings! "
+          ],
+          [
+            "N’est-ce pas Léon ? ",
+            "Isn't that right, Léon? "
+          ],
+          [
+            "Vous avez un exemple je crois ?",
+            "I believe you have an example?"
+          ]
+        ],
+        [
+          [
+            "Léon : Tout à fait, Élise ! ",
+            "Léon : Absolutely, Élise! "
+          ],
+          [
+            "En Belgique, par exemple, si quelqu’un vous invite à dîner au restaurant, à quel moment de la journée devrez-vous le retrouver ? ",
+            "In Belgium, for example, if somebody invites you to dîner at a restaurant, at what time of day should you meet them? "
+          ],
+          [
+            "Une idée ? ",
+            "Any idea? "
+          ],
+          [
+            "Eh bien, vous devrez le retrouver à midi puisque le soir, nous soupons !",
+            "Well, you should meet them at noon, because in the evening we soupons (have supper)!"
+          ]
+        ],
+        [
+          [
+            "Céline : Oui, c’est le même faux ami au Québec ! ",
+            "Céline : Yes, the same false friend exists in Quebec! "
+          ],
+          [
+            "C’est très drôle : quand des Québécois invitent des Français à dîner sans plus de précisions, ils débarquent le soir et non le midi !",
+            "It's very funny: when Quebecers invite French people to dîner without specifying further, they show up in the evening instead of at noon!"
+          ]
+        ],
+        [
+          [
+            "Élise : Y a-t-il d’autres particularités propres au Québec, Céline ?",
+            "Élise : Are there any other features specific to Quebec, Céline?"
+          ]
+        ],
+        [
+          [
+            "Céline : Au Québec, on évite les anglicismes. ",
+            "Céline : In Quebec, we avoid Anglicisms. "
+          ],
+          [
+            "Alors, on n’hésite pas à inventer des mots-valises pour traduire les mots anglais. ",
+            "So we don't hesitate to invent portmanteau words to translate English terms. "
+          ],
+          [
+            "Quelques-uns sont très courants comme pourriel, magasinage ou égoportrait. ",
+            "Some are very common, such as pourriel (spam), magasinage (shopping) or égoportrait (selfie). "
+          ],
+          [
+            "Et on ne « divulgâche » pas ! ",
+            "And we don't “divulgâche” (spoil)! "
+          ],
+          [
+            "Par exemple, si je vous divulgue la toute dernière scène d’un film, ça pourrait sans doute gâcher votre plaisir. ",
+            "For example, if I reveal the very last scene of a film, that could certainly spoil your enjoyment. "
+          ],
+          [
+            "Vous comprenez ?",
+            "Do you understand?"
+          ]
+        ],
+        [
+          [
+            "Moussa : Ah ah, oui oui ! ",
+            "Moussa : Ha ha, yes! "
+          ],
+          [
+            "Si j’ai bien compris, cela signifie qu’on révèle trop tôt un élément important du film. ",
+            "If I understand correctly, it means revealing an important part of a movie too early. "
+          ],
+          [
+            "Le français est vraiment une langue très imagée. ",
+            "French really is a very figurative language. "
+          ],
+          [
+            "Et moi, si je vous dis « poser sa candidature », ça vous fait penser à quoi ? ",
+            "And if I say “poser sa candidature” to you, what does that make you think of? "
+          ],
+          [
+            "Vous l’avez ?",
+            "Got it?"
+          ]
+        ],
+        [
+          [
+            "Léon : En Belgique, c’est postuler à un travail.",
+            "Léon : In Belgium, it means applying for a job."
+          ]
+        ],
+        [
+          [
+            "Céline : Même chose au Québec.",
+            "Céline : Same thing in Quebec."
+          ]
+        ],
+        [
+          [
+            "Moussa : Eh bien, dans mon pays, la Côte d’Ivoire, cela veut dire faire une déclaration d’amour, déclarer sa flamme à quelqu’un, ah ah ! ",
+            "Moussa : Well, in my country, Côte d'Ivoire, it means declaring one's love, expressing one's passion for someone, ha ha! "
+          ],
+          [
+            "Et qu’est-ce qu’on fait quand on « s’ambiance » en Afrique selon vous ? ",
+            "And what do you think we're doing when we “s'ambiance” in Africa? "
+          ],
+          [
+            "On peut le déduire assez facilement, non ?",
+            "It's fairly easy to work out, isn't it?"
+          ]
+        ],
+        [
+          [
+            "Léon : Ça se dit de quelqu’un qui fait la fête ?",
+            "Léon : Is it said of someone who's partying?"
+          ]
+        ],
+        [
+          [
+            "Moussa : Bravo Léon. ",
+            "Moussa : Well done, Léon. "
+          ],
+          [
+            "Vous êtes un fin connaisseur des expressions africaines... ou de la fête peut-être ?!",
+            "You're quite an expert on African expressions... or on partying, perhaps?!"
+          ]
+        ],
+        [
+          [
+            "Élise : Merci à tous les trois pour votre participation ! ",
+            "Élise : Thank you all three for participating! "
+          ],
+          [
+            "Et chers amis auditeurs et auditrices, amoureux et amoureuses de la langue française, à très bientôt pour un autre épisode court mais intense sur les richesses de la langue française !",
+            "And dear listeners, lovers of the French language, see you very soon for another short but intense episode about the richness of French!"
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Élise",
+          "Léon",
+          "Céline",
+          "Moussa"
+        ],
+        "en": [
+          "Élise",
+          "Léon",
+          "Céline",
+          "Moussa"
+        ]
+      }
+    },
+    {
+      "id": "b1-u04-c",
+      "document_label": "C",
+      "title_fr": "Mes mots pour le dire",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Un nouveau concours international sur le thème « Mes mots pour le dire » est ouvert aux francophones et francophiles des cinq continents sans critère d’âge, de nationalité, ou de territoire. Les participants à ce concours sont invités à partager dans une vidéo, d’une durée minimale de 60 secondes et maximale de 90 secondes, leur mot ou expression préféré(e). Les résultats seront proclamés pendant la Semaine de la langue française et de la Francophonie. Les candidats sont invités « à faire preuve d’invention, d’originalité, d’humour » en puisant dans les ressources du Dictionnaire des Francophones (DDF), un outil numérique évolutif et participatif qui contient plus de 500 000 termes issus de toute la francophonie. Chaque candidat devra choisir le mot ou l’expression favori(te), au regard* notamment du contexte et des spécificités de son territoire. Dans une seconde étape, chacun procédera à illustrer sa vidéo et expliquer en quoi cette expression le touche particulièrement. Ce projet vise à illustrer le dynamisme et l’engagement des personnes qui utilisent le français comme langue maternelle ou seconde pour exprimer leur appartenance à cette francophonie. Il vise également à donner une voix à tous les francophones et francophiles.",
+          "en": "A new international competition on the theme “My words to say it” is open to French speakers and Francophiles from all five continents, without any age, nationality or territorial criteria. Participants are invited to share their favourite word or expression in a video lasting between 60 and 90 seconds. Results will be announced during French Language and Francophonie Week. Candidates are invited to show inventiveness, originality and humour by drawing on the resources of the Dictionnaire des Francophones (DDF), an evolving, participatory digital tool containing more than 500,000 terms from across the French-speaking world. Each candidate must select a favourite word or expression, taking into account the context and specific features of their territory in particular. In a second stage, everyone will illustrate their video and explain how the expression particularly touches them. The project aims to illustrate the dynamism and commitment of people who use French as a first or second language to express their belonging to this French-speaking community. It also aims to give a voice to all French speakers and Francophiles.",
+          "zh_tw": "國際法語單字比賽：影片 60 至 90 秒，鼓勵創意與地區特色。 透過表達自己喜愛的詞彙，展現法語社群的多樣性及歸屬感。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread",
+      "pairs": [
+        [
+          "Un nouveau concours international sur le thème « Mes mots pour le dire » est ouvert aux francophones et francophiles des cinq continents sans critère d’âge, de nationalité, ou de territoire. Les participants à ce concours sont invités à partager dans une vidéo, d’une durée minimale de 60 secondes et maximale de 90 secondes, leur mot ou expression préféré(e). Les résultats seront proclamés pendant la Semaine de la langue française et de la Francophonie. Les candidats sont invités « à faire preuve d’invention, d’originalité, d’humour » en puisant dans les ressources du Dictionnaire des Francophones (DDF), un outil numérique évolutif et participatif qui contient plus de 500 000 termes issus de toute la francophonie. Chaque candidat devra choisir le mot ou l’expression favori(te), au regard* notamment du contexte et des spécificités de son territoire. Dans une seconde étape, chacun procédera à illustrer sa vidéo et expliquer en quoi cette expression le touche particulièrement. Ce projet vise à illustrer le dynamisme et l’engagement des personnes qui utilisent le français comme langue maternelle ou seconde pour exprimer leur appartenance à cette francophonie. Il vise également à donner une voix à tous les francophones et francophiles.",
+          "A new international competition on the theme “My words to say it” is open to French speakers and Francophiles from all five continents, without any age, nationality or territorial criteria. Participants are invited to share their favourite word or expression in a video lasting between 60 and 90 seconds. Results will be announced during French Language and Francophonie Week. Candidates are invited to show inventiveness, originality and humour by drawing on the resources of the Dictionnaire des Francophones (DDF), an evolving, participatory digital tool containing more than 500,000 terms from across the French-speaking world. Each candidate must select a favourite word or expression, taking into account the context and specific features of their territory in particular. In a second stage, everyone will illustrate their video and explain how the expression particularly touches them. The project aims to illustrate the dynamism and commitment of people who use French as a first or second language to express their belonging to this French-speaking community. It also aims to give a voice to all French speakers and Francophiles."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Un nouveau concours international sur le thème « Mes mots pour le dire » est ouvert aux francophones et francophiles des cinq continents sans critère d’âge, de nationalité, ou de territoire. ",
+            "A new international competition on the theme “My words to say it” is open to French speakers and Francophiles from all five continents, without any age, nationality or territorial criteria. "
+          ],
+          [
+            "Les participants à ce concours sont invités à partager dans une vidéo, d’une durée minimale de 60 secondes et maximale de 90 secondes, leur mot ou expression préféré(e). ",
+            "Participants are invited to share their favourite word or expression in a video lasting between 60 and 90 seconds. "
+          ],
+          [
+            "Les résultats seront proclamés pendant la Semaine de la langue française et de la Francophonie. ",
+            "Results will be announced during French Language and Francophonie Week. "
+          ],
+          [
+            "Les candidats sont invités « à faire preuve d’invention, d’originalité, d’humour » en puisant dans les ressources du Dictionnaire des Francophones (DDF), un outil numérique évolutif et participatif qui contient plus de 500 000 termes issus de toute la francophonie. ",
+            "Candidates are invited to show inventiveness, originality and humour by drawing on the resources of the Dictionnaire des Francophones (DDF), an evolving, participatory digital tool containing more than 500,000 terms from across the French-speaking world. "
+          ],
+          [
+            "Chaque candidat devra choisir le mot ou l’expression favori(te), au regard* notamment du contexte et des spécificités de son territoire. ",
+            "Each candidate must select a favourite word or expression, taking into account the context and specific features of their territory in particular. "
+          ],
+          [
+            "Dans une seconde étape, chacun procédera à illustrer sa vidéo et expliquer en quoi cette expression le touche particulièrement. ",
+            "In a second stage, everyone will illustrate their video and explain how the expression particularly touches them. "
+          ],
+          [
+            "Ce projet vise à illustrer le dynamisme et l’engagement des personnes qui utilisent le français comme langue maternelle ou seconde pour exprimer leur appartenance à cette francophonie. ",
+            "The project aims to illustrate the dynamism and commitment of people who use French as a first or second language to express their belonging to this French-speaking community. "
+          ],
+          [
+            "Il vise également à donner une voix à tous les francophones et francophiles.",
+            "It also aims to give a voice to all French speakers and Francophiles."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u04-d",
+      "document_label": "D",
+      "title_fr": "Une Normande en Nouvelle-Calédonie",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Extrait 1",
+          "en": "Excerpt 1",
+          "zh_tw": "第一段節錄。"
+        },
+        {
+          "fr": "Lionel Robin : Oui un petit bout de France à quasiment 27 heures d’avion de chez nous. C’est ici que vit Marianne depuis de nombreuses années. Marianne originaire de Rouen d’ailleurs. Elle est avec nous toute cette semaine. Bonjour Marianne.",
+          "en": "Lionel Robin : Yes, a little piece of France almost 27 hours by plane from home. This is where Marianne has lived for many years. Marianne is originally from Rouen, incidentally. She's with us all week. Hello, Marianne.",
+          "zh_tw": "Lionel Robin : 新喀里多尼亞距法國本土飛行約27小時，Marianne 原籍盧昂。",
+          "speaker": "Lionel Robin"
+        },
+        {
+          "fr": "Marianne : Bonjour Lionel.",
+          "en": "Marianne : Hello, Lionel.",
+          "zh_tw": "Marianne : 你好，Lionel。",
+          "speaker": "Marianne"
+        },
+        {
+          "fr": "Lionel Robin : Alors pour commencer, j’aimerais bien que vous nous racontiez pourquoi et comment vous avez été amenée à vous installer à 17 000 km de chez nous ?",
+          "en": "Lionel Robin : To begin, I'd like you to tell us why and how you ended up settling 17,000 km away from home.",
+          "zh_tw": "Lionel Robin : 為何搬到距離家鄉一萬七千公里的地方？",
+          "speaker": "Lionel Robin"
+        },
+        {
+          "fr": "Marianne : Oui, eh bien en fait on va dire que c’est mon mari qui est originaire de l’île de Lifu. On s’est rencontrés à Rouen et c’est lui qui m’a un peu amenée à déménager à l’autre bout du monde. Donc j’ai suivi mon amoureux en gros. (...)",
+          "en": "Marianne : Well, actually, my husband is originally from the island of Lifou. We met in Rouen, and he's the one who more or less led me to move to the other side of the world. So basically I followed the man I love. (...)",
+          "zh_tw": "Marianne : 她在盧昂認識來自利富島的丈夫，為愛搬到世界另一端。",
+          "speaker": "Marianne"
+        },
+        {
+          "fr": "Lionel Robin : Votre arrivée en Nouvelle-Calédonie, quand vous êtes arrivée pour de bon, c’est-à-dire pour vous installer, pour y habiter avec votre amoureux, est-ce que vous vous en souvenez ? Est-ce que ça marque ces moments-là ?",
+          "en": "Lionel Robin : When you arrived in New Caledonia for good, that is, to settle down and live there with the man you love, do you remember that arrival? Do moments like that stay with you?",
+          "zh_tw": "Lionel Robin : 是否記得正式移居時的情景？這種時刻是否令人難忘？",
+          "speaker": "Lionel Robin"
+        },
+        {
+          "fr": "Marianne : Ah ouais ! Ouais bien sûr ! Bah oui je m’en souviens. On est un peu, en fait quand on arrive, on est un peu chamboulé on va dire, parce que bon ben d’une part il y a le décalage horaire et puis c’est quand même un changement de vie total. Voilà il faut refaire son cercle d’amis. Enfin voilà c’est beaucoup de, on laisse quand même une partie de sa famille, là à Rouen en l’occurrence. Et puis voilà c’est un peu comme si on redémarrait une nouvelle vie. Bon, bien que je connaissais quand même des gens avant de venir mais oui oui c’est quand même un grand changement ! (France Bleu Cotentin, 13/06/2022) Extrait 2",
+          "en": "Marianne : Oh yes! Of course! I remember it. When you arrive, you're a bit shaken up, I'd say, because on the one hand there's the time difference, and then it's a complete change of life. You have to rebuild your circle of friends. It's a lot of... you leave part of your family behind, in Rouen in this case. And it's a bit like starting a new life. Although I did know some people before coming, yes, it was a big change! (France Bleu Cotentin, 13 June 2022) Excerpt 2.",
+          "zh_tw": "Marianne : 時差、離開親友、重建社交圈，宛如重新開始人生。雖然移居前已認識一些人，仍是巨大改變。第二段節錄。",
+          "speaker": "Marianne"
+        },
+        {
+          "fr": "Lionel Robin : Qu’est-ce que vous pouvez nous dire de la vie quotidienne dans votre île du Pacifique ?",
+          "en": "Lionel Robin : What can you tell us about daily life on your Pacific island?",
+          "zh_tw": "Lionel Robin : 太平洋島上的日常生活如何？",
+          "speaker": "Lionel Robin"
+        },
+        {
+          "fr": "Marianne : Bon déjà comme il fait quand même souvent très beau, on vit beaucoup plus dehors et les gens se lèvent souvent tôt. Il y a beaucoup de gens qui se lèvent à 5 heures, 6 heures du matin. Et comme il fait jour de bonne heure et il fait nuit tôt, c’est vrai qu’on suit un peu le rythme du soleil et de la nature, voilà. Et puis en fait, ce qui change aussi c’est que, par exemple chez les Kanaks, c’est plus une vie collective, enfin basée sur la collectivité. Alors qu’en France, c’est plutôt individualiste. Voilà ça c’est assez différent et... Qu’est-ce qui m’a marquée ? Par exemple ici les gens... je vais prendre chez les Kanaks, chez les Caldoches je ne sais pas trop, je sais que chez les Kanaks les gens se fréquentent surtout au sein des familles. En fait il y a moins de... Je sais qu’à Rouen on avait beaucoup d’amis, qu’on a toujours d’ailleurs, mais voilà on a beaucoup de relations liées aux amis. Et ici en fait, les gens n’ont pas forcément beaucoup d’amis parce que, en fait c’est des grandes familles élargies avec des cousins, des belles-sœurs, des cousines, et donc il n’y a pas forcément cette nécessité d’avoir des amis, voilà. (France Bleu Cotentin, 14/06/2022)",
+          "en": "Marianne : First of all, as the weather is often beautiful, we live outdoors much more and people often get up early. Many get up at five or six in the morning. Since it gets light early and dark early, we more or less follow the rhythm of the sun and nature. And another difference, for instance among the Kanak people, is that life is more collective, based on the community, whereas in France it's rather individualistic. That's quite different... What struck me? For example, people here... I'll take the Kanaks as an example, I don't really know about the Caldoches, but among the Kanaks people mostly socialize within their families. There are fewer... In Rouen we had many friends, whom we still have, and many relationships based on friendships. Here, people don't necessarily have many friends because they have large extended families with cousins, sisters-in-law and so on, and therefore don't necessarily feel the need to have friends. (France Bleu Cotentin, 14 June 2022)",
+          "zh_tw": "Marianne : 氣候使人較早起且常在戶外活動；Kanak 社群以大家庭為中心，與法國本土較個人主義、依靠朋友的社交方式不同。",
+          "speaker": "Marianne"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread",
+      "pairs": [
+        [
+          "Extrait 1",
+          "Excerpt 1"
+        ],
+        [
+          "Lionel Robin : Oui un petit bout de France à quasiment 27 heures d’avion de chez nous. C’est ici que vit Marianne depuis de nombreuses années. Marianne originaire de Rouen d’ailleurs. Elle est avec nous toute cette semaine. Bonjour Marianne.",
+          "Lionel Robin : Yes, a little piece of France almost 27 hours by plane from home. This is where Marianne has lived for many years. Marianne is originally from Rouen, incidentally. She's with us all week. Hello, Marianne."
+        ],
+        [
+          "Marianne : Bonjour Lionel.",
+          "Marianne : Hello, Lionel."
+        ],
+        [
+          "Lionel Robin : Alors pour commencer, j’aimerais bien que vous nous racontiez pourquoi et comment vous avez été amenée à vous installer à 17 000 km de chez nous ?",
+          "Lionel Robin : To begin, I'd like you to tell us why and how you ended up settling 17,000 km away from home."
+        ],
+        [
+          "Marianne : Oui, eh bien en fait on va dire que c’est mon mari qui est originaire de l’île de Lifu. On s’est rencontrés à Rouen et c’est lui qui m’a un peu amenée à déménager à l’autre bout du monde. Donc j’ai suivi mon amoureux en gros. (...)",
+          "Marianne : Well, actually, my husband is originally from the island of Lifou. We met in Rouen, and he's the one who more or less led me to move to the other side of the world. So basically I followed the man I love. (...)"
+        ],
+        [
+          "Lionel Robin : Votre arrivée en Nouvelle-Calédonie, quand vous êtes arrivée pour de bon, c’est-à-dire pour vous installer, pour y habiter avec votre amoureux, est-ce que vous vous en souvenez ? Est-ce que ça marque ces moments-là ?",
+          "Lionel Robin : When you arrived in New Caledonia for good, that is, to settle down and live there with the man you love, do you remember that arrival? Do moments like that stay with you?"
+        ],
+        [
+          "Marianne : Ah ouais ! Ouais bien sûr ! Bah oui je m’en souviens. On est un peu, en fait quand on arrive, on est un peu chamboulé on va dire, parce que bon ben d’une part il y a le décalage horaire et puis c’est quand même un changement de vie total. Voilà il faut refaire son cercle d’amis. Enfin voilà c’est beaucoup de, on laisse quand même une partie de sa famille, là à Rouen en l’occurrence. Et puis voilà c’est un peu comme si on redémarrait une nouvelle vie. Bon, bien que je connaissais quand même des gens avant de venir mais oui oui c’est quand même un grand changement ! (France Bleu Cotentin, 13/06/2022) Extrait 2",
+          "Marianne : Oh yes! Of course! I remember it. When you arrive, you're a bit shaken up, I'd say, because on the one hand there's the time difference, and then it's a complete change of life. You have to rebuild your circle of friends. It's a lot of... you leave part of your family behind, in Rouen in this case. And it's a bit like starting a new life. Although I did know some people before coming, yes, it was a big change! (France Bleu Cotentin, 13 June 2022) Excerpt 2."
+        ],
+        [
+          "Lionel Robin : Qu’est-ce que vous pouvez nous dire de la vie quotidienne dans votre île du Pacifique ?",
+          "Lionel Robin : What can you tell us about daily life on your Pacific island?"
+        ],
+        [
+          "Marianne : Bon déjà comme il fait quand même souvent très beau, on vit beaucoup plus dehors et les gens se lèvent souvent tôt. Il y a beaucoup de gens qui se lèvent à 5 heures, 6 heures du matin. Et comme il fait jour de bonne heure et il fait nuit tôt, c’est vrai qu’on suit un peu le rythme du soleil et de la nature, voilà. Et puis en fait, ce qui change aussi c’est que, par exemple chez les Kanaks, c’est plus une vie collective, enfin basée sur la collectivité. Alors qu’en France, c’est plutôt individualiste. Voilà ça c’est assez différent et... Qu’est-ce qui m’a marquée ? Par exemple ici les gens... je vais prendre chez les Kanaks, chez les Caldoches je ne sais pas trop, je sais que chez les Kanaks les gens se fréquentent surtout au sein des familles. En fait il y a moins de... Je sais qu’à Rouen on avait beaucoup d’amis, qu’on a toujours d’ailleurs, mais voilà on a beaucoup de relations liées aux amis. Et ici en fait, les gens n’ont pas forcément beaucoup d’amis parce que, en fait c’est des grandes familles élargies avec des cousins, des belles-sœurs, des cousines, et donc il n’y a pas forcément cette nécessité d’avoir des amis, voilà. (France Bleu Cotentin, 14/06/2022)",
+          "Marianne : First of all, as the weather is often beautiful, we live outdoors much more and people often get up early. Many get up at five or six in the morning. Since it gets light early and dark early, we more or less follow the rhythm of the sun and nature. And another difference, for instance among the Kanak people, is that life is more collective, based on the community, whereas in France it's rather individualistic. That's quite different... What struck me? For example, people here... I'll take the Kanaks as an example, I don't really know about the Caldoches, but among the Kanaks people mostly socialize within their families. There are fewer... In Rouen we had many friends, whom we still have, and many relationships based on friendships. Here, people don't necessarily have many friends because they have large extended families with cousins, sisters-in-law and so on, and therefore don't necessarily feel the need to have friends. (France Bleu Cotentin, 14 June 2022)"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Extrait 1",
+            "Excerpt 1"
+          ]
+        ],
+        [
+          [
+            "Lionel Robin : Oui un petit bout de France à quasiment 27 heures d’avion de chez nous. ",
+            "Lionel Robin : Yes, a little piece of France almost 27 hours by plane from home. "
+          ],
+          [
+            "C’est ici que vit Marianne depuis de nombreuses années. ",
+            "This is where Marianne has lived for many years. "
+          ],
+          [
+            "Marianne originaire de Rouen d’ailleurs. ",
+            "Marianne is originally from Rouen, incidentally. "
+          ],
+          [
+            "Elle est avec nous toute cette semaine. ",
+            "She's with us all week. "
+          ],
+          [
+            "Bonjour Marianne.",
+            "Hello, Marianne."
+          ]
+        ],
+        [
+          [
+            "Marianne : Bonjour Lionel.",
+            "Marianne : Hello, Lionel."
+          ]
+        ],
+        [
+          [
+            "Lionel Robin : Alors pour commencer, j’aimerais bien que vous nous racontiez pourquoi et comment vous avez été amenée à vous installer à 17 000 km de chez nous ?",
+            "Lionel Robin : To begin, I'd like you to tell us why and how you ended up settling 17,000 km away from home."
+          ]
+        ],
+        [
+          [
+            "Marianne : Oui, eh bien en fait on va dire que c’est mon mari qui est originaire de l’île de Lifu. ",
+            "Marianne : Well, actually, my husband is originally from the island of Lifou. "
+          ],
+          [
+            "On s’est rencontrés à Rouen et c’est lui qui m’a un peu amenée à déménager à l’autre bout du monde. ",
+            "We met in Rouen, and he's the one who more or less led me to move to the other side of the world. "
+          ],
+          [
+            "Donc j’ai suivi mon amoureux en gros. (...)",
+            "So basically I followed the man I love. (...)"
+          ]
+        ],
+        [
+          [
+            "Lionel Robin : Votre arrivée en Nouvelle-Calédonie, quand vous êtes arrivée pour de bon, c’est-à-dire pour vous installer, pour y habiter avec votre amoureux, est-ce que vous vous en souvenez ? ",
+            "Lionel Robin : When you arrived in New Caledonia for good, that is, to settle down and live there with the man you love, do you remember that arrival? "
+          ],
+          [
+            "Est-ce que ça marque ces moments-là ?",
+            "Do moments like that stay with you?"
+          ]
+        ],
+        [
+          [
+            "Marianne : Ah ouais ! ",
+            "Marianne : Oh yes! "
+          ],
+          [
+            "Ouais bien sûr ! ",
+            "Of course! "
+          ],
+          [
+            "Bah oui je m’en souviens. ",
+            "I remember it. "
+          ],
+          [
+            "On est un peu, en fait quand on arrive, on est un peu chamboulé on va dire, parce que bon ben d’une part il y a le décalage horaire et puis c’est quand même un changement de vie total. ",
+            "When you arrive, you're a bit shaken up, I'd say, because on the one hand there's the time difference, and then it's a complete change of life. "
+          ],
+          [
+            "Voilà il faut refaire son cercle d’amis. ",
+            "You have to rebuild your circle of friends. "
+          ],
+          [
+            "Enfin voilà c’est beaucoup de, on laisse quand même une partie de sa famille, là à Rouen en l’occurrence. ",
+            "It's a lot of... you leave part of your family behind, in Rouen in this case. "
+          ],
+          [
+            "Et puis voilà c’est un peu comme si on redémarrait une nouvelle vie. ",
+            "And it's a bit like starting a new life. "
+          ],
+          [
+            "Bon, bien que je connaissais quand même des gens avant de venir mais oui oui c’est quand même un grand changement ! (France Bleu Cotentin, 13/06/2022) Extrait 2",
+            "Although I did know some people before coming, yes, it was a big change! (France Bleu Cotentin, 13 June 2022) Excerpt 2."
+          ]
+        ],
+        [
+          [
+            "Lionel Robin : Qu’est-ce que vous pouvez nous dire de la vie quotidienne dans votre île du Pacifique ?",
+            "Lionel Robin : What can you tell us about daily life on your Pacific island?"
+          ]
+        ],
+        [
+          [
+            "Marianne : Bon déjà comme il fait quand même souvent très beau, on vit beaucoup plus dehors et les gens se lèvent souvent tôt. ",
+            "Marianne : First of all, as the weather is often beautiful, we live outdoors much more and people often get up early. "
+          ],
+          [
+            "Il y a beaucoup de gens qui se lèvent à 5 heures, 6 heures du matin. ",
+            "Many get up at five or six in the morning. "
+          ],
+          [
+            "Et comme il fait jour de bonne heure et il fait nuit tôt, c’est vrai qu’on suit un peu le rythme du soleil et de la nature, voilà. ",
+            "Since it gets light early and dark early, we more or less follow the rhythm of the sun and nature. "
+          ],
+          [
+            "Et puis en fait, ce qui change aussi c’est que, par exemple chez les Kanaks, c’est plus une vie collective, enfin basée sur la collectivité. ",
+            "And another difference, for instance among the Kanak people, is that life is more collective, based on the community, whereas in France it's rather individualistic. "
+          ],
+          [
+            "Alors qu’en France, c’est plutôt individualiste. ",
+            "That's quite different... "
+          ],
+          [
+            "Voilà ça c’est assez différent et... ",
+            "What struck me? "
+          ],
+          [
+            "Qu’est-ce qui m’a marquée ? ",
+            "For example, people here... "
+          ],
+          [
+            "Par exemple ici les gens... je vais prendre chez les Kanaks, chez les Caldoches je ne sais pas trop, je sais que chez les Kanaks les gens se fréquentent surtout au sein des familles. ",
+            "I'll take the Kanaks as an example, I don't really know about the Caldoches, but among the Kanaks people mostly socialize within their families. "
+          ],
+          [
+            "En fait il y a moins de... ",
+            "There are fewer... "
+          ],
+          [
+            "Je sais qu’à Rouen on avait beaucoup d’amis, qu’on a toujours d’ailleurs, mais voilà on a beaucoup de relations liées aux amis. ",
+            "In Rouen we had many friends, whom we still have, and many relationships based on friendships. "
+          ],
+          [
+            "Et ici en fait, les gens n’ont pas forcément beaucoup d’amis parce que, en fait c’est des grandes familles élargies avec des cousins, des belles-sœurs, des cousines, et donc il n’y a pas forcément cette nécessité d’avoir des amis, voilà. (France Bleu Cotentin, 14/06/2022)",
+            "Here, people don't necessarily have many friends because they have large extended families with cousins, sisters-in-law and so on, and therefore don't necessarily feel the need to have friends. (France Bleu Cotentin, 14 June 2022)"
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Lionel Robin",
+          "Marianne"
+        ],
+        "en": [
+          "Lionel Robin",
+          "Marianne"
+        ]
+      }
+    },
+    {
+      "id": "b1-u04-e",
+      "document_label": "E",
+      "title_fr": "C’est bien de vivre à l’étranger !",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Personnage : Bah dis donc.",
+          "en": "Personnage : Well, would you look at that.",
+          "zh_tw": "Personnage : 口語感嘆。",
+          "speaker": "Personnage"
+        },
+        {
+          "fr": "Personnage : Ah nan mais c’est une spécialité locale hein ! Attention.",
+          "en": "Personnage : Oh no, but it’s a local speciality, you know! Mind you.",
+          "zh_tw": "Personnage : 以當地特色料理當作藉口。",
+          "speaker": "Personnage"
+        },
+        {
+          "fr": "Engloutir tout ce que l’on veut (ce sont des spécialités locales).",
+          "en": "Devour whatever you want (they are local specialities).",
+          "zh_tw": "想吃什麼就吃什麼；engloutir＝狼吞虎嚥。"
+        },
+        {
+          "fr": "Personnage : Nan mais je bosse mon anglais, là !",
+          "en": "Personnage : No, but I’m working on my English here!",
+          "zh_tw": "Personnage : bosser＝工作、用功（口語）。",
+          "speaker": "Personnage"
+        },
+        {
+          "fr": "Ex on the Beach",
+          "en": "Ex on the Beach",
+          "zh_tw": "電視節目名稱。"
+        },
+        {
+          "fr": "Regarder toutes les émissions de téléréalité (c’est pour apprendre la langue).",
+          "en": "Watch all the reality TV shows (it’s to learn the language).",
+          "zh_tw": "以學語言為理由觀看實境秀。"
+        },
+        {
+          "fr": "Personnage : Est-ce que tu m’entends hey ho !",
+          "en": "Personnage : Can you hear me, hey ho!",
+          "zh_tw": "Personnage : 大聲唱歌。",
+          "speaker": "Personnage"
+        },
+        {
+          "fr": "Mettre une musique française bien pourrie à fond (personne ne sait qu’elle est pourrie).",
+          "en": "Blast some really awful French music (nobody knows it is awful).",
+          "zh_tw": "mettre la musique à fond＝把音樂開到最大聲。"
+        },
+        {
+          "fr": "Personnage : Bah vas-y ! Passe-moi devant, j’te dirai rien !",
+          "en": "Personnage : Go on then! Cut in front of me, I won’t say anything to you!",
+          "zh_tw": "Personnage : 口語 j’te＝je te。",
+          "speaker": "Personnage"
+        },
+        {
+          "fr": "Dire à voix haute tout ce qui nous passe par la tête.",
+          "en": "Say out loud everything that comes into our heads.",
+          "zh_tw": "à voix haute＝大聲；passer par la tête＝想到。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "visual_text_translated",
+      "text_status": "manually_reconstructed_from_source",
+      "pairs": [
+        [
+          "Personnage : Bah dis donc.",
+          "Personnage : Well, would you look at that."
+        ],
+        [
+          "Personnage : Ah nan mais c’est une spécialité locale hein ! Attention.",
+          "Personnage : Oh no, but it’s a local speciality, you know! Mind you."
+        ],
+        [
+          "Engloutir tout ce que l’on veut (ce sont des spécialités locales).",
+          "Devour whatever you want (they are local specialities)."
+        ],
+        [
+          "Personnage : Nan mais je bosse mon anglais, là !",
+          "Personnage : No, but I’m working on my English here!"
+        ],
+        [
+          "Ex on the Beach",
+          "Ex on the Beach"
+        ],
+        [
+          "Regarder toutes les émissions de téléréalité (c’est pour apprendre la langue).",
+          "Watch all the reality TV shows (it’s to learn the language)."
+        ],
+        [
+          "Personnage : Est-ce que tu m’entends hey ho !",
+          "Personnage : Can you hear me, hey ho!"
+        ],
+        [
+          "Mettre une musique française bien pourrie à fond (personne ne sait qu’elle est pourrie).",
+          "Blast some really awful French music (nobody knows it is awful)."
+        ],
+        [
+          "Personnage : Bah vas-y ! Passe-moi devant, j’te dirai rien !",
+          "Personnage : Go on then! Cut in front of me, I won’t say anything to you!"
+        ],
+        [
+          "Dire à voix haute tout ce qui nous passe par la tête.",
+          "Say out loud everything that comes into our heads."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Personnage : Bah dis donc.",
+            "Personnage : Well, would you look at that."
+          ]
+        ],
+        [
+          [
+            "Personnage : Ah nan mais c’est une spécialité locale hein ! ",
+            "Personnage : Oh no, but it’s a local speciality, you know! "
+          ],
+          [
+            "Attention.",
+            "Mind you."
+          ]
+        ],
+        [
+          [
+            "Engloutir tout ce que l’on veut (ce sont des spécialités locales).",
+            "Devour whatever you want (they are local specialities)."
+          ]
+        ],
+        [
+          [
+            "Personnage : Nan mais je bosse mon anglais, là !",
+            "Personnage : No, but I’m working on my English here!"
+          ]
+        ],
+        [
+          [
+            "Ex on the Beach",
+            "Ex on the Beach"
+          ]
+        ],
+        [
+          [
+            "Regarder toutes les émissions de téléréalité (c’est pour apprendre la langue).",
+            "Watch all the reality TV shows (it’s to learn the language)."
+          ]
+        ],
+        [
+          [
+            "Personnage : Est-ce que tu m’entends hey ho !",
+            "Personnage : Can you hear me, hey ho!"
+          ]
+        ],
+        [
+          [
+            "Mettre une musique française bien pourrie à fond (personne ne sait qu’elle est pourrie).",
+            "Blast some really awful French music (nobody knows it is awful)."
+          ]
+        ],
+        [
+          [
+            "Personnage : Bah vas-y ! ",
+            "Personnage : Go on then! "
+          ],
+          [
+            "Passe-moi devant, j’te dirai rien !",
+            "Cut in front of me, I won’t say anything to you!"
+          ]
+        ],
+        [
+          [
+            "Dire à voix haute tout ce qui nous passe par la tête.",
+            "Say out loud everything that comes into our heads."
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Personnage"
+        ],
+        "en": [
+          "Personnage"
+        ]
+      }
+    },
+    {
+      "id": "b1-u04-f",
+      "document_label": "F",
+      "title_fr": "Les emprunts au français",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Mélanie Chenouard : La France, sa culture et sa langue exercent souvent une sorte de fascination à l’étranger. On l’a vu récemment avec la série américaine « Emily in Paris », tantôt critiquée, tantôt adulée en secret pour la vision fantasmée qu’elle donne de l’Hexagone. En France, (...) on porte des bérets et toutes sortes de tenues haute couture bariolées, si on en croit les aventures parisiennes d’Emily. « Well c’est la vie. » (...)",
+          "en": "Mélanie Chenouard : France, its culture and its language often exert a kind of fascination abroad. We recently saw this with the American series Emily in Paris, sometimes criticized, sometimes secretly adored for its idealized vision of mainland France. In France, (...) people wear berets and all sorts of colorful haute couture outfits, if Emily's Parisian adventures are to be believed. “Well, c'est la vie.” (...)",
+          "zh_tw": "Mélanie Chenouard : 法國文化在海外具有吸引力，影集呈現帶有幻想的法國形象。",
+          "speaker": "Mélanie Chenouard"
+        },
+        {
+          "fr": "Caroline Lee : (...) Tout ce qui vient de la France est considéré comme le comble du chic. (...) En anglais, on ne compte plus les termes francophones qui se glissent dans les menus des restaurants raffinés. « La pièce de résistance », mais aussi « l’entrée » qui est en fait un terme utilisé aux États-Unis pour désigner le plat principal – ce qui brouille un peu les pistes. Et puis il y a aussi les desserts, dits « à la mode » pour décrire ceux qui sont servis avec une boule de glace à la vanille. Va savoir pourquoi !",
+          "en": "Caroline Lee : (...) Everything that comes from France is considered the height of chic. (...) In English, countless French terms find their way onto refined restaurant menus: pièce de résistance, but also entrée, which in the United States actually means the main course, somewhat confusingly. And then there are desserts described as à la mode when served with a scoop of vanilla ice cream. Who knows why!",
+          "zh_tw": "Caroline Lee : 法語餐飲詞進入英語後可能改變意思：美式 entrée 是主餐，à la mode 可指搭配冰淇淋。",
+          "speaker": "Caroline Lee"
+        },
+        {
+          "fr": "Leslie Talaga : Et ben en tout cas, ça fait plaisir de voir que le reste du monde reconnaît nos talents de gastronomes. Même s’il les regarde parfois avec un miroir déformant. Ça me rappelle qu’en suédois, la traditionnelle baguette s’appelle « Pain riche ».",
+          "en": "Leslie Talaga : In any case, it's nice to see the rest of the world recognizing our gastronomic talents, even if it sometimes views them through a distorting mirror. It reminds me that in Swedish, the traditional baguette is called pain riche.",
+          "zh_tw": "Leslie Talaga : 世界肯定法國美食，但常加以重新詮釋；瑞典語有 pain riche 的用法。",
+          "speaker": "Leslie Talaga"
+        },
+        {
+          "fr": "Caroline Lee : Et dans le même genre, il n’y a qu’à regarder du côté du « franponais ». Ces termes empruntés au français dans la langue japonaise pour faire plus élégant. Si vous avez déjà voyagé au Japon, vous avez peut-être souri devant les enseignes « Vie de France ». Une chaîne de boulangeries. Et il existe toutes sortes de références à notre langue dans le domaine culinaire. Avec, parfois, quelques ratés. Il y a par exemple un restaurant nippon qui s’appelle « Belle touffe ». Ou encore une chaîne de cosmétiques, nommée « Musée de peau » à Yokohama.",
+          "en": "Caroline Lee : And in the same vein, just look at “franponais”: French terms borrowed into Japanese to sound more elegant. If you've traveled to Japan, you may have smiled at signs reading Vie de France, a bakery chain. There are all kinds of references to our language in the culinary field, sometimes with a few mishaps. For example, there's a Japanese restaurant called Belle touffe, or a cosmetics chain called Musée de peau in Yokohama.",
+          "zh_tw": "Caroline Lee : 日本借用法文以增加優雅感，但名稱有時不符合原本法語習慣。",
+          "speaker": "Caroline Lee"
+        },
+        {
+          "fr": "Mélanie Chenouard : C’est vrai que ça fait sourire, mais à l’inverse, il doit y avoir aussi un paquet de tee-shirts avec des inscriptions en japonais ou en chinois complètement à côté de la plaque dans les garde-robes des Français. Par contre, tu parlais de cosmétiques, et ça aussi, c’est un domaine dans lequel la France semble avoir inspiré les autres pays. En persan, le mot « rouge à lèvres » se dit matik, qui est une contraction du mot cosmétique en français.",
+          "en": "Mélanie Chenouard : It does make you smile, but conversely there must be loads of T-shirts with completely off-the-mark Japanese or Chinese inscriptions in French people's wardrobes. But you mentioned cosmetics, and that too is an area in which France seems to have inspired other countries. In Persian, lipstick is called matik, a shortening of the French word cosmétique.",
+          "zh_tw": "Mélanie Chenouard : 反過來法國服飾也可能使用錯誤的亞洲文字；波斯語 matik 源自 cosmétique。",
+          "speaker": "Mélanie Chenouard"
+        },
+        {
+          "fr": "Femme 3 : Ah joli. Mais c’est vrai qu’aussi bien dans le domaine de la gastronomie, que celui de la mode et de la beauté, beaucoup de langues se sont nourries du français. En italien, par exemple, on parle de nasino alla francese : le « petit nez à la française ». C’est-à-dire ce petit nez retroussé, très demandé aux chirurgiens esthétiques qui pratiquent la rhinoplastie.",
+          "en": "Femme 3 : Oh, nice. It's true that in gastronomy as well as fashion and beauty, many languages have drawn on French. In Italian, for example, people say nasino alla francese, a little French-style nose: a small upturned nose highly sought after from cosmetic surgeons who perform rhinoplasty.",
+          "zh_tw": "Femme 3 : 義大利語用法式小鼻子形容翹鼻，是隆鼻手術中受歡迎的樣式。",
+          "speaker": "Femme 3"
+        },
+        {
+          "fr": "Femme 1 : Alors, en anglais, ce n’est pas pour leur nez, mais plutôt pour les cheveux des Françaises qu’il semble y avoir une certaine fascination. On parle de french bun pour désigner les chignons ou encore de french twist pour parler d’une coiffure torsadée. (Courrier international, 24/03/2022)",
+          "en": "Femme 1 : In English, it seems it's not French women's noses but rather their hair that fascinates people. They say French bun for a bun, or French twist for a twisted updo. (Courrier international, 24 March 2022)",
+          "zh_tw": "Femme 1 : 英語以 French bun、French twist 形容法式盤髮。",
+          "speaker": "Femme 1"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread",
+      "pairs": [
+        [
+          "Mélanie Chenouard : La France, sa culture et sa langue exercent souvent une sorte de fascination à l’étranger. On l’a vu récemment avec la série américaine « Emily in Paris », tantôt critiquée, tantôt adulée en secret pour la vision fantasmée qu’elle donne de l’Hexagone. En France, (...) on porte des bérets et toutes sortes de tenues haute couture bariolées, si on en croit les aventures parisiennes d’Emily. « Well c’est la vie. » (...)",
+          "Mélanie Chenouard : France, its culture and its language often exert a kind of fascination abroad. We recently saw this with the American series Emily in Paris, sometimes criticized, sometimes secretly adored for its idealized vision of mainland France. In France, (...) people wear berets and all sorts of colorful haute couture outfits, if Emily's Parisian adventures are to be believed. “Well, c'est la vie.” (...)"
+        ],
+        [
+          "Caroline Lee : (...) Tout ce qui vient de la France est considéré comme le comble du chic. (...) En anglais, on ne compte plus les termes francophones qui se glissent dans les menus des restaurants raffinés. « La pièce de résistance », mais aussi « l’entrée » qui est en fait un terme utilisé aux États-Unis pour désigner le plat principal – ce qui brouille un peu les pistes. Et puis il y a aussi les desserts, dits « à la mode » pour décrire ceux qui sont servis avec une boule de glace à la vanille. Va savoir pourquoi !",
+          "Caroline Lee : (...) Everything that comes from France is considered the height of chic. (...) In English, countless French terms find their way onto refined restaurant menus: pièce de résistance, but also entrée, which in the United States actually means the main course, somewhat confusingly. And then there are desserts described as à la mode when served with a scoop of vanilla ice cream. Who knows why!"
+        ],
+        [
+          "Leslie Talaga : Et ben en tout cas, ça fait plaisir de voir que le reste du monde reconnaît nos talents de gastronomes. Même s’il les regarde parfois avec un miroir déformant. Ça me rappelle qu’en suédois, la traditionnelle baguette s’appelle « Pain riche ».",
+          "Leslie Talaga : In any case, it's nice to see the rest of the world recognizing our gastronomic talents, even if it sometimes views them through a distorting mirror. It reminds me that in Swedish, the traditional baguette is called pain riche."
+        ],
+        [
+          "Caroline Lee : Et dans le même genre, il n’y a qu’à regarder du côté du « franponais ». Ces termes empruntés au français dans la langue japonaise pour faire plus élégant. Si vous avez déjà voyagé au Japon, vous avez peut-être souri devant les enseignes « Vie de France ». Une chaîne de boulangeries. Et il existe toutes sortes de références à notre langue dans le domaine culinaire. Avec, parfois, quelques ratés. Il y a par exemple un restaurant nippon qui s’appelle « Belle touffe ». Ou encore une chaîne de cosmétiques, nommée « Musée de peau » à Yokohama.",
+          "Caroline Lee : And in the same vein, just look at “franponais”: French terms borrowed into Japanese to sound more elegant. If you've traveled to Japan, you may have smiled at signs reading Vie de France, a bakery chain. There are all kinds of references to our language in the culinary field, sometimes with a few mishaps. For example, there's a Japanese restaurant called Belle touffe, or a cosmetics chain called Musée de peau in Yokohama."
+        ],
+        [
+          "Mélanie Chenouard : C’est vrai que ça fait sourire, mais à l’inverse, il doit y avoir aussi un paquet de tee-shirts avec des inscriptions en japonais ou en chinois complètement à côté de la plaque dans les garde-robes des Français. Par contre, tu parlais de cosmétiques, et ça aussi, c’est un domaine dans lequel la France semble avoir inspiré les autres pays. En persan, le mot « rouge à lèvres » se dit matik, qui est une contraction du mot cosmétique en français.",
+          "Mélanie Chenouard : It does make you smile, but conversely there must be loads of T-shirts with completely off-the-mark Japanese or Chinese inscriptions in French people's wardrobes. But you mentioned cosmetics, and that too is an area in which France seems to have inspired other countries. In Persian, lipstick is called matik, a shortening of the French word cosmétique."
+        ],
+        [
+          "Femme 3 : Ah joli. Mais c’est vrai qu’aussi bien dans le domaine de la gastronomie, que celui de la mode et de la beauté, beaucoup de langues se sont nourries du français. En italien, par exemple, on parle de nasino alla francese : le « petit nez à la française ». C’est-à-dire ce petit nez retroussé, très demandé aux chirurgiens esthétiques qui pratiquent la rhinoplastie.",
+          "Femme 3 : Oh, nice. It's true that in gastronomy as well as fashion and beauty, many languages have drawn on French. In Italian, for example, people say nasino alla francese, a little French-style nose: a small upturned nose highly sought after from cosmetic surgeons who perform rhinoplasty."
+        ],
+        [
+          "Femme 1 : Alors, en anglais, ce n’est pas pour leur nez, mais plutôt pour les cheveux des Françaises qu’il semble y avoir une certaine fascination. On parle de french bun pour désigner les chignons ou encore de french twist pour parler d’une coiffure torsadée. (Courrier international, 24/03/2022)",
+          "Femme 1 : In English, it seems it's not French women's noses but rather their hair that fascinates people. They say French bun for a bun, or French twist for a twisted updo. (Courrier international, 24 March 2022)"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Mélanie Chenouard : La France, sa culture et sa langue exercent souvent une sorte de fascination à l’étranger. ",
+            "Mélanie Chenouard : France, its culture and its language often exert a kind of fascination abroad. "
+          ],
+          [
+            "On l’a vu récemment avec la série américaine « Emily in Paris », tantôt critiquée, tantôt adulée en secret pour la vision fantasmée qu’elle donne de l’Hexagone. ",
+            "We recently saw this with the American series Emily in Paris, sometimes criticized, sometimes secretly adored for its idealized vision of mainland France. "
+          ],
+          [
+            "En France, (...) on porte des bérets et toutes sortes de tenues haute couture bariolées, si on en croit les aventures parisiennes d’Emily. ",
+            "In France, (...) people wear berets and all sorts of colorful haute couture outfits, if Emily's Parisian adventures are to be believed. "
+          ],
+          [
+            "« Well c’est la vie. » (...)",
+            "“Well, c'est la vie.” (...)"
+          ]
+        ],
+        [
+          [
+            "Caroline Lee : (...) Tout ce qui vient de la France est considéré comme le comble du chic. (...) En anglais, on ne compte plus les termes francophones qui se glissent dans les menus des restaurants raffinés. ",
+            "Caroline Lee : (...) Everything that comes from France is considered the height of chic. (...) In English, countless French terms find their way onto refined restaurant menus: "
+          ],
+          [
+            "« La pièce de résistance », mais aussi « l’entrée » qui est en fait un terme utilisé aux États-Unis pour désigner le plat principal – ce qui brouille un peu les pistes. ",
+            "pièce de résistance, but also entrée, which in the United States actually means the main course, somewhat confusingly. "
+          ],
+          [
+            "Et puis il y a aussi les desserts, dits « à la mode » pour décrire ceux qui sont servis avec une boule de glace à la vanille. ",
+            "And then there are desserts described as à la mode when served with a scoop of vanilla ice cream. "
+          ],
+          [
+            "Va savoir pourquoi !",
+            "Who knows why!"
+          ]
+        ],
+        [
+          [
+            "Leslie Talaga : Et ben en tout cas, ça fait plaisir de voir que le reste du monde reconnaît nos talents de gastronomes. ",
+            "Leslie Talaga : In any case, it's nice to see the rest of the world recognizing our gastronomic talents, "
+          ],
+          [
+            "Même s’il les regarde parfois avec un miroir déformant. ",
+            "even if it sometimes views them through a distorting mirror. "
+          ],
+          [
+            "Ça me rappelle qu’en suédois, la traditionnelle baguette s’appelle « Pain riche ».",
+            "It reminds me that in Swedish, the traditional baguette is called pain riche."
+          ]
+        ],
+        [
+          [
+            "Caroline Lee : Et dans le même genre, il n’y a qu’à regarder du côté du « franponais ». ",
+            "Caroline Lee : And in the same vein, just look at “franponais”: "
+          ],
+          [
+            "Ces termes empruntés au français dans la langue japonaise pour faire plus élégant. ",
+            "French terms borrowed into Japanese to sound more elegant. "
+          ],
+          [
+            "Si vous avez déjà voyagé au Japon, vous avez peut-être souri devant les enseignes « Vie de France ». ",
+            "If you've traveled to Japan, you may have smiled at signs reading Vie de France, "
+          ],
+          [
+            "Une chaîne de boulangeries. ",
+            "a bakery chain. "
+          ],
+          [
+            "Et il existe toutes sortes de références à notre langue dans le domaine culinaire. ",
+            "There are all kinds of references to our language in the culinary field, "
+          ],
+          [
+            "Avec, parfois, quelques ratés. ",
+            "sometimes with a few mishaps. "
+          ],
+          [
+            "Il y a par exemple un restaurant nippon qui s’appelle « Belle touffe ». ",
+            "For example, there's a Japanese restaurant called Belle touffe, "
+          ],
+          [
+            "Ou encore une chaîne de cosmétiques, nommée « Musée de peau » à Yokohama.",
+            "or a cosmetics chain called Musée de peau in Yokohama."
+          ]
+        ],
+        [
+          [
+            "Mélanie Chenouard : C’est vrai que ça fait sourire, mais à l’inverse, il doit y avoir aussi un paquet de tee-shirts avec des inscriptions en japonais ou en chinois complètement à côté de la plaque dans les garde-robes des Français. ",
+            "Mélanie Chenouard : It does make you smile, but conversely there must be loads of T-shirts with completely off-the-mark Japanese or Chinese inscriptions in French people's wardrobes. "
+          ],
+          [
+            "Par contre, tu parlais de cosmétiques, et ça aussi, c’est un domaine dans lequel la France semble avoir inspiré les autres pays. ",
+            "But you mentioned cosmetics, and that too is an area in which France seems to have inspired other countries. "
+          ],
+          [
+            "En persan, le mot « rouge à lèvres » se dit matik, qui est une contraction du mot cosmétique en français.",
+            "In Persian, lipstick is called matik, a shortening of the French word cosmétique."
+          ]
+        ],
+        [
+          [
+            "Femme 3 : Ah joli. ",
+            "Femme 3 : Oh, nice. "
+          ],
+          [
+            "Mais c’est vrai qu’aussi bien dans le domaine de la gastronomie, que celui de la mode et de la beauté, beaucoup de langues se sont nourries du français. ",
+            "It's true that in gastronomy as well as fashion and beauty, many languages have drawn on French. "
+          ],
+          [
+            "En italien, par exemple, on parle de nasino alla francese : le « petit nez à la française ». ",
+            "In Italian, for example, people say nasino alla francese, a little French-style nose: "
+          ],
+          [
+            "C’est-à-dire ce petit nez retroussé, très demandé aux chirurgiens esthétiques qui pratiquent la rhinoplastie.",
+            "a small upturned nose highly sought after from cosmetic surgeons who perform rhinoplasty."
+          ]
+        ],
+        [
+          [
+            "Femme 1 : Alors, en anglais, ce n’est pas pour leur nez, mais plutôt pour les cheveux des Françaises qu’il semble y avoir une certaine fascination. ",
+            "Femme 1 : In English, it seems it's not French women's noses but rather their hair that fascinates people. "
+          ],
+          [
+            "On parle de french bun pour désigner les chignons ou encore de french twist pour parler d’une coiffure torsadée. (Courrier international, 24/03/2022)",
+            "They say French bun for a bun, or French twist for a twisted updo. (Courrier international, 24 March 2022)"
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Mélanie Chenouard",
+          "Caroline Lee",
+          "Leslie Talaga",
+          "Femme 3",
+          "Femme 1"
+        ],
+        "en": [
+          "Mélanie Chenouard",
+          "Caroline Lee",
+          "Leslie Talaga",
+          "Femme 3",
+          "Femme 1"
+        ]
+      }
+    },
+    {
+      "id": "b1-u04-g",
+      "document_label": "G",
+      "title_fr": "Quand les mots changent de genre",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Un armoire, un dent, un automobile, mais aussi une honneur, une serpent... En français, nombreux sont les termes à être passés du masculin au féminin, ou inversement. Le genre des mots en français n’est pas toujours facile à déterminer, d’autant qu’il varie parfois selon les époques ! Un grand nombre de termes sont ainsi passés du masculin au féminin au fil du temps, comme le relève le linguiste Jean Pruvost dans un livre formidable, Les Secrets des mots1. Saviez-vous par exemple que, jadis2, on parlait d’un affaire, d’un alarme, d’un armoire, d’un date, d’un dent, d’un étude, d’un dette, d’un offre ?",
+          "en": "Un armoire, un dent, un automobile, and also une honneur, une serpent… In French, many words have gone from masculine to feminine or vice versa. The gender of French words is not always easy to determine, especially because it sometimes varies over time. Many terms have thus changed from masculine to feminine over the years, as linguist Jean Pruvost points out in his remarkable book Les Secrets des mots. Did you know, for instance, that people once said un affaire, un alarme, un armoire, un date, un dent, un étude, un dette and un offre?",
+          "zh_tw": "歷史上名詞性別曾改變；這些帶 un 的陰性名詞是歷史例子，不是現代正確用法。"
+        },
+        {
+          "fr": "Plus amusants, certains mots désignent des réalités différentes selon leur genre. La réglisse est une plante, le réglisse une confiserie. Le chèvre est un fromage, la chèvre l’animal dont il est issu. Bien d’autres termes – livre, ombre, page, poste, pendule, somme, etc. – sont dans le même cas. Quant à « après-midi », il autorise l’emploi du féminin et du masculin : un ou une après-midi, au choix. Michel Feltin-Palas, L’Express, 18 août 2022",
+          "en": "Even more amusingly, certain words refer to different things depending on their gender. La réglisse is a plant, le réglisse a confection. Le chèvre is a cheese, la chèvre the animal it comes from. Many other words – livre, ombre, page, poste, pendule, somme and so on – are the same. As for après-midi, both feminine and masculine are allowed: un or une après-midi, your choice. Michel Feltin-Palas, L’Express, 18 August 2022.",
+          "zh_tw": "部分名詞陰陽性不同時意思也不同；après-midi 兩種性別皆可。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread",
+      "pairs": [
+        [
+          "Un armoire, un dent, un automobile, mais aussi une honneur, une serpent... En français, nombreux sont les termes à être passés du masculin au féminin, ou inversement. Le genre des mots en français n’est pas toujours facile à déterminer, d’autant qu’il varie parfois selon les époques ! Un grand nombre de termes sont ainsi passés du masculin au féminin au fil du temps, comme le relève le linguiste Jean Pruvost dans un livre formidable, Les Secrets des mots1. Saviez-vous par exemple que, jadis2, on parlait d’un affaire, d’un alarme, d’un armoire, d’un date, d’un dent, d’un étude, d’un dette, d’un offre ?",
+          "Un armoire, un dent, un automobile, and also une honneur, une serpent… In French, many words have gone from masculine to feminine or vice versa. The gender of French words is not always easy to determine, especially because it sometimes varies over time. Many terms have thus changed from masculine to feminine over the years, as linguist Jean Pruvost points out in his remarkable book Les Secrets des mots. Did you know, for instance, that people once said un affaire, un alarme, un armoire, un date, un dent, un étude, un dette and un offre?"
+        ],
+        [
+          "Plus amusants, certains mots désignent des réalités différentes selon leur genre. La réglisse est une plante, le réglisse une confiserie. Le chèvre est un fromage, la chèvre l’animal dont il est issu. Bien d’autres termes – livre, ombre, page, poste, pendule, somme, etc. – sont dans le même cas. Quant à « après-midi », il autorise l’emploi du féminin et du masculin : un ou une après-midi, au choix. Michel Feltin-Palas, L’Express, 18 août 2022",
+          "Even more amusingly, certain words refer to different things depending on their gender. La réglisse is a plant, le réglisse a confection. Le chèvre is a cheese, la chèvre the animal it comes from. Many other words – livre, ombre, page, poste, pendule, somme and so on – are the same. As for après-midi, both feminine and masculine are allowed: un or une après-midi, your choice. Michel Feltin-Palas, L’Express, 18 August 2022."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Un armoire, un dent, un automobile, mais aussi une honneur, une serpent... ",
+            "Un armoire, un dent, un automobile, and also une honneur, une serpent… "
+          ],
+          [
+            "En français, nombreux sont les termes à être passés du masculin au féminin, ou inversement. ",
+            "In French, many words have gone from masculine to feminine or vice versa. "
+          ],
+          [
+            "Le genre des mots en français n’est pas toujours facile à déterminer, d’autant qu’il varie parfois selon les époques ! ",
+            "The gender of French words is not always easy to determine, especially because it sometimes varies over time. "
+          ],
+          [
+            "Un grand nombre de termes sont ainsi passés du masculin au féminin au fil du temps, comme le relève le linguiste Jean Pruvost dans un livre formidable, Les Secrets des mots1. ",
+            "Many terms have thus changed from masculine to feminine over the years, as linguist Jean Pruvost points out in his remarkable book Les Secrets des mots. "
+          ],
+          [
+            "Saviez-vous par exemple que, jadis2, on parlait d’un affaire, d’un alarme, d’un armoire, d’un date, d’un dent, d’un étude, d’un dette, d’un offre ?",
+            "Did you know, for instance, that people once said un affaire, un alarme, un armoire, un date, un dent, un étude, un dette and un offre?"
+          ]
+        ],
+        [
+          [
+            "Plus amusants, certains mots désignent des réalités différentes selon leur genre. ",
+            "Even more amusingly, certain words refer to different things depending on their gender. "
+          ],
+          [
+            "La réglisse est une plante, le réglisse une confiserie. ",
+            "La réglisse is a plant, le réglisse a confection. "
+          ],
+          [
+            "Le chèvre est un fromage, la chèvre l’animal dont il est issu. ",
+            "Le chèvre is a cheese, la chèvre the animal it comes from. "
+          ],
+          [
+            "Bien d’autres termes – livre, ombre, page, poste, pendule, somme, etc. – sont dans le même cas. ",
+            "Many other words – livre, ombre, page, poste, pendule, somme and so on – are the same. "
+          ],
+          [
+            "Quant à « après-midi », il autorise l’emploi du féminin et du masculin : un ou une après-midi, au choix. ",
+            "As for après-midi, both feminine and masculine are allowed: un or une après-midi, your choice. "
+          ],
+          [
+            "Michel Feltin-Palas, L’Express, 18 août 2022",
+            "Michel Feltin-Palas, L’Express, 18 August 2022."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u04-h",
+      "document_label": "H",
+      "title_fr": "Martinique Gourmande",
+      "type": "video_transcript",
+      "segments": [
+        {
+          "fr": "Cynthia Sauro : Pour sa 14e édition, le festival Martinique Gourmande revient avec une formule doublement solidaire, du 25 septembre au 3 octobre. Avec une programmation festive et colorée, et un concours avec un magnifique prix à gagner. Bonjour Ingrid. Présentez-nous le festival qui est doublement solidaire cette année.",
+          "en": "Cynthia Sauro : For its 14th edition, the Martinique Gourmande festival returns with a doubly charitable format, from September 25 to October 3. It features a festive, colorful program and a competition with a wonderful prize. Hello, Ingrid. Tell us about the festival, which is doubly charitable this year.",
+          "zh_tw": "Cynthia Sauro : 第十四屆馬丁尼克美食節具有雙重公益性。",
+          "speaker": "Cynthia Sauro"
+        },
+        {
+          "fr": "Ingrid Labeau : Le festival Martinique Gourmande est né il y a 14 ans. Il a été initié par le comité martiniquais du tourisme dans le but de faire goûter la Martinique dans l’assiette des Québécois et des Québécoises. L’année dernière (...) nous avons souhaité réadapter le festival et nous l’avons rendu solidaire. Nous avons travaillé avec la Tablée des Chefs, afin de proposer du colombo de poulet à distribuer dans les banques alimentaires du Québec. Mais aussi, grande nouveauté, nous travaillerons cette année avec le restaurant solidaire Le Robin des bois, avec qui nous proposerons également un plat aux saveurs de la Martinique, qui sera le même que celui de la Tablée des Chefs et qui sera, celui-ci, distribué dans les familles qui sont en difficulté alimentaire.",
+          "en": "Ingrid Labeau : The Martinique Gourmande festival began fourteen years ago. It was launched by the Martinique tourism committee to give Quebecers a taste of Martinique on their plates. Last year (...) we wanted to adapt the festival and make it charitable. We worked with La Tablée des Chefs to offer chicken colombo for distribution in Quebec's food banks. Another big new feature is that this year we will work with the charitable restaurant Le Robin des bois. Together we will also offer a dish with the flavors of Martinique, the same as the one made by La Tablée des Chefs, which will be distributed to families experiencing food insecurity.",
+          "zh_tw": "Ingrid Labeau : 活動原為推廣馬丁尼克料理，後與食物銀行和公益餐廳合作，提供雞肉 colombo 給缺乏食物的家庭。",
+          "speaker": "Ingrid Labeau"
+        },
+        {
+          "fr": "Judy Servay : Le Robin des bois, c’est un restaurant à but lucratif social. (...) Ça fait 15 ans que nous sommes là. Nous travaillons avec une base de bénévoles merveilleux. C’est des gens qui viennent donner un coup de main pour nos événements. On fait aussi de la réinsertion sociale. Grâce à la collaboration avec Martinique Gourmande, nous allons pouvoir livrer à 130 familles environ, le repas pour quatre. (...)",
+          "en": "Judy Servay : Le Robin des bois is a social-purpose for-profit restaurant. (...) We've been here for fifteen years. We work with a wonderful group of volunteers who come to lend a hand at our events. We also help people reintegrate into society. Thanks to our collaboration with Martinique Gourmande, we'll be able to deliver meals for four to about 130 families. (...)",
+          "zh_tw": "Judy Servay : 公益餐廳依靠志工並促進社會融入，合作可提供約130個家庭四人份餐點。",
+          "speaker": "Judy Servay"
+        },
+        {
+          "fr": "Cynthia Sauro : La collaboration avec le restaurant Robin des bois n’est pas la seule nouveauté cette année.",
+          "en": "Cynthia Sauro : The collaboration with Le Robin des bois isn't the only new feature this year.",
+          "zh_tw": "Cynthia Sauro : 今年還有其他新活動。",
+          "speaker": "Cynthia Sauro"
+        },
+        {
+          "fr": "Ingrid Labeau : Effectivement, pour la toute première fois depuis la création du festival Martinique Gourmande, nous organisons une fête de clôture, qui sera dynamique, y’aura une bonne ambiance. Donc on vous attend nombreux. Elle se déroulera le 3 octobre, à partir de midi. Il y aura de la musique, ce sera la fête. Et surtout, le plat de la solidarité sera proposé, sera vendu et tous les bénéfices seront reversés au restaurant solidaire Le Robin des bois. Montréal TV, 23/09/2021",
+          "en": "Ingrid Labeau : Indeed, for the very first time since Martinique Gourmande was created, we're organizing a closing celebration. It will be lively, with a great atmosphere. So we hope many of you will come. It will take place on October 3, from noon. There will be music and a party. Above all, the solidarity dish will be offered for sale and all profits will go to the charitable restaurant Le Robin des bois. (Montréal TV, 23 September 2021)",
+          "zh_tw": "Ingrid Labeau : 十月三日中午有閉幕派對，公益餐點所得全數捐給合作餐廳。",
+          "speaker": "Ingrid Labeau"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread",
+      "pairs": [
+        [
+          "Cynthia Sauro : Pour sa 14e édition, le festival Martinique Gourmande revient avec une formule doublement solidaire, du 25 septembre au 3 octobre. Avec une programmation festive et colorée, et un concours avec un magnifique prix à gagner. Bonjour Ingrid. Présentez-nous le festival qui est doublement solidaire cette année.",
+          "Cynthia Sauro : For its 14th edition, the Martinique Gourmande festival returns with a doubly charitable format, from September 25 to October 3. It features a festive, colorful program and a competition with a wonderful prize. Hello, Ingrid. Tell us about the festival, which is doubly charitable this year."
+        ],
+        [
+          "Ingrid Labeau : Le festival Martinique Gourmande est né il y a 14 ans. Il a été initié par le comité martiniquais du tourisme dans le but de faire goûter la Martinique dans l’assiette des Québécois et des Québécoises. L’année dernière (...) nous avons souhaité réadapter le festival et nous l’avons rendu solidaire. Nous avons travaillé avec la Tablée des Chefs, afin de proposer du colombo de poulet à distribuer dans les banques alimentaires du Québec. Mais aussi, grande nouveauté, nous travaillerons cette année avec le restaurant solidaire Le Robin des bois, avec qui nous proposerons également un plat aux saveurs de la Martinique, qui sera le même que celui de la Tablée des Chefs et qui sera, celui-ci, distribué dans les familles qui sont en difficulté alimentaire.",
+          "Ingrid Labeau : The Martinique Gourmande festival began fourteen years ago. It was launched by the Martinique tourism committee to give Quebecers a taste of Martinique on their plates. Last year (...) we wanted to adapt the festival and make it charitable. We worked with La Tablée des Chefs to offer chicken colombo for distribution in Quebec's food banks. Another big new feature is that this year we will work with the charitable restaurant Le Robin des bois. Together we will also offer a dish with the flavors of Martinique, the same as the one made by La Tablée des Chefs, which will be distributed to families experiencing food insecurity."
+        ],
+        [
+          "Judy Servay : Le Robin des bois, c’est un restaurant à but lucratif social. (...) Ça fait 15 ans que nous sommes là. Nous travaillons avec une base de bénévoles merveilleux. C’est des gens qui viennent donner un coup de main pour nos événements. On fait aussi de la réinsertion sociale. Grâce à la collaboration avec Martinique Gourmande, nous allons pouvoir livrer à 130 familles environ, le repas pour quatre. (...)",
+          "Judy Servay : Le Robin des bois is a social-purpose for-profit restaurant. (...) We've been here for fifteen years. We work with a wonderful group of volunteers who come to lend a hand at our events. We also help people reintegrate into society. Thanks to our collaboration with Martinique Gourmande, we'll be able to deliver meals for four to about 130 families. (...)"
+        ],
+        [
+          "Cynthia Sauro : La collaboration avec le restaurant Robin des bois n’est pas la seule nouveauté cette année.",
+          "Cynthia Sauro : The collaboration with Le Robin des bois isn't the only new feature this year."
+        ],
+        [
+          "Ingrid Labeau : Effectivement, pour la toute première fois depuis la création du festival Martinique Gourmande, nous organisons une fête de clôture, qui sera dynamique, y’aura une bonne ambiance. Donc on vous attend nombreux. Elle se déroulera le 3 octobre, à partir de midi. Il y aura de la musique, ce sera la fête. Et surtout, le plat de la solidarité sera proposé, sera vendu et tous les bénéfices seront reversés au restaurant solidaire Le Robin des bois. Montréal TV, 23/09/2021",
+          "Ingrid Labeau : Indeed, for the very first time since Martinique Gourmande was created, we're organizing a closing celebration. It will be lively, with a great atmosphere. So we hope many of you will come. It will take place on October 3, from noon. There will be music and a party. Above all, the solidarity dish will be offered for sale and all profits will go to the charitable restaurant Le Robin des bois. (Montréal TV, 23 September 2021)"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Cynthia Sauro : Pour sa 14e édition, le festival Martinique Gourmande revient avec une formule doublement solidaire, du 25 septembre au 3 octobre. ",
+            "Cynthia Sauro : For its 14th edition, the Martinique Gourmande festival returns with a doubly charitable format, from September 25 to October 3. "
+          ],
+          [
+            "Avec une programmation festive et colorée, et un concours avec un magnifique prix à gagner. ",
+            "It features a festive, colorful program and a competition with a wonderful prize. "
+          ],
+          [
+            "Bonjour Ingrid. ",
+            "Hello, Ingrid. "
+          ],
+          [
+            "Présentez-nous le festival qui est doublement solidaire cette année.",
+            "Tell us about the festival, which is doubly charitable this year."
+          ]
+        ],
+        [
+          [
+            "Ingrid Labeau : Le festival Martinique Gourmande est né il y a 14 ans. ",
+            "Ingrid Labeau : The Martinique Gourmande festival began fourteen years ago. "
+          ],
+          [
+            "Il a été initié par le comité martiniquais du tourisme dans le but de faire goûter la Martinique dans l’assiette des Québécois et des Québécoises. ",
+            "It was launched by the Martinique tourism committee to give Quebecers a taste of Martinique on their plates. "
+          ],
+          [
+            "L’année dernière (...) nous avons souhaité réadapter le festival et nous l’avons rendu solidaire. ",
+            "Last year (...) we wanted to adapt the festival and make it charitable. "
+          ],
+          [
+            "Nous avons travaillé avec la Tablée des Chefs, afin de proposer du colombo de poulet à distribuer dans les banques alimentaires du Québec. ",
+            "We worked with La Tablée des Chefs to offer chicken colombo for distribution in Quebec's food banks. "
+          ],
+          [
+            "Mais aussi, grande nouveauté, nous travaillerons cette année avec le restaurant solidaire Le Robin des bois, ",
+            "Another big new feature is that this year we will work with the charitable restaurant Le Robin des bois. "
+          ],
+          [
+            "avec qui nous proposerons également un plat aux saveurs de la Martinique, qui sera le même que celui de la Tablée des Chefs et qui sera, celui-ci, distribué dans les familles qui sont en difficulté alimentaire.",
+            "Together we will also offer a dish with the flavors of Martinique, the same as the one made by La Tablée des Chefs, which will be distributed to families experiencing food insecurity."
+          ]
+        ],
+        [
+          [
+            "Judy Servay : Le Robin des bois, c’est un restaurant à but lucratif social. (...) Ça fait 15 ans que nous sommes là. ",
+            "Judy Servay : Le Robin des bois is a social-purpose for-profit restaurant. (...) We've been here for fifteen years. "
+          ],
+          [
+            "Nous travaillons avec une base de bénévoles merveilleux. ",
+            "We work with a wonderful group of volunteers "
+          ],
+          [
+            "C’est des gens qui viennent donner un coup de main pour nos événements. ",
+            "who come to lend a hand at our events. "
+          ],
+          [
+            "On fait aussi de la réinsertion sociale. ",
+            "We also help people reintegrate into society. "
+          ],
+          [
+            "Grâce à la collaboration avec Martinique Gourmande, nous allons pouvoir livrer à 130 familles environ, le repas pour quatre. (...)",
+            "Thanks to our collaboration with Martinique Gourmande, we'll be able to deliver meals for four to about 130 families. (...)"
+          ]
+        ],
+        [
+          [
+            "Cynthia Sauro : La collaboration avec le restaurant Robin des bois n’est pas la seule nouveauté cette année.",
+            "Cynthia Sauro : The collaboration with Le Robin des bois isn't the only new feature this year."
+          ]
+        ],
+        [
+          [
+            "Ingrid Labeau : Effectivement, pour la toute première fois depuis la création du festival Martinique Gourmande, nous organisons une fête de clôture, ",
+            "Ingrid Labeau : Indeed, for the very first time since Martinique Gourmande was created, we're organizing a closing celebration. "
+          ],
+          [
+            "qui sera dynamique, y’aura une bonne ambiance. ",
+            "It will be lively, with a great atmosphere. "
+          ],
+          [
+            "Donc on vous attend nombreux. ",
+            "So we hope many of you will come. "
+          ],
+          [
+            "Elle se déroulera le 3 octobre, à partir de midi. ",
+            "It will take place on October 3, from noon. "
+          ],
+          [
+            "Il y aura de la musique, ce sera la fête. ",
+            "There will be music and a party. "
+          ],
+          [
+            "Et surtout, le plat de la solidarité sera proposé, sera vendu et tous les bénéfices seront reversés au restaurant solidaire Le Robin des bois. ",
+            "Above all, the solidarity dish will be offered for sale and all profits will go to the charitable restaurant Le Robin des bois. "
+          ],
+          [
+            "Montréal TV, 23/09/2021",
+            "(Montréal TV, 23 September 2021)"
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Cynthia Sauro",
+          "Ingrid Labeau",
+          "Judy Servay"
+        ],
+        "en": [
+          "Cynthia Sauro",
+          "Ingrid Labeau",
+          "Judy Servay"
+        ]
+      }
+    },
+    {
+      "id": "b1-u04-i",
+      "document_label": "I",
+      "title_fr": "Irez-vous au festival ?",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Adam : (12 décembre) Je ferais bien un tour au festival le week-end prochain. Espérons qu’il y aura beaucoup de monde pour célébrer la gastronomie martiniquaise !",
+          "en": "Adam : (12 December) I would quite like to go to the festival next weekend. Let’s hope lots of people come to celebrate Martinican cuisine!",
+          "zh_tw": "Adam : 想去節慶；Espérons que 後接直陳式。",
+          "speaker": "Adam"
+        },
+        {
+          "fr": "Domi : (12 décembre) Il a l’air d’être haut en saveurs ce festival, ça me ferait plaisir d’y aller ! J’espère qu’on peut participer aux ateliers culinaires.",
+          "en": "Domi : (12 December) This festival looks full of flavour; I would love to go! I hope we can take part in the cooking workshops.",
+          "zh_tw": "Domi : 期待參加料理工作坊。",
+          "speaker": "Domi"
+        },
+        {
+          "fr": "Sana : (13 décembre) J’y suis allée l’année dernière et j’y retournerai cette année. J’aimerais trop que vous l’organisiez deux fois par an ! Vive la cuisine créole et l’ambiance martiniquaise chaleureuse !",
+          "en": "Sana : (13 December) I went last year and will go back this year. I would really love you to organise it twice a year! Long live Creole cuisine and the warm Martinican atmosphere!",
+          "zh_tw": "Sana : 希望一年舉辦兩次；aimerais que＋虛擬式。",
+          "speaker": "Sana"
+        },
+        {
+          "fr": "Rose : (15 décembre) Ce serait bien qu’on puisse faire un don au profit du restaurant Le Robin des bois. Je voudrais leur apporter mon soutien et peut-être travailler avec eux.",
+          "en": "Rose : (15 December) It would be good if we could make a donation to benefit the Robin des bois restaurant. I would like to support them and perhaps work with them.",
+          "zh_tw": "Rose : 希望能透過捐款支持餐廳。",
+          "speaker": "Rose"
+        },
+        {
+          "fr": "Liam : (16 décembre) Je suis Martiniquais et je vous assure que ce festival est un bon moyen de découvrir des plats traditionnels dans une ambiance typique. En plus, des chefs vous donneront des conseils avisés. Je souhaite que vous soyez encore nombreux à venir cette année ! J’irai en famille pour déguster de bons petits plats créoles.",
+          "en": "Liam : (16 December) I am from Martinique and assure you this festival is a good way to discover traditional dishes in a typical atmosphere. Chefs will also give you sound advice. I hope many of you come again this year! I will go with my family to savour delicious Creole dishes.",
+          "zh_tw": "Liam : 推薦節慶的傳統料理及廚師建議。",
+          "speaker": "Liam"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread",
+      "pairs": [
+        [
+          "Adam : (12 décembre) Je ferais bien un tour au festival le week-end prochain. Espérons qu’il y aura beaucoup de monde pour célébrer la gastronomie martiniquaise !",
+          "Adam : (12 December) I would quite like to go to the festival next weekend. Let’s hope lots of people come to celebrate Martinican cuisine!"
+        ],
+        [
+          "Domi : (12 décembre) Il a l’air d’être haut en saveurs ce festival, ça me ferait plaisir d’y aller ! J’espère qu’on peut participer aux ateliers culinaires.",
+          "Domi : (12 December) This festival looks full of flavour; I would love to go! I hope we can take part in the cooking workshops."
+        ],
+        [
+          "Sana : (13 décembre) J’y suis allée l’année dernière et j’y retournerai cette année. J’aimerais trop que vous l’organisiez deux fois par an ! Vive la cuisine créole et l’ambiance martiniquaise chaleureuse !",
+          "Sana : (13 December) I went last year and will go back this year. I would really love you to organise it twice a year! Long live Creole cuisine and the warm Martinican atmosphere!"
+        ],
+        [
+          "Rose : (15 décembre) Ce serait bien qu’on puisse faire un don au profit du restaurant Le Robin des bois. Je voudrais leur apporter mon soutien et peut-être travailler avec eux.",
+          "Rose : (15 December) It would be good if we could make a donation to benefit the Robin des bois restaurant. I would like to support them and perhaps work with them."
+        ],
+        [
+          "Liam : (16 décembre) Je suis Martiniquais et je vous assure que ce festival est un bon moyen de découvrir des plats traditionnels dans une ambiance typique. En plus, des chefs vous donneront des conseils avisés. Je souhaite que vous soyez encore nombreux à venir cette année ! J’irai en famille pour déguster de bons petits plats créoles.",
+          "Liam : (16 December) I am from Martinique and assure you this festival is a good way to discover traditional dishes in a typical atmosphere. Chefs will also give you sound advice. I hope many of you come again this year! I will go with my family to savour delicious Creole dishes."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Adam : (12 décembre) Je ferais bien un tour au festival le week-end prochain. ",
+            "Adam : (12 December) I would quite like to go to the festival next weekend. "
+          ],
+          [
+            "Espérons qu’il y aura beaucoup de monde pour célébrer la gastronomie martiniquaise !",
+            "Let’s hope lots of people come to celebrate Martinican cuisine!"
+          ]
+        ],
+        [
+          [
+            "Domi : (12 décembre) Il a l’air d’être haut en saveurs ce festival, ",
+            "Domi : (12 December) This festival looks full of flavour; "
+          ],
+          [
+            "ça me ferait plaisir d’y aller ! ",
+            "I would love to go! "
+          ],
+          [
+            "J’espère qu’on peut participer aux ateliers culinaires.",
+            "I hope we can take part in the cooking workshops."
+          ]
+        ],
+        [
+          [
+            "Sana : (13 décembre) J’y suis allée l’année dernière et j’y retournerai cette année. ",
+            "Sana : (13 December) I went last year and will go back this year. "
+          ],
+          [
+            "J’aimerais trop que vous l’organisiez deux fois par an ! ",
+            "I would really love you to organise it twice a year! "
+          ],
+          [
+            "Vive la cuisine créole et l’ambiance martiniquaise chaleureuse !",
+            "Long live Creole cuisine and the warm Martinican atmosphere!"
+          ]
+        ],
+        [
+          [
+            "Rose : (15 décembre) Ce serait bien qu’on puisse faire un don au profit du restaurant Le Robin des bois. ",
+            "Rose : (15 December) It would be good if we could make a donation to benefit the Robin des bois restaurant. "
+          ],
+          [
+            "Je voudrais leur apporter mon soutien et peut-être travailler avec eux.",
+            "I would like to support them and perhaps work with them."
+          ]
+        ],
+        [
+          [
+            "Liam : (16 décembre) Je suis Martiniquais et je vous assure que ce festival est un bon moyen de découvrir des plats traditionnels dans une ambiance typique. ",
+            "Liam : (16 December) I am from Martinique and assure you this festival is a good way to discover traditional dishes in a typical atmosphere. "
+          ],
+          [
+            "En plus, des chefs vous donneront des conseils avisés. ",
+            "Chefs will also give you sound advice. "
+          ],
+          [
+            "Je souhaite que vous soyez encore nombreux à venir cette année ! ",
+            "I hope many of you come again this year! "
+          ],
+          [
+            "J’irai en famille pour déguster de bons petits plats créoles.",
+            "I will go with my family to savour delicious Creole dishes."
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Adam",
+          "Domi",
+          "Sana",
+          "Rose",
+          "Liam"
+        ],
+        "en": [
+          "Adam",
+          "Domi",
+          "Sana",
+          "Rose",
+          "Liam"
+        ]
+      }
+    },
+    {
+      "id": "b1-u04-j",
+      "document_label": "J",
+      "title_fr": "L’Œuf et la Plume",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Ma mère est arrivée en France en 1939, les mains vides. Elle ne savait rien de ce pays, rien de sa langue, rien de sa culture et rien de ses traditions. Elle était mariée à un homme qui travaillait comme manœuvre*, et qui comme elle était réfugié politique. Ils vivaient pauvrement, d’abord dans le Loir-et-Cher, puis dans un village près de Toulouse. Et que fait une Espagnole pauvre quand il s’agit de cuisiner ? Elle fait une tortilla, une omelette avec ce qu’on appelle « les restes » ! Ma mère avait l’art d’accommoder les restes de façon absolument remarquable et que je n’ai vue nulle part ailleurs. Avec deux courgettes, des oignons, un reste d’épinard, un reste de pommes de terre, un reste de chou, un reste de poireaux, des choses qui normalement auraient dû être jetées, ma mère confectionnait une omelette. Et cela faisait un plat tout à fait présentable. Mon père disait souvent que ma mère aurait fait une omelette avec des pierres si elle n’avait rien trouvé d’autre ! Et à y réfléchir, je pense que cela n’a pas été sans influer sur mon écriture... J’aime, d’une certaine façon, écrire avec les restes, au sens non péjoratif du terme, avec ce qui n’est pas forcément beau ou digne d’attention. J’aime écrire sur les choses laissées de côté, les choses abîmées, les débris de mémoire, les êtres cabossés, les vies minuscules, pour reprendre le titre du beau livre de Michon. Bien sûr, enfant, je détestais être pauvre, vivre dans une HLM, et avoir des parents qui ne parlaient pas le français de Bossuet. Il a fallu que je devienne adulte pour réaliser à quel point l’existence de cette mère, que j’adorais et qui savait faire de la pauvreté de ses moyens une force, a été fondatrice pour moi.",
+          "en": "My mother arrived in France in 1939 with empty hands. She knew nothing about the country, its language, its culture or its traditions. She was married to a man working as a labourer who, like her, was a political refugee. They lived in poverty, first in Loir-et-Cher and then in a village near Toulouse. And what does a poor Spanish woman do when it comes to cooking? She makes a tortilla, an omelette with what are called leftovers! My mother had an absolutely remarkable way of making use of leftovers, which I have never seen anywhere else. With two courgettes, onions, leftover spinach, potatoes, cabbage and leeks, things that would normally have been thrown away, my mother made an omelette. And it made a perfectly presentable dish. My father often said that my mother would have made an omelette with stones if she had found nothing else! And thinking about it, I believe that this was not without influence on my writing. In a way, I like writing with leftovers, in the non-pejorative sense, with things that are not necessarily beautiful or worthy of attention. I like writing about things left aside, damaged things, fragments of memory, bruised beings and tiny lives, to borrow the title of Michon’s beautiful book. Of course, as a child I hated being poor, living in social housing and having parents who did not speak the French of Bossuet. I had to become an adult to realise how foundational to me was the existence of this mother, whom I adored and who knew how to turn her poverty of means into a strength.",
+          "zh_tw": "母親是政治難民，以有限食材做出料理。les restes＝剩菜。 母親善用剩餘資源，影響作者書寫邊緣事物的方式。Il a fallu que＋虛擬式。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread",
+      "pairs": [
+        [
+          "Ma mère est arrivée en France en 1939, les mains vides. Elle ne savait rien de ce pays, rien de sa langue, rien de sa culture et rien de ses traditions. Elle était mariée à un homme qui travaillait comme manœuvre*, et qui comme elle était réfugié politique. Ils vivaient pauvrement, d’abord dans le Loir-et-Cher, puis dans un village près de Toulouse. Et que fait une Espagnole pauvre quand il s’agit de cuisiner ? Elle fait une tortilla, une omelette avec ce qu’on appelle « les restes » ! Ma mère avait l’art d’accommoder les restes de façon absolument remarquable et que je n’ai vue nulle part ailleurs. Avec deux courgettes, des oignons, un reste d’épinard, un reste de pommes de terre, un reste de chou, un reste de poireaux, des choses qui normalement auraient dû être jetées, ma mère confectionnait une omelette. Et cela faisait un plat tout à fait présentable. Mon père disait souvent que ma mère aurait fait une omelette avec des pierres si elle n’avait rien trouvé d’autre ! Et à y réfléchir, je pense que cela n’a pas été sans influer sur mon écriture... J’aime, d’une certaine façon, écrire avec les restes, au sens non péjoratif du terme, avec ce qui n’est pas forcément beau ou digne d’attention. J’aime écrire sur les choses laissées de côté, les choses abîmées, les débris de mémoire, les êtres cabossés, les vies minuscules, pour reprendre le titre du beau livre de Michon. Bien sûr, enfant, je détestais être pauvre, vivre dans une HLM, et avoir des parents qui ne parlaient pas le français de Bossuet. Il a fallu que je devienne adulte pour réaliser à quel point l’existence de cette mère, que j’adorais et qui savait faire de la pauvreté de ses moyens une force, a été fondatrice pour moi.",
+          "My mother arrived in France in 1939 with empty hands. She knew nothing about the country, its language, its culture or its traditions. She was married to a man working as a labourer who, like her, was a political refugee. They lived in poverty, first in Loir-et-Cher and then in a village near Toulouse. And what does a poor Spanish woman do when it comes to cooking? She makes a tortilla, an omelette with what are called leftovers! My mother had an absolutely remarkable way of making use of leftovers, which I have never seen anywhere else. With two courgettes, onions, leftover spinach, potatoes, cabbage and leeks, things that would normally have been thrown away, my mother made an omelette. And it made a perfectly presentable dish. My father often said that my mother would have made an omelette with stones if she had found nothing else! And thinking about it, I believe that this was not without influence on my writing. In a way, I like writing with leftovers, in the non-pejorative sense, with things that are not necessarily beautiful or worthy of attention. I like writing about things left aside, damaged things, fragments of memory, bruised beings and tiny lives, to borrow the title of Michon’s beautiful book. Of course, as a child I hated being poor, living in social housing and having parents who did not speak the French of Bossuet. I had to become an adult to realise how foundational to me was the existence of this mother, whom I adored and who knew how to turn her poverty of means into a strength."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Ma mère est arrivée en France en 1939, les mains vides. ",
+            "My mother arrived in France in 1939 with empty hands. "
+          ],
+          [
+            "Elle ne savait rien de ce pays, rien de sa langue, rien de sa culture et rien de ses traditions. ",
+            "She knew nothing about the country, its language, its culture or its traditions. "
+          ],
+          [
+            "Elle était mariée à un homme qui travaillait comme manœuvre*, et qui comme elle était réfugié politique. ",
+            "She was married to a man working as a labourer who, like her, was a political refugee. "
+          ],
+          [
+            "Ils vivaient pauvrement, d’abord dans le Loir-et-Cher, puis dans un village près de Toulouse. ",
+            "They lived in poverty, first in Loir-et-Cher and then in a village near Toulouse. "
+          ],
+          [
+            "Et que fait une Espagnole pauvre quand il s’agit de cuisiner ? ",
+            "And what does a poor Spanish woman do when it comes to cooking? "
+          ],
+          [
+            "Elle fait une tortilla, une omelette avec ce qu’on appelle « les restes » ! ",
+            "She makes a tortilla, an omelette with what are called leftovers! "
+          ],
+          [
+            "Ma mère avait l’art d’accommoder les restes de façon absolument remarquable et que je n’ai vue nulle part ailleurs. ",
+            "My mother had an absolutely remarkable way of making use of leftovers, which I have never seen anywhere else. "
+          ],
+          [
+            "Avec deux courgettes, des oignons, un reste d’épinard, un reste de pommes de terre, un reste de chou, un reste de poireaux, des choses qui normalement auraient dû être jetées, ma mère confectionnait une omelette. ",
+            "With two courgettes, onions, leftover spinach, potatoes, cabbage and leeks, things that would normally have been thrown away, my mother made an omelette. "
+          ],
+          [
+            "Et cela faisait un plat tout à fait présentable. ",
+            "And it made a perfectly presentable dish. "
+          ],
+          [
+            "Mon père disait souvent que ma mère aurait fait une omelette avec des pierres si elle n’avait rien trouvé d’autre ! ",
+            "My father often said that my mother would have made an omelette with stones if she had found nothing else! "
+          ],
+          [
+            "Et à y réfléchir, je pense que cela n’a pas été sans influer sur mon écriture... ",
+            "And thinking about it, I believe that this was not without influence on my writing. "
+          ],
+          [
+            "J’aime, d’une certaine façon, écrire avec les restes, au sens non péjoratif du terme, avec ce qui n’est pas forcément beau ou digne d’attention. ",
+            "In a way, I like writing with leftovers, in the non-pejorative sense, with things that are not necessarily beautiful or worthy of attention. "
+          ],
+          [
+            "J’aime écrire sur les choses laissées de côté, les choses abîmées, les débris de mémoire, les êtres cabossés, les vies minuscules, pour reprendre le titre du beau livre de Michon. ",
+            "I like writing about things left aside, damaged things, fragments of memory, bruised beings and tiny lives, to borrow the title of Michon’s beautiful book. "
+          ],
+          [
+            "Bien sûr, enfant, je détestais être pauvre, vivre dans une HLM, et avoir des parents qui ne parlaient pas le français de Bossuet. ",
+            "Of course, as a child I hated being poor, living in social housing and having parents who did not speak the French of Bossuet. "
+          ],
+          [
+            "Il a fallu que je devienne adulte pour réaliser à quel point l’existence de cette mère, que j’adorais et qui savait faire de la pauvreté de ses moyens une force, a été fondatrice pour moi.",
+            "I had to become an adult to realise how foundational to me was the existence of this mother, whom I adored and who knew how to turn her poverty of means into a strength."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u04-k",
+      "document_label": "K",
+      "title_fr": "Saveurs du Sénégal",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Nathalie Amar : Et ce matin, on est en cuisine à Dakar aux côtés de deux chefs. Chacun à sa manière fait bouger le domaine de la restauration. Bonjour Aminata Thior.",
+          "en": "Nathalie Amar : This morning we're in the kitchen in Dakar with two chefs. Each is shaking up the restaurant sector in their own way. Hello, Aminata Thior.",
+          "zh_tw": "Nathalie Amar : 介紹達卡兩位推動餐飲創新的主廚。",
+          "speaker": "Nathalie Amar"
+        },
+        {
+          "fr": "Aminata Thior : Bonjour Nathalie.",
+          "en": "Aminata Thior : Hello, Nathalie.",
+          "zh_tw": "Aminata Thior : 你好。",
+          "speaker": "Aminata Thior"
+        },
+        {
+          "fr": "Nathalie Amar : Ce sont deux chefs qui travaillent avant tout les produits locaux.",
+          "en": "Nathalie Amar : These are two chefs who work primarily with local products.",
+          "zh_tw": "Nathalie Amar : 兩人都以本地食材為主。",
+          "speaker": "Nathalie Amar"
+        },
+        {
+          "fr": "Aminata Thior : Le chef Tamsir pour commencer. Grand amoureux de la street food sénégalaise, Tamsir Ndir alias Tchoub Tchoub, est l’organisateur du Sénégal Street Food dont la deuxième édition s’est tenue en novembre dernier à Dakar. Avec cet événement, il veut rendre ses lettres de noblesse à cet art culinaire sénégalais insuffisamment mis en valeur. Et c’est vrai que Tchoub Tchoub, en plus, est persuadé des merveilles qu’on peut cuisiner avec le diakhato qui est l’aubergine africaine ou le gombo par exemple. Il prévoit d’ailleurs d’ouvrir un laboratoire de recherche pour former des chefs qui sublimeront nos produits locaux dans de nouveaux plats autres que le yassa, le mafé ou le thiéboudiène.",
+          "en": "Aminata Thior : First, Chef Tamsir. A great lover of Senegalese street food, Tamsir Ndir, also known as Tchoub Tchoub, organizes Sénégal Street Food, whose second edition took place in Dakar last November. With this event, he wants to restore the prestige of this underappreciated Senegalese culinary art. Tchoub Tchoub also firmly believes in the wonderful things one can cook with diakhato, African eggplant, or okra, for example. He plans to open a research laboratory to train chefs who will showcase our local products in new dishes other than yassa, mafé or thiéboudiène.",
+          "zh_tw": "Aminata Thior : 主廚希望提升塞內加爾街頭美食地位，並用非洲茄子、秋葵等本地食材研發新料理。",
+          "speaker": "Aminata Thior"
+        },
+        {
+          "fr": "Nathalie Amar : Et lui, où a-t-il été formé ?",
+          "en": "Nathalie Amar : And where was he trained?",
+          "zh_tw": "Nathalie Amar : 他在哪裡受訓？",
+          "speaker": "Nathalie Amar"
+        },
+        {
+          "fr": "Aminata Thior : Tchoub Tchoub est né au Sénégal, mais ses études supérieures en ressources humaines l’ont conduit à Montréal où il s’est reconverti à la cuisine. Il a donc été formé au Canada et à Paris. D’abord en autodidacte puis auprès de chefs avisés. De retour au Sénégal, il a mis en place des sessions de formation, de coaching, de consulting à destination des restaurants et des chefs d’entreprise du secteur.",
+          "en": "Aminata Thior : Tchoub Tchoub was born in Senegal, but his higher studies in human resources took him to Montreal, where he retrained in cooking. He was therefore trained in Canada and Paris, initially teaching himself and then learning from experienced chefs. On returning to Senegal, he set up training, coaching and consulting sessions for restaurants and business owners in the sector.",
+          "zh_tw": "Aminata Thior : 原學人力資源，在蒙特婁轉行廚藝，自學後跟隨資深主廚，返國提供培訓與顧問服務。",
+          "speaker": "Aminata Thior"
+        },
+        {
+          "fr": "Nathalie Amar : Et c’est justement pour faire découvrir les restaurants de Dakar que le deuxième chef dont vous allez nous parler, a créé la Dakar Restaurant Week ?",
+          "en": "Nathalie Amar : And it was precisely to introduce people to Dakar's restaurants that the second chef you're going to tell us about created Dakar Restaurant Week?",
+          "zh_tw": "Nathalie Amar : 第二位主廚創辦餐廳週，是為了推廣達卡餐廳嗎？",
+          "speaker": "Nathalie Amar"
+        },
+        {
+          "fr": "Aminata Thior : Aziz Agbo Panzo. Il a grandi entre Dakar, New York, Paris, Abidjan et Cotonou. Depuis dix ans, il anime une communauté sur les réseaux sociaux regroupant des hommes et femmes passionnés de cuisine, et vivant dans les quatre coins du monde. Le chef Aziz organise des événements culinaires pour adultes et enfants autour de thèmes précis et où les membres de la communauté se rencontrent pour cuisiner bien sûr, mais aussi pour partager des connaissances à travers de mini talk et réseautage. (RFI, 14/02/2022)",
+          "en": "Aminata Thior : Aziz Agbo Panzo. He grew up between Dakar, New York, Paris, Abidjan and Cotonou. For ten years he has run a social media community bringing together men and women passionate about cooking from all four corners of the world. Chef Aziz organizes themed culinary events for adults and children, where members meet to cook, of course, but also to share knowledge through short talks and networking. (RFI, 14 February 2022)",
+          "zh_tw": "Aminata Thior : Aziz 在多國成長，經營全球美食社群，透過主題活動共同烹飪、交流知識與建立人脈。",
+          "speaker": "Aminata Thior"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread",
+      "pairs": [
+        [
+          "Nathalie Amar : Et ce matin, on est en cuisine à Dakar aux côtés de deux chefs. Chacun à sa manière fait bouger le domaine de la restauration. Bonjour Aminata Thior.",
+          "Nathalie Amar : This morning we're in the kitchen in Dakar with two chefs. Each is shaking up the restaurant sector in their own way. Hello, Aminata Thior."
+        ],
+        [
+          "Aminata Thior : Bonjour Nathalie.",
+          "Aminata Thior : Hello, Nathalie."
+        ],
+        [
+          "Nathalie Amar : Ce sont deux chefs qui travaillent avant tout les produits locaux.",
+          "Nathalie Amar : These are two chefs who work primarily with local products."
+        ],
+        [
+          "Aminata Thior : Le chef Tamsir pour commencer. Grand amoureux de la street food sénégalaise, Tamsir Ndir alias Tchoub Tchoub, est l’organisateur du Sénégal Street Food dont la deuxième édition s’est tenue en novembre dernier à Dakar. Avec cet événement, il veut rendre ses lettres de noblesse à cet art culinaire sénégalais insuffisamment mis en valeur. Et c’est vrai que Tchoub Tchoub, en plus, est persuadé des merveilles qu’on peut cuisiner avec le diakhato qui est l’aubergine africaine ou le gombo par exemple. Il prévoit d’ailleurs d’ouvrir un laboratoire de recherche pour former des chefs qui sublimeront nos produits locaux dans de nouveaux plats autres que le yassa, le mafé ou le thiéboudiène.",
+          "Aminata Thior : First, Chef Tamsir. A great lover of Senegalese street food, Tamsir Ndir, also known as Tchoub Tchoub, organizes Sénégal Street Food, whose second edition took place in Dakar last November. With this event, he wants to restore the prestige of this underappreciated Senegalese culinary art. Tchoub Tchoub also firmly believes in the wonderful things one can cook with diakhato, African eggplant, or okra, for example. He plans to open a research laboratory to train chefs who will showcase our local products in new dishes other than yassa, mafé or thiéboudiène."
+        ],
+        [
+          "Nathalie Amar : Et lui, où a-t-il été formé ?",
+          "Nathalie Amar : And where was he trained?"
+        ],
+        [
+          "Aminata Thior : Tchoub Tchoub est né au Sénégal, mais ses études supérieures en ressources humaines l’ont conduit à Montréal où il s’est reconverti à la cuisine. Il a donc été formé au Canada et à Paris. D’abord en autodidacte puis auprès de chefs avisés. De retour au Sénégal, il a mis en place des sessions de formation, de coaching, de consulting à destination des restaurants et des chefs d’entreprise du secteur.",
+          "Aminata Thior : Tchoub Tchoub was born in Senegal, but his higher studies in human resources took him to Montreal, where he retrained in cooking. He was therefore trained in Canada and Paris, initially teaching himself and then learning from experienced chefs. On returning to Senegal, he set up training, coaching and consulting sessions for restaurants and business owners in the sector."
+        ],
+        [
+          "Nathalie Amar : Et c’est justement pour faire découvrir les restaurants de Dakar que le deuxième chef dont vous allez nous parler, a créé la Dakar Restaurant Week ?",
+          "Nathalie Amar : And it was precisely to introduce people to Dakar's restaurants that the second chef you're going to tell us about created Dakar Restaurant Week?"
+        ],
+        [
+          "Aminata Thior : Aziz Agbo Panzo. Il a grandi entre Dakar, New York, Paris, Abidjan et Cotonou. Depuis dix ans, il anime une communauté sur les réseaux sociaux regroupant des hommes et femmes passionnés de cuisine, et vivant dans les quatre coins du monde. Le chef Aziz organise des événements culinaires pour adultes et enfants autour de thèmes précis et où les membres de la communauté se rencontrent pour cuisiner bien sûr, mais aussi pour partager des connaissances à travers de mini talk et réseautage. (RFI, 14/02/2022)",
+          "Aminata Thior : Aziz Agbo Panzo. He grew up between Dakar, New York, Paris, Abidjan and Cotonou. For ten years he has run a social media community bringing together men and women passionate about cooking from all four corners of the world. Chef Aziz organizes themed culinary events for adults and children, where members meet to cook, of course, but also to share knowledge through short talks and networking. (RFI, 14 February 2022)"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Nathalie Amar : Et ce matin, on est en cuisine à Dakar aux côtés de deux chefs. ",
+            "Nathalie Amar : This morning we're in the kitchen in Dakar with two chefs. "
+          ],
+          [
+            "Chacun à sa manière fait bouger le domaine de la restauration. ",
+            "Each is shaking up the restaurant sector in their own way. "
+          ],
+          [
+            "Bonjour Aminata Thior.",
+            "Hello, Aminata Thior."
+          ]
+        ],
+        [
+          [
+            "Aminata Thior : Bonjour Nathalie.",
+            "Aminata Thior : Hello, Nathalie."
+          ]
+        ],
+        [
+          [
+            "Nathalie Amar : Ce sont deux chefs qui travaillent avant tout les produits locaux.",
+            "Nathalie Amar : These are two chefs who work primarily with local products."
+          ]
+        ],
+        [
+          [
+            "Aminata Thior : Le chef Tamsir pour commencer. ",
+            "Aminata Thior : First, Chef Tamsir. "
+          ],
+          [
+            "Grand amoureux de la street food sénégalaise, Tamsir Ndir alias Tchoub Tchoub, est l’organisateur du Sénégal Street Food dont la deuxième édition s’est tenue en novembre dernier à Dakar. ",
+            "A great lover of Senegalese street food, Tamsir Ndir, also known as Tchoub Tchoub, organizes Sénégal Street Food, whose second edition took place in Dakar last November. "
+          ],
+          [
+            "Avec cet événement, il veut rendre ses lettres de noblesse à cet art culinaire sénégalais insuffisamment mis en valeur. ",
+            "With this event, he wants to restore the prestige of this underappreciated Senegalese culinary art. "
+          ],
+          [
+            "Et c’est vrai que Tchoub Tchoub, en plus, est persuadé des merveilles qu’on peut cuisiner avec le diakhato qui est l’aubergine africaine ou le gombo par exemple. ",
+            "Tchoub Tchoub also firmly believes in the wonderful things one can cook with diakhato, African eggplant, or okra, for example. "
+          ],
+          [
+            "Il prévoit d’ailleurs d’ouvrir un laboratoire de recherche pour former des chefs qui sublimeront nos produits locaux dans de nouveaux plats autres que le yassa, le mafé ou le thiéboudiène.",
+            "He plans to open a research laboratory to train chefs who will showcase our local products in new dishes other than yassa, mafé or thiéboudiène."
+          ]
+        ],
+        [
+          [
+            "Nathalie Amar : Et lui, où a-t-il été formé ?",
+            "Nathalie Amar : And where was he trained?"
+          ]
+        ],
+        [
+          [
+            "Aminata Thior : Tchoub Tchoub est né au Sénégal, mais ses études supérieures en ressources humaines l’ont conduit à Montréal où il s’est reconverti à la cuisine. ",
+            "Aminata Thior : Tchoub Tchoub was born in Senegal, but his higher studies in human resources took him to Montreal, where he retrained in cooking. "
+          ],
+          [
+            "Il a donc été formé au Canada et à Paris. ",
+            "He was therefore trained in Canada and Paris, "
+          ],
+          [
+            "D’abord en autodidacte puis auprès de chefs avisés. ",
+            "initially teaching himself and then learning from experienced chefs. "
+          ],
+          [
+            "De retour au Sénégal, il a mis en place des sessions de formation, de coaching, de consulting à destination des restaurants et des chefs d’entreprise du secteur.",
+            "On returning to Senegal, he set up training, coaching and consulting sessions for restaurants and business owners in the sector."
+          ]
+        ],
+        [
+          [
+            "Nathalie Amar : Et c’est justement pour faire découvrir les restaurants de Dakar que le deuxième chef dont vous allez nous parler, a créé la Dakar Restaurant Week ?",
+            "Nathalie Amar : And it was precisely to introduce people to Dakar's restaurants that the second chef you're going to tell us about created Dakar Restaurant Week?"
+          ]
+        ],
+        [
+          [
+            "Aminata Thior : Aziz Agbo Panzo. ",
+            "Aminata Thior : Aziz Agbo Panzo. "
+          ],
+          [
+            "Il a grandi entre Dakar, New York, Paris, Abidjan et Cotonou. ",
+            "He grew up between Dakar, New York, Paris, Abidjan and Cotonou. "
+          ],
+          [
+            "Depuis dix ans, il anime une communauté sur les réseaux sociaux regroupant des hommes et femmes passionnés de cuisine, et vivant dans les quatre coins du monde. ",
+            "For ten years he has run a social media community bringing together men and women passionate about cooking from all four corners of the world. "
+          ],
+          [
+            "Le chef Aziz organise des événements culinaires pour adultes et enfants autour de thèmes précis et où les membres de la communauté se rencontrent pour cuisiner bien sûr, mais aussi pour partager des connaissances à travers de mini talk et réseautage. (RFI, 14/02/2022)",
+            "Chef Aziz organizes themed culinary events for adults and children, where members meet to cook, of course, but also to share knowledge through short talks and networking. (RFI, 14 February 2022)"
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Nathalie Amar",
+          "Aminata Thior"
+        ],
+        "en": [
+          "Nathalie Amar",
+          "Aminata Thior"
+        ]
+      }
+    },
+    {
+      "id": "b1-u04-l",
+      "document_label": "L",
+      "title_fr": "Six conseils pour bien manger sans se ruiner",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "1. Préparez d’avance vos menus pour la semaine avant de faire les courses. Faites une liste précise et ne dérogez pas de cette liste à l’épicerie !",
+          "en": "1. Plan your menus for the week before going shopping. Make a precise list and stick to it at the grocery store!",
+          "zh_tw": "先規劃菜單及購物清單。"
+        },
+        {
+          "fr": "2. Certains aliments (pâtes, farine, huile, fruits secs, légumes congelés...) valent la peine d’être achetés en grande quantité. Surveillez les promotions !",
+          "en": "2. Some foods (pasta, flour, oil, dried fruit, frozen vegetables, etc.) are worth buying in bulk. Keep an eye on special offers!",
+          "zh_tw": "適合保存的食材可大量購入，留意特價。"
+        },
+        {
+          "fr": "3. Acheter des fruits et légumes locaux et de saison permet d’encourager les producteurs du Québec et revient moins cher que d’acheter ceux importés.",
+          "en": "3. Buying local, seasonal fruit and vegetables supports Quebec producers and costs less than buying imported ones.",
+          "zh_tw": "購買當地當季蔬果。"
+        },
+        {
+          "fr": "4. Cuisinez vos lunchs et vos soupers à la maison et ne commandez plus jamais au resto !",
+          "en": "4. Prepare your lunches and dinners at home and never order from a restaurant again!",
+          "zh_tw": "自己做午餐及晚餐；魁北克法文 souper 指晚餐。"
+        },
+        {
+          "fr": "5. Pour faire des économies, consommez moins de viande et mettez des légumineuses dans votre assiette. Les lentilles, les pois et le tofu se substituent parfaitement à la viande.",
+          "en": "5. To save money, eat less meat and put legumes on your plate. Lentils, peas and tofu are excellent substitutes for meat.",
+          "zh_tw": "以豆類及豆腐替代部分肉類。"
+        },
+        {
+          "fr": "6. Évitez le gaspillage alimentaire. Avant de jeter un aliment un peu moins frais, pensez à la manière de le réutiliser pour un repas.",
+          "en": "6. Avoid food waste. Before throwing away food that is a little less fresh, think about how to use it again in a meal.",
+          "zh_tw": "減少食物浪費。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "main_text_translated_not_fully_proofread",
+      "text_status": "reviewed_main_text_not_line_verified",
+      "pairs": [
+        [
+          "1. Préparez d’avance vos menus pour la semaine avant de faire les courses. Faites une liste précise et ne dérogez pas de cette liste à l’épicerie !",
+          "1. Plan your menus for the week before going shopping. Make a precise list and stick to it at the grocery store!"
+        ],
+        [
+          "2. Certains aliments (pâtes, farine, huile, fruits secs, légumes congelés...) valent la peine d’être achetés en grande quantité. Surveillez les promotions !",
+          "2. Some foods (pasta, flour, oil, dried fruit, frozen vegetables, etc.) are worth buying in bulk. Keep an eye on special offers!"
+        ],
+        [
+          "3. Acheter des fruits et légumes locaux et de saison permet d’encourager les producteurs du Québec et revient moins cher que d’acheter ceux importés.",
+          "3. Buying local, seasonal fruit and vegetables supports Quebec producers and costs less than buying imported ones."
+        ],
+        [
+          "4. Cuisinez vos lunchs et vos soupers à la maison et ne commandez plus jamais au resto !",
+          "4. Prepare your lunches and dinners at home and never order from a restaurant again!"
+        ],
+        [
+          "5. Pour faire des économies, consommez moins de viande et mettez des légumineuses dans votre assiette. Les lentilles, les pois et le tofu se substituent parfaitement à la viande.",
+          "5. To save money, eat less meat and put legumes on your plate. Lentils, peas and tofu are excellent substitutes for meat."
+        ],
+        [
+          "6. Évitez le gaspillage alimentaire. Avant de jeter un aliment un peu moins frais, pensez à la manière de le réutiliser pour un repas.",
+          "6. Avoid food waste. Before throwing away food that is a little less fresh, think about how to use it again in a meal."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "1. ",
+            "1. "
+          ],
+          [
+            "Préparez d’avance vos menus pour la semaine avant de faire les courses. ",
+            "Plan your menus for the week before going shopping. "
+          ],
+          [
+            "Faites une liste précise et ne dérogez pas de cette liste à l’épicerie !",
+            "Make a precise list and stick to it at the grocery store!"
+          ]
+        ],
+        [
+          [
+            "2. ",
+            "2. "
+          ],
+          [
+            "Certains aliments (pâtes, farine, huile, fruits secs, légumes congelés...) valent la peine d’être achetés en grande quantité. ",
+            "Some foods (pasta, flour, oil, dried fruit, frozen vegetables, etc.) are worth buying in bulk. "
+          ],
+          [
+            "Surveillez les promotions !",
+            "Keep an eye on special offers!"
+          ]
+        ],
+        [
+          [
+            "3. ",
+            "3. "
+          ],
+          [
+            "Acheter des fruits et légumes locaux et de saison permet d’encourager les producteurs du Québec et revient moins cher que d’acheter ceux importés.",
+            "Buying local, seasonal fruit and vegetables supports Quebec producers and costs less than buying imported ones."
+          ]
+        ],
+        [
+          [
+            "4. ",
+            "4. "
+          ],
+          [
+            "Cuisinez vos lunchs et vos soupers à la maison et ne commandez plus jamais au resto !",
+            "Prepare your lunches and dinners at home and never order from a restaurant again!"
+          ]
+        ],
+        [
+          [
+            "5. ",
+            "5. "
+          ],
+          [
+            "Pour faire des économies, consommez moins de viande et mettez des légumineuses dans votre assiette. ",
+            "To save money, eat less meat and put legumes on your plate. "
+          ],
+          [
+            "Les lentilles, les pois et le tofu se substituent parfaitement à la viande.",
+            "Lentils, peas and tofu are excellent substitutes for meat."
+          ]
+        ],
+        [
+          [
+            "6. ",
+            "6. "
+          ],
+          [
+            "Évitez le gaspillage alimentaire. ",
+            "Avoid food waste. "
+          ],
+          [
+            "Avant de jeter un aliment un peu moins frais, pensez à la manière de le réutiliser pour un repas.",
+            "Before throwing away food that is a little less fresh, think about how to use it again in a meal."
+          ]
+        ]
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "b1-u04-v001",
+      "category": "La langue et l’alimentation",
+      "fr": "la langue maternelle",
+      "en": "mother tongue",
+      "zh_tw": "母語",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u04-v002",
+      "category": "La langue et l’alimentation",
+      "fr": "un emprunt",
+      "en": "loanword, borrowing",
+      "zh_tw": "外來借詞",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u04-v003",
+      "category": "La langue et l’alimentation",
+      "fr": "la francophonie",
+      "en": "French-speaking world",
+      "zh_tw": "法語世界",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u04-v004",
+      "category": "La langue et l’alimentation",
+      "fr": "le genre grammatical",
+      "en": "grammatical gender",
+      "zh_tw": "文法陰陽性",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u04-v005",
+      "category": "La langue et l’alimentation",
+      "fr": "le séjour",
+      "en": "stay",
+      "zh_tw": "停留",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u04-v006",
+      "category": "La langue et l’alimentation",
+      "fr": "le plat",
+      "en": "dish",
+      "zh_tw": "菜餚",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u04-v007",
+      "category": "La langue et l’alimentation",
+      "fr": "la saveur",
+      "en": "flavour",
+      "zh_tw": "風味",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u04-v008",
+      "category": "La langue et l’alimentation",
+      "fr": "la légumineuse",
+      "en": "legume",
+      "zh_tw": "豆類",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u04-v009",
+      "category": "La langue et l’alimentation",
+      "fr": "la lentille",
+      "en": "lentil",
+      "zh_tw": "扁豆",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u04-v010",
+      "category": "La langue et l’alimentation",
+      "fr": "le gaspillage",
+      "en": "waste",
+      "zh_tw": "浪費",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u04-v011",
+      "category": "La langue et l’alimentation",
+      "fr": "l’épicerie",
+      "en": "grocery store",
+      "zh_tw": "雜貨店",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u04-v012",
+      "category": "La langue et l’alimentation",
+      "fr": "la promotion",
+      "en": "special offer",
+      "zh_tw": "促銷",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u04-v013",
+      "category": "La langue et l’alimentation",
+      "fr": "se ruiner",
+      "en": "to spend a fortune",
+      "zh_tw": "花光錢",
+      "part_of_speech": "verb",
+      "gender": null
+    }
+  ],
+  "expressions": [
+    {
+      "id": "b1-u04-e001",
+      "fr": "valoir la peine de",
+      "en": "to be worth doing",
+      "zh_tw": "值得",
+      "example": {
+        "fr": "Ça vaut la peine de goûter ce plat.",
+        "en": "This dish is worth trying.",
+        "zh_tw": "這道菜值得一試。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u04-e002",
+      "fr": "faire des économies",
+      "en": "to save money",
+      "zh_tw": "省錢",
+      "example": {
+        "fr": "Je cuisine pour faire des économies.",
+        "en": "I cook to save money.",
+        "zh_tw": "我做菜來省錢。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u04-e003",
+      "fr": "se substituer à",
+      "en": "to replace",
+      "zh_tw": "取代",
+      "example": {
+        "fr": "Le tofu peut se substituer à la viande.",
+        "en": "Tofu can replace meat.",
+        "zh_tw": "豆腐可以取代肉類。"
+      },
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "communication": [
+    {
+      "id": "b1-u04-c01",
+      "function_fr": "Reformuler pour expliquer",
+      "function_zh_tw": "重新表述",
+      "patterns": [
+        {
+          "fr": "Autrement dit, c’est un emprunt.",
+          "en": "In other words, it is a loanword.",
+          "zh_tw": "換句話說，這是一個外來詞。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u04-c02",
+      "function_fr": "Présenter un pays, une ville et ses habitants",
+      "function_zh_tw": "介紹地方及居民",
+      "patterns": [
+        {
+          "fr": "Cette ville est connue pour sa cuisine.",
+          "en": "This city is known for its cuisine.",
+          "zh_tw": "這座城市以料理聞名。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u04-c03",
+      "function_fr": "Exprimer une volonté, un souhait",
+      "function_zh_tw": "表達意願",
+      "patterns": [
+        {
+          "fr": "J’aimerais que tu goûtes ce plat.",
+          "en": "I would like you to try this dish.",
+          "zh_tw": "我希望你嚐嚐這道菜。"
+        }
+      ]
+    }
+  ]
+}

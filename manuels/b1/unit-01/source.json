@@ -1,0 +1,1790 @@
+{
+  "schema_version": "1.0.0",
+  "unit_id": "01",
+  "title_fr": "Les uns et les autres",
+  "level": "B1",
+  "learning_objectives": [
+    "描述人物",
+    "敘述過往",
+    "描述喜好",
+    "描述友誼"
+  ],
+  "grammar": [
+    {
+      "id": "b1-u01-g01",
+      "title_fr": "Le passé composé et l’imparfait",
+      "title_en": "Compound past and imperfect",
+      "title_zh_tw": "複合過去式與未完成過去式",
+      "explanation_zh_tw": "複合過去式敘述單次事件、時間有界的動作、連續事件及狀態改變；未完成過去式描述背景、人物、習慣或當時狀態。",
+      "rules": [
+        {
+          "pattern": "passé composé = avoir/être au présent + participe passé",
+          "explanation_zh_tw": "複合過去式敘述單次事件、時間有界的動作、連續事件及狀態改變；未完成過去式描述背景、人物、習慣或當時狀態。"
+        },
+        {
+          "pattern": "imparfait = nous (présent) sans -ons + -ais, -ais, -ait, -ions, -iez, -aient",
+          "explanation_zh_tw": "être 的詞幹為 ét-。過去正在做某事時另一事件發生：背景用 imparfait，插入事件用 passé composé。"
+        },
+        {
+          "pattern": "être + participe passé",
+          "explanation_zh_tw": "通常與主詞性數配合；avoir 通常不與主詞配合。"
+        },
+        {
+          "pattern": "action ponctuelle / délimitée",
+          "explanation_zh_tw": "passé composé 表單次、界線清楚的事件；時間長也可能使用 passé composé，例如 J’ai travaillé ici pendant dix ans。"
+        },
+        {
+          "pattern": "succession d’actions / changement",
+          "explanation_zh_tw": "passé composé 推進故事：先做 A 再做 B；un jour、puis 可提示事件或變化。"
+        },
+        {
+          "pattern": "description / habitude / contexte / situation",
+          "explanation_zh_tw": "imparfait 描寫過去的人、地點、情緒、重複活動及背景，通常不著重起訖。"
+        },
+        {
+          "pattern": "imparfait + quand + passé composé",
+          "explanation_zh_tw": "正在發生的背景動作使用 imparfait，突然出現的事件使用 passé composé。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Je lisais quand il est arrivé.",
+          "en": "I was reading when he arrived.",
+          "zh_tw": "我當時正在閱讀，他來了。"
+        },
+        {
+          "fr": "Tous les étés, nous allions à la mer.",
+          "en": "Every summer we used to go to the seaside.",
+          "zh_tw": "以前每年夏天我們都去海邊。"
+        },
+        {
+          "fr": "J’ai vécu à Lyon pendant trois ans.",
+          "en": "I lived in Lyon for three years.",
+          "zh_tw": "我曾在里昂住三年。"
+        },
+        {
+          "fr": "Elle est rentrée, a dîné et s’est couchée.",
+          "en": "She came home, ate dinner and went to bed.",
+          "zh_tw": "她回家、吃晚餐然後睡覺。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Quand j’étais petit, je suis allé souvent à la piscine.",
+          "correct": "Quand j’étais petit, j’allais souvent à la piscine.",
+          "why_zh_tw": "過去反覆習慣用 imparfait。"
+        }
+      ],
+      "conjugation": {
+        "persons": [
+          "je",
+          "tu",
+          "il/elle/on",
+          "nous",
+          "vous",
+          "ils/elles"
+        ],
+        "avoir_present": [
+          "ai",
+          "as",
+          "a",
+          "avons",
+          "avez",
+          "ont"
+        ],
+        "etre_present": [
+          "suis",
+          "es",
+          "est",
+          "sommes",
+          "êtes",
+          "sont"
+        ],
+        "parler_imparfait": [
+          "parlais",
+          "parlais",
+          "parlait",
+          "parlions",
+          "parliez",
+          "parlaient"
+        ],
+        "etre_imparfait": [
+          "étais",
+          "étais",
+          "était",
+          "étions",
+          "étiez",
+          "étaient"
+        ]
+      }
+    },
+    {
+      "id": "b1-u01-g02",
+      "title_fr": "Les indicateurs de temps (1)",
+      "title_en": "Time expressions (1)",
+      "title_zh_tw": "時間指標（一）",
+      "explanation_zh_tw": "依照時間意義區分：il y a 與 dans 定位事件；pendant、pour、en 描述不同種類的時長；depuis 與 ça fait… que 表示持續至今。",
+      "rules": [
+        {
+          "pattern": "il y a + durée",
+          "explanation_zh_tw": "多久以前，定位過去事件。"
+        },
+        {
+          "pattern": "dans + durée",
+          "explanation_zh_tw": "多久以後，從說話時間計算。"
+        },
+        {
+          "pattern": "pendant + durée",
+          "explanation_zh_tw": "動作持續多長；有明確數量時 pendant 有時可省略。"
+        },
+        {
+          "pattern": "pour + durée",
+          "explanation_zh_tw": "計畫或預定的期間，不一定已經發生。"
+        },
+        {
+          "pattern": "en + durée",
+          "explanation_zh_tw": "做完一件事所花的時間，強調完成效率。"
+        },
+        {
+          "pattern": "depuis + durée / date",
+          "explanation_zh_tw": "開始於過去，延續至參照時間（本單元主要是現在）。"
+        },
+        {
+          "pattern": "ça fait + durée + que + proposition",
+          "explanation_zh_tw": "表示已經持續多久，從句通常為現在式；也可用於持續的未發生狀態。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Je suis arrivé il y a deux jours.",
+          "en": "I arrived two days ago.",
+          "zh_tw": "我兩天前抵達。"
+        },
+        {
+          "fr": "Je reviendrai dans deux jours.",
+          "en": "I will be back in two days.",
+          "zh_tw": "我兩天後回來。"
+        },
+        {
+          "fr": "Je pars pour deux semaines.",
+          "en": "I am leaving for two weeks.",
+          "zh_tw": "我預計離開兩週。"
+        },
+        {
+          "fr": "J’ai fini en deux heures.",
+          "en": "I finished in two hours.",
+          "zh_tw": "我花兩小時完成。"
+        },
+        {
+          "fr": "Ça fait deux ans que je vis ici.",
+          "en": "I have lived here for two years.",
+          "zh_tw": "我住這裡兩年了。"
+        },
+        {
+          "fr": "Nous avons parlé pendant une heure.",
+          "en": "We talked for an hour.",
+          "zh_tw": "我們談了一小時。"
+        },
+        {
+          "fr": "J’apprends le français depuis janvier.",
+          "en": "I have been learning French since January.",
+          "zh_tw": "我從一月開始學法文，持續到現在。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "J’habite ici il y a deux ans.",
+          "correct": "J’habite ici depuis deux ans.",
+          "why_zh_tw": "延續至今用 depuis。"
+        },
+        {
+          "incorrect": "J’ai terminé le travail dans deux heures.",
+          "correct": "J’ai terminé le travail en deux heures.",
+          "why_zh_tw": "描述過去完成動作耗時用 en，而不是定位未來的 dans。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u01-g03",
+      "title_fr": "Le plus-que-parfait (1)",
+      "title_en": "Pluperfect (1)",
+      "title_zh_tw": "過去完成式（一）",
+      "explanation_zh_tw": "描述另一過去時間點之前已發生的動作，相當於英文 had + past participle。",
+      "rules": [
+        {
+          "pattern": "avoir/être à l’imparfait + participe passé",
+          "explanation_zh_tw": "描述另一過去時間點之前已發生的動作，相當於英文 had + past participle。"
+        },
+        {
+          "pattern": "avais, avais, avait, avions, aviez, avaient / étais, étais, était, étions, étiez, étaient",
+          "explanation_zh_tw": "助動詞規則、否定詞位置與 passé composé 相同。être 通常配合主詞；代名動詞若 se 是間接受詞則不配合。"
+        },
+        {
+          "pattern": "ne + auxiliaire à l’imparfait + pas/jamais/plus + participe passé",
+          "explanation_zh_tw": "否定詞一般包住助動詞，例如 Elle n’avait pas terminé。"
+        },
+        {
+          "pattern": "COD placé avant avoir + participe passé",
+          "explanation_zh_tw": "補充：avoir 的過去分詞與前置直接受詞配合；例如 Les lettres que j’avais écrites。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Quand je suis arrivé, elle était déjà partie.",
+          "en": "When I arrived, she had already left.",
+          "zh_tw": "我抵達時她已離開。"
+        },
+        {
+          "fr": "Ils s’étaient parlé avant la réunion.",
+          "en": "They had spoken to each other before the meeting.",
+          "zh_tw": "他們會議前已交談。"
+        },
+        {
+          "fr": "Je n’avais jamais vu ce film.",
+          "en": "I had never seen that film.",
+          "zh_tw": "在當時以前我從未看過這部電影。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Elles s’étaient parlées.",
+          "correct": "Elles s’étaient parlé.",
+          "why_zh_tw": "parler à quelqu’un，se 是 COI。"
+        }
+      ],
+      "conjugation": {
+        "persons": [
+          "je",
+          "tu",
+          "il/elle/on",
+          "nous",
+          "vous",
+          "ils/elles"
+        ],
+        "faire": [
+          "avais fait",
+          "avais fait",
+          "avait fait",
+          "avions fait",
+          "aviez fait",
+          "avaient fait"
+        ],
+        "partir": [
+          "étais parti(e)",
+          "étais parti(e)",
+          "était parti(e)",
+          "étions parti(e)s",
+          "étiez parti(e)(s)",
+          "étaient parti(e)s"
+        ]
+      }
+    }
+  ],
+  "readings": [
+    {
+      "id": "b1-u01-a",
+      "document_label": "A",
+      "title_fr": "Une enfance musicale",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Voix off : Ce samedi, Sophie Davant est ravie de rencontrer Juliette Armanet sur M Radio...",
+          "en": "Voix off : This Saturday, Sophie Davant is delighted to meet Juliette Armanet on M Radio…",
+          "zh_tw": "Voix off : 旁白介紹電台訪談。",
+          "speaker": "Voix off"
+        },
+        {
+          "fr": "Sophie Davant : ... et de parler avec elle de son dernier album « Brûler le Feu ». On va en parler en détails. On va revenir sur votre parcours aussi Juliette. Vous êtes née près de Lille, dans le Nord. Vous gardez quels souvenirs de votre enfance ?",
+          "en": "Sophie Davant : … and to talk with her about her latest album, “Brûler le Feu”. We'll discuss it in detail. We'll also look back at your career, Juliette. You were born near Lille, in northern France. What memories do you have of your childhood?",
+          "zh_tw": "Sophie Davant : revenir sur = 回顧；garder des souvenirs de = 保有……的回憶。",
+          "speaker": "Sophie Davant"
+        },
+        {
+          "fr": "Juliette Armanet : Trop bien, j’ai un super... j’ai eu de la chance, j’ai des parents super, trop sympas, hyper généreux.",
+          "en": "Juliette Armanet : Really great, I have a wonderful… I've been lucky. My parents are amazing, really nice and incredibly generous.",
+          "zh_tw": "Juliette Armanet : trop bien、hyper 是口語強調；她中途改口。",
+          "speaker": "Juliette Armanet"
+        },
+        {
+          "fr": "Sophie Davant : Ils font quoi vos parents ?",
+          "en": "Sophie Davant : What do your parents do?",
+          "zh_tw": "Sophie Davant : 口語疑問句：疑問詞留在句尾或動詞後。",
+          "speaker": "Sophie Davant"
+        },
+        {
+          "fr": "Juliette Armanet : Ils ont fait plein de choses différentes. Quand je suis née, ils étaient libraires. Ils avaient une librairie qui s’appelait Les Chimères, rue de la Monnaie, dans le vieux Lille. Et après ils ont changé de vie plusieurs fois. Ils ont été documentaristes. Après ils ont monté des boutiques de fringues. Maintenant ils font de la musique tous les deux. Ils en ont toujours fait à vrai dire. Mes parents sont pianistes tous les deux, et super bons pianistes. Donc j’ai grandi dans la musique. Mais ouais j’ai eu une enfance très heureuse, très joyeuse.",
+          "en": "Juliette Armanet : They've done lots of different things. When I was born, they were booksellers. They had a bookshop called Les Chimères, on rue de la Monnaie in old Lille. Then they changed their lives several times. They worked as documentary filmmakers. Then they set up clothing shops. Now they both make music. To tell the truth, they've always made music. Both my parents are pianists, and really good ones. So I grew up surrounded by music. Yeah, I had a very happy, joyful childhood.",
+          "zh_tw": "Juliette Armanet : quand je suis née 是事件，ils étaient libraires 是當時背景；monter une boutique = 開店；fringues = 衣服（口語）。",
+          "speaker": "Juliette Armanet"
+        },
+        {
+          "fr": "Sophie Davant : Avec des frères ?",
+          "en": "Sophie Davant : With brothers?",
+          "zh_tw": "Sophie Davant : 詢問是否有兄弟。",
+          "speaker": "Sophie Davant"
+        },
+        {
+          "fr": "Juliette Armanet : Avec deux frères.",
+          "en": "Juliette Armanet : With two brothers.",
+          "zh_tw": "Juliette Armanet : 兩個哥哥。",
+          "speaker": "Juliette Armanet"
+        },
+        {
+          "fr": "Sophie Davant : Plus jeunes que vous ?",
+          "en": "Sophie Davant : Younger than you?",
+          "zh_tw": "Sophie Davant : 詢問年齡比較。",
+          "speaker": "Sophie Davant"
+        },
+        {
+          "fr": "Juliette Armanet : Non, je suis la dernière. Et voilà, une enfance musicale, tout le monde jouait de la musique chez moi. Ma grand-mère aussi, que j’aimais énormément, était une pianiste géniale. Elle jouait du classique mais elle était assez virtuose, quoi, vraiment.",
+          "en": "Juliette Armanet : No, I'm the youngest. So, there you have it: a musical childhood; everyone at home played music. My grandmother, whom I loved enormously, was a wonderful pianist too. She played classical music, but she was quite a virtuoso, really.",
+          "zh_tw": "Juliette Armanet : la dernière 指家中最小的女兒；jouer du classique 指演奏古典樂。",
+          "speaker": "Juliette Armanet"
+        },
+        {
+          "fr": "Sophie Davant : Vous vous êtes mis(e) au piano à quel âge, vous ?",
+          "en": "Sophie Davant : At what age did you start playing the piano?",
+          "zh_tw": "Sophie Davant : se mettre à + 名詞／不定詞 = 開始從事。",
+          "speaker": "Sophie Davant"
+        },
+        {
+          "fr": "Juliette Armanet : Je crois sur les genoux de mes parents, à dix jours de vie sur terre. Enfin j’ai dû être assise à un piano dès le début de ma vie. Et après, m’y mettre de manière assez intime et tout ça, plutôt vers l’adolescence. J’ai commencé à chanter un peu du jazz, avec mon père, qui est un jazzman assez chouette et on a fait tous les standards, on chantait ensemble ces trucs-là, ça m’a formée, ça a été mon école en fait, finalement.",
+          "en": "Juliette Armanet : I think on my parents' laps, when I'd been on earth for ten days. Well, I must have sat at a piano right from the beginning of my life. And then, getting into it more personally and all that, probably around adolescence. I started singing a bit of jazz with my father, who's a pretty cool jazz musician, and we did all the standards. We sang those things together. It trained me; that was my school, really, in the end.",
+          "zh_tw": "Juliette Armanet : j’ai dû être = 推測過去；m’y mettre 的 y 指鋼琴；ça m’a formée = 這培養了我。",
+          "speaker": "Juliette Armanet"
+        }
+      ],
+      "grammar_notes": [
+        "passé composé 敘述出生、職業改變等事件，imparfait 描述童年背景。",
+        "en avoir toujours fait：en 代 de la musique；m’y mettre：y 代 au piano。"
+      ],
+      "key_expressions": [
+        "revenir sur",
+        "faire de la musique",
+        "à vrai dire",
+        "se mettre à",
+        "monter une boutique"
+      ],
+      "key_grammar": [
+        "b1-u01-g01"
+      ],
+      "translation_status": "full_printed_transcript_translated",
+      "text_status": "checked_against_appendix"
+    },
+    {
+      "id": "b1-u01-b",
+      "document_label": "B",
+      "title_fr": "Famileo, un journal familial",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Vous avez envie d’envoyer à votre grand-père une photo de vos enfants ou de vos dernières vacances mais celui-ci n’a pas de boîte mail ? Vos enfants ne jurent que par leur téléphone portable et rechignent à envoyer des cartes postales à leur mamie ? C’est peut-être à vous que Famileo s’adresse.",
+          "en": "Would you like to send your grandfather a photo of your children or your latest holiday, but he has no email account? Are your children devoted to their mobile phones and reluctant to send postcards to their grandma? Famileo may be just what you need.",
+          "zh_tw": "祖父沒有電子郵件、孩子不願寄明信片，Famileo 為這類家庭提供解決方案。"
+        },
+        {
+          "fr": "Famileo est une gazette familiale qui permet de réconcilier les générations. Numérique pour les uns et « papier » pour les autres, le journal s’adapte en effet aux habitudes de chacun. Pour remplir ce journal destiné aux anciens, il suffit de disposer de l’application mobile ou de se rendre sur le site web. En quelques manipulations très simples, tous les membres de la famille qui disposent du code peuvent ajouter une photo et un commentaire, exactement comme sur un réseau social. C’est l’anniversaire de votre fils ? Téléchargez une photo de votre enfant qui souffle ses bougies. Vous avez fait une balade, visité un musée, fait un tour de bateau ? Racontez-le dans Famileo !",
+          "en": "Famileo is a family newsletter that helps bring generations together. Digital for some and printed for others, it adapts to everyone’s habits. To fill in this newsletter intended for older family members, you simply need the mobile app or the website. In a few easy steps, any family member with the code can add a photo and a comment, just as on social media. Is it your son’s birthday? Upload a picture of your child blowing out the candles. Have you gone for a walk, visited a museum or taken a boat trip? Share it on Famileo!",
+          "zh_tw": "家人透過網站或 App 上傳照片和留言，長輩可以閱讀紙本。il suffit de 表示只要……即可。"
+        },
+        {
+          "fr": "Une fois la gazette remplie (30 messages maximum), vos photos et commentaires sont mis en page dans une gazette, qui est imprimée et envoyée par courrier à son destinataire, chez lui ou en maison de retraite.",
+          "en": "Once the newsletter is filled (a maximum of 30 messages), your photos and comments are laid out in a newsletter, printed and mailed to the recipient, either at home or in a retirement home.",
+          "zh_tw": "最多 30 則訊息會編排、印刷並寄給收件人。"
+        },
+        {
+          "fr": "Le site, qui propose plusieurs fréquences d’envoi, s’adapte aux envies et au budget de chacun. Ainsi, les « tribus » pourront envoyer une gazette par semaine (17,90 euros par mois) quand les familles moins nombreuses opteront pour la gazette mensuelle (5,90 euros par mois) ou bimensuelle (9,90 euros). Chaque membre de la famille pourra ensuite, via l’application, importer des photos tout au long du mois. Chacun pourra également participer au paiement s’il le souhaite via une cagnotte en ligne très simple d’utilisation.",
+          "en": "The website offers several delivery frequencies to suit everyone’s preferences and budget. Large families can send a newsletter every week (€17.90 per month), while smaller families can choose a monthly (€5.90 per month) or twice-monthly (€9.90) newsletter. Each family member can then upload photos through the app throughout the month. Anyone who wishes can also contribute to the cost through an easy-to-use online collection fund.",
+          "zh_tw": "寄送頻率依預算調整，家人可共同支付費用。金額為教材文章當時所列。"
+        }
+      ],
+      "grammar_notes": [
+        "ne jurer que par 是限制結構，表示只相信／只依賴。",
+        "Une fois la gazette remplie：過去分詞短語表示完成後。",
+        "qui est imprimée et envoyée：被動語態，配合 gazette 的陰性單數。"
+      ],
+      "key_expressions": [
+        "ne jurer que par",
+        "rechigner à",
+        "il suffit de",
+        "se rendre sur",
+        "mettre en page",
+        "tout au long de"
+      ],
+      "key_grammar": [],
+      "translation_status": "full_text_translated",
+      "text_status": "checked_against_main_pages"
+    },
+    {
+      "id": "b1-u01-c",
+      "document_label": "C",
+      "title_fr": "Bonnes nouvelles",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "François : Bonjour Jacques !",
+          "en": "François : Hello, Jacques!",
+          "zh_tw": "François : 打招呼。",
+          "speaker": "François"
+        },
+        {
+          "fr": "Jacques : Bonjour François, comment vas-tu ?",
+          "en": "Jacques : Hello, François, how are you?",
+          "zh_tw": "Jacques : comment vas-tu = 你好嗎？",
+          "speaker": "Jacques"
+        },
+        {
+          "fr": "François : Très bien, je viens de recevoir ma nouvelle gazette Famileo et j’ai des nouvelles de toute ma famille. C’est extraordinaire !",
+          "en": "François : Very well. I've just received my new Famileo newsletter and have news from my whole family. It's wonderful!",
+          "zh_tw": "François : venir de + inf. = 剛做完；avoir des nouvelles de = 有某人的近況。",
+          "speaker": "François"
+        },
+        {
+          "fr": "Jacques : Tu es toujours content de ce journal ?",
+          "en": "Jacques : Are you still happy with this newsletter?",
+          "zh_tw": "Jacques : être content de = 對……滿意。",
+          "speaker": "Jacques"
+        },
+        {
+          "fr": "François : Oui, vraiment ! Avant, ils m’envoyaient des photos sur mon téléphone et je ne les voyais pas bien. Ça m’énervait beaucoup. Avec Famileo, c’est beaucoup mieux ! Tu veux le regarder ?",
+          "en": "François : Yes, really! Before, they used to send me photos on my phone and I couldn't see them clearly. It really annoyed me. With Famileo, it's much better! Do you want to look at it?",
+          "zh_tw": "François : imparfait 表示昔日習慣；le 指 journal。",
+          "speaker": "François"
+        },
+        {
+          "fr": "Jacques : Oui bien sûr !",
+          "en": "Jacques : Yes, of course!",
+          "zh_tw": "Jacques : bien sûr = 當然。",
+          "speaker": "Jacques"
+        },
+        {
+          "fr": "François : Alors ici, c’est ma petite-fille Élisabeth avec son mari, et mes deux arrière-petits-fils, Louis et Jules. Pendant les vacances, ils sont allés dans le Val de Loire, dans la belle-famille d’Élisabeth. Ils ont fait du vélo, ils ont visité des châteaux et ils se sont perdus dans un labyrinthe. Regarde, c’est écrit ici !",
+          "en": "François : So here, that's my granddaughter Élisabeth with her husband, and my two great-grandsons, Louis and Jules. During the holidays, they went to the Loire Valley, to visit Élisabeth's in-laws. They went cycling, visited castles and got lost in a maze. Look, it's written here!",
+          "zh_tw": "François : la belle-famille = 姻親；se perdre = 迷路；連續已完成事件用 passé composé。",
+          "speaker": "François"
+        },
+        {
+          "fr": "Jacques : Formidable ! Moi aussi, quand j’étais petit, j’allais souvent dans le Val de Loire. À l’époque, mon oncle et ma tante habitaient là-bas. J’aimais beaucoup y aller pour passer du temps avec mes cousins. Puis un jour, mon oncle a changé de travail et ils ont déménagé à Marseille. Du coup, je n’y suis jamais retourné... Et sur cette photo, c’est bien toi ?",
+          "en": "Jacques : Wonderful! When I was little, I often went to the Loire Valley too. At the time, my uncle and aunt lived there. I loved going there to spend time with my cousins. Then one day my uncle changed jobs and they moved to Marseille. So I've never been back there… And in this photo, that's you, right?",
+          "zh_tw": "Jacques : À l’époque = 當時；y 代地點；du coup = 所以（口語）。",
+          "speaker": "Jacques"
+        },
+        {
+          "fr": "François : Oui. Tu sais que le mois dernier, c’était mon anniversaire. Je lisais tranquillement quand ma fille et mon gendre sont arrivés par surprise avec un gâteau. Ils revenaient de Rome et ils étaient ravis de leur voyage. Nous avons passé un moment très agréable. J’en garde un excellent souvenir !",
+          "en": "François : Yes. You know, last month was my birthday. I was reading quietly when my daughter and son-in-law arrived unexpectedly with a cake. They were coming back from Rome and were delighted with their trip. We had a lovely time. I have wonderful memories of it!",
+          "zh_tw": "François : imparfait 作背景，sont arrivés 為插入事件；en 指那段經歷。",
+          "speaker": "François"
+        },
+        {
+          "fr": "Jacques : Tu as vraiment une famille en or !",
+          "en": "Jacques : You really have a wonderful family!",
+          "zh_tw": "Jacques : une famille en or = 非常棒的家庭。",
+          "speaker": "Jacques"
+        }
+      ],
+      "grammar_notes": [
+        "Avant + imparfait 表昔日習慣，un jour + passé composé 引入變化。",
+        "Je lisais quand … sont arrivés：背景動作與插入事件。"
+      ],
+      "key_expressions": [
+        "venir de recevoir",
+        "avoir des nouvelles de",
+        "à l’époque",
+        "du coup",
+        "par surprise",
+        "une famille en or"
+      ],
+      "key_grammar": [
+        "b1-u01-g01"
+      ],
+      "translation_status": "full_printed_transcript_translated",
+      "text_status": "checked_against_appendix"
+    },
+    {
+      "id": "b1-u01-d",
+      "document_label": "D",
+      "title_fr": "Amour et téléréalité",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Notre petit écran n’aura jamais autant carburé aux émissions de téléréalité pour trouver l’âme sœur. (…) Mais pourquoi se passionne-t-on pour ces aventures d’inconnus qui se séduisent, s’amourachent et se trahissent en direct ? Décryptage.",
+          "en": "Our television screens have never been so fuelled by reality TV shows about finding a soulmate. (…) But why are we so fascinated by the adventures of strangers who seduce one another, fall in love and betray one another live on television? Let’s take a closer look.",
+          "zh_tw": "carburer à 原指以某物作燃料，此處比喻大量依靠；se passionner pour = 熱衷；s’amouracher = 迷戀。"
+        },
+        {
+          "fr": "« Ce n’est pas nouveau, l’amour a toujours été porteur comme thématique. C’est dans la littérature, le cinéma, la télévision, dans nos histoires personnelles. Je pense que l’être humain est toujours à la recherche de l’être aimé, alors ça comble un besoin. Et que tu sois en couple ou seul, tu aimes aussi vivre ça par procuration », soutient Denis Dubois, vice-président de Québecor contenu, pour expliquer le succès de ce type d’émissions. (…)",
+          "en": "“It’s nothing new; love has always been a popular theme. It’s in literature, cinema, television and our personal stories. I think human beings are always searching for a loved one, so it fulfils a need. And whether you’re in a relationship or single, you also like to experience it vicariously,” argues Denis Dubois, vice-president of Québecor Content, explaining the success of this type of programme. (…)",
+          "zh_tw": "être à la recherche de = 尋找；combler un besoin = 滿足需求；que tu sois… ou… 用虛擬式表示無論哪種情況；par procuration = 間接體驗。"
+        },
+        {
+          "fr": "Ces résultats n’étonnent pas Pierre Barrette, professeur et directeur de l’École des médias de l’UQAM. « Les émissions scénarisées restent souvent loin de la réalité, alors que les téléréalités proposent de suivre des gens ordinaires qui vivent de vraies passions, de vrais échecs, de vrais sentiments », remarque-t-il. « On prend plaisir à les regarder, à en parler ou à en débattre avec des amis. » (…)",
+          "en": "These findings do not surprise Pierre Barrette, professor and director of the School of Media at UQAM. “Scripted programmes often remain far removed from reality, whereas reality TV shows offer viewers the chance to follow ordinary people experiencing real passions, real failures and real feelings,” he observes. “We enjoy watching them, talking about them and discussing them with friends.” (…)",
+          "zh_tw": "alors que = 然而／相對地；prendre plaisir à + inf. = 樂於做；en 代節目或相關話題。"
+        },
+        {
+          "fr": "« Il y a un petit côté voyeur, et on aime juger les candidats. Mais les gens ont aussi besoin de se faire rassurer en se comparant aux couples qui se forment devant leurs yeux », croit pour sa part Claudie Mercier, ex-candidate d’Occupation double, qui se décrit comme une grande consommatrice de téléréalités amoureuses. « Parfois, tu te dis : “hé, nous autres aussi, on s’est chicanés sur ce sujet” ou “moi aussi, j’ai déjà été jalouse dans telle situation”. » La jeune femme de 26 ans a elle-même trouvé l’amour lors de son passage à Occupation double. (…) Les deux amoureux vivent aujourd’hui sous le même toit et se sont fiancés.",
+          "en": "“There’s a slightly voyeuristic side to it, and we like judging the contestants. But people also need reassurance, comparing themselves with the couples forming before their eyes,” says Claudie Mercier, a former contestant on Occupation double who describes herself as an avid viewer of romantic reality TV. “Sometimes you think, ‘Hey, we’ve argued about that too,’ or ‘I’ve also been jealous in that sort of situation.’” The 26-year-old woman herself found love during her time on Occupation double. (…) The two lovers now live under the same roof and have got engaged.",
+          "zh_tw": "se faire rassurer、nous autres、se chicaner 為課本標示的魁北克用語；se comparer à = 與……比較；lors de = 在……期間；se fiancer = 訂婚。"
+        }
+      ],
+      "grammar_notes": [
+        "alors que 引入對比。",
+        "que tu sois en couple ou seul：虛擬式表示不論哪個情況。",
+        "en parler / en débattre：en 代 de ces émissions。"
+      ],
+      "key_expressions": [
+        "se passionner pour",
+        "combler un besoin",
+        "être à la recherche de",
+        "prendre plaisir à",
+        "vivre par procuration",
+        "sous le même toit"
+      ],
+      "key_grammar": [],
+      "translation_status": "full_text_translated",
+      "text_status": "checked_against_main_pages"
+    },
+    {
+      "id": "b1-u01-e",
+      "document_label": "E",
+      "title_fr": "La vie des autres",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Lise : Salut Hugo !",
+          "en": "Lise : Hi, Hugo!",
+          "zh_tw": "Lise : 口語問候。",
+          "speaker": "Lise"
+        },
+        {
+          "fr": "Hugo : Salut Lise ! Tu as regardé L’Amour est dans le pré hier soir ?",
+          "en": "Hugo : Hi, Lise! Did you watch L’Amour est dans le pré last night?",
+          "zh_tw": "Hugo : hier soir 搭配過去事件。",
+          "speaker": "Hugo"
+        },
+        {
+          "fr": "Lise : Non, je fais une pause avec la téléréalité. En ce moment, je regarde Plan Cœur. Je suis hyper fan de cette série.",
+          "en": "Lise : No, I'm taking a break from reality TV. At the moment, I'm watching Plan Cœur. I'm a huge fan of that series.",
+          "zh_tw": "Lise : faire une pause；être hyper fan de = 超級喜歡。",
+          "speaker": "Lise"
+        },
+        {
+          "fr": "Hugo : Plan Cœur ?",
+          "en": "Hugo : Plan Cœur?",
+          "zh_tw": "Hugo : 確認節目名稱。",
+          "speaker": "Hugo"
+        },
+        {
+          "fr": "Lise : Mais oui, je t’en ai déjà parlé. C’est l’histoire d’Elsa, une Parisienne romantique, ou fleur bleue si tu préfères, qui cherche l’âme sœur. Au début, elle a du mal à se remettre d’une séparation et ses copines essaient de lui remonter le moral. C’est très amusant.",
+          "en": "Lise : Yes, of course, I've already told you about it. It's the story of Elsa, a romantic Parisian, a sentimental type if you prefer, who's looking for her soulmate. At first, she struggles to get over a breakup, and her friends try to cheer her up. It's very funny.",
+          "zh_tw": "Lise : en 代 de cette série；être fleur bleue = 浪漫多情；avoir du mal à = 難以；se remettre de = 從……恢復。",
+          "speaker": "Lise"
+        },
+        {
+          "fr": "Hugo : Ah oui c’est vrai. Je ne l’ai pas encore regardée. Tu sais que je ne suis pas très « série ».",
+          "en": "Hugo : Oh yes, that's right. I haven't watched it yet. You know I'm not much of a series person.",
+          "zh_tw": "Hugo : ne…pas encore = 還沒；regardée 與前置陰性 COD la 配合。",
+          "speaker": "Hugo"
+        },
+        {
+          "fr": "Lise : Tu n’es pas en train de regarder En thérapie ?",
+          "en": "Lise : Aren't you watching En thérapie?",
+          "zh_tw": "Lise : être en train de = 正在做。",
+          "speaker": "Lise"
+        },
+        {
+          "fr": "Hugo : Si, mais il faut dire que c’est une super série ! Tu as eu raison de me la conseiller ! Ça me plaît beaucoup de voir les relations entre ce psy et ses patients. C’est à la fois intéressant, drôle et émouvant. Normalement, je ne m’intéresse pas spécialement à la psychologie, mais là, j’ai aimé tout de suite !",
+          "en": "Hugo : Yes, I am, but it's a really great series! You were right to recommend it to me! I really like seeing the relationships between this therapist and his patients. It's interesting, funny and moving all at once. Normally I'm not especially interested in psychology, but this time I liked it straight away!",
+          "zh_tw": "Hugo : Si 回答否定問句並表示肯定；avoir raison de = 做……是對的；à la fois = 同時。",
+          "speaker": "Hugo"
+        },
+        {
+          "fr": "Lise : Je suis tout à fait d’accord avec toi ! Quel personnage tu préfères ?",
+          "en": "Lise : I completely agree with you! Which character do you like best?",
+          "zh_tw": "Lise : tout à fait = 完全；口語問句。",
+          "speaker": "Lise"
+        },
+        {
+          "fr": "Hugo : Le petit garçon, Robin. Il est un peu perdu avec le divorce de ses parents et je le trouve attachant.",
+          "en": "Hugo : The little boy, Robin. He's a bit lost because of his parents' divorce, and I find him endearing.",
+          "zh_tw": "Hugo : trouver quelqu’un + adjectif = 覺得某人……；attachant = 討人喜愛。",
+          "speaker": "Hugo"
+        },
+        {
+          "fr": "Lise : Moi je préfère Inès et ses questions sur son désir d’avoir des enfants, de tomber enceinte.",
+          "en": "Lise : I prefer Inès and her questions about her desire to have children, to become pregnant.",
+          "zh_tw": "Lise : désir de + inf.；tomber enceinte = 懷孕。",
+          "speaker": "Lise"
+        },
+        {
+          "fr": "Hugo : Ah oui, je me demande quel choix elle va faire. On en reparle à midi ?",
+          "en": "Hugo : Oh yes, I wonder what choice she's going to make. Shall we talk about it again at noon?",
+          "zh_tw": "Hugo : se demander = 想知道；en reparler = 再談這件事。",
+          "speaker": "Hugo"
+        }
+      ],
+      "grammar_notes": [
+        "Tu n’es pas en train de… ? — Si：肯定回答否定疑問句。",
+        "Je ne l’ai pas encore regardée：前置 COD la（la série）使過去分詞配合。"
+      ],
+      "key_expressions": [
+        "faire une pause",
+        "avoir du mal à",
+        "se remettre de",
+        "être fleur bleue",
+        "avoir raison de",
+        "à la fois"
+      ],
+      "key_grammar": [],
+      "translation_status": "full_printed_transcript_translated",
+      "text_status": "checked_against_appendix"
+    },
+    {
+      "id": "b1-u01-f",
+      "document_label": "F",
+      "title_fr": "La parentalité moderne",
+      "type": "video_transcript",
+      "segments": [
+        {
+          "fr": "Noémie : Moi aujourd’hui c’est vrai que je suis en congé maternité et j’ai vraiment besoin d’avoir un soutien à la fois psychologique, moral et puis aussi logistique, matériel. Voilà et c’est vrai que malheureusement je trouve qu’on laisse peu la place aux papas de prendre justement cette place-là.",
+          "en": "Noémie : I'm on maternity leave now, and I really need support that's psychological and emotional, as well as logistical and practical. Unfortunately, I find that fathers aren't given much room to take on precisely that role.",
+          "zh_tw": "Noémie : à la fois… = 同時；laisser la place à = 給……空間。",
+          "speaker": "Noémie"
+        },
+        {
+          "fr": "Yannick : C’est le système qui nous impose une inégalité entre l’homme et la femme.",
+          "en": "Yannick : It's the system that imposes inequality between men and women on us.",
+          "zh_tw": "Yannick : C’est…qui 強調主詞。",
+          "speaker": "Yannick"
+        },
+        {
+          "fr": "Noémie : Voilà il dort lui aussi.",
+          "en": "Noémie : There, he's asleep too.",
+          "zh_tw": "Noémie : 照顧孩子的現場對話。",
+          "speaker": "Noémie"
+        },
+        {
+          "fr": "Yannick : Oui pas de problème, je m’occupe un peu de lui, t’inquiète !",
+          "en": "Yannick : Yes, no problem, I'll look after him for a bit, don't worry!",
+          "zh_tw": "Yannick : s’occuper de = 照顧；t’inquiète 是 ne t’inquiète pas 的口語省略。",
+          "speaker": "Yannick"
+        },
+        {
+          "fr": "Noémie : Hop là.",
+          "en": "Noémie : There we go.",
+          "zh_tw": "Noémie : hop là 為動作時的感嘆語。",
+          "speaker": "Noémie"
+        },
+        {
+          "fr": "Yannick : Viens-là mon chéri ! Hop là.",
+          "en": "Yannick : Come here, sweetheart! There we go.",
+          "zh_tw": "Yannick : mon chéri = 親暱稱呼。",
+          "speaker": "Yannick"
+        },
+        {
+          "fr": "La journaliste : Le fait que ton conjoint est là, qu’est-ce que ça change ?",
+          "en": "La journaliste : What difference does having your partner here make?",
+          "zh_tw": "La journaliste : le fait que = ……這件事。",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "Noémie : Ben ça change que là je peux complètement me reposer sur lui, parce que je sais qu’il est en sécurité. Il est avec son papa. C’est le lâcher-prise. Et du coup là je peux avoir un sommeil profond et réparateur.",
+          "en": "Noémie : Well, the difference is that I can rely on him completely now, because I know the baby's safe. He's with his dad. It's about letting go. So now I can have deep, restorative sleep.",
+          "zh_tw": "Noémie : se reposer sur quelqu’un = 依靠某人；le lâcher-prise = 放下控制。",
+          "speaker": "Noémie"
+        },
+        {
+          "fr": "Yannick : Finalement, à part l’allaitement, le papa peut tout faire. Et moi j’essaie de penser à tout ce qui est : les rendez-vous médicaux, les rendez-vous pédiatre, les rendez-vous sage-femme. Nous, on a une fille de quatre ans. Et du coup, en devenant papa, je me suis rendu compte de tous les freins qu’il y a à la place du papa. Que ce soit dans les espaces publics pour changer son bébé : ben je dois systématiquement aller dans les toilettes pour femmes. Que ce soit dans la littérature : la plupart de la littérature pour les nouveaux parents s’adresse aux mamans, et pas aux papas. Il y a un phénomène presque amusant, c’est que du coup, il y a des papas, quand ils font des choses « normales », on les félicite, ça devient des héros ! Moi j’ai déjà été donc dans des espaces de change, dans les toilettes pour femmes. Je change la couche et là il y a une dame qui me dit « Oh, c’est formidable ce que font les papas aujourd’hui ! ». Changer une couche ! C’est normal de changer une couche, je n’ai pas mérité une médaille ! Elle pensait très bien faire, mais est-ce qu’elle aurait félicité une maman pour la même chose ? Jamais.",
+          "en": "Yannick : Ultimately, apart from breastfeeding, a dad can do everything. And I try to think of everything: medical appointments, paediatrician appointments, midwife appointments. We have a four-year-old daughter. So, when I became a dad, I realized all the obstacles to fathers taking their place. In public spaces, for instance, to change your baby, I always have to go into the women's toilets. Or in books: most books for new parents are addressed to mothers, not fathers. There's an almost amusing phenomenon: when dads do 'normal' things, they're congratulated; they become heroes! I've been in baby-changing areas in women's toilets before. I'm changing a nappy, and a lady says, 'Oh, what dads do nowadays is wonderful!' Changing a nappy! It's normal to change a nappy; I haven't earned a medal! She meant well, but would she have congratulated a mother for the same thing? Never.",
+          "zh_tw": "Yannick : à part = 除了；se rendre compte de = 意識到；en devenant 是 gérondif；aurait félicité 為條件式過去式，表反事實。",
+          "speaker": "Yannick"
+        }
+      ],
+      "grammar_notes": [
+        "C’est le système qui…：強調主詞。",
+        "en devenant papa：副動詞表示同時／契機。",
+        "aurait félicité：條件式過去式，反事實問句。"
+      ],
+      "key_expressions": [
+        "se reposer sur",
+        "lâcher prise",
+        "à part",
+        "se rendre compte de",
+        "s’adresser à"
+      ],
+      "key_grammar": [],
+      "translation_status": "full_printed_transcript_translated",
+      "text_status": "checked_against_appendix"
+    },
+    {
+      "id": "b1-u01-g",
+      "document_label": "G",
+      "title_fr": "Père au foyer",
+      "type": "comic",
+      "segments": [
+        {
+          "fr": "Bienvenue chez Dad ! On vous embarque dans une chronique moderne, tendre et ironique du quotidien d’une famille (pas) comme les autres avec un père comédien qui a trouvé le rôle de sa vie : celui de s’occuper de ses quatre filles chéries.",
+          "en": "Welcome to Dad’s home! We take you into a modern, warm and ironic chronicle of the everyday life of a family (not) like any other, with an actor father who has found the role of his life: looking after his four beloved daughters.",
+          "zh_tw": "embarquer quelqu’un dans = 帶某人進入某情境；celui 代替 le rôle；s’occuper de = 照顧。"
+        },
+        {
+          "fr": "Vignette 1 — bulle 1 : Je dois le dire combien de fois… ?",
+          "en": "Vignette 1 — bulle 1 : How many times do I have to say it…?",
+          "zh_tw": "Vignette 1 — bulle 1 : combien de fois = 幾次。",
+          "speaker": "Vignette 1 — bulle 1"
+        },
+        {
+          "fr": "Vignette 1 — bulle 2 : On ne parle pas la bouche pleine !",
+          "en": "Vignette 1 — bulle 2 : You don’t talk with your mouth full!",
+          "zh_tw": "Vignette 1 — bulle 2 : la bouche pleine = 嘴裡塞滿食物。",
+          "speaker": "Vignette 1 — bulle 2"
+        },
+        {
+          "fr": "Vignette 2 — bulle 1 : Mais enfin, c’est pas si compliqué, Pythagore !",
+          "en": "Vignette 2 — bulle 1 : Come on, Pythagoras isn’t that complicated!",
+          "zh_tw": "Vignette 2 — bulle 1 : si + adj. = 那麼；口語省略 ne。",
+          "speaker": "Vignette 2 — bulle 1"
+        },
+        {
+          "fr": "Vignette 2 — bulle 2 : Alors, heu…",
+          "en": "Vignette 2 — bulle 2 : Well, um…",
+          "zh_tw": "Vignette 2 — bulle 2 : heu 是遲疑時的語助詞。",
+          "speaker": "Vignette 2 — bulle 2"
+        },
+        {
+          "fr": "Vignette 3 : Uneu chanson douceuh…",
+          "en": "Vignette 3 : A sweet little song…",
+          "zh_tw": "Vignette 3 : 漫畫以拉長母音表現唱歌。",
+          "speaker": "Vignette 3"
+        },
+        {
+          "fr": "Vignette 4 — jury 1 : Alors, on est désolés, mais pour le rôle du père, ça va pas le faire.",
+          "en": "Vignette 4 — jury 1 : Well, we’re sorry, but for the father’s role, it’s not going to work out.",
+          "zh_tw": "Vignette 4 — jury 1 : ça va pas le faire = 不行、不適合（口語）。",
+          "speaker": "Vignette 4 — jury 1"
+        },
+        {
+          "fr": "Vignette 4 — jury 2 : Manque de crédibilité.",
+          "en": "Vignette 4 — jury 2 : Not convincing enough.",
+          "zh_tw": "Vignette 4 — jury 2 : manque de = 缺乏；反諷：實際照顧孩子的父親反而被嫌不可信。",
+          "speaker": "Vignette 4 — jury 2"
+        },
+        {
+          "fr": "Pancarte : CASTING TV — LA VIE DE FAMILLE",
+          "en": "Pancarte : TV CASTING — FAMILY LIFE",
+          "zh_tw": "Pancarte : 試鏡標示。",
+          "speaker": "Pancarte"
+        }
+      ],
+      "grammar_notes": [
+        "celui de s’occuper…：celui 代替前文的 rôle。",
+        "C’est pas… / ça va pas…：口語省略 ne，正式書面仍須保留。"
+      ],
+      "key_expressions": [
+        "s’occuper de",
+        "la bouche pleine",
+        "ça ne va pas le faire",
+        "manque de crédibilité"
+      ],
+      "key_grammar": [],
+      "translation_status": "visible_text_translated",
+      "text_status": "checked_visual_text_speaker_labels_descriptive"
+    },
+    {
+      "id": "b1-u01-h",
+      "document_label": "H",
+      "title_fr": "Comment se faire des ami(e)s ?",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Il y a deux ans, j’ai décidé de changer de vie. J’ai mis toutes mes affaires dans ma voiture et je suis parti à Toulouse. Au début, c’était difficile parce que je ne connaissais personne. Alors j’ai réfléchi aux différents moyens de rencontrer des gens. Et finalement, en trois mois, j’avais une bonne bande de potes ! Voici mes astuces.",
+          "en": "Two years ago, I decided to change my life. I put all my belongings in my car and left for Toulouse. At first, it was difficult because I didn’t know anyone. So I thought about different ways of meeting people. And in the end, within three months, I had a great group of mates! Here are my tips.",
+          "zh_tw": "il y a + 時間 = ……以前；en trois mois = 花三個月；réfléchir à = 思考；une bande de potes = 一群朋友（口語）。"
+        },
+        {
+          "fr": "1. Activez votre réseau. « Les amis de nos amis sont nos amis. » Grâce aux réseaux sociaux, informez votre entourage de votre déménagement. Si quelqu’un a des proches dans votre nouvelle ville, il/elle pourra vous mettre en contact.",
+          "en": "1. Activate your network. “Our friends’ friends are our friends.” Use social media to tell the people around you about your move. If someone has people close to them in your new city, they will be able to put you in touch.",
+          "zh_tw": "grâce à = 多虧／透過；informer quelqu’un de = 告知某人；mettre en contact = 牽線。"
+        },
+        {
+          "fr": "2. Rejoignez un club ou une association. Sport, cuisine, musique… inscrivez-vous à des activités régulières et vous serez assuré(e) de trouver des ami(e)s qui partagent vos passions ! Pour limiter vos dépenses, vous pouvez aussi faire du bénévolat.",
+          "en": "2. Join a club or an association. Sport, cooking, music… sign up for regular activities and you will be sure to find friends who share your passions! To keep your expenses down, you can also volunteer.",
+          "zh_tw": "s’inscrire à = 報名；être assuré de = 確定；faire du bénévolat = 做志工。"
+        },
+        {
+          "fr": "3. Utilisez des applis de rencontres. Depuis quelques années, de plus en plus d’applications proposent de faire des rencontres amicales. Avec Frimake par exemple, vous pouvez participer à des activités qui ont lieu près de chez vous. C’est très facile à utiliser et c’est gratuit !",
+          "en": "3. Use apps for meeting people. For the past few years, more and more apps have offered ways to make friends. With Frimake, for example, you can take part in activities happening near your home. It is very easy to use and it’s free!",
+          "zh_tw": "depuis + 時間 = 持續至今；de plus en plus de = 越來越多；avoir lieu = 舉行。"
+        },
+        {
+          "fr": "4. Promenez un chien. Ça fait deux ans que j’ai un petit compagnon à quatre pattes et je dois dire que c’est un bon moyen de briser la glace. Quand je le promène, les gens viennent souvent me parler. Si vous n’êtes pas prêt(e) à adopter un chien (c’est un engagement pour plusieurs années), vous pouvez aussi emprunter celui de vos voisins pendant une heure ou deux, ou contacter un refuge pour animaux.",
+          "en": "4. Walk a dog. I’ve had a little four-legged companion for two years, and I must say it’s a good way to break the ice. When I walk him, people often come and talk to me. If you’re not ready to adopt a dog (it’s a commitment for several years), you can also borrow your neighbours’ dog for an hour or two, or contact an animal shelter.",
+          "zh_tw": "ça fait… que = 已經……；briser la glace = 打破尷尬；celui 代 chien；être prêt à = 準備好。"
+        },
+        {
+          "fr": "5. Dites « oui ». Pour faire des rencontres, vous devez sortir de chez vous ! Alors si on vous propose une sortie sympa, acceptez, même si vous êtes fatigué(e). Un soir, un voisin m’a invité à dîner avec son cousin. Je n’étais pas très motivé mais j’y suis allé. Nous avons beaucoup ri et son cousin est devenu mon meilleur ami ! Bref, suivez mes conseils et vous verrez que, dans deux ou trois semaines, vous aurez quelques numéros de plus dans votre téléphone !",
+          "en": "5. Say “yes”. To meet people, you have to leave home! So if someone suggests a nice outing, accept, even if you are tired. One evening, a neighbour invited me to have dinner with his cousin. I wasn’t very motivated, but I went. We laughed a lot and his cousin became my best friend! In short, follow my advice and you’ll see that in two or three weeks you’ll have a few more numbers on your phone!",
+          "zh_tw": "même si + 直陳式 = 即使；inviter quelqu’un à = 邀請；j’y suis allé 的 y 指那次邀約；dans + 時間 = ……之後。"
+        }
+      ],
+      "grammar_notes": [
+        "il y a / en / depuis / pour / pendant / dans：各種時間指標。",
+        "Je n’étais pas très motivé mais j’y suis allé：狀態背景與已完成事件。"
+      ],
+      "key_expressions": [
+        "réfléchir à",
+        "mettre en contact",
+        "s’inscrire à",
+        "faire du bénévolat",
+        "avoir lieu",
+        "briser la glace"
+      ],
+      "key_grammar": [
+        "b1-u01-g01",
+        "b1-u01-g02"
+      ],
+      "translation_status": "full_text_translated",
+      "text_status": "checked_against_main_pages"
+    },
+    {
+      "id": "b1-u01-i",
+      "document_label": "I",
+      "title_fr": "Une initiative contre l’isolement",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Voix off : Et à 18 h 54 on passe à notre forum des idées avec ce soir une très très belle idée qui pourrait voir le jour à Moutier dans le Jura bernois : l’installation d’un banc de l’amitié dans une cour d’école. (...)",
+          "en": "Voix off : And at 6:54 p.m. we turn to our ideas forum, with a really wonderful idea that might become a reality in Moutier in the Bernese Jura: installing a friendship bench in a school playground. (…)",
+          "zh_tw": "Voix off : voir le jour = 問世、實現；pourrait 表可能。",
+          "speaker": "Voix off"
+        },
+        {
+          "fr": "Le journaliste : Un banc de l’amitié, à quoi ça ressemble ?",
+          "en": "Le journaliste : What does a friendship bench look like?",
+          "zh_tw": "Le journaliste : à quoi ça ressemble = 看起來像什麼？",
+          "speaker": "Le journaliste"
+        },
+        {
+          "fr": "Danila Sauvain-Kloetzli : Alors un banc de l’amitié, c’est finalement un simple banc qui est peint de plusieurs couleurs avec peut-être des jolis mots dessus. Et c’est un banc qui sert en fait à vaincre l’isolement des enfants qui sont mis de côté dans les cours de récréation.",
+          "en": "Danila Sauvain-Kloetzli : Well, a friendship bench is basically just a bench painted in several colours, perhaps with some nice words on it. It's a bench intended to overcome the isolation of children who are left out in playgrounds.",
+          "zh_tw": "Danila Sauvain-Kloetzli : servir à + inf. = 用於；être mis de côté = 被排擠。",
+          "speaker": "Danila Sauvain-Kloetzli"
+        },
+        {
+          "fr": "Le journaliste : Donc un enfant qui s’assied là, c’est un enfant qui a besoin d’écoute, qui a besoin de soutien, c’est ça ?",
+          "en": "Le journaliste : So a child who sits there is a child who needs someone to listen, who needs support, is that right?",
+          "zh_tw": "Le journaliste : avoir besoin de = 需要。",
+          "speaker": "Le journaliste"
+        },
+        {
+          "fr": "Danila Sauvain-Kloetzli : D’écoute et de soutien, et qui (n’)a pas forcément d’amis et qui a besoin de s’en faire, qui a besoin qu’on lui tende la main pour pouvoir aller jouer dans la cour de récréation avec les autres.",
+          "en": "Danila Sauvain-Kloetzli : Someone to listen and support them, and a child who doesn't necessarily have friends and needs to make some, who needs someone to reach out to them so they can play with the others in the playground.",
+          "zh_tw": "Danila Sauvain-Kloetzli : s’en faire 指 se faire des amis；tendre la main = 伸出援手。",
+          "speaker": "Danila Sauvain-Kloetzli"
+        },
+        {
+          "fr": "Le journaliste : C’est quoi l’espoir ? Qu’est-ce qui est censé se passer une fois qu’un enfant s’assied sur ce banc ?",
+          "en": "Le journaliste : What is the hope? What is supposed to happen once a child sits on this bench?",
+          "zh_tw": "Le journaliste : être censé + inf. = 理應；une fois que = 一旦。",
+          "speaker": "Le journaliste"
+        },
+        {
+          "fr": "Danila Sauvain-Kloetzli : Alors l’espoir, c’est vraiment en fait de développer en fait l’empathie et la solidarité des autres enfants. Et que ceux-ci ouvrent leurs bras à l’enfant qui se sent seul. Justement pour partager en fait des jeux et partager des bons moments et l’intégrer en fait dans le groupe. (...)",
+          "en": "Danila Sauvain-Kloetzli : Well, the hope really is to develop empathy and solidarity among the other children. And for them to welcome the child who feels alone with open arms. Specifically to share games and good times and integrate the child into the group. (…)",
+          "zh_tw": "Danila Sauvain-Kloetzli : ouvrir ses bras à = 張開雙臂接納；intégrer dans = 融入。",
+          "speaker": "Danila Sauvain-Kloetzli"
+        },
+        {
+          "fr": "Le journaliste : On parle d’enfants isolés mais au fond quelles sont les raisons, les causes de cet isolement que vous identifiez ?",
+          "en": "Le journaliste : We're talking about isolated children, but fundamentally, what reasons or causes of that isolation have you identified?",
+          "zh_tw": "Le journaliste : au fond = 說到底；les causes de = ……的原因。",
+          "speaker": "Le journaliste"
+        },
+        {
+          "fr": "Danila Sauvain-Kloetzli : Alors les causes, elles sont multiples mais c’est aussi difficile parce que ça dépend, c’est au cas par cas. Il y a des enfants qui sont isolés parce qu’ils (ne) sont peut-être pas de nationalité suisse, qu’ils (ne) parlent pas la même langue. Mais il pourrait y avoir aussi des enfants qui sont isolés parce qu’ils sont moqués par d’autres pour une raison ou une autre et du coup qui (ne) se sentent pas d’aller dans un groupe. Les raisons sont vraiment multiples je pense, mais souvent elles ne sont pas dites en fait.",
+          "en": "Danila Sauvain-Kloetzli : Well, there are many causes, but it's also difficult because it depends on each individual case. Some children are isolated because they may not be Swiss nationals or may not speak the same language. But there could also be children who are isolated because others make fun of them for one reason or another, so they don't feel up to joining a group. I think there really are many reasons, but often they aren't actually stated.",
+          "zh_tw": "Danila Sauvain-Kloetzli : au cas par cas = 個別情況；se sentir de + inf. = 覺得有能力或勇氣做某事；口語保留 (ne)。",
+          "speaker": "Danila Sauvain-Kloetzli"
+        }
+      ],
+      "grammar_notes": [
+        "pourrait voir le jour：條件式現在式表示可能性。",
+        "qui sont mis de côté：被動語態。",
+        "qu’on lui tende la main：avoir besoin que + 虛擬式。"
+      ],
+      "key_expressions": [
+        "voir le jour",
+        "être mis de côté",
+        "tendre la main",
+        "au cas par cas",
+        "être censé"
+      ],
+      "key_grammar": [],
+      "translation_status": "full_printed_transcript_translated",
+      "text_status": "checked_against_appendix"
+    },
+    {
+      "id": "b1-u01-j",
+      "document_label": "J",
+      "title_fr": "Trois",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Nina et son grand-père habitaient dans une cité ouvrière, une de ces maisons en brique, toutes identiques, collées les unes aux autres sur une dizaine de rues, avec un jardin potager à l’arrière. Chaque jardin nourrissait une famille entière, et quelques voisins si la saison était bonne. Adrien et sa mère Joséphine résidaient dans un F3 au quatrième et dernier étage d’un immeuble des années 60. Étienne, ses parents et sa petite sœur Louise logeaient dans une belle maison entourée d’arbres centenaires. L’aîné, Paul-Émile, était parti faire ses études à Dijon. (…)",
+          "en": "Nina and her grandfather lived in a workers’ housing estate, in one of those identical brick houses, built side by side along about ten streets, with a vegetable garden at the back. Each garden fed an entire family, and a few neighbours if the season was good. Adrien and his mother Joséphine lived in a three-room flat on the fourth and top floor of a building from the 1960s. Étienne, his parents and his little sister Louise lived in a beautiful house surrounded by century-old trees. The eldest, Paul-Émile, had left to study in Dijon. (…)",
+          "zh_tw": "habiter、résider、loger 皆表示居住；F3 指三間主要房間的住宅；était parti 為 plus-que-parfait，先於故事背景。"
+        },
+        {
+          "fr": "À deux cent mètres près, ils étaient tous trois à égale distance de l’école. (…) Ils passaient tout leur temps libre ensemble, récréations et cantines comprises. Ils riaient des mêmes choses.",
+          "en": "Within about two hundred metres, all three lived the same distance from school. (…) They spent all their free time together, including breaks and school lunches. They laughed at the same things.",
+          "zh_tw": "à… près = 誤差約……；compris(es) = 包括；imparfait 表習慣。"
+        },
+        {
+          "fr": "Prendre l’annuaire téléphonique, tourner les pages au hasard, composer un numéro et faire des réservations en travestissant leurs voix. (…) Jouer au Mastermind et à la bataille navale. Lire ensemble un Tintin (…) allongés sur le lit de Nina. « Fini… » disaient Adrien et Étienne à l’unisson. Alors, et seulement quand les deux garçons avaient parlé, Nina tournait la page.",
+          "en": "Taking the phone book, turning the pages at random, dialling a number and making reservations while disguising their voices. (…) Playing Mastermind and Battleship. Reading a Tintin comic together (…) lying on Nina’s bed. “Finished…” Adrien and Étienne would say in unison. Then, and only when both boys had spoken, would Nina turn the page.",
+          "zh_tw": "au hasard = 隨機；composer un numéro = 撥號；en travestissant = 一邊改變聲音；à l’unisson = 異口同聲；avaient parlé 為過去完成式。"
+        },
+        {
+          "fr": "Ils adoraient se faire peur, se raconter des histoires, poser des boules puantes dans les allées des supermarchés, s’enregistrer pendant des heures sur la radiocassette, jouer aux animateurs radio et se réécouter en pouffant bêtement. Étienne était le leader, Nina le cœur et Adrien suivait. (…)",
+          "en": "They loved scaring each other, telling each other stories, putting stink bombs in supermarket aisles, recording themselves for hours on the cassette player, pretending to be radio presenters and listening to themselves again while giggling foolishly. Étienne was the leader, Nina the heart, and Adrien followed. (…)",
+          "zh_tw": "se faire peur = 互相嚇唬；pouffer = 噗哧笑；省略 était 使敘事簡潔。"
+        },
+        {
+          "fr": "Adrien et Étienne rentraient chez eux chacun de leur côté. Adrien pour lire ou repenser à ce qu’ils s’étaient dit. Étienne pour faire du skate ou regarder (…) la télé avec Louise, sa petite sœur. C’est Nina qui était leur trait d’union. Sans elle, Adrien et Étienne ne se voyaient pas. Ils étaient trois ou rien.",
+          "en": "Adrien and Étienne each went home separately. Adrien to read or think again about what they had said to one another. Étienne to skateboard or watch (…) television with Louise, his little sister. Nina was the link between them. Without her, Adrien and Étienne did not see each other. It was all three of them or nothing.",
+          "zh_tw": "chacun de leur côté = 各自；se dire quelque chose 的 se 是間接受詞，dit 不作配合；trait d’union = 連結；c’est…qui = 強調主詞。"
+        }
+      ],
+      "grammar_notes": [
+        "habitaient / passaient / riaient：imparfait 描述背景與習慣。",
+        "était parti / avaient parlé / s’étaient dit：plus-que-parfait 表示更早的過去。",
+        "se dire quelque chose：se 是 COI，所以 dit 不加 s。"
+      ],
+      "key_expressions": [
+        "à égale distance",
+        "au hasard",
+        "à l’unisson",
+        "chacun de son côté",
+        "le trait d’union"
+      ],
+      "key_grammar": [
+        "b1-u01-g01",
+        "b1-u01-g03"
+      ],
+      "translation_status": "full_text_translated",
+      "text_status": "checked_against_main_pages"
+    },
+    {
+      "id": "b1-u01-k",
+      "document_label": "K",
+      "title_fr": "Des amies de longue date",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "La journaliste : On va écouter une belle histoire, celle de Sophie et Élisabeth qui sont amies depuis près de cinquante ans. Elles se sont rencontrées à l’âge de quinze ans, à Nantes. Ensemble, elles ont tout vécu : les études, la colocation, les petits boulots, et puis les mariages, les enfants. Rien ne les a séparées, pas même la distance, puisque aujourd’hui elles ont la soixantaine et elles vivent sur deux continents différents. Sophie est à Paris et Élisabeth est à Los Angeles. Alors notre reporter, Raphaëlle Constant a organisé un appel sur WhatsApp pour les réunir toutes les deux. (...)",
+          "en": "La journaliste : We're going to listen to a lovely story, that of Sophie and Élisabeth, who have been friends for almost fifty years. They met at the age of fifteen in Nantes. Together they've experienced everything: their studies, sharing a flat, casual jobs, then marriages and children. Nothing has separated them, not even distance, since today they're in their sixties and live on two different continents. Sophie is in Paris and Élisabeth is in Los Angeles. So our reporter, Raphaëlle Constant, arranged a WhatsApp call to bring the two together. (…)",
+          "zh_tw": "La journaliste : depuis 指持續至今；avoir la soixantaine = 六十多歲；rien ne… = 沒有任何事。",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "Raphaëlle Constant : Sophie, Élisabeth, est-ce que vous pouvez nous raconter comment vous vous êtes rencontrées ?",
+          "en": "Raphaëlle Constant : Sophie, Élisabeth, can you tell us how you met?",
+          "zh_tw": "Raphaëlle Constant : 間接問句 comment vous vous êtes rencontrées 保留陳述語序。",
+          "speaker": "Raphaëlle Constant"
+        },
+        {
+          "fr": "Élisabeth : Nous allions à la même école. (...)",
+          "en": "Élisabeth : We went to the same school. (…)",
+          "zh_tw": "Élisabeth : imparfait 描述當時背景。",
+          "speaker": "Élisabeth"
+        },
+        {
+          "fr": "Raphaëlle Constant : Et est-ce qu’il y a eu un événement, quelque chose qui a scellé votre amitié ? (...)",
+          "en": "Raphaëlle Constant : And was there an event, something that sealed your friendship? (…)",
+          "zh_tw": "Raphaëlle Constant : sceller une amitié = 奠定友誼。",
+          "speaker": "Raphaëlle Constant"
+        },
+        {
+          "fr": "Élisabeth : La première minute où on s’est rencontrées en fait on s’est reconnues comme amies. C’est difficile à expliquer en fait, cette espèce d’attraction qu’on a eue toutes les deux l’une pour l’autre. C’était une attraction d’amitié, de différence de caractère, on était très complémentaires. Et ce côté d’écouter l’autre, de pouvoir répondre à l’autre avec sincérité. Ça c’était un grand sujet de rapprochement. (...)",
+          "en": "Élisabeth : From the very first minute we met, we recognized each other as friends. It's difficult to explain, really, this kind of attraction we both felt for each other. It was an attraction of friendship, of different personalities; we complemented each other very well. And there was this ability to listen to the other person and respond sincerely. That was a major factor in bringing us closer. (…)",
+          "zh_tw": "Élisabeth : l’une pour l’autre = 彼此；être complémentaires = 互補；le rapprochement = 關係拉近。",
+          "speaker": "Élisabeth"
+        },
+        {
+          "fr": "Raphaëlle Constant : Et à quels moments vous avez besoin de l’autre ? À quels moments vous sentez qu’il faut décrocher votre téléphone pour vous parler ?",
+          "en": "Raphaëlle Constant : And when do you need each other? At what times do you feel you need to pick up the phone to talk?",
+          "zh_tw": "Raphaëlle Constant : avoir besoin de l’autre；décrocher son téléphone = 拿起電話。",
+          "speaker": "Raphaëlle Constant"
+        },
+        {
+          "fr": "Sophie : Quand il y a de la joie pour la faire partager, quand il y a des peines ou des chagrins pour en parler et pour être épaulée. Puis pour partager le quotidien. On a des vies très différentes. Alors il y a des choses comme la jalousie qui n’ont jamais jamais été chez nous. Ce sont des sentiments qui (ne) nous ont jamais effleurées. Et au contraire, le fait de parler de tout : des maris, des familles, du travail, des enfants, des joies, des soucis, c’est permanent.",
+          "en": "Sophie : When there's joy, to share it; when there's pain or sorrow, to talk about it and receive support. Then, to share everyday life. We have very different lives. So things like jealousy have never, ever existed between us. These feelings have never even crossed our minds. On the contrary, talking about everything—husbands, families, work, children, joys and worries—is constant.",
+          "zh_tw": "Sophie : être épaulée = 獲得支持；effleurer = 掠過；au contraire = 相反。",
+          "speaker": "Sophie"
+        },
+        {
+          "fr": "Élisabeth : On a su parler de tout et donc il n’y a pas vraiment de tabous. C’est important d’avoir quelqu’un comme ça. C’est très important.",
+          "en": "Élisabeth : We've been able to talk about everything, so there aren't really any taboos. It's important to have someone like that. It's very important.",
+          "zh_tw": "Élisabeth : savoir + inf. = 懂得／能夠；un tabou = 禁忌。",
+          "speaker": "Élisabeth"
+        }
+      ],
+      "grammar_notes": [
+        "être amis depuis cinquante ans：從過去持續至今。",
+        "Rien ne les a séparées：rien 作主詞，les 為前置陰性複數 COD。",
+        "comment vous vous êtes rencontrées：間接疑問句用陳述語序。"
+      ],
+      "key_expressions": [
+        "avoir la soixantaine",
+        "sceller une amitié",
+        "être complémentaire",
+        "être épaulé",
+        "parler de tout",
+        "au contraire"
+      ],
+      "key_grammar": [
+        "b1-u01-g01",
+        "b1-u01-g02"
+      ],
+      "translation_status": "full_printed_transcript_translated",
+      "text_status": "checked_against_appendix"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "b1-u01-v001",
+      "category": "Les relations familiales et amicales",
+      "fr": "l’adolescence",
+      "en": "adolescence",
+      "zh_tw": "青春期",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u01-v002",
+      "category": "Les relations familiales et amicales",
+      "fr": "l’entourage",
+      "en": "social circle",
+      "zh_tw": "身邊親友",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u01-v003",
+      "category": "Les relations familiales et amicales",
+      "fr": "la fratrie",
+      "en": "siblings",
+      "zh_tw": "兄弟姊妹",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u01-v004",
+      "category": "Les relations familiales et amicales",
+      "fr": "le gendre",
+      "en": "son-in-law",
+      "zh_tw": "女婿",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u01-v005",
+      "category": "Les relations familiales et amicales",
+      "fr": "la belle-famille",
+      "en": "in-laws",
+      "zh_tw": "姻親",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u01-v006",
+      "category": "Les relations familiales et amicales",
+      "fr": "l’âme sœur",
+      "en": "soulmate",
+      "zh_tw": "靈魂伴侶",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u01-v007",
+      "category": "Les relations familiales et amicales",
+      "fr": "attachant(e)",
+      "en": "endearing",
+      "zh_tw": "討人喜愛的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "b1-u01-v008",
+      "category": "Les relations familiales et amicales",
+      "fr": "se fiancer",
+      "en": "to get engaged",
+      "zh_tw": "訂婚",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "b1-u01-v009",
+      "category": "Les relations familiales et amicales",
+      "fr": "épauler",
+      "en": "to support",
+      "zh_tw": "支持",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "b1-u01-v010",
+      "category": "Les relations familiales et amicales",
+      "fr": "le chagrin",
+      "en": "sorrow",
+      "zh_tw": "悲傷",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u01-v011",
+      "category": "Les relations familiales et amicales",
+      "fr": "la sincérité",
+      "en": "sincerity",
+      "zh_tw": "真誠",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u01-v012",
+      "category": "Les relations familiales et amicales",
+      "fr": "le rapprochement",
+      "en": "growing closer",
+      "zh_tw": "關係拉近",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u01-v013",
+      "category": "Les relations familiales et amicales",
+      "fr": "le/la pote",
+      "en": "mate, buddy",
+      "zh_tw": "朋友（口語）",
+      "part_of_speech": "noun",
+      "gender": "m/f"
+    },
+    {
+      "id": "b1-u01-v014",
+      "category": "Les relations familiales et amicales",
+      "fr": "rechigner",
+      "en": "to be reluctant",
+      "zh_tw": "不情願",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "b1-u01-v015",
+      "category": "Les relations familiales et amicales",
+      "fr": "l’enfance",
+      "en": "childhood",
+      "zh_tw": "童年",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u01-v016",
+      "category": "Les relations familiales et amicales",
+      "fr": "la génération",
+      "en": "generation",
+      "zh_tw": "世代",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u01-v017",
+      "category": "Les relations familiales et amicales",
+      "fr": "la maison de retraite",
+      "en": "retirement home",
+      "zh_tw": "養老院",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u01-v018",
+      "category": "Les relations familiales et amicales",
+      "fr": "le neveu",
+      "en": "nephew",
+      "zh_tw": "姪子、外甥",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u01-v019",
+      "category": "Les relations familiales et amicales",
+      "fr": "la nièce",
+      "en": "niece",
+      "zh_tw": "姪女、外甥女",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u01-v020",
+      "category": "Les relations familiales et amicales",
+      "fr": "l’aîné(e)",
+      "en": "eldest",
+      "zh_tw": "最年長的孩子",
+      "part_of_speech": "noun",
+      "gender": "m/f"
+    },
+    {
+      "id": "b1-u01-v021",
+      "category": "Les relations familiales et amicales",
+      "fr": "le divorce",
+      "en": "divorce",
+      "zh_tw": "離婚",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u01-v022",
+      "category": "Les relations familiales et amicales",
+      "fr": "la séparation",
+      "en": "separation, breakup",
+      "zh_tw": "分離、分手",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u01-v023",
+      "category": "Les relations familiales et amicales",
+      "fr": "la tribu",
+      "en": "tribe, extended family",
+      "zh_tw": "部落、大家族",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u01-v024",
+      "category": "Les relations familiales et amicales",
+      "fr": "la gazette",
+      "en": "newsletter",
+      "zh_tw": "小報、通訊",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u01-v025",
+      "category": "Les relations familiales et amicales",
+      "fr": "le destinataire",
+      "en": "recipient",
+      "zh_tw": "收件人",
+      "part_of_speech": "noun",
+      "gender": "m/f"
+    },
+    {
+      "id": "b1-u01-v026",
+      "category": "Les relations familiales et amicales",
+      "fr": "la cagnotte",
+      "en": "collection fund",
+      "zh_tw": "集資款",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u01-v027",
+      "category": "Les relations familiales et amicales",
+      "fr": "le parcours",
+      "en": "life or career path",
+      "zh_tw": "人生、職涯歷程",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u01-v028",
+      "category": "Les relations familiales et amicales",
+      "fr": "la peine",
+      "en": "sadness, distress",
+      "zh_tw": "傷心、痛苦",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u01-v029",
+      "category": "Les relations familiales et amicales",
+      "fr": "le souci",
+      "en": "worry",
+      "zh_tw": "煩惱",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u01-v030",
+      "category": "Les relations familiales et amicales",
+      "fr": "l’écoute",
+      "en": "listening",
+      "zh_tw": "傾聽",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u01-v031",
+      "category": "Les relations familiales et amicales",
+      "fr": "l’empathie",
+      "en": "empathy",
+      "zh_tw": "同理心",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u01-v032",
+      "category": "Les relations familiales et amicales",
+      "fr": "l’isolement",
+      "en": "isolation",
+      "zh_tw": "孤立",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u01-v033",
+      "category": "Les relations familiales et amicales",
+      "fr": "la jalousie",
+      "en": "jealousy",
+      "zh_tw": "嫉妒",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u01-v034",
+      "category": "Les relations familiales et amicales",
+      "fr": "le tabou",
+      "en": "taboo",
+      "zh_tw": "禁忌",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u01-v035",
+      "category": "Les relations familiales et amicales",
+      "fr": "la colocation",
+      "en": "shared accommodation",
+      "zh_tw": "合租",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u01-v036",
+      "category": "Les relations familiales et amicales",
+      "fr": "le petit boulot",
+      "en": "casual job",
+      "zh_tw": "打工、臨時工作",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u01-v037",
+      "category": "Les relations familiales et amicales",
+      "fr": "le congé maternité",
+      "en": "maternity leave",
+      "zh_tw": "產假",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u01-v038",
+      "category": "Les relations familiales et amicales",
+      "fr": "la sage-femme",
+      "en": "midwife",
+      "zh_tw": "助產師",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u01-v039",
+      "category": "Les relations familiales et amicales",
+      "fr": "le pédiatre",
+      "en": "paediatrician",
+      "zh_tw": "小兒科醫師",
+      "part_of_speech": "noun",
+      "gender": "m/f"
+    },
+    {
+      "id": "b1-u01-v040",
+      "category": "Les relations familiales et amicales",
+      "fr": "l’allaitement",
+      "en": "breastfeeding",
+      "zh_tw": "哺乳",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u01-v041",
+      "category": "Les relations familiales et amicales",
+      "fr": "la couche",
+      "en": "nappy, diaper",
+      "zh_tw": "尿布",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u01-v042",
+      "category": "Les relations familiales et amicales",
+      "fr": "le frein",
+      "en": "obstacle",
+      "zh_tw": "阻礙",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u01-v043",
+      "category": "Les relations familiales et amicales",
+      "fr": "la crédibilité",
+      "en": "credibility",
+      "zh_tw": "可信度",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u01-v044",
+      "category": "Les relations familiales et amicales",
+      "fr": "réconcilier",
+      "en": "to reconcile",
+      "zh_tw": "使和解",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "b1-u01-v045",
+      "category": "Les relations familiales et amicales",
+      "fr": "réconforter",
+      "en": "to comfort",
+      "zh_tw": "安慰",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "b1-u01-v046",
+      "category": "Les relations familiales et amicales",
+      "fr": "trahir",
+      "en": "to betray",
+      "zh_tw": "背叛",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "b1-u01-v047",
+      "category": "Les relations familiales et amicales",
+      "fr": "pouffer",
+      "en": "to giggle",
+      "zh_tw": "噗哧笑",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "b1-u01-v048",
+      "category": "Les relations familiales et amicales",
+      "fr": "ravi(e)",
+      "en": "delighted",
+      "zh_tw": "十分高興的",
+      "part_of_speech": "adjective"
+    },
+    {
+      "id": "b1-u01-v049",
+      "category": "Les relations familiales et amicales",
+      "fr": "complémentaire",
+      "en": "complementary",
+      "zh_tw": "互補的",
+      "part_of_speech": "adjective"
+    },
+    {
+      "id": "b1-u01-v050",
+      "category": "Les relations familiales et amicales",
+      "fr": "jaloux, jalouse",
+      "en": "jealous",
+      "zh_tw": "嫉妒的",
+      "part_of_speech": "adjective"
+    },
+    {
+      "id": "b1-u01-v051",
+      "category": "Les relations familiales et amicales",
+      "fr": "tendre",
+      "en": "affectionate, tender",
+      "zh_tw": "溫柔的",
+      "part_of_speech": "adjective"
+    },
+    {
+      "id": "b1-u01-v052",
+      "category": "Les relations familiales et amicales",
+      "fr": "réparateur, réparatrice",
+      "en": "restorative",
+      "zh_tw": "有恢復作用的",
+      "part_of_speech": "adjective"
+    },
+    {
+      "id": "b1-u01-v053",
+      "category": "Les relations familiales et amicales",
+      "fr": "centenaire",
+      "en": "century-old",
+      "zh_tw": "百年歷史的",
+      "part_of_speech": "adjective"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "b1-u01-e001",
+      "fr": "briser la glace",
+      "en": "to break the ice",
+      "zh_tw": "打破僵局",
+      "example": {
+        "fr": "Ce jeu aide à briser la glace.",
+        "en": "This game helps break the ice.",
+        "zh_tw": "這個遊戲有助於打破僵局。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u01-e002",
+      "fr": "remonter le moral",
+      "en": "to cheer someone up",
+      "zh_tw": "讓人振作",
+      "example": {
+        "fr": "Je voudrais lui remonter le moral.",
+        "en": "I would like to cheer them up.",
+        "zh_tw": "我想讓他振作。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u01-e003",
+      "fr": "se faire des amis",
+      "en": "to make friends",
+      "zh_tw": "交朋友",
+      "example": {
+        "fr": "Elle s’est fait des amis à Lyon.",
+        "en": "She made friends in Lyon.",
+        "zh_tw": "她在里昂交了朋友。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u01-e004",
+      "fr": "avoir du mal à",
+      "en": "to struggle to",
+      "zh_tw": "難以……",
+      "example": {
+        "fr": "J’ai du mal à comprendre ce texte.",
+        "en": "I struggle to understand this text.",
+        "zh_tw": "我很難理解這篇文章。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u01-e005",
+      "fr": "se remettre de",
+      "en": "to recover from",
+      "zh_tw": "從……恢復",
+      "example": {
+        "fr": "Elle se remet d’une rupture.",
+        "en": "She is getting over a breakup.",
+        "zh_tw": "她正在從分手中走出來。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u01-e006",
+      "fr": "être fleur bleue",
+      "en": "to be romantic or sentimental",
+      "zh_tw": "浪漫多情",
+      "example": {
+        "fr": "Il est un peu fleur bleue.",
+        "en": "He is a little sentimental.",
+        "zh_tw": "他有點浪漫多情。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u01-e007",
+      "fr": "prendre plaisir à",
+      "en": "to enjoy doing",
+      "zh_tw": "樂於……",
+      "example": {
+        "fr": "Je prends plaisir à apprendre le français.",
+        "en": "I enjoy learning French.",
+        "zh_tw": "我很享受學法文。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u01-e008",
+      "fr": "mettre en contact",
+      "en": "to put in touch",
+      "zh_tw": "牽線、介紹認識",
+      "example": {
+        "fr": "Je peux te mettre en contact avec elle.",
+        "en": "I can put you in touch with her.",
+        "zh_tw": "我可以介紹你們認識。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u01-e009",
+      "fr": "tendre la main à",
+      "en": "to reach out to",
+      "zh_tw": "向……伸出援手",
+      "example": {
+        "fr": "Elle tend la main aux nouveaux élèves.",
+        "en": "She reaches out to new students.",
+        "zh_tw": "她向新同學伸出援手。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u01-e010",
+      "fr": "se rendre compte de",
+      "en": "to realize",
+      "zh_tw": "意識到",
+      "example": {
+        "fr": "Je me rends compte de mon erreur.",
+        "en": "I realize my mistake.",
+        "zh_tw": "我意識到自己的錯誤。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u01-e011",
+      "fr": "être mis de côté",
+      "en": "to be left out",
+      "zh_tw": "被排擠",
+      "example": {
+        "fr": "Il a peur d’être mis de côté.",
+        "en": "He is afraid of being left out.",
+        "zh_tw": "他害怕被排擠。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u01-e012",
+      "fr": "avoir des nouvelles de",
+      "en": "to hear from",
+      "zh_tw": "收到……的消息",
+      "example": {
+        "fr": "J’ai des nouvelles de mon frère.",
+        "en": "I have news from my brother.",
+        "zh_tw": "我有我哥哥的近況。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u01-e013",
+      "fr": "se reposer sur",
+      "en": "to rely on",
+      "zh_tw": "依靠",
+      "example": {
+        "fr": "Je peux me reposer sur mes amis.",
+        "en": "I can rely on my friends.",
+        "zh_tw": "我可以依靠朋友。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u01-e014",
+      "fr": "à vrai dire",
+      "en": "to tell the truth",
+      "zh_tw": "說實話",
+      "example": {
+        "fr": "À vrai dire, je préfère rester ici.",
+        "en": "To tell the truth, I would rather stay here.",
+        "zh_tw": "說實話，我比較想留在這裡。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u01-e015",
+      "fr": "à l’unisson",
+      "en": "in unison",
+      "zh_tw": "異口同聲",
+      "example": {
+        "fr": "Ils ont répondu à l’unisson.",
+        "en": "They answered in unison.",
+        "zh_tw": "他們異口同聲地回答。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u01-e016",
+      "fr": "avoir lieu",
+      "en": "to take place",
+      "zh_tw": "舉行",
+      "example": {
+        "fr": "La fête aura lieu samedi.",
+        "en": "The party will take place on Saturday.",
+        "zh_tw": "派對將於週六舉辦。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u01-e017",
+      "fr": "voir le jour",
+      "en": "to come into being",
+      "zh_tw": "問世、實現",
+      "example": {
+        "fr": "Ce projet a vu le jour en juin.",
+        "en": "This project came into being in June.",
+        "zh_tw": "這個計畫在六月誕生。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u01-e018",
+      "fr": "au cas par cas",
+      "en": "on a case-by-case basis",
+      "zh_tw": "視個別情況",
+      "example": {
+        "fr": "On examine les demandes au cas par cas.",
+        "en": "We consider requests on a case-by-case basis.",
+        "zh_tw": "我們個別審查申請。"
+      },
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "communication": [
+    {
+      "id": "b1-u01-c01",
+      "function_fr": "Décrire et caractériser des personnes",
+      "function_zh_tw": "描述人物",
+      "patterns": [
+        {
+          "fr": "Elle a beaucoup de qualités.",
+          "en": "She has many good qualities.",
+          "zh_tw": "她有許多優點。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u01-c02",
+      "function_fr": "Raconter des événements passés",
+      "function_zh_tw": "敘述過往",
+      "patterns": [
+        {
+          "fr": "À l’époque, nous habitions à Lille.",
+          "en": "At the time, we lived in Lille.",
+          "zh_tw": "當時我們住在里爾。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u01-c03",
+      "function_fr": "Parler de ses goûts",
+      "function_zh_tw": "描述喜好",
+      "patterns": [
+        {
+          "fr": "Je suis fan de cette série.",
+          "en": "I am a fan of this series.",
+          "zh_tw": "我很喜歡這部影集。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u01-c04",
+      "function_fr": "Décrire une relation amicale",
+      "function_zh_tw": "描述友誼",
+      "patterns": [
+        {
+          "fr": "On peut parler de tout.",
+          "en": "We can talk about anything.",
+          "zh_tw": "我們什麼都能聊。"
+        }
+      ]
+    }
+  ]
+}

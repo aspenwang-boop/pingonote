@@ -45,3 +45,11 @@
 - 課本閱讀新增／修改時維護 `readings[].focus_pairs`：每個原始 `pairs` 段落對應一組 `[[法文短句, 英文短句], ...]`，按語意逐句或固定片語對齊，不使用整段高光。每組各語言直接串接須與原 pairs 的文字、空白、標點完全一致；build 會驗證。
 - 保留原段落與文章 ID、順序，並同步更新 segments、pairs、focus_pairs。手動畫筆依外層段落及字元位置儲存，不要因細分高光而重新編號原段落。法英原文及中文譯文完整保留。
 - 畫筆／橡皮擦為課本共用功能，橄欖綠及淺灰色，儲存於獨立的 annotations.v1 命名空間。閱讀同步高光、已讀進度與單字／文法 Focus 各自獨立；新增 B1/B2 同樣沿用。
+
+
+## Édito B1
+
+- B1 已收錄 12 個單元。專屬對話命名為 `Édito B1 · UNIT XX · 單元名稱`，只編輯對應的 `manuels/b1/unit-XX/lesson.json`，`unit_id` 沿用 "01" 至 "12"；不要修改 A2 同號單元。
+- 沿用既有短句精讀規則，同時維護 segments、pairs、focus_pairs；完整保留法英原文、中文輔助資料、來源 ID、translation_status、text_status。來源中中文可能是註解，不能冒稱已完整校對的全文譯文。
+- `source.json` 與 `manuels/sources/Edito_B1_12_units.zip` 是來源備份，不覆寫。修改後執行根目錄 `python3 parcours/build.py`，確認 B1 首頁入口、相鄰導覽、法英同步高光與文法字色。
+- 課本 B1 首頁是 `index.html?mode=textbooks&level=b1#textbooks-title`；標記命名空間為 `textbook-b1-unit-XX`。

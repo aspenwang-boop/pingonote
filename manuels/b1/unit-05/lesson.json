@@ -1,0 +1,2735 @@
+{
+  "schema_version": "1.0.0",
+  "unit_id": "05",
+  "title_fr": "Mondes urbains",
+  "level": "B1",
+  "learning_objectives": [
+    "描述活動",
+    "描述社會新聞",
+    "抱怨"
+  ],
+  "grammar": [
+    {
+      "id": "b1-u05-g01",
+      "title_fr": "Le passif",
+      "title_en": "Passive voice",
+      "title_zh_tw": "被動語態",
+      "explanation_zh_tw": "將原本直接受詞變成主詞，強調結果而不是動作者；只有有直接受詞的動詞能作此類被動。",
+      "rules": [
+        {
+          "pattern": "sujet patient + être au temps voulu + participe passé (+ par + agent)",
+          "explanation_zh_tw": "將原本直接受詞變成主詞，強調結果而不是動作者；只有有直接受詞的動詞能作此類被動。"
+        },
+        {
+          "pattern": "est construit / a été construit / sera construit",
+          "explanation_zh_tw": "être 保持原動詞時態；分詞與新主詞性數配合。"
+        },
+        {
+          "pattern": "agent facultatif",
+          "explanation_zh_tw": "若行動者不重要或未知可省略 par；原文教材建議原主詞是人稱代名詞時省略。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "La mairie construit une école. → Une école est construite par la mairie.",
+          "en": "The city hall is building a school. → A school is being built by the city hall.",
+          "zh_tw": "市政府興建學校。→ 學校由市政府興建。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "est"
+            },
+            {
+              "kind": "form",
+              "text": "construite"
+            },
+            {
+              "kind": "structure",
+              "text": "par"
+            }
+          ]
+        },
+        {
+          "fr": "Les rues ont été fermées.",
+          "en": "The streets were closed.",
+          "zh_tw": "街道已封閉。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "ont été"
+            },
+            {
+              "kind": "form",
+              "text": "fermées"
+            }
+          ]
+        },
+        {
+          "fr": "Le musée sera rénové.",
+          "en": "The museum will be renovated.",
+          "zh_tw": "博物館將翻修。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "sera"
+            },
+            {
+              "kind": "form",
+              "text": "rénové"
+            }
+          ]
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "La maison a été vendu.",
+          "correct": "La maison a été vendue.",
+          "why_zh_tw": "被動分詞與陰性主詞配合。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u05-g02",
+      "title_fr": "La place de l’adjectif",
+      "title_en": "Adjective placement",
+      "title_zh_tw": "形容詞位置",
+      "explanation_zh_tw": "多數形容詞在名詞後，尤其顏色、國籍、形狀。",
+      "rules": [
+        {
+          "pattern": "nom + adjectif",
+          "explanation_zh_tw": "多數形容詞在名詞後，尤其顏色、國籍、形狀。"
+        },
+        {
+          "pattern": "beau, bon, joli, petit, grand, jeune, vieux, nouveau, autre, même + nom",
+          "explanation_zh_tw": "常見短形容詞在名詞前。"
+        },
+        {
+          "pattern": "ancien, propre, grand, cher, curieux…",
+          "explanation_zh_tw": "位置可能改變意思：ancien professeur 前任老師 / professeur ancien 資歷久的老師；ma propre voiture 自己的車 / voiture propre 乾淨的車。"
+        },
+        {
+          "pattern": "la semaine prochaine / la prochaine visite ; des → de + adjectif pluriel",
+          "explanation_zh_tw": "時間表達中的 prochain/dernier 在名詞後，其他情境常在前；複數前置形容詞通常 des 改 de。"
+        },
+        {
+          "pattern": "un ancien hôtel / un hôtel ancien",
+          "explanation_zh_tw": "部分形容詞因位置而變義：ancien 在名詞前通常指以前的身分或用途，名詞後指年代久遠。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "C’est une belle maison blanche.",
+          "en": "It is a beautiful white house.",
+          "zh_tw": "這是一棟美麗的白房子。",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "belle"
+            },
+            {
+              "kind": "form",
+              "text": "blanche"
+            }
+          ]
+        },
+        {
+          "fr": "J’ai vu de beaux monuments.",
+          "en": "I saw beautiful monuments.",
+          "zh_tw": "我看到漂亮的古蹟。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "de"
+            },
+            {
+              "kind": "form",
+              "text": "beaux"
+            }
+          ]
+        },
+        {
+          "fr": "Mon ancien collègue habite ici.",
+          "en": "My former colleague lives here.",
+          "zh_tw": "我前同事住這裡。",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "ancien"
+            }
+          ]
+        },
+        {
+          "fr": "C’est un ancien cinéma, pas un cinéma ancien.",
+          "en": "It is a former cinema, not an old cinema.",
+          "zh_tw": "它以前是電影院，而不是一間古老的電影院。",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "ancien"
+            },
+            {
+              "kind": "form",
+              "text": "ancien"
+            }
+          ]
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Des beaux bâtiments.",
+          "correct": "De beaux bâtiments.",
+          "why_zh_tw": "複數名詞前有形容詞，通常 des 改 de。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u05-g03",
+      "title_fr": "La nominalisation de l’adjectif",
+      "title_en": "Nominalisation of adjectives",
+      "title_zh_tw": "形容詞名詞化",
+      "explanation_zh_tw": "將形容詞所描述的性質變成名詞，常用於較正式的表達。",
+      "rules": [
+        {
+          "pattern": "adjectif → nom",
+          "explanation_zh_tw": "將形容詞所描述的性質變成名詞，常用於較正式的表達。"
+        },
+        {
+          "pattern": "-té/-ité, -eur, -ise, -ance/-ence, -esse, -itude, -tion, -ie, -erie",
+          "explanation_zh_tw": "常見名詞：bonté, activité, lenteur, franchise, tolérance, intelligence, gentillesse, exactitude, concentration, diplomatie, drôlerie。多為陰性，但有例外。"
+        },
+        {
+          "pattern": "adjectif → nom : -té, -ité, -esse, -eur, -ance, -ence",
+          "explanation_zh_tw": "形容詞可透過不同字尾變成抽象名詞，形式需逐詞記憶；不是每個字都能自由換字尾。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Cette rue est calme. → J’apprécie le calme de cette rue.",
+          "en": "This street is quiet. → I appreciate the quietness of this street.",
+          "zh_tw": "我喜歡這條街的寧靜。",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "calme"
+            },
+            {
+              "kind": "structure",
+              "text": "le"
+            },
+            {
+              "kind": "form",
+              "text": "calme"
+            }
+          ]
+        },
+        {
+          "fr": "La lenteur des transports pose problème.",
+          "en": "The slowness of transport is a problem.",
+          "zh_tw": "交通緩慢造成問題。",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "lenteur"
+            }
+          ]
+        },
+        {
+          "fr": "Son honnêteté est appréciée.",
+          "en": "His honesty is appreciated.",
+          "zh_tw": "他的誠實受到欣賞。",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "honnêteté"
+            }
+          ]
+        },
+        {
+          "fr": "La beauté du quartier attire les visiteurs.",
+          "en": "The beauty of the neighborhood attracts visitors.",
+          "zh_tw": "街區之美吸引訪客。",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "beauté"
+            }
+          ]
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "La lenteté.",
+          "correct": "La lenteur.",
+          "why_zh_tw": "名詞字尾不能一律套用 -té，應記住搭配。"
+        }
+      ]
+    }
+  ],
+  "readings": [
+    {
+      "id": "b1-u05-a",
+      "document_label": "A",
+      "title_fr": "Le chant des villes",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Je m’attache aux pulsations des villes\nÀ leur existence mouvementée\nJe respire dans leurs espaces verts\nJe me glisse dans leurs ruelles\nJ’écoute leurs peuples de partout\nJ’ai aimé les cités\nLe Caire ou bien Paris\nElles retentissent dans mes veines\nMe collent à la peau\nJe ne pourrai me passer\nD’être foncièrement :\nUrbaine.\nAndrée Chedid, Le Printemps des Poètes, 2006",
+          "en": "I am drawn to the pulsations of cities\nTo their eventful existence\nI breathe in their green spaces\nI slip into their narrow streets\nI listen to their peoples from everywhere\nI have loved cities\nCairo or Paris\nThey resonate in my veins\nCling to my skin\nI could not do without\nBeing fundamentally\nUrban. Andrée Chedid, Le Printemps des Poètes, 2006.",
+          "zh_tw": "詩人以脈搏、血管與皮膚形容城市已成為自身的一部分；se passer de＝沒有……也能過活。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread",
+      "pairs": [
+        [
+          "Je m’attache aux pulsations des villes\nÀ leur existence mouvementée\nJe respire dans leurs espaces verts\nJe me glisse dans leurs ruelles\nJ’écoute leurs peuples de partout\nJ’ai aimé les cités\nLe Caire ou bien Paris\nElles retentissent dans mes veines\nMe collent à la peau\nJe ne pourrai me passer\nD’être foncièrement :\nUrbaine.\nAndrée Chedid, Le Printemps des Poètes, 2006",
+          "I am drawn to the pulsations of cities\nTo their eventful existence\nI breathe in their green spaces\nI slip into their narrow streets\nI listen to their peoples from everywhere\nI have loved cities\nCairo or Paris\nThey resonate in my veins\nCling to my skin\nI could not do without\nBeing fundamentally\nUrban. Andrée Chedid, Le Printemps des Poètes, 2006."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Je m’attache aux pulsations des villes\nÀ leur existence mouvementée\nJe respire dans leurs espaces verts\nJe me glisse dans leurs ruelles\nJ’écoute leurs peuples de partout\nJ’ai aimé les cités\nLe Caire ou bien Paris\nElles retentissent dans mes veines\nMe collent à la peau\nJe ne pourrai me passer\nD’être foncièrement :\nUrbaine.\n",
+            "I am drawn to the pulsations of cities\nTo their eventful existence\nI breathe in their green spaces\nI slip into their narrow streets\nI listen to their peoples from everywhere\nI have loved cities\nCairo or Paris\nThey resonate in my veins\nCling to my skin\nI could not do without\nBeing fundamentally\nUrban. "
+          ],
+          [
+            "Andrée Chedid, Le Printemps des Poètes, 2006",
+            "Andrée Chedid, Le Printemps des Poètes, 2006."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u05-b",
+      "document_label": "B",
+      "title_fr": "Exploration urbaine",
+      "type": "video_transcript",
+      "segments": [
+        {
+          "fr": "Gilles Bouleau : Voici à présent un autre rêve d’enfant : partir à la découverte de châteaux ou d’églises abandonnés. Le sentiment d’être un explorateur, un vrai, sans partir au bout du monde. On appelle ça l’urbex, l’exploration urbaine. Romain Goichon et Régis Rouanet ont joué aux Indiana Jones dans la région de Toulouse et dans le Gers.",
+          "en": "Gilles Bouleau : Here is another childhood dream: setting off to discover abandoned castles or churches. The feeling of being a real explorer without going to the other side of the world. It's called urbex, urban exploration. Romain Goichon and Régis Rouanet played Indiana Jones in the Toulouse region and in Gers.",
+          "zh_tw": "Gilles Bouleau : 介紹城市探險（urbex）：探索廢棄建築。",
+          "speaker": "Gilles Bouleau"
+        },
+        {
+          "fr": "Romain : Ah là, ça glisse.",
+          "en": "Romain : Oh, it's slippery here.",
+          "zh_tw": "Romain : 這裡很滑。",
+          "speaker": "Romain"
+        },
+        {
+          "fr": "Voix off : Quand les chemins ne sont pas balisés, et que la végétation a dissimulé un mastodonte de pierres devenu presque invisible, il faut la détermination de ces explorateurs d’un nouveau genre pour atteindre son objectif.",
+          "en": "Voix off : When paths are not marked and vegetation has concealed a huge stone structure that has become almost invisible, it takes the determination of these new kinds of explorers to reach their goal.",
+          "zh_tw": "Voix off : 道路不明、建築被植物遮蔽，需要探險者的決心。",
+          "speaker": "Voix off"
+        },
+        {
+          "fr": "Romain : Donc là, l’accès VIP.",
+          "en": "Romain : So here, VIP access.",
+          "zh_tw": "Romain : 這裡就是貴賓入口。",
+          "speaker": "Romain"
+        },
+        {
+          "fr": "Voix off : Situé dans le Gers, ce château du XIVe siècle appartient depuis 1990 à un propriétaire anglais qui le laisse à l’abandon. Un morceau de choix pour Nicolas et Romain, adeptes de l’urbex, soit exploration urbaine. La pratique date du début des années 1980, elle consiste à visiter toute bâtisse abandonnée sans commettre la moindre effraction : une fenêtre déjà ouverte ou l’absence de clôture.",
+          "en": "Voix off : Located in Gers, this 14th-century castle has belonged since 1990 to an English owner who has left it abandoned. A prime find for Nicolas and Romain, enthusiasts of urbex, or urban exploration. The practice dates from the early 1980s and consists of visiting abandoned buildings without committing any break-in: an already open window or the absence of a fence.",
+          "zh_tw": "這座十四世紀城堡自1990年被擱置；urbex 的原則是不破壞或強行闖入。",
+          "speaker": "Voix off"
+        },
+        {
+          "fr": "Romain : Alors la règle d’éthique c’est de ne pas casser évidemment, donc on (ne) casse jamais les entrées, je vous l’ai dit, si aujourd’hui c’était fermé, on aurait fait demi-tour tout simplement.",
+          "en": "Romain : The ethical rule is obviously not to break anything. So we never break entrances; as I told you, if it had been closed today, we would simply have turned back.",
+          "zh_tw": "Romain : 道德原則是不破壞，入口若關閉就折返。",
+          "speaker": "Romain"
+        },
+        {
+          "fr": "Voix off : Place désormais aux découvertes et dans ces lieux oubliés, elles sont parfois dignes d’Indiana Jones.",
+          "en": "Voix off : Now it's time for discoveries, and in these forgotten places they are sometimes worthy of Indiana Jones.",
+          "zh_tw": "Voix off : 被遺忘的地方有時藏著令人驚奇的發現。",
+          "speaker": "Voix off"
+        },
+        {
+          "fr": "Nicolas : Là, il y a la date avec le nom du sculpteur. Donc on voit que ça date de 1897.",
+          "en": "Nicolas : There is the date with the sculptor's name. So we can see it dates back to 1897.",
+          "zh_tw": "Nicolas : 看到雕刻家名字和1897年的日期。",
+          "speaker": "Nicolas"
+        },
+        {
+          "fr": "Romain : Des années que ça (n’)a pas été découvert ou observé, en tout cas pas par les personnes lambda, et puis on se dit bah voilà c’est là et puis ça pourrit, en silence on va dire. Si dans cinq ans le château s’effondre, ça, ça sera là-dessous et ce sera terminé quoi.",
+          "en": "Romain : It hasn't been discovered or observed for years, at least not by ordinary people. And you think, there it is, rotting away in silence, so to speak. If the castle collapses in five years, this will be underneath it and that will be the end of it.",
+          "zh_tw": "Romain : 無人關注的物件默默腐朽；城堡若倒塌就可能永遠消失。",
+          "speaker": "Romain"
+        },
+        {
+          "fr": "Voix off : Il y a encore quelques décennies, cette salle étalait son luxe. Classé monument historique, le château n’échappe pourtant pas à l’abandon. Nicolas et Romain sont passionnés d’architecture, d’histoire. Pour eux, ces visites clandestines, c’est le dernier souffle de ces lieux qui n’attendent plus personne.",
+          "en": "Voix off : Just a few decades ago, this room displayed its luxury. Although listed as a historic monument, the castle has not escaped abandonment. Nicolas and Romain are passionate about architecture and history. For them, these clandestine visits are the last breath of places that no longer await anyone.",
+          "zh_tw": "Voix off : 歷史古蹟仍可能被廢棄；兩人熱愛建築與歷史，記錄遺址最後的樣貌。",
+          "speaker": "Voix off"
+        },
+        {
+          "fr": "Romain : Peu importe le lieu qu’on visite, que ce soit de l’industriel ou même des châteaux, on aime aussi prendre la photo mais aussi s’intéresser au lieu en lui-même. Et on sait que ce château a servi de stockage pour les œuvres du Louvre sur la partie égyptienne pendant la Seconde Guerre mondiale. Du jour au lendemain en fait, le château peut disparaître. On vit vraiment la visite comme étant potentiellement la dernière. TF1, INA, 28/06/2022",
+          "en": "Romain : Whatever place we visit, whether industrial sites or castles, we like taking photos but also learning about the place itself. We know this castle was used to store works from the Louvre's Egyptian collection during the Second World War. From one day to the next, the castle could disappear. We really experience the visit as potentially the last one. (TF1, INA, 28 June 2022)",
+          "zh_tw": "Romain : 他們不只拍照，也研究建築歷史；這座城堡曾在二戰儲藏羅浮宮埃及藏品，每次拜訪都可能是最後一次。",
+          "speaker": "Romain"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread",
+      "pairs": [
+        [
+          "Gilles Bouleau : Voici à présent un autre rêve d’enfant : partir à la découverte de châteaux ou d’églises abandonnés. Le sentiment d’être un explorateur, un vrai, sans partir au bout du monde. On appelle ça l’urbex, l’exploration urbaine. Romain Goichon et Régis Rouanet ont joué aux Indiana Jones dans la région de Toulouse et dans le Gers.",
+          "Gilles Bouleau : Here is another childhood dream: setting off to discover abandoned castles or churches. The feeling of being a real explorer without going to the other side of the world. It's called urbex, urban exploration. Romain Goichon and Régis Rouanet played Indiana Jones in the Toulouse region and in Gers."
+        ],
+        [
+          "Romain : Ah là, ça glisse.",
+          "Romain : Oh, it's slippery here."
+        ],
+        [
+          "Voix off : Quand les chemins ne sont pas balisés, et que la végétation a dissimulé un mastodonte de pierres devenu presque invisible, il faut la détermination de ces explorateurs d’un nouveau genre pour atteindre son objectif.",
+          "Voix off : When paths are not marked and vegetation has concealed a huge stone structure that has become almost invisible, it takes the determination of these new kinds of explorers to reach their goal."
+        ],
+        [
+          "Romain : Donc là, l’accès VIP.",
+          "Romain : So here, VIP access."
+        ],
+        [
+          "Voix off : Situé dans le Gers, ce château du XIVe siècle appartient depuis 1990 à un propriétaire anglais qui le laisse à l’abandon. Un morceau de choix pour Nicolas et Romain, adeptes de l’urbex, soit exploration urbaine. La pratique date du début des années 1980, elle consiste à visiter toute bâtisse abandonnée sans commettre la moindre effraction : une fenêtre déjà ouverte ou l’absence de clôture.",
+          "Voix off : Located in Gers, this 14th-century castle has belonged since 1990 to an English owner who has left it abandoned. A prime find for Nicolas and Romain, enthusiasts of urbex, or urban exploration. The practice dates from the early 1980s and consists of visiting abandoned buildings without committing any break-in: an already open window or the absence of a fence."
+        ],
+        [
+          "Romain : Alors la règle d’éthique c’est de ne pas casser évidemment, donc on (ne) casse jamais les entrées, je vous l’ai dit, si aujourd’hui c’était fermé, on aurait fait demi-tour tout simplement.",
+          "Romain : The ethical rule is obviously not to break anything. So we never break entrances; as I told you, if it had been closed today, we would simply have turned back."
+        ],
+        [
+          "Voix off : Place désormais aux découvertes et dans ces lieux oubliés, elles sont parfois dignes d’Indiana Jones.",
+          "Voix off : Now it's time for discoveries, and in these forgotten places they are sometimes worthy of Indiana Jones."
+        ],
+        [
+          "Nicolas : Là, il y a la date avec le nom du sculpteur. Donc on voit que ça date de 1897.",
+          "Nicolas : There is the date with the sculptor's name. So we can see it dates back to 1897."
+        ],
+        [
+          "Romain : Des années que ça (n’)a pas été découvert ou observé, en tout cas pas par les personnes lambda, et puis on se dit bah voilà c’est là et puis ça pourrit, en silence on va dire. Si dans cinq ans le château s’effondre, ça, ça sera là-dessous et ce sera terminé quoi.",
+          "Romain : It hasn't been discovered or observed for years, at least not by ordinary people. And you think, there it is, rotting away in silence, so to speak. If the castle collapses in five years, this will be underneath it and that will be the end of it."
+        ],
+        [
+          "Voix off : Il y a encore quelques décennies, cette salle étalait son luxe. Classé monument historique, le château n’échappe pourtant pas à l’abandon. Nicolas et Romain sont passionnés d’architecture, d’histoire. Pour eux, ces visites clandestines, c’est le dernier souffle de ces lieux qui n’attendent plus personne.",
+          "Voix off : Just a few decades ago, this room displayed its luxury. Although listed as a historic monument, the castle has not escaped abandonment. Nicolas and Romain are passionate about architecture and history. For them, these clandestine visits are the last breath of places that no longer await anyone."
+        ],
+        [
+          "Romain : Peu importe le lieu qu’on visite, que ce soit de l’industriel ou même des châteaux, on aime aussi prendre la photo mais aussi s’intéresser au lieu en lui-même. Et on sait que ce château a servi de stockage pour les œuvres du Louvre sur la partie égyptienne pendant la Seconde Guerre mondiale. Du jour au lendemain en fait, le château peut disparaître. On vit vraiment la visite comme étant potentiellement la dernière. TF1, INA, 28/06/2022",
+          "Romain : Whatever place we visit, whether industrial sites or castles, we like taking photos but also learning about the place itself. We know this castle was used to store works from the Louvre's Egyptian collection during the Second World War. From one day to the next, the castle could disappear. We really experience the visit as potentially the last one. (TF1, INA, 28 June 2022)"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Gilles Bouleau : Voici à présent un autre rêve d’enfant : partir à la découverte de châteaux ou d’églises abandonnés. ",
+            "Gilles Bouleau : Here is another childhood dream: setting off to discover abandoned castles or churches. "
+          ],
+          [
+            "Le sentiment d’être un explorateur, un vrai, sans partir au bout du monde. ",
+            "The feeling of being a real explorer without going to the other side of the world. "
+          ],
+          [
+            "On appelle ça l’urbex, l’exploration urbaine. ",
+            "It's called urbex, urban exploration. "
+          ],
+          [
+            "Romain Goichon et Régis Rouanet ont joué aux Indiana Jones dans la région de Toulouse et dans le Gers.",
+            "Romain Goichon and Régis Rouanet played Indiana Jones in the Toulouse region and in Gers."
+          ]
+        ],
+        [
+          [
+            "Romain : Ah là, ça glisse.",
+            "Romain : Oh, it's slippery here."
+          ]
+        ],
+        [
+          [
+            "Voix off : Quand les chemins ne sont pas balisés, et que la végétation a dissimulé un mastodonte de pierres devenu presque invisible, il faut la détermination de ces explorateurs d’un nouveau genre pour atteindre son objectif.",
+            "Voix off : When paths are not marked and vegetation has concealed a huge stone structure that has become almost invisible, it takes the determination of these new kinds of explorers to reach their goal."
+          ]
+        ],
+        [
+          [
+            "Romain : Donc là, l’accès VIP.",
+            "Romain : So here, VIP access."
+          ]
+        ],
+        [
+          [
+            "Voix off : Situé dans le Gers, ce château du XIVe siècle appartient depuis 1990 à un propriétaire anglais qui le laisse à l’abandon. ",
+            "Voix off : Located in Gers, this 14th-century castle has belonged since 1990 to an English owner who has left it abandoned. "
+          ],
+          [
+            "Un morceau de choix pour Nicolas et Romain, adeptes de l’urbex, soit exploration urbaine. ",
+            "A prime find for Nicolas and Romain, enthusiasts of urbex, or urban exploration. "
+          ],
+          [
+            "La pratique date du début des années 1980, elle consiste à visiter toute bâtisse abandonnée sans commettre la moindre effraction : une fenêtre déjà ouverte ou l’absence de clôture.",
+            "The practice dates from the early 1980s and consists of visiting abandoned buildings without committing any break-in: an already open window or the absence of a fence."
+          ]
+        ],
+        [
+          [
+            "Romain : Alors la règle d’éthique c’est de ne pas casser évidemment, ",
+            "Romain : The ethical rule is obviously not to break anything. "
+          ],
+          [
+            "donc on (ne) casse jamais les entrées, ",
+            "So we never break entrances; "
+          ],
+          [
+            "je vous l’ai dit, si aujourd’hui c’était fermé, on aurait fait demi-tour tout simplement.",
+            "as I told you, if it had been closed today, we would simply have turned back."
+          ]
+        ],
+        [
+          [
+            "Voix off : Place désormais aux découvertes et dans ces lieux oubliés, elles sont parfois dignes d’Indiana Jones.",
+            "Voix off : Now it's time for discoveries, and in these forgotten places they are sometimes worthy of Indiana Jones."
+          ]
+        ],
+        [
+          [
+            "Nicolas : Là, il y a la date avec le nom du sculpteur. ",
+            "Nicolas : There is the date with the sculptor's name. "
+          ],
+          [
+            "Donc on voit que ça date de 1897.",
+            "So we can see it dates back to 1897."
+          ]
+        ],
+        [
+          [
+            "Romain : Des années que ça (n’)a pas été découvert ou observé, en tout cas pas par les personnes lambda, ",
+            "Romain : It hasn't been discovered or observed for years, at least not by ordinary people. "
+          ],
+          [
+            "et puis on se dit bah voilà c’est là et puis ça pourrit, en silence on va dire. ",
+            "And you think, there it is, rotting away in silence, so to speak. "
+          ],
+          [
+            "Si dans cinq ans le château s’effondre, ça, ça sera là-dessous et ce sera terminé quoi.",
+            "If the castle collapses in five years, this will be underneath it and that will be the end of it."
+          ]
+        ],
+        [
+          [
+            "Voix off : Il y a encore quelques décennies, cette salle étalait son luxe. ",
+            "Voix off : Just a few decades ago, this room displayed its luxury. "
+          ],
+          [
+            "Classé monument historique, le château n’échappe pourtant pas à l’abandon. ",
+            "Although listed as a historic monument, the castle has not escaped abandonment. "
+          ],
+          [
+            "Nicolas et Romain sont passionnés d’architecture, d’histoire. ",
+            "Nicolas and Romain are passionate about architecture and history. "
+          ],
+          [
+            "Pour eux, ces visites clandestines, c’est le dernier souffle de ces lieux qui n’attendent plus personne.",
+            "For them, these clandestine visits are the last breath of places that no longer await anyone."
+          ]
+        ],
+        [
+          [
+            "Romain : Peu importe le lieu qu’on visite, que ce soit de l’industriel ou même des châteaux, on aime aussi prendre la photo mais aussi s’intéresser au lieu en lui-même. ",
+            "Romain : Whatever place we visit, whether industrial sites or castles, we like taking photos but also learning about the place itself. "
+          ],
+          [
+            "Et on sait que ce château a servi de stockage pour les œuvres du Louvre sur la partie égyptienne pendant la Seconde Guerre mondiale. ",
+            "We know this castle was used to store works from the Louvre's Egyptian collection during the Second World War. "
+          ],
+          [
+            "Du jour au lendemain en fait, le château peut disparaître. ",
+            "From one day to the next, the castle could disappear. "
+          ],
+          [
+            "On vit vraiment la visite comme étant potentiellement la dernière. ",
+            "We really experience the visit as potentially the last one. "
+          ],
+          [
+            "TF1, INA, 28/06/2022",
+            "(TF1, INA, 28 June 2022)"
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Gilles Bouleau",
+          "Romain",
+          "Voix off",
+          "Nicolas"
+        ],
+        "en": [
+          "Gilles Bouleau",
+          "Romain",
+          "Voix off",
+          "Nicolas"
+        ]
+      }
+    },
+    {
+      "id": "b1-u05-c",
+      "document_label": "C",
+      "title_fr": "Strasbourg : Spider-Man arrêté par la police",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Quatre jeunes déguisés en Spider-Man ont escaladé la cathédrale de Strasbourg dans la nuit de lundi à mardi. La police et les pompiers sont intervenus pour les faire redescendre. C’est dans la nuit de lundi à mardi que la police a été alertée par une habitante qui avait vu des lampes torches sur les hauteurs de la cathédrale de Strasbourg. Quatre jeunes, tous majeurs, âgés de 21 à 27 ans, déguisés en Spider-Man, ont pris l’initiative, vers une heure du matin, d’escalader à mains nues l’édifice, selon une information de France Bleu.",
+          "en": "Four young people dressed as Spider-Man climbed Strasbourg Cathedral on Monday night into Tuesday. Police and firefighters intervened to bring them down. That night, a resident who had seen flashlights high up on the cathedral alerted police. Four adults aged between 21 and 27, dressed as Spider-Man, took the initiative of climbing the building with their bare hands at around one in the morning, according to France Bleu.",
+          "zh_tw": "新聞以複合過去式敘述事件，被動式 la police a été alertée 強調警方收到通知。"
+        },
+        {
+          "fr": "Intervention de la police et des pompiers Les pompiers et les policiers sont intervenus avec l’appui du Groupe de reconnaissance et d’intervention en milieu périlleux (Grimp). La descente des quatre acrobates s’est déroulée sans incident supplémentaire.",
+          "en": "Police and firefighters intervene. Firefighters and police intervened with the support of the group for reconnaissance and intervention in hazardous environments (Grimp). The four climbers came down without any further incident.",
+          "zh_tw": "救援人員介入，攀爬者順利下來。"
+        },
+        {
+          "fr": "Le passage a depuis été condamné Les jeunes ont prétexté vouloir « prendre des photos » d’après la police. Personne n’a été blessé et l’édifice n’a pas été endommagé mais le passage qu’ils ont utilisé a depuis été condamné. « Il restera évidemment secret, nous ne donnerons pas la recette mais surtout nous aurions pu frôler le drame, il ne faut pas l’oublier », réagit Romuald Schnell, chargé de la sécurité, de la sûreté et de l’entretien de la cathédrale de Strasbourg.",
+          "en": "The access route has since been closed off. The young people claimed they wanted to take photos, according to police. No one was injured and the building was not damaged, but the access route they used has since been closed. “It will obviously remain secret; we will not reveal how, but above all we could have come close to tragedy, and we must not forget that,” says Romuald Schnell, who is responsible for security, safety and maintenance at Strasbourg Cathedral.",
+          "zh_tw": "無人受傷，建築未受損，但管理方封閉通道；frôler le drame＝差點釀成悲劇。"
+        },
+        {
+          "fr": "Une plainte déposée L’intervention s’est terminée aux environ de 2 h 30 du matin. Une plainte à l’encontre des grimpeurs a été déposée.",
+          "en": "A complaint was filed. The intervention ended at around 2:30 in the morning. A complaint against the climbers was filed.",
+          "zh_tw": "une plainte a été déposée＝已提出告訴。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread",
+      "pairs": [
+        [
+          "Quatre jeunes déguisés en Spider-Man ont escaladé la cathédrale de Strasbourg dans la nuit de lundi à mardi. La police et les pompiers sont intervenus pour les faire redescendre. C’est dans la nuit de lundi à mardi que la police a été alertée par une habitante qui avait vu des lampes torches sur les hauteurs de la cathédrale de Strasbourg. Quatre jeunes, tous majeurs, âgés de 21 à 27 ans, déguisés en Spider-Man, ont pris l’initiative, vers une heure du matin, d’escalader à mains nues l’édifice, selon une information de France Bleu.",
+          "Four young people dressed as Spider-Man climbed Strasbourg Cathedral on Monday night into Tuesday. Police and firefighters intervened to bring them down. That night, a resident who had seen flashlights high up on the cathedral alerted police. Four adults aged between 21 and 27, dressed as Spider-Man, took the initiative of climbing the building with their bare hands at around one in the morning, according to France Bleu."
+        ],
+        [
+          "Intervention de la police et des pompiers Les pompiers et les policiers sont intervenus avec l’appui du Groupe de reconnaissance et d’intervention en milieu périlleux (Grimp). La descente des quatre acrobates s’est déroulée sans incident supplémentaire.",
+          "Police and firefighters intervene. Firefighters and police intervened with the support of the group for reconnaissance and intervention in hazardous environments (Grimp). The four climbers came down without any further incident."
+        ],
+        [
+          "Le passage a depuis été condamné Les jeunes ont prétexté vouloir « prendre des photos » d’après la police. Personne n’a été blessé et l’édifice n’a pas été endommagé mais le passage qu’ils ont utilisé a depuis été condamné. « Il restera évidemment secret, nous ne donnerons pas la recette mais surtout nous aurions pu frôler le drame, il ne faut pas l’oublier », réagit Romuald Schnell, chargé de la sécurité, de la sûreté et de l’entretien de la cathédrale de Strasbourg.",
+          "The access route has since been closed off. The young people claimed they wanted to take photos, according to police. No one was injured and the building was not damaged, but the access route they used has since been closed. “It will obviously remain secret; we will not reveal how, but above all we could have come close to tragedy, and we must not forget that,” says Romuald Schnell, who is responsible for security, safety and maintenance at Strasbourg Cathedral."
+        ],
+        [
+          "Une plainte déposée L’intervention s’est terminée aux environ de 2 h 30 du matin. Une plainte à l’encontre des grimpeurs a été déposée.",
+          "A complaint was filed. The intervention ended at around 2:30 in the morning. A complaint against the climbers was filed."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Quatre jeunes déguisés en Spider-Man ont escaladé la cathédrale de Strasbourg dans la nuit de lundi à mardi. ",
+            "Four young people dressed as Spider-Man climbed Strasbourg Cathedral on Monday night into Tuesday. "
+          ],
+          [
+            "La police et les pompiers sont intervenus pour les faire redescendre. ",
+            "Police and firefighters intervened to bring them down. "
+          ],
+          [
+            "C’est dans la nuit de lundi à mardi que la police a été alertée par une habitante qui avait vu des lampes torches sur les hauteurs de la cathédrale de Strasbourg. ",
+            "That night, a resident who had seen flashlights high up on the cathedral alerted police. "
+          ],
+          [
+            "Quatre jeunes, tous majeurs, âgés de 21 à 27 ans, déguisés en Spider-Man, ont pris l’initiative, vers une heure du matin, d’escalader à mains nues l’édifice, selon une information de France Bleu.",
+            "Four adults aged between 21 and 27, dressed as Spider-Man, took the initiative of climbing the building with their bare hands at around one in the morning, according to France Bleu."
+          ]
+        ],
+        [
+          [
+            "Intervention de la police et des pompiers ",
+            "Police and firefighters intervene. "
+          ],
+          [
+            "Les pompiers et les policiers sont intervenus avec l’appui du Groupe de reconnaissance et d’intervention en milieu périlleux (Grimp). ",
+            "Firefighters and police intervened with the support of the group for reconnaissance and intervention in hazardous environments (Grimp). "
+          ],
+          [
+            "La descente des quatre acrobates s’est déroulée sans incident supplémentaire.",
+            "The four climbers came down without any further incident."
+          ]
+        ],
+        [
+          [
+            "Le passage a depuis été condamné ",
+            "The access route has since been closed off. "
+          ],
+          [
+            "Les jeunes ont prétexté vouloir « prendre des photos » d’après la police. ",
+            "The young people claimed they wanted to take photos, according to police. "
+          ],
+          [
+            "Personne n’a été blessé et l’édifice n’a pas été endommagé mais le passage qu’ils ont utilisé a depuis été condamné. ",
+            "No one was injured and the building was not damaged, but the access route they used has since been closed. "
+          ],
+          [
+            "« Il restera évidemment secret, ",
+            "“It will obviously remain secret; "
+          ],
+          [
+            "nous ne donnerons pas la recette mais surtout nous aurions pu frôler le drame, il ne faut pas l’oublier », réagit Romuald Schnell, chargé de la sécurité, de la sûreté et de l’entretien de la cathédrale de Strasbourg.",
+            "we will not reveal how, but above all we could have come close to tragedy, and we must not forget that,” says Romuald Schnell, who is responsible for security, safety and maintenance at Strasbourg Cathedral."
+          ]
+        ],
+        [
+          [
+            "Une plainte déposée ",
+            "A complaint was filed. "
+          ],
+          [
+            "L’intervention s’est terminée aux environ de 2 h 30 du matin. ",
+            "The intervention ended at around 2:30 in the morning. "
+          ],
+          [
+            "Une plainte à l’encontre des grimpeurs a été déposée.",
+            "A complaint against the climbers was filed."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u05-d",
+      "document_label": "D",
+      "title_fr": "Quand les quartiers mutent",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Myriam Mascarello : Bonjour et bienvenue dans Le gros mot de l’éco. Nous voici à Trentemoult, à une encablure de Nantes. Pendant des siècles, ses maisons de pêcheurs ont vécu au rythme des marées, des dockers, des chantiers navals. Aujourd’hui, Trentemoult n’est plus un quartier populaire. Moins de 10 % de la population est ouvrière contre les deux tiers il y a quarante ans. Des cadres ont grignoté petit à petit la place et le quartier est aujourd’hui un haut lieu de la « hype » nantaise. C’est ce qu’on appelle la gentrification. Pourquoi et comment ça arrive ? Et est- ce que c’est un mieux économique ou une machine à exclure ? Nous vous avons posé la question.",
+          "en": "Myriam Mascarello : Hello and welcome to Le gros mot de l'éco. Here we are in Trentemoult, a stone's throw from Nantes. For centuries, its fishermen's houses lived to the rhythm of tides, dockworkers and shipyards. Today Trentemoult is no longer a working-class neighborhood. Less than 10% of its population are blue-collar workers, compared with two-thirds forty years ago. Professionals have gradually taken their place, and the neighborhood is now a hotspot of Nantes' trendy scene. This is called gentrification. Why and how does it happen? Is it an economic improvement or a machine for exclusion? We asked you the question.",
+          "zh_tw": "Myriam Mascarello : 南特附近的漁村從工人社區變成時髦地區，探討仕紳化的經濟與排擠效果。",
+          "speaker": "Myriam Mascarello"
+        },
+        {
+          "fr": "Voix off : Qu’est-ce que ça pourrait vouloir dire la gentrification ?",
+          "en": "Voix off : What might gentrification mean?",
+          "zh_tw": "Voix off : 仕紳化是什麼意思？",
+          "speaker": "Voix off"
+        },
+        {
+          "fr": "L’homme : Dans un quartier, ça ramène des populations un peu plus riches, ça ramène aussi des nouveaux commerces.",
+          "en": "L’homme : It brings somewhat wealthier people into a neighborhood and also brings new shops.",
+          "zh_tw": "L’homme : 較富裕居民和新商店進入社區。",
+          "speaker": "L’homme"
+        },
+        {
+          "fr": "Femme 1 : Par contre ça fait monter les prix de l’immobilier.",
+          "en": "Femme 1 : On the other hand, it drives up property prices.",
+          "zh_tw": "Femme 1 : 但會推高房價。",
+          "speaker": "Femme 1"
+        },
+        {
+          "fr": "Femme 2 : Ceux qui ont moins de moyens effectivement se retrouvent obligés ben soit de sortir de ville...",
+          "en": "Femme 2 : Those with fewer resources effectively end up having to leave the city, or...",
+          "zh_tw": "Femme 2 : 資源較少者被迫搬離城市。",
+          "speaker": "Femme 2"
+        },
+        {
+          "fr": "L’homme : Faut que ce soit encadré par soit les mairies soit par l’État.",
+          "en": "L’homme : It needs to be regulated either by town halls or the state.",
+          "zh_tw": "L’homme : 需要市政府或國家規範。",
+          "speaker": "L’homme"
+        },
+        {
+          "fr": "Femme 3 : C’est pas normal qu’il n’y ait qu’une seule classe sociale qui ait accès à un endroit quoi.",
+          "en": "Femme 3 : It's not right that only one social class has access to a place.",
+          "zh_tw": "Femme 3 : 不應只有一個社會階層能住在某處。",
+          "speaker": "Femme 3"
+        },
+        {
+          "fr": "Myriam Mascarello : Bonjour Virginie Grandhomme.",
+          "en": "Myriam Mascarello : Hello, Virginie Grandhomme.",
+          "zh_tw": "Myriam Mascarello : 你好，Virginie Grandhomme。",
+          "speaker": "Myriam Mascarello"
+        },
+        {
+          "fr": "Virginie Grandhomme : Bonjour.",
+          "en": "Virginie Grandhomme : Hello.",
+          "zh_tw": "Virginie Grandhomme : 你好。",
+          "speaker": "Virginie Grandhomme"
+        },
+        {
+          "fr": "Myriam Mascarello : Vous êtes sociologue à Audencia. Première question, la gentrification, quelle est la définition ?",
+          "en": "Myriam Mascarello : You're a sociologist at Audencia. First question: how do you define gentrification?",
+          "zh_tw": "Myriam Mascarello : 請社會學家定義仕紳化。",
+          "speaker": "Myriam Mascarello"
+        },
+        {
+          "fr": "Virginie Grandhomme : Alors ce terme il a été inventé, établi scientifiquement par Ruth Glass dans les années 1960. À l’époque cette sociologue, elle observe ce processus au sein des quartiers populaires de Londres et elle voit que progressivement la population ouvrière est poussée à l’extérieur de ces quartiers au profit d’une autre classe sociale qui est plus aisée économiquement, c’est la bourgeoisie londonienne qu’on appelle aussi la gentry. (France 24, 06/07/2022)",
+          "en": "Virginie Grandhomme : This term was coined and scientifically established by Ruth Glass in the 1960s. At the time this sociologist observed the process in working-class London neighborhoods and saw that the working-class population was gradually pushed out of these neighborhoods in favor of another, more economically affluent class: London's bourgeoisie, also called the gentry. (France 24, 6 July 2022)",
+          "zh_tw": "Virginie Grandhomme : Ruth Glass 在1960年代觀察倫敦工人階級被較富裕階層逐步取代，提出 gentrification。",
+          "speaker": "Virginie Grandhomme"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread",
+      "pairs": [
+        [
+          "Myriam Mascarello : Bonjour et bienvenue dans Le gros mot de l’éco. Nous voici à Trentemoult, à une encablure de Nantes. Pendant des siècles, ses maisons de pêcheurs ont vécu au rythme des marées, des dockers, des chantiers navals. Aujourd’hui, Trentemoult n’est plus un quartier populaire. Moins de 10 % de la population est ouvrière contre les deux tiers il y a quarante ans. Des cadres ont grignoté petit à petit la place et le quartier est aujourd’hui un haut lieu de la « hype » nantaise. C’est ce qu’on appelle la gentrification. Pourquoi et comment ça arrive ? Et est- ce que c’est un mieux économique ou une machine à exclure ? Nous vous avons posé la question.",
+          "Myriam Mascarello : Hello and welcome to Le gros mot de l'éco. Here we are in Trentemoult, a stone's throw from Nantes. For centuries, its fishermen's houses lived to the rhythm of tides, dockworkers and shipyards. Today Trentemoult is no longer a working-class neighborhood. Less than 10% of its population are blue-collar workers, compared with two-thirds forty years ago. Professionals have gradually taken their place, and the neighborhood is now a hotspot of Nantes' trendy scene. This is called gentrification. Why and how does it happen? Is it an economic improvement or a machine for exclusion? We asked you the question."
+        ],
+        [
+          "Voix off : Qu’est-ce que ça pourrait vouloir dire la gentrification ?",
+          "Voix off : What might gentrification mean?"
+        ],
+        [
+          "L’homme : Dans un quartier, ça ramène des populations un peu plus riches, ça ramène aussi des nouveaux commerces.",
+          "L’homme : It brings somewhat wealthier people into a neighborhood and also brings new shops."
+        ],
+        [
+          "Femme 1 : Par contre ça fait monter les prix de l’immobilier.",
+          "Femme 1 : On the other hand, it drives up property prices."
+        ],
+        [
+          "Femme 2 : Ceux qui ont moins de moyens effectivement se retrouvent obligés ben soit de sortir de ville...",
+          "Femme 2 : Those with fewer resources effectively end up having to leave the city, or..."
+        ],
+        [
+          "L’homme : Faut que ce soit encadré par soit les mairies soit par l’État.",
+          "L’homme : It needs to be regulated either by town halls or the state."
+        ],
+        [
+          "Femme 3 : C’est pas normal qu’il n’y ait qu’une seule classe sociale qui ait accès à un endroit quoi.",
+          "Femme 3 : It's not right that only one social class has access to a place."
+        ],
+        [
+          "Myriam Mascarello : Bonjour Virginie Grandhomme.",
+          "Myriam Mascarello : Hello, Virginie Grandhomme."
+        ],
+        [
+          "Virginie Grandhomme : Bonjour.",
+          "Virginie Grandhomme : Hello."
+        ],
+        [
+          "Myriam Mascarello : Vous êtes sociologue à Audencia. Première question, la gentrification, quelle est la définition ?",
+          "Myriam Mascarello : You're a sociologist at Audencia. First question: how do you define gentrification?"
+        ],
+        [
+          "Virginie Grandhomme : Alors ce terme il a été inventé, établi scientifiquement par Ruth Glass dans les années 1960. À l’époque cette sociologue, elle observe ce processus au sein des quartiers populaires de Londres et elle voit que progressivement la population ouvrière est poussée à l’extérieur de ces quartiers au profit d’une autre classe sociale qui est plus aisée économiquement, c’est la bourgeoisie londonienne qu’on appelle aussi la gentry. (France 24, 06/07/2022)",
+          "Virginie Grandhomme : This term was coined and scientifically established by Ruth Glass in the 1960s. At the time this sociologist observed the process in working-class London neighborhoods and saw that the working-class population was gradually pushed out of these neighborhoods in favor of another, more economically affluent class: London's bourgeoisie, also called the gentry. (France 24, 6 July 2022)"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Myriam Mascarello : Bonjour et bienvenue dans Le gros mot de l’éco. ",
+            "Myriam Mascarello : Hello and welcome to Le gros mot de l'éco. "
+          ],
+          [
+            "Nous voici à Trentemoult, à une encablure de Nantes. ",
+            "Here we are in Trentemoult, a stone's throw from Nantes. "
+          ],
+          [
+            "Pendant des siècles, ses maisons de pêcheurs ont vécu au rythme des marées, des dockers, des chantiers navals. ",
+            "For centuries, its fishermen's houses lived to the rhythm of tides, dockworkers and shipyards. "
+          ],
+          [
+            "Aujourd’hui, Trentemoult n’est plus un quartier populaire. ",
+            "Today Trentemoult is no longer a working-class neighborhood. "
+          ],
+          [
+            "Moins de 10 % de la population est ouvrière contre les deux tiers il y a quarante ans. ",
+            "Less than 10% of its population are blue-collar workers, compared with two-thirds forty years ago. "
+          ],
+          [
+            "Des cadres ont grignoté petit à petit la place et le quartier est aujourd’hui un haut lieu de la « hype » nantaise. ",
+            "Professionals have gradually taken their place, and the neighborhood is now a hotspot of Nantes' trendy scene. "
+          ],
+          [
+            "C’est ce qu’on appelle la gentrification. ",
+            "This is called gentrification. "
+          ],
+          [
+            "Pourquoi et comment ça arrive ? ",
+            "Why and how does it happen? "
+          ],
+          [
+            "Et est- ce que c’est un mieux économique ou une machine à exclure ? ",
+            "Is it an economic improvement or a machine for exclusion? "
+          ],
+          [
+            "Nous vous avons posé la question.",
+            "We asked you the question."
+          ]
+        ],
+        [
+          [
+            "Voix off : Qu’est-ce que ça pourrait vouloir dire la gentrification ?",
+            "Voix off : What might gentrification mean?"
+          ]
+        ],
+        [
+          [
+            "L’homme : Dans un quartier, ça ramène des populations un peu plus riches, ça ramène aussi des nouveaux commerces.",
+            "L’homme : It brings somewhat wealthier people into a neighborhood and also brings new shops."
+          ]
+        ],
+        [
+          [
+            "Femme 1 : Par contre ça fait monter les prix de l’immobilier.",
+            "Femme 1 : On the other hand, it drives up property prices."
+          ]
+        ],
+        [
+          [
+            "Femme 2 : Ceux qui ont moins de moyens effectivement se retrouvent obligés ben soit de sortir de ville...",
+            "Femme 2 : Those with fewer resources effectively end up having to leave the city, or..."
+          ]
+        ],
+        [
+          [
+            "L’homme : Faut que ce soit encadré par soit les mairies soit par l’État.",
+            "L’homme : It needs to be regulated either by town halls or the state."
+          ]
+        ],
+        [
+          [
+            "Femme 3 : C’est pas normal qu’il n’y ait qu’une seule classe sociale qui ait accès à un endroit quoi.",
+            "Femme 3 : It's not right that only one social class has access to a place."
+          ]
+        ],
+        [
+          [
+            "Myriam Mascarello : Bonjour Virginie Grandhomme.",
+            "Myriam Mascarello : Hello, Virginie Grandhomme."
+          ]
+        ],
+        [
+          [
+            "Virginie Grandhomme : Bonjour.",
+            "Virginie Grandhomme : Hello."
+          ]
+        ],
+        [
+          [
+            "Myriam Mascarello : Vous êtes sociologue à Audencia. ",
+            "Myriam Mascarello : You're a sociologist at Audencia. "
+          ],
+          [
+            "Première question, la gentrification, quelle est la définition ?",
+            "First question: how do you define gentrification?"
+          ]
+        ],
+        [
+          [
+            "Virginie Grandhomme : Alors ce terme il a été inventé, établi scientifiquement par Ruth Glass dans les années 1960. ",
+            "Virginie Grandhomme : This term was coined and scientifically established by Ruth Glass in the 1960s. "
+          ],
+          [
+            "À l’époque cette sociologue, elle observe ce processus au sein des quartiers populaires de Londres et elle voit que progressivement la population ouvrière est poussée à l’extérieur de ces quartiers au profit d’une autre classe sociale qui est plus aisée économiquement, c’est la bourgeoisie londonienne qu’on appelle aussi la gentry. (France 24, 06/07/2022)",
+            "At the time this sociologist observed the process in working-class London neighborhoods and saw that the working-class population was gradually pushed out of these neighborhoods in favor of another, more economically affluent class: London's bourgeoisie, also called the gentry. (France 24, 6 July 2022)"
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Myriam Mascarello",
+          "Voix off",
+          "L’homme",
+          "Femme 1",
+          "Femme 2",
+          "Femme 3",
+          "Virginie Grandhomme"
+        ],
+        "en": [
+          "Myriam Mascarello",
+          "Voix off",
+          "L’homme",
+          "Femme 1",
+          "Femme 2",
+          "Femme 3",
+          "Virginie Grandhomme"
+        ]
+      }
+    },
+    {
+      "id": "b1-u05-e",
+      "document_label": "E",
+      "title_fr": "Des quartiers inabordables",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Un quartier connaît plusieurs vies successives. Ainsi, à Montréal, après avoir longtemps hébergé des populations ouvrières, le Plateau Mont-Royal et, plus récemment, Saint-Henri, se sont mis à accueillir des ménages de plus en plus aisés. Qu’advient-il des populations originelles ? Elles sont évincées, de manière directe, notamment avec les « rénovictions », ou indirecte, parce qu’elles ne peuvent pas, par exemple, se permettre de fréquenter les nouveaux commerces alors que les anciens ferment les uns après les autres.",
+          "en": "A neighbourhood goes through several successive lives. In Montreal, for example, after long housing working-class populations, Plateau Mont-Royal and, more recently, Saint-Henri began attracting increasingly affluent households. What happens to the original residents? They are pushed out directly, particularly through renovation-related evictions, or indirectly, for instance because they cannot afford the new shops while the old ones close one after another.",
+          "zh_tw": "仕紳化使工人階級居民被迫直接或間接離開原本的社區。"
+        },
+        {
+          "fr": "C’est ce phénomène qu’on nomme gentrification, et il connaît une accélération fulgurante au Québec. La spéculation des promoteurs a certainement joué un rôle crucial. Le logement ne devrait-il pas être vu comme un bien essentiel, plutôt que comme un domaine d’investissement quelconque ?",
+          "en": "This phenomenon is known as gentrification, and it is accelerating dramatically in Quebec. Speculation by property developers has certainly played a crucial role. Should housing not be regarded as an essential good rather than just another area of investment?",
+          "zh_tw": "作者質疑住房被當成投資商品。"
+        },
+        {
+          "fr": "Chose certaine, si on veut renverser la tendance et éviter que les quartiers de Montréal, de Québec et de bien d’autres villes ne deviennent inabordables, il faut définir le phénomène de la gentrification, raconter son histoire, et donner la parole aux gens qui le subissent. Gentriville le fait brillamment.",
+          "en": "One thing is certain: if we want to reverse the trend and prevent neighbourhoods in Montreal, Quebec City and many other cities from becoming unaffordable, we must define gentrification, tell its history and give a voice to those affected by it. Gentriville does this brilliantly.",
+          "zh_tw": "應理解仕紳化歷史並讓受影響者發聲。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "main_text_translated_not_fully_proofread",
+      "text_status": "reviewed_main_text_not_line_verified",
+      "pairs": [
+        [
+          "Un quartier connaît plusieurs vies successives. Ainsi, à Montréal, après avoir longtemps hébergé des populations ouvrières, le Plateau Mont-Royal et, plus récemment, Saint-Henri, se sont mis à accueillir des ménages de plus en plus aisés. Qu’advient-il des populations originelles ? Elles sont évincées, de manière directe, notamment avec les « rénovictions », ou indirecte, parce qu’elles ne peuvent pas, par exemple, se permettre de fréquenter les nouveaux commerces alors que les anciens ferment les uns après les autres.",
+          "A neighbourhood goes through several successive lives. In Montreal, for example, after long housing working-class populations, Plateau Mont-Royal and, more recently, Saint-Henri began attracting increasingly affluent households. What happens to the original residents? They are pushed out directly, particularly through renovation-related evictions, or indirectly, for instance because they cannot afford the new shops while the old ones close one after another."
+        ],
+        [
+          "C’est ce phénomène qu’on nomme gentrification, et il connaît une accélération fulgurante au Québec. La spéculation des promoteurs a certainement joué un rôle crucial. Le logement ne devrait-il pas être vu comme un bien essentiel, plutôt que comme un domaine d’investissement quelconque ?",
+          "This phenomenon is known as gentrification, and it is accelerating dramatically in Quebec. Speculation by property developers has certainly played a crucial role. Should housing not be regarded as an essential good rather than just another area of investment?"
+        ],
+        [
+          "Chose certaine, si on veut renverser la tendance et éviter que les quartiers de Montréal, de Québec et de bien d’autres villes ne deviennent inabordables, il faut définir le phénomène de la gentrification, raconter son histoire, et donner la parole aux gens qui le subissent. Gentriville le fait brillamment.",
+          "One thing is certain: if we want to reverse the trend and prevent neighbourhoods in Montreal, Quebec City and many other cities from becoming unaffordable, we must define gentrification, tell its history and give a voice to those affected by it. Gentriville does this brilliantly."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Un quartier connaît plusieurs vies successives. ",
+            "A neighbourhood goes through several successive lives. "
+          ],
+          [
+            "Ainsi, à Montréal, après avoir longtemps hébergé des populations ouvrières, le Plateau Mont-Royal et, plus récemment, Saint-Henri, se sont mis à accueillir des ménages de plus en plus aisés. ",
+            "In Montreal, for example, after long housing working-class populations, Plateau Mont-Royal and, more recently, Saint-Henri began attracting increasingly affluent households. "
+          ],
+          [
+            "Qu’advient-il des populations originelles ? ",
+            "What happens to the original residents? "
+          ],
+          [
+            "Elles sont évincées, de manière directe, notamment avec les « rénovictions », ou indirecte, parce qu’elles ne peuvent pas, par exemple, se permettre de fréquenter les nouveaux commerces alors que les anciens ferment les uns après les autres.",
+            "They are pushed out directly, particularly through renovation-related evictions, or indirectly, for instance because they cannot afford the new shops while the old ones close one after another."
+          ]
+        ],
+        [
+          [
+            "C’est ce phénomène qu’on nomme gentrification, et il connaît une accélération fulgurante au Québec. ",
+            "This phenomenon is known as gentrification, and it is accelerating dramatically in Quebec. "
+          ],
+          [
+            "La spéculation des promoteurs a certainement joué un rôle crucial. ",
+            "Speculation by property developers has certainly played a crucial role. "
+          ],
+          [
+            "Le logement ne devrait-il pas être vu comme un bien essentiel, plutôt que comme un domaine d’investissement quelconque ?",
+            "Should housing not be regarded as an essential good rather than just another area of investment?"
+          ]
+        ],
+        [
+          [
+            "Chose certaine, si on veut renverser la tendance et éviter que les quartiers de Montréal, de Québec et de bien d’autres villes ne deviennent inabordables, il faut définir le phénomène de la gentrification, raconter son histoire, et donner la parole aux gens qui le subissent. ",
+            "One thing is certain: if we want to reverse the trend and prevent neighbourhoods in Montreal, Quebec City and many other cities from becoming unaffordable, we must define gentrification, tell its history and give a voice to those affected by it. "
+          ],
+          [
+            "Gentriville le fait brillamment.",
+            "Gentriville does this brilliantly."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u05-f",
+      "document_label": "F",
+      "title_fr": "Ces œuvres qui nous emballeront toujours",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "La femme : Ce que j’aime beaucoup c’est que les gens discutent. C’est la première fois qu’une œuvre d’art suscite autant de discussions entre les gens.",
+          "en": "La femme : What I really like is that people are talking. It's the first time a work of art has prompted so much discussion among people.",
+          "zh_tw": "La femme : 藝術作品讓陌生人展開對話。",
+          "speaker": "La femme"
+        },
+        {
+          "fr": "La journaliste : Les gens parlent entre eux sur le pont.",
+          "en": "La journaliste : People are talking to each other on the bridge.",
+          "zh_tw": "La journaliste : 大家在橋上交談。",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "La femme : On discute et les gens sont pas étonnés qu’on parle les uns avec les autres, ce qui est très très rare en France.",
+          "en": "La femme : We talk, and people aren't surprised that we're talking to one another, which is very, very rare in France.",
+          "zh_tw": "La femme : 陌生人自然交談，在法國很少見。",
+          "speaker": "La femme"
+        },
+        {
+          "fr": "La journaliste : C’est un peu la fête alors sur le Pont-Neuf.",
+          "en": "La journaliste : So it's a bit of a celebration on the Pont-Neuf.",
+          "zh_tw": "La journaliste : 新橋像在辦慶祝活動。",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "La femme : Un peu, un peu.",
+          "en": "La femme : A little, a little.",
+          "zh_tw": "La femme : 有一點。",
+          "speaker": "La femme"
+        },
+        {
+          "fr": "La journaliste : C’est aussi le soleil ?",
+          "en": "La journaliste : Is it the sunshine too?",
+          "zh_tw": "La journaliste : 也因為陽光嗎？",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "La femme : Bah, ça doit être aussi le soleil.",
+          "en": "La femme : Well, it must be the sunshine too.",
+          "zh_tw": "La femme : 應該也有關。",
+          "speaker": "La femme"
+        },
+        {
+          "fr": "La journaliste : S’il pleuvait oui.",
+          "en": "La journaliste : If it were raining, yes.",
+          "zh_tw": "La journaliste : 要是下雨就不同了。",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "La femme : Oui oui.",
+          "en": "La femme : Yes, yes.",
+          "zh_tw": "La femme : 對對。",
+          "speaker": "La femme"
+        },
+        {
+          "fr": "La journaliste : Merci.",
+          "en": "La journaliste : Thank you.",
+          "zh_tw": "La journaliste : 謝謝。",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "La femme : Au revoir.",
+          "en": "La femme : Goodbye.",
+          "zh_tw": "La femme : 再見。",
+          "speaker": "La femme"
+        },
+        {
+          "fr": "La journaliste : Vous êtes venu voir le Pont-Neuf exprès ?",
+          "en": "La journaliste : Did you come specifically to see the Pont-Neuf?",
+          "zh_tw": "La journaliste : 你特地來看新橋嗎？",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "Homme 1 : Oui, bien sûr.",
+          "en": "Homme 1 : Yes, of course.",
+          "zh_tw": "Homme 1 : 當然。",
+          "speaker": "Homme 1"
+        },
+        {
+          "fr": "La journaliste : Vous avez entendu parler du projet donc.",
+          "en": "La journaliste : So you heard about the project.",
+          "zh_tw": "La journaliste : 所以你聽說過這個計畫。",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "Homme 1 : Oui, j’ai entendu parler du projet, oui.",
+          "en": "Homme 1 : Yes, I heard about the project, yes.",
+          "zh_tw": "Homme 1 : 對，有聽說。",
+          "speaker": "Homme 1"
+        },
+        {
+          "fr": "La journaliste : Et qu’est-ce que vous en pensez ?",
+          "en": "La journaliste : And what do you think of it?",
+          "zh_tw": "La journaliste : 你覺得如何？",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "Homme 1 : Je pense que c’est très intéressant. Je pense que déployer tant de moyens pour si peu de finalité, c’est quelque chose d’extrêmement intéressant. J’ai l’impression que c’est l’acte esthétique à l’état le plus pur, c’est-à-dire la chose faite pour elle- même et non pas pour autre chose. Je crois qu’on est tellement habitués à une fin utilitaire, y compris parfois à l’art, que ça fait du bien de voir ça. C’est audacieux, la démesure est intéressante.",
+          "en": "Homme 1 : I think it's very interesting. I think deploying so many resources for so little practical purpose is extremely interesting. I feel it's the aesthetic act in its purest state, something done for its own sake and not for anything else. I think we're so used to a utilitarian purpose, sometimes even in art, that it's refreshing to see this. It's bold; the excess is interesting.",
+          "zh_tw": "Homme 1 : 觀眾認為大量資源用於沒有實用目的的藝術，呈現純粹美學，挑戰功利思維。",
+          "speaker": "Homme 1"
+        },
+        {
+          "fr": "La journaliste : Donc vous trouvez ça normal que dans trois semaines, le pont soit désempaqueté ?",
+          "en": "La journaliste : So you think it's normal for the bridge to be unwrapped in three weeks?",
+          "zh_tw": "La journaliste : 你認為三週後拆除包覆是合理的嗎？",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "Homme 1 : Ah oui bien sûr, ça n’a de sens que si c’est éphémère. La question du voilage du pont et de son dévoilage, donc la redécouverte du pont, j’ai l’impression que c’est tout à fait secondaire. Je trouve que l’intérêt c’est vraiment ce déballage de tant de moyens pour un emballage sans finalité.",
+          "en": "Homme 1 : Oh yes, of course. It only makes sense if it's temporary. The question of covering the bridge and uncovering it, thus rediscovering the bridge, seems entirely secondary to me. I think what's really interesting is this deployment of so many resources for a wrapping without practical purpose.",
+          "zh_tw": "Homme 1 : 短暫性正是作品意義所在；重點不是重新發現橋，而是大量投入一個無實用目的的包覆行為。",
+          "speaker": "Homme 1"
+        },
+        {
+          "fr": "La journaliste : Très bonne formule. (...) Vous trouvez ça intéressant ? (...)",
+          "en": "La journaliste : Very well put. (...) Do you find it interesting? (...)",
+          "zh_tw": "La journaliste : 說得很好。你覺得有趣嗎？",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "Homme 2 : C’est un peu farfelu.",
+          "en": "Homme 2 : It's a bit eccentric.",
+          "zh_tw": "Homme 2 : 有點古怪。",
+          "speaker": "Homme 2"
+        },
+        {
+          "fr": "La journaliste : C’est tout ? Farfelu. Vous (ne) trouvez pas ça beau ?",
+          "en": "La journaliste : That's all? Eccentric. Don't you think it's beautiful?",
+          "zh_tw": "La journaliste : 就這樣？不覺得美嗎？",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "Homme 2 : Ah non !",
+          "en": "Homme 2 : Oh no!",
+          "zh_tw": "Homme 2 : 不！",
+          "speaker": "Homme 2"
+        },
+        {
+          "fr": "La journaliste : C’est pas beau. (France Culture, 22/11/2019)",
+          "en": "La journaliste : It's not beautiful. (France Culture, 22 November 2019)",
+          "zh_tw": "La journaliste : 不好看。",
+          "speaker": "La journaliste"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread",
+      "pairs": [
+        [
+          "La femme : Ce que j’aime beaucoup c’est que les gens discutent. C’est la première fois qu’une œuvre d’art suscite autant de discussions entre les gens.",
+          "La femme : What I really like is that people are talking. It's the first time a work of art has prompted so much discussion among people."
+        ],
+        [
+          "La journaliste : Les gens parlent entre eux sur le pont.",
+          "La journaliste : People are talking to each other on the bridge."
+        ],
+        [
+          "La femme : On discute et les gens sont pas étonnés qu’on parle les uns avec les autres, ce qui est très très rare en France.",
+          "La femme : We talk, and people aren't surprised that we're talking to one another, which is very, very rare in France."
+        ],
+        [
+          "La journaliste : C’est un peu la fête alors sur le Pont-Neuf.",
+          "La journaliste : So it's a bit of a celebration on the Pont-Neuf."
+        ],
+        [
+          "La femme : Un peu, un peu.",
+          "La femme : A little, a little."
+        ],
+        [
+          "La journaliste : C’est aussi le soleil ?",
+          "La journaliste : Is it the sunshine too?"
+        ],
+        [
+          "La femme : Bah, ça doit être aussi le soleil.",
+          "La femme : Well, it must be the sunshine too."
+        ],
+        [
+          "La journaliste : S’il pleuvait oui.",
+          "La journaliste : If it were raining, yes."
+        ],
+        [
+          "La femme : Oui oui.",
+          "La femme : Yes, yes."
+        ],
+        [
+          "La journaliste : Merci.",
+          "La journaliste : Thank you."
+        ],
+        [
+          "La femme : Au revoir.",
+          "La femme : Goodbye."
+        ],
+        [
+          "La journaliste : Vous êtes venu voir le Pont-Neuf exprès ?",
+          "La journaliste : Did you come specifically to see the Pont-Neuf?"
+        ],
+        [
+          "Homme 1 : Oui, bien sûr.",
+          "Homme 1 : Yes, of course."
+        ],
+        [
+          "La journaliste : Vous avez entendu parler du projet donc.",
+          "La journaliste : So you heard about the project."
+        ],
+        [
+          "Homme 1 : Oui, j’ai entendu parler du projet, oui.",
+          "Homme 1 : Yes, I heard about the project, yes."
+        ],
+        [
+          "La journaliste : Et qu’est-ce que vous en pensez ?",
+          "La journaliste : And what do you think of it?"
+        ],
+        [
+          "Homme 1 : Je pense que c’est très intéressant. Je pense que déployer tant de moyens pour si peu de finalité, c’est quelque chose d’extrêmement intéressant. J’ai l’impression que c’est l’acte esthétique à l’état le plus pur, c’est-à-dire la chose faite pour elle- même et non pas pour autre chose. Je crois qu’on est tellement habitués à une fin utilitaire, y compris parfois à l’art, que ça fait du bien de voir ça. C’est audacieux, la démesure est intéressante.",
+          "Homme 1 : I think it's very interesting. I think deploying so many resources for so little practical purpose is extremely interesting. I feel it's the aesthetic act in its purest state, something done for its own sake and not for anything else. I think we're so used to a utilitarian purpose, sometimes even in art, that it's refreshing to see this. It's bold; the excess is interesting."
+        ],
+        [
+          "La journaliste : Donc vous trouvez ça normal que dans trois semaines, le pont soit désempaqueté ?",
+          "La journaliste : So you think it's normal for the bridge to be unwrapped in three weeks?"
+        ],
+        [
+          "Homme 1 : Ah oui bien sûr, ça n’a de sens que si c’est éphémère. La question du voilage du pont et de son dévoilage, donc la redécouverte du pont, j’ai l’impression que c’est tout à fait secondaire. Je trouve que l’intérêt c’est vraiment ce déballage de tant de moyens pour un emballage sans finalité.",
+          "Homme 1 : Oh yes, of course. It only makes sense if it's temporary. The question of covering the bridge and uncovering it, thus rediscovering the bridge, seems entirely secondary to me. I think what's really interesting is this deployment of so many resources for a wrapping without practical purpose."
+        ],
+        [
+          "La journaliste : Très bonne formule. (...) Vous trouvez ça intéressant ? (...)",
+          "La journaliste : Very well put. (...) Do you find it interesting? (...)"
+        ],
+        [
+          "Homme 2 : C’est un peu farfelu.",
+          "Homme 2 : It's a bit eccentric."
+        ],
+        [
+          "La journaliste : C’est tout ? Farfelu. Vous (ne) trouvez pas ça beau ?",
+          "La journaliste : That's all? Eccentric. Don't you think it's beautiful?"
+        ],
+        [
+          "Homme 2 : Ah non !",
+          "Homme 2 : Oh no!"
+        ],
+        [
+          "La journaliste : C’est pas beau. (France Culture, 22/11/2019)",
+          "La journaliste : It's not beautiful. (France Culture, 22 November 2019)"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "La femme : Ce que j’aime beaucoup c’est que les gens discutent. ",
+            "La femme : What I really like is that people are talking. "
+          ],
+          [
+            "C’est la première fois qu’une œuvre d’art suscite autant de discussions entre les gens.",
+            "It's the first time a work of art has prompted so much discussion among people."
+          ]
+        ],
+        [
+          [
+            "La journaliste : Les gens parlent entre eux sur le pont.",
+            "La journaliste : People are talking to each other on the bridge."
+          ]
+        ],
+        [
+          [
+            "La femme : On discute et les gens sont pas étonnés qu’on parle les uns avec les autres, ce qui est très très rare en France.",
+            "La femme : We talk, and people aren't surprised that we're talking to one another, which is very, very rare in France."
+          ]
+        ],
+        [
+          [
+            "La journaliste : C’est un peu la fête alors sur le Pont-Neuf.",
+            "La journaliste : So it's a bit of a celebration on the Pont-Neuf."
+          ]
+        ],
+        [
+          [
+            "La femme : Un peu, un peu.",
+            "La femme : A little, a little."
+          ]
+        ],
+        [
+          [
+            "La journaliste : C’est aussi le soleil ?",
+            "La journaliste : Is it the sunshine too?"
+          ]
+        ],
+        [
+          [
+            "La femme : Bah, ça doit être aussi le soleil.",
+            "La femme : Well, it must be the sunshine too."
+          ]
+        ],
+        [
+          [
+            "La journaliste : S’il pleuvait oui.",
+            "La journaliste : If it were raining, yes."
+          ]
+        ],
+        [
+          [
+            "La femme : Oui oui.",
+            "La femme : Yes, yes."
+          ]
+        ],
+        [
+          [
+            "La journaliste : Merci.",
+            "La journaliste : Thank you."
+          ]
+        ],
+        [
+          [
+            "La femme : Au revoir.",
+            "La femme : Goodbye."
+          ]
+        ],
+        [
+          [
+            "La journaliste : Vous êtes venu voir le Pont-Neuf exprès ?",
+            "La journaliste : Did you come specifically to see the Pont-Neuf?"
+          ]
+        ],
+        [
+          [
+            "Homme 1 : Oui, bien sûr.",
+            "Homme 1 : Yes, of course."
+          ]
+        ],
+        [
+          [
+            "La journaliste : Vous avez entendu parler du projet donc.",
+            "La journaliste : So you heard about the project."
+          ]
+        ],
+        [
+          [
+            "Homme 1 : Oui, j’ai entendu parler du projet, oui.",
+            "Homme 1 : Yes, I heard about the project, yes."
+          ]
+        ],
+        [
+          [
+            "La journaliste : Et qu’est-ce que vous en pensez ?",
+            "La journaliste : And what do you think of it?"
+          ]
+        ],
+        [
+          [
+            "Homme 1 : Je pense que c’est très intéressant. ",
+            "Homme 1 : I think it's very interesting. "
+          ],
+          [
+            "Je pense que déployer tant de moyens pour si peu de finalité, c’est quelque chose d’extrêmement intéressant. ",
+            "I think deploying so many resources for so little practical purpose is extremely interesting. "
+          ],
+          [
+            "J’ai l’impression que c’est l’acte esthétique à l’état le plus pur, c’est-à-dire la chose faite pour elle- même et non pas pour autre chose. ",
+            "I feel it's the aesthetic act in its purest state, something done for its own sake and not for anything else. "
+          ],
+          [
+            "Je crois qu’on est tellement habitués à une fin utilitaire, y compris parfois à l’art, que ça fait du bien de voir ça. ",
+            "I think we're so used to a utilitarian purpose, sometimes even in art, that it's refreshing to see this. "
+          ],
+          [
+            "C’est audacieux, ",
+            "It's bold; "
+          ],
+          [
+            "la démesure est intéressante.",
+            "the excess is interesting."
+          ]
+        ],
+        [
+          [
+            "La journaliste : Donc vous trouvez ça normal que dans trois semaines, le pont soit désempaqueté ?",
+            "La journaliste : So you think it's normal for the bridge to be unwrapped in three weeks?"
+          ]
+        ],
+        [
+          [
+            "Homme 1 : Ah oui bien sûr, ",
+            "Homme 1 : Oh yes, of course. "
+          ],
+          [
+            "ça n’a de sens que si c’est éphémère. ",
+            "It only makes sense if it's temporary. "
+          ],
+          [
+            "La question du voilage du pont et de son dévoilage, donc la redécouverte du pont, j’ai l’impression que c’est tout à fait secondaire. ",
+            "The question of covering the bridge and uncovering it, thus rediscovering the bridge, seems entirely secondary to me. "
+          ],
+          [
+            "Je trouve que l’intérêt c’est vraiment ce déballage de tant de moyens pour un emballage sans finalité.",
+            "I think what's really interesting is this deployment of so many resources for a wrapping without practical purpose."
+          ]
+        ],
+        [
+          [
+            "La journaliste : Très bonne formule. (...) Vous trouvez ça intéressant ? (...)",
+            "La journaliste : Very well put. (...) Do you find it interesting? (...)"
+          ]
+        ],
+        [
+          [
+            "Homme 2 : C’est un peu farfelu.",
+            "Homme 2 : It's a bit eccentric."
+          ]
+        ],
+        [
+          [
+            "La journaliste : C’est tout ? ",
+            "La journaliste : That's all? "
+          ],
+          [
+            "Farfelu. ",
+            "Eccentric. "
+          ],
+          [
+            "Vous (ne) trouvez pas ça beau ?",
+            "Don't you think it's beautiful?"
+          ]
+        ],
+        [
+          [
+            "Homme 2 : Ah non !",
+            "Homme 2 : Oh no!"
+          ]
+        ],
+        [
+          [
+            "La journaliste : C’est pas beau. (France Culture, 22/11/2019)",
+            "La journaliste : It's not beautiful. (France Culture, 22 November 2019)"
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "La femme",
+          "La journaliste",
+          "Homme 1",
+          "Homme 2"
+        ],
+        "en": [
+          "La femme",
+          "La journaliste",
+          "Homme 1",
+          "Homme 2"
+        ]
+      }
+    },
+    {
+      "id": "b1-u05-g",
+      "document_label": "G",
+      "title_fr": "Les Parisiens adorent les détester",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Les Parisiens aiment généralement leur ville mais pas toujours les monuments qui s’y trouvent. Certains ont fait polémique lors de leur construction et ne sont pas toujours rentrés dans le paysage. La tour Eiffel par exemple a mis du temps à être considérée comme le symbole de la ville. Guy de Maupassant, qui la trouvait très laide, recommandait de la visiter car c’est le seul endroit de Paris où on ne la voit pas. La tour Montparnasse fait aussi tache dans le paysage pour certains habitants de la capitale : trop haute, pas jolie, sans intérêt sur le plan architectural, etc. Elle offre pourtant une magnifique vue de la ville à 360 degrés. Que dire du Centre Pompidou ? Il étonne avec tous ses tuyaux métalliques. Cependant sa construction a nécessité la destruction de rues historiques du quartier du Marais. Pourquoi construire des édifices modernes sur des lieux du patrimoine historique français ? Cette question vaut pour la pyramide du Louvre, édifice moderne construit dans la cour d’un palais ancien. Faut-il respecter le site architectural ancien ? Chacun pourra se faire une idée dans les rues de la capitale française. Source : www.pariszigzag.fr",
+          "en": "Parisians generally love their city but not always the monuments found there. Some were controversial when they were built and did not always blend into the landscape. The Eiffel Tower, for example, took time to be regarded as the symbol of the city. Guy de Maupassant, who found it very ugly, recommended visiting it because it is the only place in Paris where you cannot see it. The Montparnasse Tower is also an eyesore for some inhabitants of the capital: too tall, unattractive, architecturally uninteresting, and so on. Yet it offers a magnificent 360-degree view of the city. What about the Pompidou Centre? It is surprising with all its metal pipes. However, its construction required the destruction of historic streets in the Marais district. Why build modern structures on sites of French historic heritage? This question also applies to the Louvre Pyramid, a modern structure built in the courtyard of an old palace. Should the old architectural site be respected? Everyone can form their own opinion in the streets of the French capital. Source: Paris Zigzag.",
+          "zh_tw": "巴黎地標曾引起爭議。faire tache＝格格不入；pourtant 表轉折。 現代建築與歷史地景之間的衝突。se faire une idée＝形成自己的看法。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread",
+      "pairs": [
+        [
+          "Les Parisiens aiment généralement leur ville mais pas toujours les monuments qui s’y trouvent. Certains ont fait polémique lors de leur construction et ne sont pas toujours rentrés dans le paysage. La tour Eiffel par exemple a mis du temps à être considérée comme le symbole de la ville. Guy de Maupassant, qui la trouvait très laide, recommandait de la visiter car c’est le seul endroit de Paris où on ne la voit pas. La tour Montparnasse fait aussi tache dans le paysage pour certains habitants de la capitale : trop haute, pas jolie, sans intérêt sur le plan architectural, etc. Elle offre pourtant une magnifique vue de la ville à 360 degrés. Que dire du Centre Pompidou ? Il étonne avec tous ses tuyaux métalliques. Cependant sa construction a nécessité la destruction de rues historiques du quartier du Marais. Pourquoi construire des édifices modernes sur des lieux du patrimoine historique français ? Cette question vaut pour la pyramide du Louvre, édifice moderne construit dans la cour d’un palais ancien. Faut-il respecter le site architectural ancien ? Chacun pourra se faire une idée dans les rues de la capitale française. Source : www.pariszigzag.fr",
+          "Parisians generally love their city but not always the monuments found there. Some were controversial when they were built and did not always blend into the landscape. The Eiffel Tower, for example, took time to be regarded as the symbol of the city. Guy de Maupassant, who found it very ugly, recommended visiting it because it is the only place in Paris where you cannot see it. The Montparnasse Tower is also an eyesore for some inhabitants of the capital: too tall, unattractive, architecturally uninteresting, and so on. Yet it offers a magnificent 360-degree view of the city. What about the Pompidou Centre? It is surprising with all its metal pipes. However, its construction required the destruction of historic streets in the Marais district. Why build modern structures on sites of French historic heritage? This question also applies to the Louvre Pyramid, a modern structure built in the courtyard of an old palace. Should the old architectural site be respected? Everyone can form their own opinion in the streets of the French capital. Source: Paris Zigzag."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Les Parisiens aiment généralement leur ville mais pas toujours les monuments qui s’y trouvent. ",
+            "Parisians generally love their city but not always the monuments found there. "
+          ],
+          [
+            "Certains ont fait polémique lors de leur construction et ne sont pas toujours rentrés dans le paysage. ",
+            "Some were controversial when they were built and did not always blend into the landscape. "
+          ],
+          [
+            "La tour Eiffel par exemple a mis du temps à être considérée comme le symbole de la ville. ",
+            "The Eiffel Tower, for example, took time to be regarded as the symbol of the city. "
+          ],
+          [
+            "Guy de Maupassant, qui la trouvait très laide, recommandait de la visiter car c’est le seul endroit de Paris où on ne la voit pas. ",
+            "Guy de Maupassant, who found it very ugly, recommended visiting it because it is the only place in Paris where you cannot see it. "
+          ],
+          [
+            "La tour Montparnasse fait aussi tache dans le paysage pour certains habitants de la capitale : trop haute, pas jolie, sans intérêt sur le plan architectural, etc. ",
+            "The Montparnasse Tower is also an eyesore for some inhabitants of the capital: too tall, unattractive, architecturally uninteresting, and so on. "
+          ],
+          [
+            "Elle offre pourtant une magnifique vue de la ville à 360 degrés. ",
+            "Yet it offers a magnificent 360-degree view of the city. "
+          ],
+          [
+            "Que dire du Centre Pompidou ? ",
+            "What about the Pompidou Centre? "
+          ],
+          [
+            "Il étonne avec tous ses tuyaux métalliques. ",
+            "It is surprising with all its metal pipes. "
+          ],
+          [
+            "Cependant sa construction a nécessité la destruction de rues historiques du quartier du Marais. ",
+            "However, its construction required the destruction of historic streets in the Marais district. "
+          ],
+          [
+            "Pourquoi construire des édifices modernes sur des lieux du patrimoine historique français ? ",
+            "Why build modern structures on sites of French historic heritage? "
+          ],
+          [
+            "Cette question vaut pour la pyramide du Louvre, édifice moderne construit dans la cour d’un palais ancien. ",
+            "This question also applies to the Louvre Pyramid, a modern structure built in the courtyard of an old palace. "
+          ],
+          [
+            "Faut-il respecter le site architectural ancien ? ",
+            "Should the old architectural site be respected? "
+          ],
+          [
+            "Chacun pourra se faire une idée dans les rues de la capitale française. ",
+            "Everyone can form their own opinion in the streets of the French capital. "
+          ],
+          [
+            "Source : www.pariszigzag.fr",
+            "Source: Paris Zigzag."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u05-h",
+      "document_label": "H",
+      "title_fr": "Ville(s) ou campagne ?",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Sondage Kantar/Potloc pour La Fabrique de la Cité. Base : Ensemble, n = 1 400.",
+          "en": "Kantar/Potloc survey for La Fabrique de la Cité. Base: all respondents, n = 1,400.",
+          "zh_tw": "調查樣本為 1,400 人。"
+        },
+        {
+          "fr": "Agglo parisienne ; grande agglo (plus de 200 000 hab.) ; agglo moyenne (20–200 000 hab.) ; petite agglo (2–19 999 hab.) ; village/hameau (moins de 2 000 hab.).",
+          "en": "Paris conurbation; large conurbation (over 200,000 residents); medium conurbation (20,000–200,000); small conurbation (2,000–19,999); village/hamlet (under 2,000).",
+          "zh_tw": "五種居住地類別；以下數字依圖例順序排列，最後一欄為圖中未另標名稱的灰色區域。"
+        },
+        {
+          "fr": "Le mieux desservi par les transports en commun : 19 / 28 / 26 / 17 / 3 / 7",
+          "en": "Best served by public transport : 19 / 28 / 26 / 17 / 3 / 7",
+          "zh_tw": "大城市較具公共運輸優勢。"
+        },
+        {
+          "fr": "Avec le plus d’opportunités d’emploi : 14 / 32 / 26 / 13 / 2 / 13",
+          "en": "With the most job opportunities : 14 / 32 / 26 / 13 / 2 / 13",
+          "zh_tw": "大都市工作機會較多。"
+        },
+        {
+          "fr": "Avec la meilleure offre de services publics : 11 / 27 / 29 / 19 / 4 / 11",
+          "en": "With the best range of public services : 11 / 27 / 29 / 19 / 4 / 11",
+          "zh_tw": "公共服務供給。"
+        },
+        {
+          "fr": "Avec la meilleure offre de commerces : 11 / 23 / 32 / 22 / 4 / 8",
+          "en": "With the best range of shops : 11 / 23 / 32 / 22 / 4 / 8",
+          "zh_tw": "商店供給。"
+        },
+        {
+          "fr": "Le mieux aménagé pour les mobilités actives : 6 / 20 / 30 / 25 / 7 / 12",
+          "en": "Best designed for active mobility : 6 / 20 / 30 / 25 / 7 / 12",
+          "zh_tw": "步行與自行車等主動移動設施。"
+        },
+        {
+          "fr": "Qui favorise la qualité des relations sociales : 4 / 10 / 22 / 32 / 20 / 11",
+          "en": "Best fosters quality social relationships : 4 / 10 / 22 / 32 / 20 / 11",
+          "zh_tw": "社交關係品質。"
+        },
+        {
+          "fr": "Le plus adapté aux familles / pour y élever ses enfants : 2 / 7 / 30 / 35 / 19 / 8",
+          "en": "Best suited to families and raising children : 2 / 7 / 30 / 35 / 19 / 8",
+          "zh_tw": "適合家庭及育兒。"
+        },
+        {
+          "fr": "Le mieux adapté aux changements climatiques : 2 / 5 / 12 / 24 / 34 / 22",
+          "en": "Best adapted to climate change : 2 / 5 / 12 / 24 / 34 / 22",
+          "zh_tw": "氣候變遷適應能力。"
+        },
+        {
+          "fr": "Avec la meilleure qualité de vie : 2 / 6 / 17 / 35 / 34 / 7",
+          "en": "With the best quality of life : 2 / 6 / 17 / 35 / 34 / 7",
+          "zh_tw": "生活品質。"
+        },
+        {
+          "fr": "Plus adapté pour y passer sa retraite : 2 / 6 / 18 / 40 / 27 / 7",
+          "en": "Best suited to retirement : 2 / 6 / 18 / 40 / 27 / 7",
+          "zh_tw": "退休生活。"
+        },
+        {
+          "fr": "Où les logements sont de meilleure qualité : 1 / 8 / 23 / 33 / 19 / 16",
+          "en": "Where housing is of better quality : 1 / 8 / 23 / 33 / 19 / 16",
+          "zh_tw": "住宅品質。"
+        },
+        {
+          "fr": "Avec le meilleur accès à la nature : 1 / 3 / 11 / 27 / 51 / 7",
+          "en": "With the best access to nature : 1 / 3 / 11 / 27 / 51 / 7",
+          "zh_tw": "鄉村更容易親近自然。"
+        },
+        {
+          "fr": "Un coût de la vie plus accessible : 1 / 6 / 21 / 35 / 24 / 11",
+          "en": "A more affordable cost of living : 1 / 6 / 21 / 35 / 24 / 11",
+          "zh_tw": "生活成本可負擔性。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "visual_text_translated",
+      "text_status": "visual_chart_transcribed_small_values_need_second_check",
+      "pairs": [
+        [
+          "Sondage Kantar/Potloc pour La Fabrique de la Cité. Base : Ensemble, n = 1 400.",
+          "Kantar/Potloc survey for La Fabrique de la Cité. Base: all respondents, n = 1,400."
+        ],
+        [
+          "Agglo parisienne ; grande agglo (plus de 200 000 hab.) ; agglo moyenne (20–200 000 hab.) ; petite agglo (2–19 999 hab.) ; village/hameau (moins de 2 000 hab.).",
+          "Paris conurbation; large conurbation (over 200,000 residents); medium conurbation (20,000–200,000); small conurbation (2,000–19,999); village/hamlet (under 2,000)."
+        ],
+        [
+          "Le mieux desservi par les transports en commun : 19 / 28 / 26 / 17 / 3 / 7",
+          "Best served by public transport : 19 / 28 / 26 / 17 / 3 / 7"
+        ],
+        [
+          "Avec le plus d’opportunités d’emploi : 14 / 32 / 26 / 13 / 2 / 13",
+          "With the most job opportunities : 14 / 32 / 26 / 13 / 2 / 13"
+        ],
+        [
+          "Avec la meilleure offre de services publics : 11 / 27 / 29 / 19 / 4 / 11",
+          "With the best range of public services : 11 / 27 / 29 / 19 / 4 / 11"
+        ],
+        [
+          "Avec la meilleure offre de commerces : 11 / 23 / 32 / 22 / 4 / 8",
+          "With the best range of shops : 11 / 23 / 32 / 22 / 4 / 8"
+        ],
+        [
+          "Le mieux aménagé pour les mobilités actives : 6 / 20 / 30 / 25 / 7 / 12",
+          "Best designed for active mobility : 6 / 20 / 30 / 25 / 7 / 12"
+        ],
+        [
+          "Qui favorise la qualité des relations sociales : 4 / 10 / 22 / 32 / 20 / 11",
+          "Best fosters quality social relationships : 4 / 10 / 22 / 32 / 20 / 11"
+        ],
+        [
+          "Le plus adapté aux familles / pour y élever ses enfants : 2 / 7 / 30 / 35 / 19 / 8",
+          "Best suited to families and raising children : 2 / 7 / 30 / 35 / 19 / 8"
+        ],
+        [
+          "Le mieux adapté aux changements climatiques : 2 / 5 / 12 / 24 / 34 / 22",
+          "Best adapted to climate change : 2 / 5 / 12 / 24 / 34 / 22"
+        ],
+        [
+          "Avec la meilleure qualité de vie : 2 / 6 / 17 / 35 / 34 / 7",
+          "With the best quality of life : 2 / 6 / 17 / 35 / 34 / 7"
+        ],
+        [
+          "Plus adapté pour y passer sa retraite : 2 / 6 / 18 / 40 / 27 / 7",
+          "Best suited to retirement : 2 / 6 / 18 / 40 / 27 / 7"
+        ],
+        [
+          "Où les logements sont de meilleure qualité : 1 / 8 / 23 / 33 / 19 / 16",
+          "Where housing is of better quality : 1 / 8 / 23 / 33 / 19 / 16"
+        ],
+        [
+          "Avec le meilleur accès à la nature : 1 / 3 / 11 / 27 / 51 / 7",
+          "With the best access to nature : 1 / 3 / 11 / 27 / 51 / 7"
+        ],
+        [
+          "Un coût de la vie plus accessible : 1 / 6 / 21 / 35 / 24 / 11",
+          "A more affordable cost of living : 1 / 6 / 21 / 35 / 24 / 11"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Sondage Kantar/Potloc pour La Fabrique de la Cité. ",
+            "Kantar/Potloc survey for La Fabrique de la Cité. "
+          ],
+          [
+            "Base : Ensemble, n = 1 400.",
+            "Base: all respondents, n = 1,400."
+          ]
+        ],
+        [
+          [
+            "Agglo parisienne ; ",
+            "Paris conurbation; "
+          ],
+          [
+            "grande agglo (plus de 200 000 hab.) ; ",
+            "large conurbation (over 200,000 residents); "
+          ],
+          [
+            "agglo moyenne (20–200 000 hab.) ; ",
+            "medium conurbation (20,000–200,000); "
+          ],
+          [
+            "petite agglo (2–19 999 hab.) ; ",
+            "small conurbation (2,000–19,999); "
+          ],
+          [
+            "village/hameau (moins de 2 000 hab.).",
+            "village/hamlet (under 2,000)."
+          ]
+        ],
+        [
+          [
+            "Le mieux desservi par les transports en commun : 19 / 28 / 26 / 17 / 3 / 7",
+            "Best served by public transport : 19 / 28 / 26 / 17 / 3 / 7"
+          ]
+        ],
+        [
+          [
+            "Avec le plus d’opportunités d’emploi : 14 / 32 / 26 / 13 / 2 / 13",
+            "With the most job opportunities : 14 / 32 / 26 / 13 / 2 / 13"
+          ]
+        ],
+        [
+          [
+            "Avec la meilleure offre de services publics : 11 / 27 / 29 / 19 / 4 / 11",
+            "With the best range of public services : 11 / 27 / 29 / 19 / 4 / 11"
+          ]
+        ],
+        [
+          [
+            "Avec la meilleure offre de commerces : 11 / 23 / 32 / 22 / 4 / 8",
+            "With the best range of shops : 11 / 23 / 32 / 22 / 4 / 8"
+          ]
+        ],
+        [
+          [
+            "Le mieux aménagé pour les mobilités actives : 6 / 20 / 30 / 25 / 7 / 12",
+            "Best designed for active mobility : 6 / 20 / 30 / 25 / 7 / 12"
+          ]
+        ],
+        [
+          [
+            "Qui favorise la qualité des relations sociales : 4 / 10 / 22 / 32 / 20 / 11",
+            "Best fosters quality social relationships : 4 / 10 / 22 / 32 / 20 / 11"
+          ]
+        ],
+        [
+          [
+            "Le plus adapté aux familles / pour y élever ses enfants : 2 / 7 / 30 / 35 / 19 / 8",
+            "Best suited to families and raising children : 2 / 7 / 30 / 35 / 19 / 8"
+          ]
+        ],
+        [
+          [
+            "Le mieux adapté aux changements climatiques : 2 / 5 / 12 / 24 / 34 / 22",
+            "Best adapted to climate change : 2 / 5 / 12 / 24 / 34 / 22"
+          ]
+        ],
+        [
+          [
+            "Avec la meilleure qualité de vie : 2 / 6 / 17 / 35 / 34 / 7",
+            "With the best quality of life : 2 / 6 / 17 / 35 / 34 / 7"
+          ]
+        ],
+        [
+          [
+            "Plus adapté pour y passer sa retraite : 2 / 6 / 18 / 40 / 27 / 7",
+            "Best suited to retirement : 2 / 6 / 18 / 40 / 27 / 7"
+          ]
+        ],
+        [
+          [
+            "Où les logements sont de meilleure qualité : 1 / 8 / 23 / 33 / 19 / 16",
+            "Where housing is of better quality : 1 / 8 / 23 / 33 / 19 / 16"
+          ]
+        ],
+        [
+          [
+            "Avec le meilleur accès à la nature : 1 / 3 / 11 / 27 / 51 / 7",
+            "With the best access to nature : 1 / 3 / 11 / 27 / 51 / 7"
+          ]
+        ],
+        [
+          [
+            "Un coût de la vie plus accessible : 1 / 6 / 21 / 35 / 24 / 11",
+            "A more affordable cost of living : 1 / 6 / 21 / 35 / 24 / 11"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u05-i",
+      "document_label": "I",
+      "title_fr": "Le retour vers les petites villes",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "De nombreux Français quittent leur ville, en quête d’une meilleure qualité de vie. À Toulouse « On s’est laissé un an, après avoir quitté Toulouse, pour tester notre nouvelle vie et l’heure du bilan a sonné : les bouchons ne me manquent pas ! », sourit Florence Millet, trentenaire installée, depuis juillet 2020, à Ambres, un village de 1 000 habitants, avec son compagnon et leur bébé. « Nous n’avons plus aucune nuisance et toutes les commodités, clinique, crèche, supermarché, sont à moins de quatre kilomètres de chez nous. »",
+          "en": "Many French people leave their cities in search of a better quality of life. In Toulouse: “We gave ourselves a year after leaving Toulouse to test our new life, and the time has come to take stock: I don’t miss the traffic jams!” smiles Florence Millet, in her thirties, who has lived since July 2020 in Ambres, a village of 1,000 inhabitants, with her partner and their baby. “We no longer have any nuisances, and all the amenities – clinic, nursery and supermarket – are less than four kilometres from our home.”",
+          "zh_tw": "搬離土魯斯後，生活更安靜且基本設施仍便利。faire le bilan＝總結評估。"
+        },
+        {
+          "fr": "Au sud de Lyon « Trop de monde, trop de bruit ! », tranche Séverine Bertolini, 40 ans, qui a choisi de quitter l’agglomération lyonnaise. Elle est installée, avec sa famille, dans un village d’Ardèche. « Ici, on respire. La maison est beaucoup plus agréable que notre ancien appartement en étage », confie Séverine, dont le choix implique une heure de route par jour pour aller travailler à Lyon, « car il n’y a pas de car ni de train commode », regrette-t-elle. À Bordeaux Les Bordelais paient chèrement leur accessibilité par le TGV. Pour se loger, il faut s’expatrier au minimum au-delà de la rocade, voire rive droite. D’autres s’éloignent encore plus et s’installent à la campagne. Cependant, la transition peut se révéler compliquée. Après trois ans passés à Langoiran, à une demi-heure de Bordeaux, Aude Scrivante, psychologue de 33 ans, et son conjoint Nicolas ont finalement décidé de revendre leur maison avec jardin, las* d’effectuer des allers-retours quotidiens dans les embouteillages pour aller travailler dans la capitale girondine. « On aura beaucoup plus petit », soupire Mme Scrivante. « Vivre à la campagne, c’est joli sur la carte postale, mais ce n’est pas évident pour la vie sociale. »",
+          "en": "South of Lyon: “Too many people, too much noise!” says Séverine Bertolini, 40, who chose to leave the metropolitan area of Lyon. She has settled with her family in a village in Ardèche. “Here we can breathe. The house is much more pleasant than our old upstairs apartment,” says Séverine, whose choice involves an hour of driving a day to work in Lyon, “because there is no convenient coach or train,” she regrets. In Bordeaux: Bordeaux residents pay dearly for their access via the high-speed train. To find housing, one has to move at least beyond the ring road, or even to the right bank. Others move further away and settle in the countryside. However, the transition can prove complicated. After three years spent in Langoiran, half an hour from Bordeaux, Aude Scrivante, a 33-year-old psychologist, and her partner Nicolas finally decided to resell their house with a garden, tired of daily round trips in traffic jams to work in the Gironde capital. “We will have something much smaller,” sighs Ms Scrivante. “Living in the countryside looks pretty on a postcard, but it is not easy for your social life.”",
+          "zh_tw": "塞維琳離開里昂都會區，原因是人口與噪音。 鄉村住宅較舒適但通勤不便；波爾多的居住成本促使人們往外移動。 通勤疲憊與社交不便使另一對伴侶決定搬回較小的住所。las de＝厭倦。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread",
+      "pairs": [
+        [
+          "De nombreux Français quittent leur ville, en quête d’une meilleure qualité de vie. À Toulouse « On s’est laissé un an, après avoir quitté Toulouse, pour tester notre nouvelle vie et l’heure du bilan a sonné : les bouchons ne me manquent pas ! », sourit Florence Millet, trentenaire installée, depuis juillet 2020, à Ambres, un village de 1 000 habitants, avec son compagnon et leur bébé. « Nous n’avons plus aucune nuisance et toutes les commodités, clinique, crèche, supermarché, sont à moins de quatre kilomètres de chez nous. »",
+          "Many French people leave their cities in search of a better quality of life. In Toulouse: “We gave ourselves a year after leaving Toulouse to test our new life, and the time has come to take stock: I don’t miss the traffic jams!” smiles Florence Millet, in her thirties, who has lived since July 2020 in Ambres, a village of 1,000 inhabitants, with her partner and their baby. “We no longer have any nuisances, and all the amenities – clinic, nursery and supermarket – are less than four kilometres from our home.”"
+        ],
+        [
+          "Au sud de Lyon « Trop de monde, trop de bruit ! », tranche Séverine Bertolini, 40 ans, qui a choisi de quitter l’agglomération lyonnaise. Elle est installée, avec sa famille, dans un village d’Ardèche. « Ici, on respire. La maison est beaucoup plus agréable que notre ancien appartement en étage », confie Séverine, dont le choix implique une heure de route par jour pour aller travailler à Lyon, « car il n’y a pas de car ni de train commode », regrette-t-elle. À Bordeaux Les Bordelais paient chèrement leur accessibilité par le TGV. Pour se loger, il faut s’expatrier au minimum au-delà de la rocade, voire rive droite. D’autres s’éloignent encore plus et s’installent à la campagne. Cependant, la transition peut se révéler compliquée. Après trois ans passés à Langoiran, à une demi-heure de Bordeaux, Aude Scrivante, psychologue de 33 ans, et son conjoint Nicolas ont finalement décidé de revendre leur maison avec jardin, las* d’effectuer des allers-retours quotidiens dans les embouteillages pour aller travailler dans la capitale girondine. « On aura beaucoup plus petit », soupire Mme Scrivante. « Vivre à la campagne, c’est joli sur la carte postale, mais ce n’est pas évident pour la vie sociale. »",
+          "South of Lyon: “Too many people, too much noise!” says Séverine Bertolini, 40, who chose to leave the metropolitan area of Lyon. She has settled with her family in a village in Ardèche. “Here we can breathe. The house is much more pleasant than our old upstairs apartment,” says Séverine, whose choice involves an hour of driving a day to work in Lyon, “because there is no convenient coach or train,” she regrets. In Bordeaux: Bordeaux residents pay dearly for their access via the high-speed train. To find housing, one has to move at least beyond the ring road, or even to the right bank. Others move further away and settle in the countryside. However, the transition can prove complicated. After three years spent in Langoiran, half an hour from Bordeaux, Aude Scrivante, a 33-year-old psychologist, and her partner Nicolas finally decided to resell their house with a garden, tired of daily round trips in traffic jams to work in the Gironde capital. “We will have something much smaller,” sighs Ms Scrivante. “Living in the countryside looks pretty on a postcard, but it is not easy for your social life.”"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "De nombreux Français quittent leur ville, en quête d’une meilleure qualité de vie. ",
+            "Many French people leave their cities in search of a better quality of life. "
+          ],
+          [
+            "À Toulouse « On s’est laissé un an, après avoir quitté Toulouse, pour tester notre nouvelle vie et l’heure du bilan a sonné : les bouchons ne me manquent pas ! », sourit Florence Millet, trentenaire installée, depuis juillet 2020, à Ambres, un village de 1 000 habitants, avec son compagnon et leur bébé. ",
+            "In Toulouse: “We gave ourselves a year after leaving Toulouse to test our new life, and the time has come to take stock: I don’t miss the traffic jams!” smiles Florence Millet, in her thirties, who has lived since July 2020 in Ambres, a village of 1,000 inhabitants, with her partner and their baby. "
+          ],
+          [
+            "« Nous n’avons plus aucune nuisance et toutes les commodités, clinique, crèche, supermarché, sont à moins de quatre kilomètres de chez nous. »",
+            "“We no longer have any nuisances, and all the amenities – clinic, nursery and supermarket – are less than four kilometres from our home.”"
+          ]
+        ],
+        [
+          [
+            "Au sud de Lyon « Trop de monde, trop de bruit ! », tranche Séverine Bertolini, 40 ans, qui a choisi de quitter l’agglomération lyonnaise. ",
+            "South of Lyon: “Too many people, too much noise!” says Séverine Bertolini, 40, who chose to leave the metropolitan area of Lyon. "
+          ],
+          [
+            "Elle est installée, avec sa famille, dans un village d’Ardèche. ",
+            "She has settled with her family in a village in Ardèche. "
+          ],
+          [
+            "« Ici, on respire. ",
+            "“Here we can breathe. "
+          ],
+          [
+            "La maison est beaucoup plus agréable que notre ancien appartement en étage », confie Séverine, dont le choix implique une heure de route par jour pour aller travailler à Lyon, « car il n’y a pas de car ni de train commode », regrette-t-elle. ",
+            "The house is much more pleasant than our old upstairs apartment,” says Séverine, whose choice involves an hour of driving a day to work in Lyon, “because there is no convenient coach or train,” she regrets. "
+          ],
+          [
+            "À Bordeaux Les Bordelais paient chèrement leur accessibilité par le TGV. ",
+            "In Bordeaux: Bordeaux residents pay dearly for their access via the high-speed train. "
+          ],
+          [
+            "Pour se loger, il faut s’expatrier au minimum au-delà de la rocade, voire rive droite. ",
+            "To find housing, one has to move at least beyond the ring road, or even to the right bank. "
+          ],
+          [
+            "D’autres s’éloignent encore plus et s’installent à la campagne. ",
+            "Others move further away and settle in the countryside. "
+          ],
+          [
+            "Cependant, la transition peut se révéler compliquée. ",
+            "However, the transition can prove complicated. "
+          ],
+          [
+            "Après trois ans passés à Langoiran, à une demi-heure de Bordeaux, Aude Scrivante, psychologue de 33 ans, et son conjoint Nicolas ont finalement décidé de revendre leur maison avec jardin, las* d’effectuer des allers-retours quotidiens dans les embouteillages pour aller travailler dans la capitale girondine. ",
+            "After three years spent in Langoiran, half an hour from Bordeaux, Aude Scrivante, a 33-year-old psychologist, and her partner Nicolas finally decided to resell their house with a garden, tired of daily round trips in traffic jams to work in the Gironde capital. "
+          ],
+          [
+            "« On aura beaucoup plus petit », soupire Mme Scrivante. ",
+            "“We will have something much smaller,” sighs Ms Scrivante. "
+          ],
+          [
+            "« Vivre à la campagne, c’est joli sur la carte postale, mais ce n’est pas évident pour la vie sociale. »",
+            "“Living in the countryside looks pretty on a postcard, but it is not easy for your social life.”"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u05-j",
+      "document_label": "J",
+      "title_fr": "Ville et pollution",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Le présentateur : Entre la pollution, le bruit et j’en passe, la ville n’est pas bonne pour la santé. En Europe, la pollution de l’air serait responsable de 420 000 décès prématurés chaque année. Bonjour Cécile Maisonneuve.",
+          "en": "Le présentateur : Between pollution, noise and the rest, the city is not good for health. In Europe, air pollution is reportedly responsible for 420,000 premature deaths each year. Hello, Cécile Maisonneuve.",
+          "zh_tw": "Le présentateur : 節目引述當時空污健康風險估計，討論健康城市。",
+          "speaker": "Le présentateur"
+        },
+        {
+          "fr": "Cécile Maisonneuve : Bonjour.",
+          "en": "Cécile Maisonneuve : Hello.",
+          "zh_tw": "Cécile Maisonneuve : 你好。",
+          "speaker": "Cécile Maisonneuve"
+        },
+        {
+          "fr": "Le présentateur : Ma ville demain saura-t-elle enfin nous garantir une vie en bonne santé ?",
+          "en": "Le présentateur : Will the city of tomorrow finally be able to guarantee us a healthy life?",
+          "zh_tw": "Le présentateur : 未來城市能保障健康嗎？",
+          "speaker": "Le présentateur"
+        },
+        {
+          "fr": "Cécile Maisonneuve : Alors c’est vrai qu’une ville qui produit de la santé c’est une expression a priori paradoxale. (...)",
+          "en": "Cécile Maisonneuve : It's true that a city that produces health is an expression that seems paradoxical at first. (...)",
+          "zh_tw": "Cécile Maisonneuve : 健康促進型城市乍聽矛盾。",
+          "speaker": "Cécile Maisonneuve"
+        },
+        {
+          "fr": "Le présentateur : Aujourd’hui notre santé dépend finalement plus de nos choix de vie : le fait de fumer ou non, le fait de faire du sport, de bien se nourrir ?",
+          "en": "Le présentateur : Nowadays, doesn't our health ultimately depend more on lifestyle choices: smoking or not, exercising, eating well?",
+          "zh_tw": "Le présentateur : 健康是否主要取決於個人生活選擇？",
+          "speaker": "Le présentateur"
+        },
+        {
+          "fr": "Cécile Maisonneuve : Alors c’est vrai, nous sommes les premiers responsables de notre propre santé. Pour autant, on estime que 70 % des déterminants de notre santé dépendent de notre environnement. Ça veut dire que les choix qu’on fait en matière d’urbanisme, la manière dont nous construisons les bâtiments, dont nous organisons les espaces urbains ont une influence directe sur notre santé.",
+          "en": "Cécile Maisonneuve : It's true that we are primarily responsible for our own health. Even so, an estimated 70% of the determinants of our health depend on our environment. That means the choices we make about urban planning, how we build buildings and organize urban spaces have a direct influence on our health.",
+          "zh_tw": "Cécile Maisonneuve : 個人有責任，但環境也是健康的重要決定因素，都市規劃有直接影響。",
+          "speaker": "Cécile Maisonneuve"
+        },
+        {
+          "fr": "Le présentateur : Le sujet qui revient finalement souvent dans le débat, c’est celui de la qualité de l’air. À part réduire les sources de pollution, à commencer par la voiture, que peuvent faire les villes ?",
+          "en": "Le présentateur : The issue that often comes up in the debate is air quality. Apart from reducing sources of pollution, starting with cars, what can cities do?",
+          "zh_tw": "Le présentateur : 除了減少汽車等污染源，城市還能做什麼？",
+          "speaker": "Le présentateur"
+        },
+        {
+          "fr": "Cécile Maisonneuve : Alors une première solution efficace consiste à jouer sur la disposition, l’orientation et la hauteur des bâtiments. C’est ce qui permet d’orienter les flux de pollution. Strasbourg l’a fait dans le cadre d’un projet d’aménagement urbain, elle a modélisé les flux de pollution. Résultat : on a augmenté la hauteur des immeubles sans quoi la pollution allait directement dans une cour d’école. Alors une deuxième solution, c’est de revoir les espaces publics. Par exemple, un espace public qui est dédié à la voiture, c’est une vie de quartier moins active, ce sont des enfants qui ne jouent plus dans la rue. Sachez que le rayon d’action des enfants a diminué de 90 % en trente ans. D’où obésité, surpoids, etc. Donc oui, la ville peut favoriser une bonne santé physique, mentale et je dirais même qu’elle le doit, dès lors que trois quarts des humains vivront en ville dans trente ans.",
+          "en": "Cécile Maisonneuve : A first effective solution is to adjust the layout, orientation and height of buildings. This enables us to direct pollution flows. Strasbourg did this in an urban development project by modeling pollution flows. As a result, building heights were increased; otherwise pollution would have gone directly into a schoolyard. A second solution is to rethink public spaces. For example, public space dedicated to cars means less active neighborhood life and children no longer playing in the street. Children's range of movement has decreased by 90% in thirty years. Hence obesity, excess weight and so on. So yes, cities can promote good physical and mental health, and I would even say they must, given that three-quarters of humans will live in cities in thirty years.",
+          "zh_tw": "Cécile Maisonneuve : 調整建築配置引導污染氣流；重分配公共空間有助兒童活動與居民身心健康。",
+          "speaker": "Cécile Maisonneuve"
+        },
+        {
+          "fr": "Le présentateur : C’est sûr que vu comme ça, on n’a pas le choix. Merci Cécile Maisonneuve. (France Info, 02/08/2020)",
+          "en": "Le présentateur : Certainly, seen that way, we have no choice. Thank you, Cécile Maisonneuve. (France Info, 2 August 2020)",
+          "zh_tw": "Le présentateur : 這樣看來城市不得不行動。",
+          "speaker": "Le présentateur"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread",
+      "pairs": [
+        [
+          "Le présentateur : Entre la pollution, le bruit et j’en passe, la ville n’est pas bonne pour la santé. En Europe, la pollution de l’air serait responsable de 420 000 décès prématurés chaque année. Bonjour Cécile Maisonneuve.",
+          "Le présentateur : Between pollution, noise and the rest, the city is not good for health. In Europe, air pollution is reportedly responsible for 420,000 premature deaths each year. Hello, Cécile Maisonneuve."
+        ],
+        [
+          "Cécile Maisonneuve : Bonjour.",
+          "Cécile Maisonneuve : Hello."
+        ],
+        [
+          "Le présentateur : Ma ville demain saura-t-elle enfin nous garantir une vie en bonne santé ?",
+          "Le présentateur : Will the city of tomorrow finally be able to guarantee us a healthy life?"
+        ],
+        [
+          "Cécile Maisonneuve : Alors c’est vrai qu’une ville qui produit de la santé c’est une expression a priori paradoxale. (...)",
+          "Cécile Maisonneuve : It's true that a city that produces health is an expression that seems paradoxical at first. (...)"
+        ],
+        [
+          "Le présentateur : Aujourd’hui notre santé dépend finalement plus de nos choix de vie : le fait de fumer ou non, le fait de faire du sport, de bien se nourrir ?",
+          "Le présentateur : Nowadays, doesn't our health ultimately depend more on lifestyle choices: smoking or not, exercising, eating well?"
+        ],
+        [
+          "Cécile Maisonneuve : Alors c’est vrai, nous sommes les premiers responsables de notre propre santé. Pour autant, on estime que 70 % des déterminants de notre santé dépendent de notre environnement. Ça veut dire que les choix qu’on fait en matière d’urbanisme, la manière dont nous construisons les bâtiments, dont nous organisons les espaces urbains ont une influence directe sur notre santé.",
+          "Cécile Maisonneuve : It's true that we are primarily responsible for our own health. Even so, an estimated 70% of the determinants of our health depend on our environment. That means the choices we make about urban planning, how we build buildings and organize urban spaces have a direct influence on our health."
+        ],
+        [
+          "Le présentateur : Le sujet qui revient finalement souvent dans le débat, c’est celui de la qualité de l’air. À part réduire les sources de pollution, à commencer par la voiture, que peuvent faire les villes ?",
+          "Le présentateur : The issue that often comes up in the debate is air quality. Apart from reducing sources of pollution, starting with cars, what can cities do?"
+        ],
+        [
+          "Cécile Maisonneuve : Alors une première solution efficace consiste à jouer sur la disposition, l’orientation et la hauteur des bâtiments. C’est ce qui permet d’orienter les flux de pollution. Strasbourg l’a fait dans le cadre d’un projet d’aménagement urbain, elle a modélisé les flux de pollution. Résultat : on a augmenté la hauteur des immeubles sans quoi la pollution allait directement dans une cour d’école. Alors une deuxième solution, c’est de revoir les espaces publics. Par exemple, un espace public qui est dédié à la voiture, c’est une vie de quartier moins active, ce sont des enfants qui ne jouent plus dans la rue. Sachez que le rayon d’action des enfants a diminué de 90 % en trente ans. D’où obésité, surpoids, etc. Donc oui, la ville peut favoriser une bonne santé physique, mentale et je dirais même qu’elle le doit, dès lors que trois quarts des humains vivront en ville dans trente ans.",
+          "Cécile Maisonneuve : A first effective solution is to adjust the layout, orientation and height of buildings. This enables us to direct pollution flows. Strasbourg did this in an urban development project by modeling pollution flows. As a result, building heights were increased; otherwise pollution would have gone directly into a schoolyard. A second solution is to rethink public spaces. For example, public space dedicated to cars means less active neighborhood life and children no longer playing in the street. Children's range of movement has decreased by 90% in thirty years. Hence obesity, excess weight and so on. So yes, cities can promote good physical and mental health, and I would even say they must, given that three-quarters of humans will live in cities in thirty years."
+        ],
+        [
+          "Le présentateur : C’est sûr que vu comme ça, on n’a pas le choix. Merci Cécile Maisonneuve. (France Info, 02/08/2020)",
+          "Le présentateur : Certainly, seen that way, we have no choice. Thank you, Cécile Maisonneuve. (France Info, 2 August 2020)"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Le présentateur : Entre la pollution, le bruit et j’en passe, la ville n’est pas bonne pour la santé. ",
+            "Le présentateur : Between pollution, noise and the rest, the city is not good for health. "
+          ],
+          [
+            "En Europe, la pollution de l’air serait responsable de 420 000 décès prématurés chaque année. ",
+            "In Europe, air pollution is reportedly responsible for 420,000 premature deaths each year. "
+          ],
+          [
+            "Bonjour Cécile Maisonneuve.",
+            "Hello, Cécile Maisonneuve."
+          ]
+        ],
+        [
+          [
+            "Cécile Maisonneuve : Bonjour.",
+            "Cécile Maisonneuve : Hello."
+          ]
+        ],
+        [
+          [
+            "Le présentateur : Ma ville demain saura-t-elle enfin nous garantir une vie en bonne santé ?",
+            "Le présentateur : Will the city of tomorrow finally be able to guarantee us a healthy life?"
+          ]
+        ],
+        [
+          [
+            "Cécile Maisonneuve : Alors c’est vrai qu’une ville qui produit de la santé c’est une expression a priori paradoxale. (...)",
+            "Cécile Maisonneuve : It's true that a city that produces health is an expression that seems paradoxical at first. (...)"
+          ]
+        ],
+        [
+          [
+            "Le présentateur : Aujourd’hui notre santé dépend finalement plus de nos choix de vie : le fait de fumer ou non, le fait de faire du sport, de bien se nourrir ?",
+            "Le présentateur : Nowadays, doesn't our health ultimately depend more on lifestyle choices: smoking or not, exercising, eating well?"
+          ]
+        ],
+        [
+          [
+            "Cécile Maisonneuve : Alors c’est vrai, nous sommes les premiers responsables de notre propre santé. ",
+            "Cécile Maisonneuve : It's true that we are primarily responsible for our own health. "
+          ],
+          [
+            "Pour autant, on estime que 70 % des déterminants de notre santé dépendent de notre environnement. ",
+            "Even so, an estimated 70% of the determinants of our health depend on our environment. "
+          ],
+          [
+            "Ça veut dire que les choix qu’on fait en matière d’urbanisme, la manière dont nous construisons les bâtiments, dont nous organisons les espaces urbains ont une influence directe sur notre santé.",
+            "That means the choices we make about urban planning, how we build buildings and organize urban spaces have a direct influence on our health."
+          ]
+        ],
+        [
+          [
+            "Le présentateur : Le sujet qui revient finalement souvent dans le débat, c’est celui de la qualité de l’air. ",
+            "Le présentateur : The issue that often comes up in the debate is air quality. "
+          ],
+          [
+            "À part réduire les sources de pollution, à commencer par la voiture, que peuvent faire les villes ?",
+            "Apart from reducing sources of pollution, starting with cars, what can cities do?"
+          ]
+        ],
+        [
+          [
+            "Cécile Maisonneuve : Alors une première solution efficace consiste à jouer sur la disposition, l’orientation et la hauteur des bâtiments. ",
+            "Cécile Maisonneuve : A first effective solution is to adjust the layout, orientation and height of buildings. "
+          ],
+          [
+            "C’est ce qui permet d’orienter les flux de pollution. ",
+            "This enables us to direct pollution flows. "
+          ],
+          [
+            "Strasbourg l’a fait dans le cadre d’un projet d’aménagement urbain, elle a modélisé les flux de pollution. ",
+            "Strasbourg did this in an urban development project by modeling pollution flows. "
+          ],
+          [
+            "Résultat : on a augmenté la hauteur des immeubles ",
+            "As a result, building heights were increased; "
+          ],
+          [
+            "sans quoi la pollution allait directement dans une cour d’école. ",
+            "otherwise pollution would have gone directly into a schoolyard. "
+          ],
+          [
+            "Alors une deuxième solution, c’est de revoir les espaces publics. ",
+            "A second solution is to rethink public spaces. "
+          ],
+          [
+            "Par exemple, un espace public qui est dédié à la voiture, c’est une vie de quartier moins active, ce sont des enfants qui ne jouent plus dans la rue. ",
+            "For example, public space dedicated to cars means less active neighborhood life and children no longer playing in the street. "
+          ],
+          [
+            "Sachez que le rayon d’action des enfants a diminué de 90 % en trente ans. ",
+            "Children's range of movement has decreased by 90% in thirty years. "
+          ],
+          [
+            "D’où obésité, surpoids, etc. ",
+            "Hence obesity, excess weight and so on. "
+          ],
+          [
+            "Donc oui, la ville peut favoriser une bonne santé physique, mentale et je dirais même qu’elle le doit, dès lors que trois quarts des humains vivront en ville dans trente ans.",
+            "So yes, cities can promote good physical and mental health, and I would even say they must, given that three-quarters of humans will live in cities in thirty years."
+          ]
+        ],
+        [
+          [
+            "Le présentateur : C’est sûr que vu comme ça, on n’a pas le choix. ",
+            "Le présentateur : Certainly, seen that way, we have no choice. "
+          ],
+          [
+            "Merci Cécile Maisonneuve. (France Info, 02/08/2020)",
+            "Thank you, Cécile Maisonneuve. (France Info, 2 August 2020)"
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Le présentateur",
+          "Cécile Maisonneuve"
+        ],
+        "en": [
+          "Le présentateur",
+          "Cécile Maisonneuve"
+        ]
+      }
+    },
+    {
+      "id": "b1-u05-k",
+      "document_label": "K",
+      "title_fr": "Tout faire à pied en ville ?",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Le collectif Place aux piétons a demandé aux Français d’évaluer la marchabilité de leur commune. 68 510 personnes ont répondu à cette consultation publique inédite. Que révèlent les résultats de ce baromètre des villes et villages marchables ? • Les Français aiment marcher 62 % des répondants marchent tous les jours ou presque. 59 % trouvent qu’il est agréable de se déplacer à pied dans leur commune. • Top 5 des critères pour améliorer l’usage de la marche : – Des trottoirs plus larges, bien entretenus, sécurisés et sans obstacles. – Réserver les trottoirs aux déplacements à pied. – Verbaliser davantage le stationnement des véhicules motorisés sur les passages piétons et les trottoirs. – Modérer la vitesse des véhicules automobiles sur les lieux fréquentés par les piétons.",
+          "en": "The Place aux piétons collective asked French people to assess the walkability of their municipality. 68,510 people responded to this unprecedented public consultation. What do the results of this barometer of walkable towns and villages reveal? French people like walking: 62% of respondents walk every day or almost every day. 59% find it pleasant to get around on foot in their municipality. Top five criteria to improve walking: wider, well-maintained, safe and unobstructed pavements; reserving pavements for pedestrians; issuing more fines for motor vehicles parked on crossings and pavements; reducing vehicle speeds in places frequented by pedestrians.",
+          "zh_tw": "調查顯示多數人喜歡步行；改善人行道、違停與車速是重點。"
+        },
+        {
+          "fr": "– Constituer un réseau complet de cheminement piéton dans la ville, traiter les points noirs et les coupures urbaines.",
+          "en": "Establish a complete pedestrian network in the city, tackling problem spots and barriers in the urban fabric.",
+          "zh_tw": "建立完整步行網絡並處理阻斷動線的問題。"
+        },
+        {
+          "fr": "• Des Français critiques sur la marchabilité de leur commune 9,2/20 c’est le ressenti global des marcheurs au niveau national. • L’action des villes en faveur des déplacements à pied 71 % attendent des actions de promotions de la marche. • Confort des déplacements 70 % souhaitent des aménagements qui améliorent le confort des piétons. • Ressenti général sur le quotidien de piétons 60 % se plaignent du manque de respect des piétons par les conducteurs d’engins motorisés. • Sécurité 63 % pensent que pour les enfants, les personnes âgées et les personnes à mobilité réduite se déplacer à pied est dangereux.",
+          "en": "French people are critical of their municipality’s walkability: 9.2 out of 20 is the overall rating given by walkers nationwide. Municipal action in favour of walking: 71% expect measures promoting walking. Comfort: 70% want infrastructure that improves pedestrians’ comfort. General experience of daily pedestrian life: 60% complain that drivers of motorised vehicles do not respect pedestrians. Safety: 63% believe walking is dangerous for children, older people and people with reduced mobility.",
+          "zh_tw": "受訪者對步行環境整體評價偏低；交通安全與無障礙仍需改善。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread",
+      "pairs": [
+        [
+          "Le collectif Place aux piétons a demandé aux Français d’évaluer la marchabilité de leur commune. 68 510 personnes ont répondu à cette consultation publique inédite. Que révèlent les résultats de ce baromètre des villes et villages marchables ? • Les Français aiment marcher 62 % des répondants marchent tous les jours ou presque. 59 % trouvent qu’il est agréable de se déplacer à pied dans leur commune. • Top 5 des critères pour améliorer l’usage de la marche : – Des trottoirs plus larges, bien entretenus, sécurisés et sans obstacles. – Réserver les trottoirs aux déplacements à pied. – Verbaliser davantage le stationnement des véhicules motorisés sur les passages piétons et les trottoirs. – Modérer la vitesse des véhicules automobiles sur les lieux fréquentés par les piétons.",
+          "The Place aux piétons collective asked French people to assess the walkability of their municipality. 68,510 people responded to this unprecedented public consultation. What do the results of this barometer of walkable towns and villages reveal? French people like walking: 62% of respondents walk every day or almost every day. 59% find it pleasant to get around on foot in their municipality. Top five criteria to improve walking: wider, well-maintained, safe and unobstructed pavements; reserving pavements for pedestrians; issuing more fines for motor vehicles parked on crossings and pavements; reducing vehicle speeds in places frequented by pedestrians."
+        ],
+        [
+          "– Constituer un réseau complet de cheminement piéton dans la ville, traiter les points noirs et les coupures urbaines.",
+          "Establish a complete pedestrian network in the city, tackling problem spots and barriers in the urban fabric."
+        ],
+        [
+          "• Des Français critiques sur la marchabilité de leur commune 9,2/20 c’est le ressenti global des marcheurs au niveau national. • L’action des villes en faveur des déplacements à pied 71 % attendent des actions de promotions de la marche. • Confort des déplacements 70 % souhaitent des aménagements qui améliorent le confort des piétons. • Ressenti général sur le quotidien de piétons 60 % se plaignent du manque de respect des piétons par les conducteurs d’engins motorisés. • Sécurité 63 % pensent que pour les enfants, les personnes âgées et les personnes à mobilité réduite se déplacer à pied est dangereux.",
+          "French people are critical of their municipality’s walkability: 9.2 out of 20 is the overall rating given by walkers nationwide. Municipal action in favour of walking: 71% expect measures promoting walking. Comfort: 70% want infrastructure that improves pedestrians’ comfort. General experience of daily pedestrian life: 60% complain that drivers of motorised vehicles do not respect pedestrians. Safety: 63% believe walking is dangerous for children, older people and people with reduced mobility."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Le collectif Place aux piétons a demandé aux Français d’évaluer la marchabilité de leur commune. ",
+            "The Place aux piétons collective asked French people to assess the walkability of their municipality. "
+          ],
+          [
+            "68 510 personnes ont répondu à cette consultation publique inédite. ",
+            "68,510 people responded to this unprecedented public consultation. "
+          ],
+          [
+            "Que révèlent les résultats de ce baromètre des villes et villages marchables ? ",
+            "What do the results of this barometer of walkable towns and villages reveal? "
+          ],
+          [
+            "• Les Français aiment marcher 62 % des répondants marchent tous les jours ou presque. ",
+            "French people like walking: 62% of respondents walk every day or almost every day. "
+          ],
+          [
+            "59 % trouvent qu’il est agréable de se déplacer à pied dans leur commune. ",
+            "59% find it pleasant to get around on foot in their municipality. "
+          ],
+          [
+            "• Top 5 des critères pour améliorer l’usage de la marche : – Des trottoirs plus larges, bien entretenus, sécurisés et sans obstacles. ",
+            "Top five criteria to improve walking: wider, well-maintained, safe and unobstructed pavements; "
+          ],
+          [
+            "– Réserver les trottoirs aux déplacements à pied. ",
+            "reserving pavements for pedestrians; "
+          ],
+          [
+            "– Verbaliser davantage le stationnement des véhicules motorisés sur les passages piétons et les trottoirs. ",
+            "issuing more fines for motor vehicles parked on crossings and pavements; "
+          ],
+          [
+            "– Modérer la vitesse des véhicules automobiles sur les lieux fréquentés par les piétons.",
+            "reducing vehicle speeds in places frequented by pedestrians."
+          ]
+        ],
+        [
+          [
+            "– Constituer un réseau complet de cheminement piéton dans la ville, traiter les points noirs et les coupures urbaines.",
+            "Establish a complete pedestrian network in the city, tackling problem spots and barriers in the urban fabric."
+          ]
+        ],
+        [
+          [
+            "• Des Français critiques sur la marchabilité de leur commune 9,2/20 c’est le ressenti global des marcheurs au niveau national. ",
+            "French people are critical of their municipality’s walkability: 9.2 out of 20 is the overall rating given by walkers nationwide. "
+          ],
+          [
+            "• L’action des villes en faveur des déplacements à pied 71 % attendent des actions de promotions de la marche. ",
+            "Municipal action in favour of walking: 71% expect measures promoting walking. "
+          ],
+          [
+            "• Confort des déplacements 70 % souhaitent des aménagements qui améliorent le confort des piétons. ",
+            "Comfort: 70% want infrastructure that improves pedestrians’ comfort. "
+          ],
+          [
+            "• Ressenti général sur le quotidien de piétons 60 % se plaignent du manque de respect des piétons par les conducteurs d’engins motorisés. ",
+            "General experience of daily pedestrian life: 60% complain that drivers of motorised vehicles do not respect pedestrians. "
+          ],
+          [
+            "• Sécurité 63 % pensent que pour les enfants, les personnes âgées et les personnes à mobilité réduite se déplacer à pied est dangereux.",
+            "Safety: 63% believe walking is dangerous for children, older people and people with reduced mobility."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u05-l",
+      "document_label": "L",
+      "title_fr": "Le vélo à Paris",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Cycliste 1 : Surtout sur Paris, ça vous permet peut-être, certainement de se déplacer de meilleure manière, plus rapidement. Au quotidien, je pense que c’est très très bien.",
+          "en": "Cycliste 1 : Especially in Paris, it perhaps, certainly allows you to get around better and faster. For everyday life, I think it's very, very good.",
+          "zh_tw": "Cycliste 1 : 在巴黎騎車更方便迅速。",
+          "speaker": "Cycliste 1"
+        },
+        {
+          "fr": "Cycliste 2 : On économise beaucoup d’argent avec un vélo parce qu’on ne dépend plus des transports en commun.",
+          "en": "Cycliste 2 : You save a lot of money with a bike because you no longer depend on public transportation.",
+          "zh_tw": "Cycliste 2 : 騎車不用依賴公共運輸，可節省開支。",
+          "speaker": "Cycliste 2"
+        },
+        {
+          "fr": "Cycliste 3 : On se fait du bien en faisant du vélo, c’est ok pour l’écologie et on a l’impression d’être gagnant en fait.",
+          "en": "Cycliste 3 : Cycling is good for you, it's good for the environment and you feel like you're winning, really.",
+          "zh_tw": "Cycliste 3 : 騎車對健康和環境都有益。",
+          "speaker": "Cycliste 3"
+        },
+        {
+          "fr": "Simon Rozé : Instantané dans la rue de Rivoli à Paris. Des cyclistes de tous les âges sur cette artère, autrefois autoroute urbaine, désormais paradis de la bicyclette. Le vélo : bon pour le porte-monnaie, bon pour le corps, bon pour la planète et aussi bon pour la ville. Jeanne Bruge, chargée de campagne au collectif Vélo Île-de-France.",
+          "en": "Simon Rozé : A snapshot on Rue de Rivoli in Paris. Cyclists of all ages on this artery, once an urban highway, now a bicycle paradise. Cycling: good for your wallet, body, planet and city. Jeanne Bruge, campaign officer at the Vélo Île-de-France collective.",
+          "zh_tw": "Simon Rozé : 巴黎里沃利街從汽車主幹道變成自行車天堂。",
+          "speaker": "Simon Rozé"
+        },
+        {
+          "fr": "Jeanne Bruge : Est-ce qu’on vit dans une ville où les enfants peuvent jouer dans la rue avec une piste cyclable ou est-ce que les enfants doivent se protéger des voitures qui passent à 50 km/heure ? La ville cyclable, c’est une ville aussi où il y a moins de bruit, parce qu’il (n’)y a pas le bruit des voitures, le bruit des deux-roues, le bruit des moteurs. Une ville cyclable, c’est aussi une ville où on voit les gens, où les gens (ne) sont pas tous dans des caisses en métal qui avancent assez vite. C’est ça qu’on peut célébrer dans le vélo, c’est une ville qui favorise les échanges. C’est aussi une ville où on s’arrête plus souvent donc dans les petits commerces parce que c’est plus simple de s’arrêter que quand on a une voiture et les cyclistes consomment dans beaucoup de petits commerces différents. Et on peut s’arrêter quand on veut pour accéder aux commerces si on a envie.",
+          "en": "Jeanne Bruge : Do we live in a city where children can play in the street with a bike lane, or must children protect themselves from cars going at 50 km/h? A bike-friendly city is also quieter because there is no noise from cars, motorized two-wheelers or engines. It is also a city where we see people, where they aren't all in fairly fast-moving metal boxes. That's what we can celebrate about cycling: a city that promotes social interaction. It's also a city where we stop more often at small shops because it's easier to stop than in a car, and cyclists buy things from many different small businesses. We can stop whenever we want to access shops if we feel like it.",
+          "zh_tw": "Jeanne Bruge : 自行車城市較安靜、安全，也促進人際交流和街區商業。",
+          "speaker": "Jeanne Bruge"
+        },
+        {
+          "fr": "Simon Rozé : Et effectivement les études le montrent, une ville apaisée c’est bon pour le commerce également. Les gérants étaient pourtant réticents au départ, craignant la suppression des places de parking. Ils en sortent finalement convaincus. (...)",
+          "en": "Simon Rozé : And studies do indeed show that a calmer city is good for commerce as well. Shop managers were initially reluctant, fearing the removal of parking spaces. Ultimately, they are convinced. (...)",
+          "zh_tw": "Simon Rozé : 商家本來擔心停車位取消，後來接受更友善的街道環境。",
+          "speaker": "Simon Rozé"
+        },
+        {
+          "fr": "Un commerçant : Le déclic ça a très clairement été l’affluence. On a eu peur de perdre des clients et finalement on a eu plus de clients donc très clairement l’affluence était grandissante.",
+          "en": "Un commerçant : The turning point was very clearly the foot traffic. We were afraid of losing customers and in the end we had more customers, so clearly foot traffic was increasing.",
+          "zh_tw": "Un commerçant : 人潮與顧客不減反增，是改變看法的關鍵。",
+          "speaker": "Un commerçant"
+        },
+        {
+          "fr": "Simon Rozé : En faisant du 3 juin la Journée mondiale du vélo, les Nations unies ont souhaité célébrer un moyen de transport en interaction avec son environnement mais également un outil d’émancipation et notamment d’apprentissage de l’autonomie. Jeanne Bruge.",
+          "en": "Simon Rozé : By making June 3 World Bicycle Day, the United Nations wanted to celebrate a mode of transport that interacts with its environment, but also a tool for emancipation and particularly for learning independence. Jeanne Bruge.",
+          "zh_tw": "Simon Rozé : 世界自行車日強調自行車的環境價值及自主性。",
+          "speaker": "Simon Rozé"
+        },
+        {
+          "fr": "Jeanne Bruge : Le vélo, c’est un véritable facteur d’autonomie pour les femmes, pour les jeunes, pour les enfants. C’est une autonomie financière aussi parce que ça coûte beaucoup moins cher qu’une voiture. Et que ça soit en milieu rural ou urbain, il y a beaucoup de déplacements qui font moins de cinq kilomètres et en vélo on met dix minutes pour faire trois kilomètres. Et c’est souvent très pertinent pour les déplacements du quotidien.",
+          "en": "Jeanne Bruge : A bicycle is a real factor in independence for women, young people and children. It's financial independence too, because it costs much less than a car. And whether in rural or urban areas, many journeys are less than five kilometers, and by bike it takes ten minutes to cover three kilometers. It's often very relevant for daily journeys.",
+          "zh_tw": "Jeanne Bruge : 自行車價格遠低於汽車，適合短途出行，能增加不同族群自主性。",
+          "speaker": "Jeanne Bruge"
+        },
+        {
+          "fr": "Simon Rozé : Et les Français s’en saisissent de plus en plus. Le marché du vélo est en progression constante, près de trois millions de bicyclettes ont été vendues l’an dernier, un marché de 3,5 milliards d’euros et de nouvelles tendances : un vélo vendu sur quatre est désormais électrique. (RFI, 03/06/2022)",
+          "en": "Simon Rozé : And French people are increasingly taking it up. The bicycle market is steadily growing: nearly three million bikes were sold last year, a market worth 3.5 billion euros, and new trends: one in four bicycles sold is now electric. (RFI, 3 June 2022)",
+          "zh_tw": "Simon Rozé : 報導當時指出法國自行車市場成長，電輔自行車占銷售四分之一。",
+          "speaker": "Simon Rozé"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread",
+      "pairs": [
+        [
+          "Cycliste 1 : Surtout sur Paris, ça vous permet peut-être, certainement de se déplacer de meilleure manière, plus rapidement. Au quotidien, je pense que c’est très très bien.",
+          "Cycliste 1 : Especially in Paris, it perhaps, certainly allows you to get around better and faster. For everyday life, I think it's very, very good."
+        ],
+        [
+          "Cycliste 2 : On économise beaucoup d’argent avec un vélo parce qu’on ne dépend plus des transports en commun.",
+          "Cycliste 2 : You save a lot of money with a bike because you no longer depend on public transportation."
+        ],
+        [
+          "Cycliste 3 : On se fait du bien en faisant du vélo, c’est ok pour l’écologie et on a l’impression d’être gagnant en fait.",
+          "Cycliste 3 : Cycling is good for you, it's good for the environment and you feel like you're winning, really."
+        ],
+        [
+          "Simon Rozé : Instantané dans la rue de Rivoli à Paris. Des cyclistes de tous les âges sur cette artère, autrefois autoroute urbaine, désormais paradis de la bicyclette. Le vélo : bon pour le porte-monnaie, bon pour le corps, bon pour la planète et aussi bon pour la ville. Jeanne Bruge, chargée de campagne au collectif Vélo Île-de-France.",
+          "Simon Rozé : A snapshot on Rue de Rivoli in Paris. Cyclists of all ages on this artery, once an urban highway, now a bicycle paradise. Cycling: good for your wallet, body, planet and city. Jeanne Bruge, campaign officer at the Vélo Île-de-France collective."
+        ],
+        [
+          "Jeanne Bruge : Est-ce qu’on vit dans une ville où les enfants peuvent jouer dans la rue avec une piste cyclable ou est-ce que les enfants doivent se protéger des voitures qui passent à 50 km/heure ? La ville cyclable, c’est une ville aussi où il y a moins de bruit, parce qu’il (n’)y a pas le bruit des voitures, le bruit des deux-roues, le bruit des moteurs. Une ville cyclable, c’est aussi une ville où on voit les gens, où les gens (ne) sont pas tous dans des caisses en métal qui avancent assez vite. C’est ça qu’on peut célébrer dans le vélo, c’est une ville qui favorise les échanges. C’est aussi une ville où on s’arrête plus souvent donc dans les petits commerces parce que c’est plus simple de s’arrêter que quand on a une voiture et les cyclistes consomment dans beaucoup de petits commerces différents. Et on peut s’arrêter quand on veut pour accéder aux commerces si on a envie.",
+          "Jeanne Bruge : Do we live in a city where children can play in the street with a bike lane, or must children protect themselves from cars going at 50 km/h? A bike-friendly city is also quieter because there is no noise from cars, motorized two-wheelers or engines. It is also a city where we see people, where they aren't all in fairly fast-moving metal boxes. That's what we can celebrate about cycling: a city that promotes social interaction. It's also a city where we stop more often at small shops because it's easier to stop than in a car, and cyclists buy things from many different small businesses. We can stop whenever we want to access shops if we feel like it."
+        ],
+        [
+          "Simon Rozé : Et effectivement les études le montrent, une ville apaisée c’est bon pour le commerce également. Les gérants étaient pourtant réticents au départ, craignant la suppression des places de parking. Ils en sortent finalement convaincus. (...)",
+          "Simon Rozé : And studies do indeed show that a calmer city is good for commerce as well. Shop managers were initially reluctant, fearing the removal of parking spaces. Ultimately, they are convinced. (...)"
+        ],
+        [
+          "Un commerçant : Le déclic ça a très clairement été l’affluence. On a eu peur de perdre des clients et finalement on a eu plus de clients donc très clairement l’affluence était grandissante.",
+          "Un commerçant : The turning point was very clearly the foot traffic. We were afraid of losing customers and in the end we had more customers, so clearly foot traffic was increasing."
+        ],
+        [
+          "Simon Rozé : En faisant du 3 juin la Journée mondiale du vélo, les Nations unies ont souhaité célébrer un moyen de transport en interaction avec son environnement mais également un outil d’émancipation et notamment d’apprentissage de l’autonomie. Jeanne Bruge.",
+          "Simon Rozé : By making June 3 World Bicycle Day, the United Nations wanted to celebrate a mode of transport that interacts with its environment, but also a tool for emancipation and particularly for learning independence. Jeanne Bruge."
+        ],
+        [
+          "Jeanne Bruge : Le vélo, c’est un véritable facteur d’autonomie pour les femmes, pour les jeunes, pour les enfants. C’est une autonomie financière aussi parce que ça coûte beaucoup moins cher qu’une voiture. Et que ça soit en milieu rural ou urbain, il y a beaucoup de déplacements qui font moins de cinq kilomètres et en vélo on met dix minutes pour faire trois kilomètres. Et c’est souvent très pertinent pour les déplacements du quotidien.",
+          "Jeanne Bruge : A bicycle is a real factor in independence for women, young people and children. It's financial independence too, because it costs much less than a car. And whether in rural or urban areas, many journeys are less than five kilometers, and by bike it takes ten minutes to cover three kilometers. It's often very relevant for daily journeys."
+        ],
+        [
+          "Simon Rozé : Et les Français s’en saisissent de plus en plus. Le marché du vélo est en progression constante, près de trois millions de bicyclettes ont été vendues l’an dernier, un marché de 3,5 milliards d’euros et de nouvelles tendances : un vélo vendu sur quatre est désormais électrique. (RFI, 03/06/2022)",
+          "Simon Rozé : And French people are increasingly taking it up. The bicycle market is steadily growing: nearly three million bikes were sold last year, a market worth 3.5 billion euros, and new trends: one in four bicycles sold is now electric. (RFI, 3 June 2022)"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Cycliste 1 : Surtout sur Paris, ça vous permet peut-être, certainement de se déplacer de meilleure manière, plus rapidement. ",
+            "Cycliste 1 : Especially in Paris, it perhaps, certainly allows you to get around better and faster. "
+          ],
+          [
+            "Au quotidien, je pense que c’est très très bien.",
+            "For everyday life, I think it's very, very good."
+          ]
+        ],
+        [
+          [
+            "Cycliste 2 : On économise beaucoup d’argent avec un vélo parce qu’on ne dépend plus des transports en commun.",
+            "Cycliste 2 : You save a lot of money with a bike because you no longer depend on public transportation."
+          ]
+        ],
+        [
+          [
+            "Cycliste 3 : On se fait du bien en faisant du vélo, c’est ok pour l’écologie et on a l’impression d’être gagnant en fait.",
+            "Cycliste 3 : Cycling is good for you, it's good for the environment and you feel like you're winning, really."
+          ]
+        ],
+        [
+          [
+            "Simon Rozé : Instantané dans la rue de Rivoli à Paris. ",
+            "Simon Rozé : A snapshot on Rue de Rivoli in Paris. "
+          ],
+          [
+            "Des cyclistes de tous les âges sur cette artère, autrefois autoroute urbaine, désormais paradis de la bicyclette. ",
+            "Cyclists of all ages on this artery, once an urban highway, now a bicycle paradise. "
+          ],
+          [
+            "Le vélo : bon pour le porte-monnaie, bon pour le corps, bon pour la planète et aussi bon pour la ville. ",
+            "Cycling: good for your wallet, body, planet and city. "
+          ],
+          [
+            "Jeanne Bruge, chargée de campagne au collectif Vélo Île-de-France.",
+            "Jeanne Bruge, campaign officer at the Vélo Île-de-France collective."
+          ]
+        ],
+        [
+          [
+            "Jeanne Bruge : Est-ce qu’on vit dans une ville où les enfants peuvent jouer dans la rue avec une piste cyclable ou est-ce que les enfants doivent se protéger des voitures qui passent à 50 km/heure ? ",
+            "Jeanne Bruge : Do we live in a city where children can play in the street with a bike lane, or must children protect themselves from cars going at 50 km/h? "
+          ],
+          [
+            "La ville cyclable, c’est une ville aussi où il y a moins de bruit, parce qu’il (n’)y a pas le bruit des voitures, le bruit des deux-roues, le bruit des moteurs. ",
+            "A bike-friendly city is also quieter because there is no noise from cars, motorized two-wheelers or engines. "
+          ],
+          [
+            "Une ville cyclable, c’est aussi une ville où on voit les gens, où les gens (ne) sont pas tous dans des caisses en métal qui avancent assez vite. ",
+            "It is also a city where we see people, where they aren't all in fairly fast-moving metal boxes. "
+          ],
+          [
+            "C’est ça qu’on peut célébrer dans le vélo, c’est une ville qui favorise les échanges. ",
+            "That's what we can celebrate about cycling: a city that promotes social interaction. "
+          ],
+          [
+            "C’est aussi une ville où on s’arrête plus souvent donc dans les petits commerces parce que c’est plus simple de s’arrêter que quand on a une voiture et les cyclistes consomment dans beaucoup de petits commerces différents. ",
+            "It's also a city where we stop more often at small shops because it's easier to stop than in a car, and cyclists buy things from many different small businesses. "
+          ],
+          [
+            "Et on peut s’arrêter quand on veut pour accéder aux commerces si on a envie.",
+            "We can stop whenever we want to access shops if we feel like it."
+          ]
+        ],
+        [
+          [
+            "Simon Rozé : Et effectivement les études le montrent, une ville apaisée c’est bon pour le commerce également. ",
+            "Simon Rozé : And studies do indeed show that a calmer city is good for commerce as well. "
+          ],
+          [
+            "Les gérants étaient pourtant réticents au départ, craignant la suppression des places de parking. ",
+            "Shop managers were initially reluctant, fearing the removal of parking spaces. "
+          ],
+          [
+            "Ils en sortent finalement convaincus. (...)",
+            "Ultimately, they are convinced. (...)"
+          ]
+        ],
+        [
+          [
+            "Un commerçant : Le déclic ça a très clairement été l’affluence. ",
+            "Un commerçant : The turning point was very clearly the foot traffic. "
+          ],
+          [
+            "On a eu peur de perdre des clients et finalement on a eu plus de clients donc très clairement l’affluence était grandissante.",
+            "We were afraid of losing customers and in the end we had more customers, so clearly foot traffic was increasing."
+          ]
+        ],
+        [
+          [
+            "Simon Rozé : En faisant du 3 juin la Journée mondiale du vélo, les Nations unies ont souhaité célébrer un moyen de transport en interaction avec son environnement mais également un outil d’émancipation et notamment d’apprentissage de l’autonomie. ",
+            "Simon Rozé : By making June 3 World Bicycle Day, the United Nations wanted to celebrate a mode of transport that interacts with its environment, but also a tool for emancipation and particularly for learning independence. "
+          ],
+          [
+            "Jeanne Bruge.",
+            "Jeanne Bruge."
+          ]
+        ],
+        [
+          [
+            "Jeanne Bruge : Le vélo, c’est un véritable facteur d’autonomie pour les femmes, pour les jeunes, pour les enfants. ",
+            "Jeanne Bruge : A bicycle is a real factor in independence for women, young people and children. "
+          ],
+          [
+            "C’est une autonomie financière aussi parce que ça coûte beaucoup moins cher qu’une voiture. ",
+            "It's financial independence too, because it costs much less than a car. "
+          ],
+          [
+            "Et que ça soit en milieu rural ou urbain, il y a beaucoup de déplacements qui font moins de cinq kilomètres et en vélo on met dix minutes pour faire trois kilomètres. ",
+            "And whether in rural or urban areas, many journeys are less than five kilometers, and by bike it takes ten minutes to cover three kilometers. "
+          ],
+          [
+            "Et c’est souvent très pertinent pour les déplacements du quotidien.",
+            "It's often very relevant for daily journeys."
+          ]
+        ],
+        [
+          [
+            "Simon Rozé : Et les Français s’en saisissent de plus en plus. ",
+            "Simon Rozé : And French people are increasingly taking it up. "
+          ],
+          [
+            "Le marché du vélo est en progression constante, près de trois millions de bicyclettes ont été vendues l’an dernier, un marché de 3,5 milliards d’euros et de nouvelles tendances : un vélo vendu sur quatre est désormais électrique. (RFI, 03/06/2022)",
+            "The bicycle market is steadily growing: nearly three million bikes were sold last year, a market worth 3.5 billion euros, and new trends: one in four bicycles sold is now electric. (RFI, 3 June 2022)"
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Cycliste 1",
+          "Cycliste 2",
+          "Cycliste 3",
+          "Simon Rozé",
+          "Jeanne Bruge",
+          "Un commerçant"
+        ],
+        "en": [
+          "Cycliste 1",
+          "Cycliste 2",
+          "Cycliste 3",
+          "Simon Rozé",
+          "Jeanne Bruge",
+          "Un commerçant"
+        ]
+      }
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "b1-u05-v001",
+      "category": "La ville et la vie de quartier",
+      "fr": "le quartier",
+      "en": "neighbourhood",
+      "zh_tw": "街區",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u05-v002",
+      "category": "La ville et la vie de quartier",
+      "fr": "le logement",
+      "en": "housing",
+      "zh_tw": "住房",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u05-v003",
+      "category": "La ville et la vie de quartier",
+      "fr": "la gentrification",
+      "en": "gentrification",
+      "zh_tw": "仕紳化",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u05-v004",
+      "category": "La ville et la vie de quartier",
+      "fr": "le ménage",
+      "en": "household",
+      "zh_tw": "家庭戶",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u05-v005",
+      "category": "La ville et la vie de quartier",
+      "fr": "aisé(e)",
+      "en": "affluent",
+      "zh_tw": "富裕的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "b1-u05-v006",
+      "category": "La ville et la vie de quartier",
+      "fr": "inabordable",
+      "en": "unaffordable",
+      "zh_tw": "負擔不起的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "b1-u05-v007",
+      "category": "La ville et la vie de quartier",
+      "fr": "évincer",
+      "en": "to displace",
+      "zh_tw": "排擠、迫使離開",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "b1-u05-v008",
+      "category": "La ville et la vie de quartier",
+      "fr": "le promoteur immobilier",
+      "en": "property developer",
+      "zh_tw": "房地產開發商",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u05-v009",
+      "category": "La ville et la vie de quartier",
+      "fr": "le patrimoine",
+      "en": "heritage",
+      "zh_tw": "文化遺產",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u05-v010",
+      "category": "La ville et la vie de quartier",
+      "fr": "la pollution",
+      "en": "pollution",
+      "zh_tw": "污染",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u05-v011",
+      "category": "La ville et la vie de quartier",
+      "fr": "la marchabilité",
+      "en": "walkability",
+      "zh_tw": "步行便利性",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u05-v012",
+      "category": "La ville et la vie de quartier",
+      "fr": "le fait divers",
+      "en": "local news incident",
+      "zh_tw": "社會新聞",
+      "part_of_speech": "noun",
+      "gender": "m"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "b1-u05-e001",
+      "fr": "se permettre de",
+      "en": "to afford, allow oneself to",
+      "zh_tw": "負擔得起、允許自己",
+      "example": {
+        "fr": "Je ne peux pas me permettre de louer ici.",
+        "en": "I cannot afford to rent here.",
+        "zh_tw": "我負擔不起在這裡租屋。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u05-e002",
+      "fr": "donner la parole à",
+      "en": "to give a voice to",
+      "zh_tw": "讓……發言",
+      "example": {
+        "fr": "On donne la parole aux habitants.",
+        "en": "We give local residents a voice.",
+        "zh_tw": "我們讓居民發聲。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u05-e003",
+      "fr": "jouer un rôle",
+      "en": "to play a role",
+      "zh_tw": "扮演角色",
+      "example": {
+        "fr": "Le prix joue un rôle important.",
+        "en": "Price plays an important role.",
+        "zh_tw": "價格扮演重要角色。"
+      },
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "communication": [
+    {
+      "id": "b1-u05-c01",
+      "function_fr": "Décrire une activité",
+      "function_zh_tw": "描述活動",
+      "patterns": [
+        {
+          "fr": "Il s’agit de découvrir des lieux abandonnés.",
+          "en": "It involves exploring abandoned places.",
+          "zh_tw": "這個活動是探索廢棄場所。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u05-c02",
+      "function_fr": "Raconter un fait divers",
+      "function_zh_tw": "描述社會新聞",
+      "patterns": [
+        {
+          "fr": "L’incident s’est produit hier soir.",
+          "en": "The incident occurred last night.",
+          "zh_tw": "事件於昨晚發生。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u05-c03",
+      "function_fr": "Se plaindre",
+      "function_zh_tw": "抱怨",
+      "patterns": [
+        {
+          "fr": "Le bruit devient insupportable.",
+          "en": "The noise is becoming unbearable.",
+          "zh_tw": "噪音變得難以忍受。"
+        }
+      ]
+    }
+  ]
+}

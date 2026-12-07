@@ -1,0 +1,2262 @@
+{
+  "schema_version": "1.0.0",
+  "unit_id": "07",
+  "title_fr": "Apprendre… encore et toujours !",
+  "level": "B1",
+  "learning_objectives": [
+    "表達意圖",
+    "正式書信禮節",
+    "談論計畫",
+    "有條理地論證"
+  ],
+  "grammar": [
+    {
+      "id": "b1-u07-g01",
+      "title_fr": "Les pronoms relatifs simples qui, que, dont, où",
+      "title_en": "Simple relative pronouns",
+      "title_zh_tw": "簡單關係代名詞",
+      "explanation_zh_tw": "qui 替代關係子句的主詞；que 替代直接受詞，母音前 qu’。",
+      "rules": [
+        {
+          "pattern": "qui = sujet ; que = COD",
+          "explanation_zh_tw": "qui 替代關係子句的主詞；que 替代直接受詞，母音前 qu’。"
+        },
+        {
+          "pattern": "dont = complément introduit par de",
+          "explanation_zh_tw": "可替代 parler de、avoir besoin de、être fier de 或名詞的 de 補語。"
+        },
+        {
+          "pattern": "où = lieu ou moment",
+          "explanation_zh_tw": "用於地點或時間的先行詞。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "C’est une école qui propose ce master.",
+          "en": "It is a school that offers this master’s degree.",
+          "zh_tw": "這所學校提供此碩士課程。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "qui"
+            }
+          ]
+        },
+        {
+          "fr": "Voici le livre que j’ai lu.",
+          "en": "Here is the book I read.",
+          "zh_tw": "這是我讀過的書。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "que"
+            }
+          ]
+        },
+        {
+          "fr": "C’est le projet dont je parle.",
+          "en": "It is the project I am talking about.",
+          "zh_tw": "這就是我正在說的專案。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "dont"
+            }
+          ]
+        },
+        {
+          "fr": "Le jour où je suis arrivé…",
+          "en": "The day I arrived…",
+          "zh_tw": "我抵達的那天……",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "où"
+            }
+          ]
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Le livre que je parle de.",
+          "correct": "Le livre dont je parle.",
+          "why_zh_tw": "dont 已包含 de。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u07-g02",
+      "title_fr": "Exprimer le but",
+      "title_en": "Expressing purpose",
+      "title_zh_tw": "目的表達",
+      "explanation_zh_tw": "同主詞時，用不定詞表示為了做某事。",
+      "rules": [
+        {
+          "pattern": "pour / afin de + infinitif",
+          "explanation_zh_tw": "同主詞時，用不定詞表示為了做某事。"
+        },
+        {
+          "pattern": "pour que / afin que + subjonctif",
+          "explanation_zh_tw": "不同主詞時，用虛擬式。"
+        },
+        {
+          "pattern": "de peur de / de crainte de + infinitif ; de peur que + subjonctif",
+          "explanation_zh_tw": "表示避免某結果；可見 ne explétif，並非真正否定。"
+        },
+        {
+          "pattern": "Mon objectif, c’est de + infinitif",
+          "explanation_zh_tw": "用來明確說明自己的目標；pour que / afin que 後接虛擬式。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Je révise pour réussir.",
+          "en": "I revise in order to pass.",
+          "zh_tw": "我複習是為了通過。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "pour"
+            }
+          ]
+        },
+        {
+          "fr": "Je parle lentement pour que tu comprennes.",
+          "en": "I speak slowly so that you understand.",
+          "zh_tw": "我說慢一點，讓你聽懂。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "pour que"
+            },
+            {
+              "kind": "form",
+              "text": "comprennes"
+            }
+          ]
+        },
+        {
+          "fr": "Mon objectif, c’est de travailler dans le design.",
+          "en": "My goal is to work in design.",
+          "zh_tw": "我的目標是在設計領域工作。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Mon objectif"
+            },
+            {
+              "kind": "structure",
+              "text": "c’est de"
+            }
+          ]
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Je travaille pour que réussir.",
+          "correct": "Je travaille pour réussir.",
+          "why_zh_tw": "同主詞後用不定詞。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u07-g03",
+      "title_fr": "Le gérondif",
+      "title_en": "Gerund",
+      "title_zh_tw": "副動詞",
+      "explanation_zh_tw": "表示同時、方法、條件或原因，通常與主句有相同主詞。",
+      "rules": [
+        {
+          "pattern": "en + participe présent",
+          "explanation_zh_tw": "表示同時、方法、條件或原因，通常與主句有相同主詞。"
+        },
+        {
+          "pattern": "nous au présent sans -ons + -ant",
+          "explanation_zh_tw": "parler → parlant；finir → finissant；prendre → prenant；例外 ayant, étant, sachant。"
+        },
+        {
+          "pattern": "tout en + participe présent",
+          "explanation_zh_tw": "強調同時進行或讓步。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "J’apprends en écoutant des podcasts.",
+          "en": "I learn by listening to podcasts.",
+          "zh_tw": "我透過聽 podcast 學習。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "en"
+            },
+            {
+              "kind": "form",
+              "text": "écoutant"
+            }
+          ]
+        },
+        {
+          "fr": "Elle travaille tout en étudiant.",
+          "en": "She works while studying.",
+          "zh_tw": "她一邊工作一邊讀書。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "tout en"
+            },
+            {
+              "kind": "form",
+              "text": "étudiant"
+            }
+          ]
+        },
+        {
+          "fr": "En partant tôt, tu éviteras les embouteillages.",
+          "en": "By leaving early, you will avoid traffic jams.",
+          "zh_tw": "早點出發就能避免塞車。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "En"
+            },
+            {
+              "kind": "form",
+              "text": "partant"
+            }
+          ]
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "En écoutant, le français devient facile.",
+          "correct": "En écoutant, je trouve le français plus facile.",
+          "why_zh_tw": "gérondif 與主句的行動者應相同。"
+        }
+      ]
+    }
+  ],
+  "readings": [
+    {
+      "id": "b1-u07-a",
+      "document_label": "A",
+      "title_fr": "Les Campus connectés",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Situés dans des villes éloignées des grands centres universitaires, les Campus connectés permettent de suivre des études supérieures à distance, dans des lieux collectifs et conviviaux. C’est quoi ? C’est un nouveau dispositif de formation à distance. Les Campus connectés sont des lieux d’études labellisés* par l’État. Ces lieux mettent à disposition des salles de cours connectées où les étudiants peuvent travailler avec leur ordinateur personnel ou avec ceux qu’on met à leur disposition. Les étudiants sont encadrés et profitent d’un tutorat individuel et collectif. À la fin du cursus, des diplômes de qualité sont proposés par les établissements d’enseignement supérieur. Quels sont les objectifs des Campus connectés ? Le label « Campus connecté » permet d’élargir les possibilités de poursuite d’études. C’est une opportunité pour les jeunes qui habitent dans des villes éloignées des établissements d’enseignement supérieur de se reconnecter aux études. Ils ont la possibilité de poursuivre une formation diplômante sans s’éloigner de leur ville.",
+          "en": "Located in towns far from major university centres, connected campuses allow people to pursue higher education remotely in friendly shared spaces. What are they? A new distance-learning scheme. Connected campuses are places of study certified by the state. They provide connected classrooms where students can work on their own computer or on ones made available to them. Students are supervised and benefit from individual and group tutoring. At the end of the course, quality diplomas are offered by higher education institutions. What are the objectives? The Connected Campus label broadens opportunities to continue studying. It is an opportunity for young people in towns far from higher education institutions to reconnect with education. They can pursue a qualification without leaving their town.",
+          "zh_tw": "遠距學習中心提供設備、導師與學位課程，讓學生不必搬家。"
+        },
+        {
+          "fr": "Où sont les Campus connectés ? Il existe aujourd’hui 89 lieux qui sont labellisés « Campus connecté », tous progressivement accessibles sur l’ensemble du territoire. Témoignages – Alex, Morgane et Mathis, en Ardèche Alex est inscrit en première année de BTS Gestion Forestière. « Je suis bien chez moi... et vu que je fais du rugby, c’était mieux ici, pour les entraînements... » De même pour Mathis. Il est inscrit en première année de STAPS à l’université. Cette formule d’étudier à distance lui convient bien. « C’est pas mal, on est dans un bel endroit, c’est plus convivial qu’à la fac... et puis, c’est mieux d’un point de vue logistique et financier ! » Morgane est en licence de Sciences de l’Éducation. Elle choisit cette formule pour sa troisième année : « Il y a moins de monde donc c’est plus facile de se concentrer. En première année, on était plus de 250... Ici on est 10-12, c’est un changement radical... »",
+          "en": "Where are connected campuses? There are currently 89 certified locations, gradually accessible throughout the country. Testimonials: Alex, Morgane and Mathis in Ardèche. Alex is in his first year of a forestry management BTS. “I like being at home… and since I play rugby, being here was better for training…” The same goes for Mathis, in his first year of university sports science. This way of studying remotely suits him well. “It’s not bad, we’re in a nice place, it’s friendlier than university… and it’s better logistically and financially!” Morgane is studying for a degree in education sciences. She chose this option for her third year: “There are fewer people so it’s easier to concentrate. In first year there were over 250 of us… Here there are 10–12, a radical change…”",
+          "zh_tw": "三位學生分享遠距中心的運動安排、費用及小班學習優勢。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread",
+      "pairs": [
+        [
+          "Situés dans des villes éloignées des grands centres universitaires, les Campus connectés permettent de suivre des études supérieures à distance, dans des lieux collectifs et conviviaux. C’est quoi ? C’est un nouveau dispositif de formation à distance. Les Campus connectés sont des lieux d’études labellisés* par l’État. Ces lieux mettent à disposition des salles de cours connectées où les étudiants peuvent travailler avec leur ordinateur personnel ou avec ceux qu’on met à leur disposition. Les étudiants sont encadrés et profitent d’un tutorat individuel et collectif. À la fin du cursus, des diplômes de qualité sont proposés par les établissements d’enseignement supérieur. Quels sont les objectifs des Campus connectés ? Le label « Campus connecté » permet d’élargir les possibilités de poursuite d’études. C’est une opportunité pour les jeunes qui habitent dans des villes éloignées des établissements d’enseignement supérieur de se reconnecter aux études. Ils ont la possibilité de poursuivre une formation diplômante sans s’éloigner de leur ville.",
+          "Located in towns far from major university centres, connected campuses allow people to pursue higher education remotely in friendly shared spaces. What are they? A new distance-learning scheme. Connected campuses are places of study certified by the state. They provide connected classrooms where students can work on their own computer or on ones made available to them. Students are supervised and benefit from individual and group tutoring. At the end of the course, quality diplomas are offered by higher education institutions. What are the objectives? The Connected Campus label broadens opportunities to continue studying. It is an opportunity for young people in towns far from higher education institutions to reconnect with education. They can pursue a qualification without leaving their town."
+        ],
+        [
+          "Où sont les Campus connectés ? Il existe aujourd’hui 89 lieux qui sont labellisés « Campus connecté », tous progressivement accessibles sur l’ensemble du territoire. Témoignages – Alex, Morgane et Mathis, en Ardèche Alex est inscrit en première année de BTS Gestion Forestière. « Je suis bien chez moi... et vu que je fais du rugby, c’était mieux ici, pour les entraînements... » De même pour Mathis. Il est inscrit en première année de STAPS à l’université. Cette formule d’étudier à distance lui convient bien. « C’est pas mal, on est dans un bel endroit, c’est plus convivial qu’à la fac... et puis, c’est mieux d’un point de vue logistique et financier ! » Morgane est en licence de Sciences de l’Éducation. Elle choisit cette formule pour sa troisième année : « Il y a moins de monde donc c’est plus facile de se concentrer. En première année, on était plus de 250... Ici on est 10-12, c’est un changement radical... »",
+          "Where are connected campuses? There are currently 89 certified locations, gradually accessible throughout the country. Testimonials: Alex, Morgane and Mathis in Ardèche. Alex is in his first year of a forestry management BTS. “I like being at home… and since I play rugby, being here was better for training…” The same goes for Mathis, in his first year of university sports science. This way of studying remotely suits him well. “It’s not bad, we’re in a nice place, it’s friendlier than university… and it’s better logistically and financially!” Morgane is studying for a degree in education sciences. She chose this option for her third year: “There are fewer people so it’s easier to concentrate. In first year there were over 250 of us… Here there are 10–12, a radical change…”"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Situés dans des villes éloignées des grands centres universitaires, les Campus connectés permettent de suivre des études supérieures à distance, dans des lieux collectifs et conviviaux. ",
+            "Located in towns far from major university centres, connected campuses allow people to pursue higher education remotely in friendly shared spaces. "
+          ],
+          [
+            "C’est quoi ? ",
+            "What are they? "
+          ],
+          [
+            "C’est un nouveau dispositif de formation à distance. ",
+            "A new distance-learning scheme. "
+          ],
+          [
+            "Les Campus connectés sont des lieux d’études labellisés* par l’État. ",
+            "Connected campuses are places of study certified by the state. "
+          ],
+          [
+            "Ces lieux mettent à disposition des salles de cours connectées où les étudiants peuvent travailler avec leur ordinateur personnel ou avec ceux qu’on met à leur disposition. ",
+            "They provide connected classrooms where students can work on their own computer or on ones made available to them. "
+          ],
+          [
+            "Les étudiants sont encadrés et profitent d’un tutorat individuel et collectif. ",
+            "Students are supervised and benefit from individual and group tutoring. "
+          ],
+          [
+            "À la fin du cursus, des diplômes de qualité sont proposés par les établissements d’enseignement supérieur. ",
+            "At the end of the course, quality diplomas are offered by higher education institutions. "
+          ],
+          [
+            "Quels sont les objectifs des Campus connectés ? ",
+            "What are the objectives? "
+          ],
+          [
+            "Le label « Campus connecté » permet d’élargir les possibilités de poursuite d’études. ",
+            "The Connected Campus label broadens opportunities to continue studying. "
+          ],
+          [
+            "C’est une opportunité pour les jeunes qui habitent dans des villes éloignées des établissements d’enseignement supérieur de se reconnecter aux études. ",
+            "It is an opportunity for young people in towns far from higher education institutions to reconnect with education. "
+          ],
+          [
+            "Ils ont la possibilité de poursuivre une formation diplômante sans s’éloigner de leur ville.",
+            "They can pursue a qualification without leaving their town."
+          ]
+        ],
+        [
+          [
+            "Où sont les Campus connectés ? ",
+            "Where are connected campuses? "
+          ],
+          [
+            "Il existe aujourd’hui 89 lieux qui sont labellisés « Campus connecté », tous progressivement accessibles sur l’ensemble du territoire. ",
+            "There are currently 89 certified locations, gradually accessible throughout the country. "
+          ],
+          [
+            "Témoignages – Alex, Morgane et Mathis, en Ardèche Alex est inscrit en première année de BTS Gestion Forestière. ",
+            "Testimonials: Alex, Morgane and Mathis in Ardèche. "
+          ],
+          [
+            "« Je suis bien chez moi... et vu que je fais du rugby, c’était mieux ici, pour les entraînements... » ",
+            "Alex is in his first year of a forestry management BTS. "
+          ],
+          [
+            "De même pour Mathis. ",
+            "“I like being at home… and since I play rugby, being here was better for training…” "
+          ],
+          [
+            "Il est inscrit en première année de STAPS à l’université. ",
+            "The same goes for Mathis, in his first year of university sports science. "
+          ],
+          [
+            "Cette formule d’étudier à distance lui convient bien. ",
+            "This way of studying remotely suits him well. "
+          ],
+          [
+            "« C’est pas mal, on est dans un bel endroit, c’est plus convivial qu’à la fac... et puis, c’est mieux d’un point de vue logistique et financier ! » ",
+            "“It’s not bad, we’re in a nice place, it’s friendlier than university… and it’s better logistically and financially!” "
+          ],
+          [
+            "Morgane est en licence de Sciences de l’Éducation. ",
+            "Morgane is studying for a degree in education sciences. "
+          ],
+          [
+            "Elle choisit cette formule pour sa troisième année : « Il y a moins de monde donc c’est plus facile de se concentrer. ",
+            "She chose this option for her third year: “There are fewer people so it’s easier to concentrate. "
+          ],
+          [
+            "En première année, on était plus de 250... ",
+            "In first year there were over 250 of us… "
+          ],
+          [
+            "Ici on est 10-12, c’est un changement radical... »",
+            "Here there are 10–12, a radical change…”"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u07-b",
+      "document_label": "B",
+      "title_fr": "Quelle formation choisir ?",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Formation initiale ou formation en alternance ? Voilà une question cruciale pour les étudiants qui décident de poursuivre leurs études post-bac. Alors, quelles sont les différences majeures entre ces deux types de formation ? (...) Comparons ! Il s’agit du mode de formation dite classique, la formation initiale est dispensée par des établissements scolaires de type lycée ou d’enseignement supérieur comme des universités, les écoles de commerce ou les écoles d’ingénieurs. La formation initiale c’est donc un cursus scolaire à temps plein, une formation théorique avec une focalisation sur les contenus d’enseignement, un statut d’étudiant et des mises en pratique limitée notamment via les stages en entreprises. Face à la formation initiale, l’alternance. L’alternance permet de combiner expérience professionnelle en entreprise et enseignement théorique à l’école. L‘un des objectifs clé est d’assurer au mieux l’insertion professionnelle des étudiants. L’alternance est accessible à tous ceux qui souhaitent se professionnaliser dans un métier. L’alternance c’est aussi un statut de salarié, une rémunération en fonction de l’âge et du niveau de formation, un accès aux formations de niveau CAP à bac + 5, un métier appris sur le terrain et une prise en charge des frais de scolarité par l’entreprise. (CFA CODIS, 8 juin 2021)",
+          "en": "Initial education or work-study training? This is a crucial question for students who decide to continue their studies after the baccalaureate. So what are the main differences between the two types of training? (...) Let's compare! Initial education is the traditional form of training, provided by schools such as high schools or higher education institutions such as universities, business schools and engineering schools. Initial education is therefore a full-time course of study, theoretical training focused on the teaching content, student status and limited practical experience, mainly through internships in companies. In contrast to initial education, there is work-study training. Work-study makes it possible to combine professional experience in a company with theoretical teaching at school. One of the key objectives is to help students enter the workforce as successfully as possible. Work-study is accessible to anyone who wants to develop professional skills in a particular occupation. It also means employee status, pay based on age and level of training, access to courses ranging from CAP level to five years after the baccalaureate, learning a trade on the job and tuition fees covered by the company. (CFA CODIS, 8 June 2021)",
+          "zh_tw": "傳統全日制教育重理論、學生身分與有限實習；工讀交替制 alternance 結合企業工作及學校課程，具有員工身分、薪酬與企業負擔學費等特點。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread",
+      "pairs": [
+        [
+          "Formation initiale ou formation en alternance ? Voilà une question cruciale pour les étudiants qui décident de poursuivre leurs études post-bac. Alors, quelles sont les différences majeures entre ces deux types de formation ? (...) Comparons ! Il s’agit du mode de formation dite classique, la formation initiale est dispensée par des établissements scolaires de type lycée ou d’enseignement supérieur comme des universités, les écoles de commerce ou les écoles d’ingénieurs. La formation initiale c’est donc un cursus scolaire à temps plein, une formation théorique avec une focalisation sur les contenus d’enseignement, un statut d’étudiant et des mises en pratique limitée notamment via les stages en entreprises. Face à la formation initiale, l’alternance. L’alternance permet de combiner expérience professionnelle en entreprise et enseignement théorique à l’école. L‘un des objectifs clé est d’assurer au mieux l’insertion professionnelle des étudiants. L’alternance est accessible à tous ceux qui souhaitent se professionnaliser dans un métier. L’alternance c’est aussi un statut de salarié, une rémunération en fonction de l’âge et du niveau de formation, un accès aux formations de niveau CAP à bac + 5, un métier appris sur le terrain et une prise en charge des frais de scolarité par l’entreprise. (CFA CODIS, 8 juin 2021)",
+          "Initial education or work-study training? This is a crucial question for students who decide to continue their studies after the baccalaureate. So what are the main differences between the two types of training? (...) Let's compare! Initial education is the traditional form of training, provided by schools such as high schools or higher education institutions such as universities, business schools and engineering schools. Initial education is therefore a full-time course of study, theoretical training focused on the teaching content, student status and limited practical experience, mainly through internships in companies. In contrast to initial education, there is work-study training. Work-study makes it possible to combine professional experience in a company with theoretical teaching at school. One of the key objectives is to help students enter the workforce as successfully as possible. Work-study is accessible to anyone who wants to develop professional skills in a particular occupation. It also means employee status, pay based on age and level of training, access to courses ranging from CAP level to five years after the baccalaureate, learning a trade on the job and tuition fees covered by the company. (CFA CODIS, 8 June 2021)"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Formation initiale ou formation en alternance ? ",
+            "Initial education or work-study training? "
+          ],
+          [
+            "Voilà une question cruciale pour les étudiants qui décident de poursuivre leurs études post-bac. ",
+            "This is a crucial question for students who decide to continue their studies after the baccalaureate. "
+          ],
+          [
+            "Alors, quelles sont les différences majeures entre ces deux types de formation ? (...) Comparons ! ",
+            "So what are the main differences between the two types of training? (...) Let's compare! "
+          ],
+          [
+            "Il s’agit du mode de formation dite classique, la formation initiale est dispensée par des établissements scolaires de type lycée ou d’enseignement supérieur comme des universités, les écoles de commerce ou les écoles d’ingénieurs. ",
+            "Initial education is the traditional form of training, provided by schools such as high schools or higher education institutions such as universities, business schools and engineering schools. "
+          ],
+          [
+            "La formation initiale c’est donc un cursus scolaire à temps plein, une formation théorique avec une focalisation sur les contenus d’enseignement, un statut d’étudiant et des mises en pratique limitée notamment via les stages en entreprises. ",
+            "Initial education is therefore a full-time course of study, theoretical training focused on the teaching content, student status and limited practical experience, mainly through internships in companies. "
+          ],
+          [
+            "Face à la formation initiale, l’alternance. ",
+            "In contrast to initial education, there is work-study training. "
+          ],
+          [
+            "L’alternance permet de combiner expérience professionnelle en entreprise et enseignement théorique à l’école. ",
+            "Work-study makes it possible to combine professional experience in a company with theoretical teaching at school. "
+          ],
+          [
+            "L‘un des objectifs clé est d’assurer au mieux l’insertion professionnelle des étudiants. ",
+            "One of the key objectives is to help students enter the workforce as successfully as possible. "
+          ],
+          [
+            "L’alternance est accessible à tous ceux qui souhaitent se professionnaliser dans un métier. ",
+            "Work-study is accessible to anyone who wants to develop professional skills in a particular occupation. "
+          ],
+          [
+            "L’alternance c’est aussi un statut de salarié, une rémunération en fonction de l’âge et du niveau de formation, un accès aux formations de niveau CAP à bac + 5, un métier appris sur le terrain et une prise en charge des frais de scolarité par l’entreprise. (CFA CODIS, 8 juin 2021)",
+            "It also means employee status, pay based on age and level of training, access to courses ranging from CAP level to five years after the baccalaureate, learning a trade on the job and tuition fees covered by the company. (CFA CODIS, 8 June 2021)"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u07-c",
+      "document_label": "C",
+      "title_fr": "Vous êtes motivé(e) ? Candidatez !",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Objet : Candidature pour intégrer un master en communication en alternance",
+          "en": "Subject: Application for admission to a master’s programme in communication through a work-study arrangement.",
+          "zh_tw": "Objet 是正式信件主旨；alternance＝工讀交替制。"
+        },
+        {
+          "fr": "Madame, Monsieur,",
+          "en": "Dear Sir or Madam,",
+          "zh_tw": "不確定收件人姓名時的正式稱呼。"
+        },
+        {
+          "fr": "Étudiant en licence 3 en information et communication à l’université de Toulouse, je souhaiterais intégrer à la rentrée un master 1 dans votre établissement. Les études que j’ai suivies jusqu’à présent m’ont beaucoup intéressé, mais j’aimerais me diriger aujourd’hui vers une formation plus pratique.",
+          "en": "As a third-year information and communication undergraduate at the University of Toulouse, I would like to enter the first year of a master’s degree at your institution at the start of the academic year. I have found the studies I have pursued so far very interesting, but I would now like to move towards more practical training.",
+          "zh_tw": "說明目前背景、申請目標和希望增加實務訓練的原因。"
+        },
+        {
+          "fr": "En effet, le jour où j’ai commencé le stage de licence 3 du second semestre, je me suis rendu compte que j’avais besoin de mettre en application la théorie que j’avais apprise et de me confronter à la réalité du terrain. C’est pourquoi j’ai décidé de poursuivre mes études en alternance.",
+          "en": "Indeed, on the day I began my second-semester third-year internship, I realised that I needed to put the theory I had learnt into practice and face the realities of the field. That is why I decided to continue my studies through a work-study programme.",
+          "zh_tw": "實習經驗讓申請者想將理論付諸實踐。"
+        },
+        {
+          "fr": "Votre école, dont les enseignants sont des universitaires mais aussi des professionnels en activité, me permettrait d’acquérir les connaissances et l’expérience nécessaires pour compléter ma formation. J’ai eu l’occasion de rencontrer d’anciens étudiants de votre école qui ont été ravis de l’enseignement qu’ils ont reçu et des entreprises où ils ont travaillé en alternance. Pendant les vacances d’été, j’envisage de faire un autre stage dans une entreprise dont ils m’ont parlé. Je pense aussi faire un séjour linguistique dans un pays anglophone pour perfectionner mon anglais.",
+          "en": "Your school, whose teachers are both academics and practising professionals, would enable me to acquire the knowledge and experience needed to complement my education. I had the opportunity to meet former students of your school, who were delighted with the teaching they received and the companies where they worked during their work-study programmes. During the summer holidays, I plan to do another internship at a company they told me about. I am also thinking of taking a language stay in an English-speaking country to improve my English.",
+          "zh_tw": "用 dont、où 連接學校、教師與實習企業；說明未來準備。"
+        },
+        {
+          "fr": "Très motivé, j’ai l’intention de suivre cette formation avec le plus grand sérieux. Je reste à votre disposition pour un éventuel entretien.",
+          "en": "Highly motivated, I intend to pursue this programme with the utmost seriousness. I remain at your disposal for a possible interview.",
+          "zh_tw": "表達學習意願及接受面試的準備。"
+        },
+        {
+          "fr": "Je vous prie d’agréer, Madame, Monsieur, mes salutations respectueuses.",
+          "en": "Yours faithfully,",
+          "zh_tw": "Je vous prie d’agréer… 為正式信件結尾敬語。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread",
+      "pairs": [
+        [
+          "Objet : Candidature pour intégrer un master en communication en alternance",
+          "Subject: Application for admission to a master’s programme in communication through a work-study arrangement."
+        ],
+        [
+          "Madame, Monsieur,",
+          "Dear Sir or Madam,"
+        ],
+        [
+          "Étudiant en licence 3 en information et communication à l’université de Toulouse, je souhaiterais intégrer à la rentrée un master 1 dans votre établissement. Les études que j’ai suivies jusqu’à présent m’ont beaucoup intéressé, mais j’aimerais me diriger aujourd’hui vers une formation plus pratique.",
+          "As a third-year information and communication undergraduate at the University of Toulouse, I would like to enter the first year of a master’s degree at your institution at the start of the academic year. I have found the studies I have pursued so far very interesting, but I would now like to move towards more practical training."
+        ],
+        [
+          "En effet, le jour où j’ai commencé le stage de licence 3 du second semestre, je me suis rendu compte que j’avais besoin de mettre en application la théorie que j’avais apprise et de me confronter à la réalité du terrain. C’est pourquoi j’ai décidé de poursuivre mes études en alternance.",
+          "Indeed, on the day I began my second-semester third-year internship, I realised that I needed to put the theory I had learnt into practice and face the realities of the field. That is why I decided to continue my studies through a work-study programme."
+        ],
+        [
+          "Votre école, dont les enseignants sont des universitaires mais aussi des professionnels en activité, me permettrait d’acquérir les connaissances et l’expérience nécessaires pour compléter ma formation. J’ai eu l’occasion de rencontrer d’anciens étudiants de votre école qui ont été ravis de l’enseignement qu’ils ont reçu et des entreprises où ils ont travaillé en alternance. Pendant les vacances d’été, j’envisage de faire un autre stage dans une entreprise dont ils m’ont parlé. Je pense aussi faire un séjour linguistique dans un pays anglophone pour perfectionner mon anglais.",
+          "Your school, whose teachers are both academics and practising professionals, would enable me to acquire the knowledge and experience needed to complement my education. I had the opportunity to meet former students of your school, who were delighted with the teaching they received and the companies where they worked during their work-study programmes. During the summer holidays, I plan to do another internship at a company they told me about. I am also thinking of taking a language stay in an English-speaking country to improve my English."
+        ],
+        [
+          "Très motivé, j’ai l’intention de suivre cette formation avec le plus grand sérieux. Je reste à votre disposition pour un éventuel entretien.",
+          "Highly motivated, I intend to pursue this programme with the utmost seriousness. I remain at your disposal for a possible interview."
+        ],
+        [
+          "Je vous prie d’agréer, Madame, Monsieur, mes salutations respectueuses.",
+          "Yours faithfully,"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Objet : Candidature pour intégrer un master en communication en alternance",
+            "Subject: Application for admission to a master’s programme in communication through a work-study arrangement."
+          ]
+        ],
+        [
+          [
+            "Madame, Monsieur,",
+            "Dear Sir or Madam,"
+          ]
+        ],
+        [
+          [
+            "Étudiant en licence 3 en information et communication à l’université de Toulouse, je souhaiterais intégrer à la rentrée un master 1 dans votre établissement. ",
+            "As a third-year information and communication undergraduate at the University of Toulouse, I would like to enter the first year of a master’s degree at your institution at the start of the academic year. "
+          ],
+          [
+            "Les études que j’ai suivies jusqu’à présent m’ont beaucoup intéressé, mais j’aimerais me diriger aujourd’hui vers une formation plus pratique.",
+            "I have found the studies I have pursued so far very interesting, but I would now like to move towards more practical training."
+          ]
+        ],
+        [
+          [
+            "En effet, le jour où j’ai commencé le stage de licence 3 du second semestre, je me suis rendu compte que j’avais besoin de mettre en application la théorie que j’avais apprise et de me confronter à la réalité du terrain. ",
+            "Indeed, on the day I began my second-semester third-year internship, I realised that I needed to put the theory I had learnt into practice and face the realities of the field. "
+          ],
+          [
+            "C’est pourquoi j’ai décidé de poursuivre mes études en alternance.",
+            "That is why I decided to continue my studies through a work-study programme."
+          ]
+        ],
+        [
+          [
+            "Votre école, dont les enseignants sont des universitaires mais aussi des professionnels en activité, me permettrait d’acquérir les connaissances et l’expérience nécessaires pour compléter ma formation. ",
+            "Your school, whose teachers are both academics and practising professionals, would enable me to acquire the knowledge and experience needed to complement my education. "
+          ],
+          [
+            "J’ai eu l’occasion de rencontrer d’anciens étudiants de votre école qui ont été ravis de l’enseignement qu’ils ont reçu et des entreprises où ils ont travaillé en alternance. ",
+            "I had the opportunity to meet former students of your school, who were delighted with the teaching they received and the companies where they worked during their work-study programmes. "
+          ],
+          [
+            "Pendant les vacances d’été, j’envisage de faire un autre stage dans une entreprise dont ils m’ont parlé. ",
+            "During the summer holidays, I plan to do another internship at a company they told me about. "
+          ],
+          [
+            "Je pense aussi faire un séjour linguistique dans un pays anglophone pour perfectionner mon anglais.",
+            "I am also thinking of taking a language stay in an English-speaking country to improve my English."
+          ]
+        ],
+        [
+          [
+            "Très motivé, j’ai l’intention de suivre cette formation avec le plus grand sérieux. ",
+            "Highly motivated, I intend to pursue this programme with the utmost seriousness. "
+          ],
+          [
+            "Je reste à votre disposition pour un éventuel entretien.",
+            "I remain at your disposal for a possible interview."
+          ]
+        ],
+        [
+          [
+            "Je vous prie d’agréer, Madame, Monsieur, mes salutations respectueuses.",
+            "Yours faithfully,"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u07-d",
+      "document_label": "D",
+      "title_fr": "Eucor, un campus européen",
+      "type": "video_transcript",
+      "segments": [
+        {
+          "fr": "Licence, master, doctorat, vous êtes étudiant et vous avez une idée assez claire du cursus qui vous attend. Mais saviez-vous que vous avez accès non pas à une mais à cinq universités ? C’est Eucor, le campus européen : 1000 formations, 117 000 étudiants, 13 500 doctorants, 15 000 enseignants-chercheurs. Grâce à Eucor, vous pouvez suivre gratuitement les cours de ces autres universités, et ce, à n’importe quel moment de votre cursus. Que dites-vous de ça ? Voici Lisa de Freiburg. Étudiante en droit, elle s’est inscrite dans le master de ses rêves avec un cursus planifié. Une année à Strasbourg, la deuxième à Freiburg et au terme de sa formation, un double diplôme. Théo, lui, est en licence de chimie à Mulhouse, pour lui, la solution la plus adaptée sera la mobilité au semestre. Comme son semestre à Mulhouse ne dure que jusqu’en décembre, il a le temps de se préparer avant de suivre le second semestre à Karlsruhe. Six mois en immersion totale, c’est exactement ce qu’il fallait à Théo. À Bâle, Andréa suit des études en langues et littérature nordiques. Passer six mois à l’étranger, c’est trop pour elle. Mais améliorer son niveau de langue et suivre des cours complémentaires, ça la tente bien. Il y a encore Samir, doctorant en nanosciences qui fait une cotutelle de thèse entre Strasbourg et Karlsruhe, Clémence qui participe au festival Eucor, Stefan, qui fait le tour pour Eucor à vélo, Carole qui bénéficie d’un accompagnement pour trouver un stage en Allemagne ou en Suisse. Vous vous demandez peut-être pourquoi suivre un cursus de l’autre côté de la frontière ? Mais c’est ça l’atout d’Eucor, apprendre une autre langue, expérimenter d’autres pédagogies, faire des rencontres, vivre une expérience interculturelle, le tout à moins de deux heures de train de chez soi. Et avec ça, vous hésitez encore ? Eucor",
+          "en": "Bachelor's, master's, doctorate: you're a student and have a fairly clear idea of the course ahead of you. But did you know that you have access not to one but five universities? That's Eucor, the European Campus: 1,000 courses, 117,000 students, 13,500 doctoral students, 15,000 teaching and research staff. Thanks to Eucor, you can attend classes at these other universities free of charge at any point in your studies. What do you think of that? Here's Lisa from Freiburg. A law student, she enrolled in her dream master's program with a planned curriculum. One year in Strasbourg, the second in Freiburg and, at the end of her training, a double degree. Théo is doing a bachelor's degree in chemistry in Mulhouse. For him the best solution is semester mobility. Since his semester in Mulhouse only lasts until December, he has time to prepare before taking the second semester in Karlsruhe. Six months of total immersion are exactly what Théo needed. In Basel, Andréa is studying Nordic languages and literature. Spending six months abroad is too much for her. But improving her language level and taking supplementary classes really appeals to her. There's also Samir, a doctoral student in nanoscience with joint thesis supervision between Strasbourg and Karlsruhe; Clémence, who takes part in the Eucor festival; Stefan, who tours Eucor by bike; and Carole, who receives support in finding an internship in Germany or Switzerland. You may wonder why take a course of study on the other side of the border? That's the advantage of Eucor: learning another language, experiencing other teaching methods, meeting people and having an intercultural experience, all less than two hours from home by train. And with all that, are you still hesitating? (Eucor)",
+          "zh_tw": "歐洲跨境校園 Eucor 讓學生免費跨校修課，可選雙學位、交換一學期、補充語言課或跨國博士指導等，體驗不同教學與文化。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread",
+      "pairs": [
+        [
+          "Licence, master, doctorat, vous êtes étudiant et vous avez une idée assez claire du cursus qui vous attend. Mais saviez-vous que vous avez accès non pas à une mais à cinq universités ? C’est Eucor, le campus européen : 1000 formations, 117 000 étudiants, 13 500 doctorants, 15 000 enseignants-chercheurs. Grâce à Eucor, vous pouvez suivre gratuitement les cours de ces autres universités, et ce, à n’importe quel moment de votre cursus. Que dites-vous de ça ? Voici Lisa de Freiburg. Étudiante en droit, elle s’est inscrite dans le master de ses rêves avec un cursus planifié. Une année à Strasbourg, la deuxième à Freiburg et au terme de sa formation, un double diplôme. Théo, lui, est en licence de chimie à Mulhouse, pour lui, la solution la plus adaptée sera la mobilité au semestre. Comme son semestre à Mulhouse ne dure que jusqu’en décembre, il a le temps de se préparer avant de suivre le second semestre à Karlsruhe. Six mois en immersion totale, c’est exactement ce qu’il fallait à Théo. À Bâle, Andréa suit des études en langues et littérature nordiques. Passer six mois à l’étranger, c’est trop pour elle. Mais améliorer son niveau de langue et suivre des cours complémentaires, ça la tente bien. Il y a encore Samir, doctorant en nanosciences qui fait une cotutelle de thèse entre Strasbourg et Karlsruhe, Clémence qui participe au festival Eucor, Stefan, qui fait le tour pour Eucor à vélo, Carole qui bénéficie d’un accompagnement pour trouver un stage en Allemagne ou en Suisse. Vous vous demandez peut-être pourquoi suivre un cursus de l’autre côté de la frontière ? Mais c’est ça l’atout d’Eucor, apprendre une autre langue, expérimenter d’autres pédagogies, faire des rencontres, vivre une expérience interculturelle, le tout à moins de deux heures de train de chez soi. Et avec ça, vous hésitez encore ? Eucor",
+          "Bachelor's, master's, doctorate: you're a student and have a fairly clear idea of the course ahead of you. But did you know that you have access not to one but five universities? That's Eucor, the European Campus: 1,000 courses, 117,000 students, 13,500 doctoral students, 15,000 teaching and research staff. Thanks to Eucor, you can attend classes at these other universities free of charge at any point in your studies. What do you think of that? Here's Lisa from Freiburg. A law student, she enrolled in her dream master's program with a planned curriculum. One year in Strasbourg, the second in Freiburg and, at the end of her training, a double degree. Théo is doing a bachelor's degree in chemistry in Mulhouse. For him the best solution is semester mobility. Since his semester in Mulhouse only lasts until December, he has time to prepare before taking the second semester in Karlsruhe. Six months of total immersion are exactly what Théo needed. In Basel, Andréa is studying Nordic languages and literature. Spending six months abroad is too much for her. But improving her language level and taking supplementary classes really appeals to her. There's also Samir, a doctoral student in nanoscience with joint thesis supervision between Strasbourg and Karlsruhe; Clémence, who takes part in the Eucor festival; Stefan, who tours Eucor by bike; and Carole, who receives support in finding an internship in Germany or Switzerland. You may wonder why take a course of study on the other side of the border? That's the advantage of Eucor: learning another language, experiencing other teaching methods, meeting people and having an intercultural experience, all less than two hours from home by train. And with all that, are you still hesitating? (Eucor)"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Licence, master, doctorat, vous êtes étudiant et vous avez une idée assez claire du cursus qui vous attend. ",
+            "Bachelor's, master's, doctorate: you're a student and have a fairly clear idea of the course ahead of you. "
+          ],
+          [
+            "Mais saviez-vous que vous avez accès non pas à une mais à cinq universités ? ",
+            "But did you know that you have access not to one but five universities? "
+          ],
+          [
+            "C’est Eucor, le campus européen : 1000 formations, 117 000 étudiants, 13 500 doctorants, 15 000 enseignants-chercheurs. ",
+            "That's Eucor, the European Campus: 1,000 courses, 117,000 students, 13,500 doctoral students, 15,000 teaching and research staff. "
+          ],
+          [
+            "Grâce à Eucor, vous pouvez suivre gratuitement les cours de ces autres universités, et ce, à n’importe quel moment de votre cursus. ",
+            "Thanks to Eucor, you can attend classes at these other universities free of charge at any point in your studies. "
+          ],
+          [
+            "Que dites-vous de ça ? ",
+            "What do you think of that? "
+          ],
+          [
+            "Voici Lisa de Freiburg. ",
+            "Here's Lisa from Freiburg. "
+          ],
+          [
+            "Étudiante en droit, elle s’est inscrite dans le master de ses rêves avec un cursus planifié. ",
+            "A law student, she enrolled in her dream master's program with a planned curriculum. "
+          ],
+          [
+            "Une année à Strasbourg, la deuxième à Freiburg et au terme de sa formation, un double diplôme. ",
+            "One year in Strasbourg, the second in Freiburg and, at the end of her training, a double degree. "
+          ],
+          [
+            "Théo, lui, est en licence de chimie à Mulhouse, ",
+            "Théo is doing a bachelor's degree in chemistry in Mulhouse. "
+          ],
+          [
+            "pour lui, la solution la plus adaptée sera la mobilité au semestre. ",
+            "For him the best solution is semester mobility. "
+          ],
+          [
+            "Comme son semestre à Mulhouse ne dure que jusqu’en décembre, il a le temps de se préparer avant de suivre le second semestre à Karlsruhe. ",
+            "Since his semester in Mulhouse only lasts until December, he has time to prepare before taking the second semester in Karlsruhe. "
+          ],
+          [
+            "Six mois en immersion totale, c’est exactement ce qu’il fallait à Théo. ",
+            "Six months of total immersion are exactly what Théo needed. "
+          ],
+          [
+            "À Bâle, Andréa suit des études en langues et littérature nordiques. ",
+            "In Basel, Andréa is studying Nordic languages and literature. "
+          ],
+          [
+            "Passer six mois à l’étranger, c’est trop pour elle. ",
+            "Spending six months abroad is too much for her. "
+          ],
+          [
+            "Mais améliorer son niveau de langue et suivre des cours complémentaires, ça la tente bien. ",
+            "But improving her language level and taking supplementary classes really appeals to her. "
+          ],
+          [
+            "Il y a encore Samir, doctorant en nanosciences qui fait une cotutelle de thèse entre Strasbourg et Karlsruhe, ",
+            "There's also Samir, a doctoral student in nanoscience with joint thesis supervision between Strasbourg and Karlsruhe; "
+          ],
+          [
+            "Clémence qui participe au festival Eucor, ",
+            "Clémence, who takes part in the Eucor festival; "
+          ],
+          [
+            "Stefan, qui fait le tour pour Eucor à vélo, ",
+            "Stefan, who tours Eucor by bike; "
+          ],
+          [
+            "Carole qui bénéficie d’un accompagnement pour trouver un stage en Allemagne ou en Suisse. ",
+            "and Carole, who receives support in finding an internship in Germany or Switzerland. "
+          ],
+          [
+            "Vous vous demandez peut-être pourquoi suivre un cursus de l’autre côté de la frontière ? ",
+            "You may wonder why take a course of study on the other side of the border? "
+          ],
+          [
+            "Mais c’est ça l’atout d’Eucor, apprendre une autre langue, expérimenter d’autres pédagogies, faire des rencontres, vivre une expérience interculturelle, le tout à moins de deux heures de train de chez soi. ",
+            "That's the advantage of Eucor: learning another language, experiencing other teaching methods, meeting people and having an intercultural experience, all less than two hours from home by train. "
+          ],
+          [
+            "Et avec ça, vous hésitez encore ? ",
+            "And with all that, are you still hesitating? "
+          ],
+          [
+            "Eucor",
+            "(Eucor)"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u07-e",
+      "document_label": "E",
+      "title_fr": "Trois minutes pour une thèse !",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "« Ma thèse en 180 secondes » est un concours international de vulgarisation scientifique ouvert aux doctorants francophones du monde entier. Ce concours invite les doctorants à monter sur scène pour expliquer leur thèse en trois minutes chrono. Chaque étudiant ou étudiante doit présenter son sujet de recherche, en français et en termes simples, à un auditoire non spécialiste. Le tout avec une seule diapositive !",
+          "en": "“My Thesis in 180 Seconds” is an international science communication competition open to French-speaking doctoral students around the world. The competition invites doctoral students to take the stage and explain their thesis in precisely three minutes. Each student must present their research topic in French and in simple terms to a non-specialist audience. All with just one slide!",
+          "zh_tw": "博士生以三分鐘和一張投影片向非專業聽眾介紹研究。"
+        },
+        {
+          "fr": "L’objectif commun à tous les pays francophones qui participent au concours est de mettre en avant les jeunes chercheurs et chercheuses et d’attirer l’attention du public sur la recherche actuelle. Le concours commence par la sélection des représentant(e)s de chaque université. Les représentant(e)s sélectionné(e)s participent ensuite à des épreuves régionales, qui sont suivies des finales nationales et de la finale internationale.",
+          "en": "The common goal of all participating French-speaking countries is to showcase young researchers and draw public attention to current research. The competition begins by selecting representatives from each university. The selected representatives then participate in regional rounds, followed by national finals and the international final.",
+          "zh_tw": "比賽旨在推廣科研，依大學、區域、國家、國際階段進行。"
+        },
+        {
+          "fr": "En Lorraine, trois années de suite, l’université a souhaité adapter en bande dessinée les prestations scéniques de ses candidat(e)s pendant les épreuves régionales. L’album Ma thèse en 2 planches qui rassemble toutes les planches réalisées, propose ainsi une diversité de sujets (33 thèmes) et d’individus, telle une fenêtre ouverte sur les laboratoires de recherche. Chaque thèse a été synthétisée par les doctorant(e)s puis traduite sur deux planches de BD par Peb & Fox, deux auteurs non scientifiques.",
+          "en": "In Lorraine, for three consecutive years, the university decided to adapt its candidates’ regional-round stage performances into comics. The album My Thesis in Two Comic Pages brings together all the comic pages created, offering a range of subjects (33 topics) and individuals, like a window into research laboratories. Each thesis was summarized by the doctoral students and then turned into two comic pages by Peb & Fox, two non-scientist authors.",
+          "zh_tw": "大學將研究演講改編成漫畫，讓公眾更容易理解。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "main_text_translated_not_fully_proofread",
+      "text_status": "reviewed_main_text_not_line_verified",
+      "pairs": [
+        [
+          "« Ma thèse en 180 secondes » est un concours international de vulgarisation scientifique ouvert aux doctorants francophones du monde entier. Ce concours invite les doctorants à monter sur scène pour expliquer leur thèse en trois minutes chrono. Chaque étudiant ou étudiante doit présenter son sujet de recherche, en français et en termes simples, à un auditoire non spécialiste. Le tout avec une seule diapositive !",
+          "“My Thesis in 180 Seconds” is an international science communication competition open to French-speaking doctoral students around the world. The competition invites doctoral students to take the stage and explain their thesis in precisely three minutes. Each student must present their research topic in French and in simple terms to a non-specialist audience. All with just one slide!"
+        ],
+        [
+          "L’objectif commun à tous les pays francophones qui participent au concours est de mettre en avant les jeunes chercheurs et chercheuses et d’attirer l’attention du public sur la recherche actuelle. Le concours commence par la sélection des représentant(e)s de chaque université. Les représentant(e)s sélectionné(e)s participent ensuite à des épreuves régionales, qui sont suivies des finales nationales et de la finale internationale.",
+          "The common goal of all participating French-speaking countries is to showcase young researchers and draw public attention to current research. The competition begins by selecting representatives from each university. The selected representatives then participate in regional rounds, followed by national finals and the international final."
+        ],
+        [
+          "En Lorraine, trois années de suite, l’université a souhaité adapter en bande dessinée les prestations scéniques de ses candidat(e)s pendant les épreuves régionales. L’album Ma thèse en 2 planches qui rassemble toutes les planches réalisées, propose ainsi une diversité de sujets (33 thèmes) et d’individus, telle une fenêtre ouverte sur les laboratoires de recherche. Chaque thèse a été synthétisée par les doctorant(e)s puis traduite sur deux planches de BD par Peb & Fox, deux auteurs non scientifiques.",
+          "In Lorraine, for three consecutive years, the university decided to adapt its candidates’ regional-round stage performances into comics. The album My Thesis in Two Comic Pages brings together all the comic pages created, offering a range of subjects (33 topics) and individuals, like a window into research laboratories. Each thesis was summarized by the doctoral students and then turned into two comic pages by Peb & Fox, two non-scientist authors."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "« Ma thèse en 180 secondes » est un concours international de vulgarisation scientifique ouvert aux doctorants francophones du monde entier. ",
+            "“My Thesis in 180 Seconds” is an international science communication competition open to French-speaking doctoral students around the world. "
+          ],
+          [
+            "Ce concours invite les doctorants à monter sur scène pour expliquer leur thèse en trois minutes chrono. ",
+            "The competition invites doctoral students to take the stage and explain their thesis in precisely three minutes. "
+          ],
+          [
+            "Chaque étudiant ou étudiante doit présenter son sujet de recherche, en français et en termes simples, à un auditoire non spécialiste. ",
+            "Each student must present their research topic in French and in simple terms to a non-specialist audience. "
+          ],
+          [
+            "Le tout avec une seule diapositive !",
+            "All with just one slide!"
+          ]
+        ],
+        [
+          [
+            "L’objectif commun à tous les pays francophones qui participent au concours est de mettre en avant les jeunes chercheurs et chercheuses et d’attirer l’attention du public sur la recherche actuelle. ",
+            "The common goal of all participating French-speaking countries is to showcase young researchers and draw public attention to current research. "
+          ],
+          [
+            "Le concours commence par la sélection des représentant(e)s de chaque université. ",
+            "The competition begins by selecting representatives from each university. "
+          ],
+          [
+            "Les représentant(e)s sélectionné(e)s participent ensuite à des épreuves régionales, qui sont suivies des finales nationales et de la finale internationale.",
+            "The selected representatives then participate in regional rounds, followed by national finals and the international final."
+          ]
+        ],
+        [
+          [
+            "En Lorraine, trois années de suite, l’université a souhaité adapter en bande dessinée les prestations scéniques de ses candidat(e)s pendant les épreuves régionales. ",
+            "In Lorraine, for three consecutive years, the university decided to adapt its candidates’ regional-round stage performances into comics. "
+          ],
+          [
+            "L’album Ma thèse en 2 planches qui rassemble toutes les planches réalisées, propose ainsi une diversité de sujets (33 thèmes) et d’individus, telle une fenêtre ouverte sur les laboratoires de recherche. ",
+            "The album My Thesis in Two Comic Pages brings together all the comic pages created, offering a range of subjects (33 topics) and individuals, like a window into research laboratories. "
+          ],
+          [
+            "Chaque thèse a été synthétisée par les doctorant(e)s puis traduite sur deux planches de BD par Peb & Fox, deux auteurs non scientifiques.",
+            "Each thesis was summarized by the doctoral students and then turned into two comic pages by Peb & Fox, two non-scientist authors."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u07-f",
+      "document_label": "F",
+      "title_fr": "Une école de mode alternative",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Les études dans des écoles de mode sont particulièrement chères (elles coûtent parfois 15 000 euros l’année) et tout le monde ne peut pas s’offrir ce luxe... C’est la raison pour laquelle Nadine Gonzalez a décidé d’ouvrir Casa 93 : une école de mode qui est « gratuite et sans condition de diplôme ». Le but : décloisonner1 la mode et donner une chance à ceux qui n’ont pas les moyens de se payer une école de mode ordinaire. Mais l’école reste sélective et ne garde qu’une vingtaine de candidats par promotion. Les critères sont les suivants : savoir travailler en groupe, être créatif et passionné et surtout venir des quartiers prioritaires2! Une fois inscrits, les élèves commencent une formation sur quinze mois divisée en trois modules. Le module « prépa » permet de remettre à niveau les élèves avec une sensibilisation à l’univers de la mode.",
+          "en": "Studying at fashion schools is particularly expensive (sometimes costing 15,000 euros a year), and not everyone can afford this luxury. That is why Nadine Gonzalez decided to open Casa 93: a fashion school that is free and does not require qualifications. The aim is to break down barriers in fashion and give a chance to those who cannot afford an ordinary fashion school. But the school remains selective and keeps only around twenty candidates per cohort. The criteria are teamwork, creativity, passion and above all coming from priority neighbourhoods. Once enrolled, students begin a fifteen-month programme divided into three modules. The preparatory module brings students up to speed by introducing them to the world of fashion.",
+          "zh_tw": "Casa 93 免費且不要求學歷，為資源有限的學生打開時尚教育機會。"
+        },
+        {
+          "fr": "Vient ensuite le cycle « formation », pour créer une collection collective et mettre en scène leur événement. Enfin, « l’orientation et insertion » plonge les étudiants dans le grand bain de la mode. Défilés, collaborations et création de leur portfolio... Les collaborations de ce dernier cycle sont impressionnantes... Adidas s’associe à l’école pour un défilé Ozweego aux colonnes de Buren, Nike propose aux étudiants de créer un maillot de foot à partir d’un modèle de la marque... C’est indéniable, l’école a plus que jamais sa place dans le monde de la mode et de la street culture ! ",
+          "en": "Next comes the training cycle, to create a collective collection and stage their event. Finally, the guidance and integration phase immerses students in the fashion world. Fashion shows, collaborations and portfolio creation… The collaborations in this final cycle are impressive: Adidas partners with the school for an Ozweego show at the Buren columns, and Nike invites students to create a football shirt based on one of the brand’s models. Undeniably, the school has more than ever earned its place in fashion and street culture!",
+          "zh_tw": "從準備、集體創作到職涯接軌，並透過品牌合作建立作品集。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread",
+      "pairs": [
+        [
+          "Les études dans des écoles de mode sont particulièrement chères (elles coûtent parfois 15 000 euros l’année) et tout le monde ne peut pas s’offrir ce luxe... C’est la raison pour laquelle Nadine Gonzalez a décidé d’ouvrir Casa 93 : une école de mode qui est « gratuite et sans condition de diplôme ». Le but : décloisonner1 la mode et donner une chance à ceux qui n’ont pas les moyens de se payer une école de mode ordinaire. Mais l’école reste sélective et ne garde qu’une vingtaine de candidats par promotion. Les critères sont les suivants : savoir travailler en groupe, être créatif et passionné et surtout venir des quartiers prioritaires2! Une fois inscrits, les élèves commencent une formation sur quinze mois divisée en trois modules. Le module « prépa » permet de remettre à niveau les élèves avec une sensibilisation à l’univers de la mode.",
+          "Studying at fashion schools is particularly expensive (sometimes costing 15,000 euros a year), and not everyone can afford this luxury. That is why Nadine Gonzalez decided to open Casa 93: a fashion school that is free and does not require qualifications. The aim is to break down barriers in fashion and give a chance to those who cannot afford an ordinary fashion school. But the school remains selective and keeps only around twenty candidates per cohort. The criteria are teamwork, creativity, passion and above all coming from priority neighbourhoods. Once enrolled, students begin a fifteen-month programme divided into three modules. The preparatory module brings students up to speed by introducing them to the world of fashion."
+        ],
+        [
+          "Vient ensuite le cycle « formation », pour créer une collection collective et mettre en scène leur événement. Enfin, « l’orientation et insertion » plonge les étudiants dans le grand bain de la mode. Défilés, collaborations et création de leur portfolio... Les collaborations de ce dernier cycle sont impressionnantes... Adidas s’associe à l’école pour un défilé Ozweego aux colonnes de Buren, Nike propose aux étudiants de créer un maillot de foot à partir d’un modèle de la marque... C’est indéniable, l’école a plus que jamais sa place dans le monde de la mode et de la street culture ! ",
+          "Next comes the training cycle, to create a collective collection and stage their event. Finally, the guidance and integration phase immerses students in the fashion world. Fashion shows, collaborations and portfolio creation… The collaborations in this final cycle are impressive: Adidas partners with the school for an Ozweego show at the Buren columns, and Nike invites students to create a football shirt based on one of the brand’s models. Undeniably, the school has more than ever earned its place in fashion and street culture!"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Les études dans des écoles de mode sont particulièrement chères (elles coûtent parfois 15 000 euros l’année) et tout le monde ne peut pas s’offrir ce luxe... ",
+            "Studying at fashion schools is particularly expensive (sometimes costing 15,000 euros a year), and not everyone can afford this luxury. "
+          ],
+          [
+            "C’est la raison pour laquelle Nadine Gonzalez a décidé d’ouvrir Casa 93 : une école de mode qui est « gratuite et sans condition de diplôme ». ",
+            "That is why Nadine Gonzalez decided to open Casa 93: a fashion school that is free and does not require qualifications. "
+          ],
+          [
+            "Le but : décloisonner1 la mode et donner une chance à ceux qui n’ont pas les moyens de se payer une école de mode ordinaire. ",
+            "The aim is to break down barriers in fashion and give a chance to those who cannot afford an ordinary fashion school. "
+          ],
+          [
+            "Mais l’école reste sélective et ne garde qu’une vingtaine de candidats par promotion. ",
+            "But the school remains selective and keeps only around twenty candidates per cohort. "
+          ],
+          [
+            "Les critères sont les suivants : savoir travailler en groupe, être créatif et passionné et surtout venir des quartiers prioritaires2! ",
+            "The criteria are teamwork, creativity, passion and above all coming from priority neighbourhoods. "
+          ],
+          [
+            "Une fois inscrits, les élèves commencent une formation sur quinze mois divisée en trois modules. ",
+            "Once enrolled, students begin a fifteen-month programme divided into three modules. "
+          ],
+          [
+            "Le module « prépa » permet de remettre à niveau les élèves avec une sensibilisation à l’univers de la mode.",
+            "The preparatory module brings students up to speed by introducing them to the world of fashion."
+          ]
+        ],
+        [
+          [
+            "Vient ensuite le cycle « formation », pour créer une collection collective et mettre en scène leur événement. ",
+            "Next comes the training cycle, to create a collective collection and stage their event. "
+          ],
+          [
+            "Enfin, « l’orientation et insertion » plonge les étudiants dans le grand bain de la mode. ",
+            "Finally, the guidance and integration phase immerses students in the fashion world. "
+          ],
+          [
+            "Défilés, collaborations et création de leur portfolio... ",
+            "Fashion shows, collaborations and portfolio creation… "
+          ],
+          [
+            "Les collaborations de ce dernier cycle sont impressionnantes... ",
+            "The collaborations in this final cycle are impressive: "
+          ],
+          [
+            "Adidas s’associe à l’école pour un défilé Ozweego aux colonnes de Buren, Nike propose aux étudiants de créer un maillot de foot à partir d’un modèle de la marque... ",
+            "Adidas partners with the school for an Ozweego show at the Buren columns, and Nike invites students to create a football shirt based on one of the brand’s models. "
+          ],
+          [
+            "C’est indéniable, l’école a plus que jamais sa place dans le monde de la mode et de la street culture ! ",
+            "Undeniably, the school has more than ever earned its place in fashion and street culture!"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u07-g",
+      "document_label": "G",
+      "title_fr": "Une école d’ingénieurs au Cameroun",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Emmanuelle Bastide : Bonjour, bienvenue, 7 milliards de voisins et de voisines. Reportage aujourd’hui au Cameroun sur la formation des ingénieurs. Une certitude, ils sont trop peu nombreux, seulement 10 % des étudiants de l’enseignement supérieur dans le pays se destinent aux métiers d’ingénieurs, techniciens supérieurs. C’est un chiffre qui est trop faible pour un continent en pleine croissance dont le besoin en ingénieurs va être de plus en plus important. Le problème c’est l’offre de formation des ingénieurs, elle est réduite, souvent coûteuse, pas adaptée au marché de l’emploi et à la réalité industrielle en Afrique centrale. Alors comment former l’ingénieur africain de demain, pour les besoins du continent. De leur côté, à quoi rêvent les jeunes ? Reportage à Douala, de Raphaëlle Constant. Bonjour Raphaëlle.",
+          "en": "Emmanuelle Bastide : Hello and welcome to Seven Billion Neighbors. Today, a report from Cameroon on engineering education. One thing is certain: there are too few engineers. Only 10% of higher education students in the country aim for careers as engineers or senior technicians. This figure is too low for a rapidly growing continent whose need for engineers will become increasingly important. The problem is that engineering courses are limited, often expensive and unsuited to the job market and the realities of industry in Central Africa. So how can we train tomorrow's African engineers to meet the continent's needs? What do young people dream of? A report from Douala by Raphaëlle Constant. Hello, Raphaëlle.",
+          "zh_tw": "Emmanuelle Bastide : 喀麥隆工程人才培訓不足，課程昂貴且未必符合當地產業需求。",
+          "speaker": "Emmanuelle Bastide"
+        },
+        {
+          "fr": "Raphaëlle Constant : Bonjour Emmanuelle.",
+          "en": "Raphaëlle Constant : Hello, Emmanuelle.",
+          "zh_tw": "Raphaëlle Constant : 你好。",
+          "speaker": "Raphaëlle Constant"
+        },
+        {
+          "fr": "Emmanuelle Bastide : Au Cameroun donc, l’enseignement, le secteur de l’enseignement supérieur est en pleine expansion et il attire des écoles françaises qui veulent former les jeunes talents.",
+          "en": "Emmanuelle Bastide : In Cameroon, then, higher education is expanding rapidly and attracting French schools that want to train young talent.",
+          "zh_tw": "Emmanuelle Bastide : 高教擴張吸引法國學校培養在地人才。",
+          "speaker": "Emmanuelle Bastide"
+        },
+        {
+          "fr": "Raphaëlle Constant : Oui Emmanuelle et c’est le cas de l’Icam, l’Institut catholique des arts et métiers, une école d’ingénieurs française, créée à Lille en 1898 et qui compte douze sites dans le monde, dont trois en Afrique. Déjà présent au Cameroun, et au Congo Brazzaville depuis 2002, l’Icam a inauguré son propre campus Yansoki à Douala en 2013. Il est situé à l’écart du centre- ville, sur la rive nord du fleuve Dibamba dans un parc de deux hectares. Et cette année, 528 étudiants de sept nationalités se mélangent : Congo, Cameroun, Tchad, Gabon, France ou encore République Centrafricaine et Nigéria.",
+          "en": "Raphaëlle Constant : Yes, Emmanuelle, and that is the case of Icam, the Catholic Institute of Arts and Trades, a French engineering school founded in Lille in 1898 with twelve sites worldwide, three of them in Africa. Already present in Cameroon and Congo-Brazzaville since 2002, Icam inaugurated its own Yansoki campus in Douala in 2013. It is located away from the city center, on the northern bank of the Dibamba River in a two-hectare park. This year, 528 students of seven nationalities mix together: Congo, Cameroon, Chad, Gabon, France, the Central African Republic and Nigeria.",
+          "zh_tw": "Raphaëlle Constant : Icam 在杜阿拉設校，報導當年有來自七個國家的528位學生。",
+          "speaker": "Raphaëlle Constant"
+        },
+        {
+          "fr": "Emmanuelle Bastide : Alors, pourquoi l’Icam a choisi de s’implanter en Afrique Centrale ?",
+          "en": "Emmanuelle Bastide : So why did Icam choose to establish itself in Central Africa?",
+          "zh_tw": "Emmanuelle Bastide : 為何選擇在中非設校？",
+          "speaker": "Emmanuelle Bastide"
+        },
+        {
+          "fr": "Raphaëlle Constant : Alors l’institut est en partenariat avec l’UCAC, c’est l’université catholique d’Afrique centrale qui avait besoin de mettre en place des formations d’ingénieurs de terrain. (...) L’UCAC a donc fait appel à l’Icam qui avait une expérience plus que centenaire dans la formation d’ingénieurs et techniciens et donc, enseignants-chercheurs africains et français ont co- construit des programmes en fonction du contexte local pour ne surtout pas calquer des pédagogies sur le modèle européen. (RFI, 19/08/2022)",
+          "en": "Raphaëlle Constant : The institute works in partnership with UCAC, the Catholic University of Central Africa, which needed to set up training programs for practical, hands-on engineers. (...) UCAC therefore called on Icam, which had more than a century of experience training engineers and technicians. African and French teaching and research staff jointly developed programs according to the local context, specifically to avoid copying European teaching models. (RFI, 19 August 2022)",
+          "zh_tw": "Raphaëlle Constant : 與當地大學合作，由非洲與法國教師共同設計符合在地需求的課程，而非照搬歐洲模式。",
+          "speaker": "Raphaëlle Constant"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread",
+      "pairs": [
+        [
+          "Emmanuelle Bastide : Bonjour, bienvenue, 7 milliards de voisins et de voisines. Reportage aujourd’hui au Cameroun sur la formation des ingénieurs. Une certitude, ils sont trop peu nombreux, seulement 10 % des étudiants de l’enseignement supérieur dans le pays se destinent aux métiers d’ingénieurs, techniciens supérieurs. C’est un chiffre qui est trop faible pour un continent en pleine croissance dont le besoin en ingénieurs va être de plus en plus important. Le problème c’est l’offre de formation des ingénieurs, elle est réduite, souvent coûteuse, pas adaptée au marché de l’emploi et à la réalité industrielle en Afrique centrale. Alors comment former l’ingénieur africain de demain, pour les besoins du continent. De leur côté, à quoi rêvent les jeunes ? Reportage à Douala, de Raphaëlle Constant. Bonjour Raphaëlle.",
+          "Emmanuelle Bastide : Hello and welcome to Seven Billion Neighbors. Today, a report from Cameroon on engineering education. One thing is certain: there are too few engineers. Only 10% of higher education students in the country aim for careers as engineers or senior technicians. This figure is too low for a rapidly growing continent whose need for engineers will become increasingly important. The problem is that engineering courses are limited, often expensive and unsuited to the job market and the realities of industry in Central Africa. So how can we train tomorrow's African engineers to meet the continent's needs? What do young people dream of? A report from Douala by Raphaëlle Constant. Hello, Raphaëlle."
+        ],
+        [
+          "Raphaëlle Constant : Bonjour Emmanuelle.",
+          "Raphaëlle Constant : Hello, Emmanuelle."
+        ],
+        [
+          "Emmanuelle Bastide : Au Cameroun donc, l’enseignement, le secteur de l’enseignement supérieur est en pleine expansion et il attire des écoles françaises qui veulent former les jeunes talents.",
+          "Emmanuelle Bastide : In Cameroon, then, higher education is expanding rapidly and attracting French schools that want to train young talent."
+        ],
+        [
+          "Raphaëlle Constant : Oui Emmanuelle et c’est le cas de l’Icam, l’Institut catholique des arts et métiers, une école d’ingénieurs française, créée à Lille en 1898 et qui compte douze sites dans le monde, dont trois en Afrique. Déjà présent au Cameroun, et au Congo Brazzaville depuis 2002, l’Icam a inauguré son propre campus Yansoki à Douala en 2013. Il est situé à l’écart du centre- ville, sur la rive nord du fleuve Dibamba dans un parc de deux hectares. Et cette année, 528 étudiants de sept nationalités se mélangent : Congo, Cameroun, Tchad, Gabon, France ou encore République Centrafricaine et Nigéria.",
+          "Raphaëlle Constant : Yes, Emmanuelle, and that is the case of Icam, the Catholic Institute of Arts and Trades, a French engineering school founded in Lille in 1898 with twelve sites worldwide, three of them in Africa. Already present in Cameroon and Congo-Brazzaville since 2002, Icam inaugurated its own Yansoki campus in Douala in 2013. It is located away from the city center, on the northern bank of the Dibamba River in a two-hectare park. This year, 528 students of seven nationalities mix together: Congo, Cameroon, Chad, Gabon, France, the Central African Republic and Nigeria."
+        ],
+        [
+          "Emmanuelle Bastide : Alors, pourquoi l’Icam a choisi de s’implanter en Afrique Centrale ?",
+          "Emmanuelle Bastide : So why did Icam choose to establish itself in Central Africa?"
+        ],
+        [
+          "Raphaëlle Constant : Alors l’institut est en partenariat avec l’UCAC, c’est l’université catholique d’Afrique centrale qui avait besoin de mettre en place des formations d’ingénieurs de terrain. (...) L’UCAC a donc fait appel à l’Icam qui avait une expérience plus que centenaire dans la formation d’ingénieurs et techniciens et donc, enseignants-chercheurs africains et français ont co- construit des programmes en fonction du contexte local pour ne surtout pas calquer des pédagogies sur le modèle européen. (RFI, 19/08/2022)",
+          "Raphaëlle Constant : The institute works in partnership with UCAC, the Catholic University of Central Africa, which needed to set up training programs for practical, hands-on engineers. (...) UCAC therefore called on Icam, which had more than a century of experience training engineers and technicians. African and French teaching and research staff jointly developed programs according to the local context, specifically to avoid copying European teaching models. (RFI, 19 August 2022)"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Emmanuelle Bastide : Bonjour, bienvenue, 7 milliards de voisins et de voisines. ",
+            "Emmanuelle Bastide : Hello and welcome to Seven Billion Neighbors. "
+          ],
+          [
+            "Reportage aujourd’hui au Cameroun sur la formation des ingénieurs. ",
+            "Today, a report from Cameroon on engineering education. "
+          ],
+          [
+            "Une certitude, ils sont trop peu nombreux, ",
+            "One thing is certain: there are too few engineers. "
+          ],
+          [
+            "seulement 10 % des étudiants de l’enseignement supérieur dans le pays se destinent aux métiers d’ingénieurs, techniciens supérieurs. ",
+            "Only 10% of higher education students in the country aim for careers as engineers or senior technicians. "
+          ],
+          [
+            "C’est un chiffre qui est trop faible pour un continent en pleine croissance dont le besoin en ingénieurs va être de plus en plus important. ",
+            "This figure is too low for a rapidly growing continent whose need for engineers will become increasingly important. "
+          ],
+          [
+            "Le problème c’est l’offre de formation des ingénieurs, elle est réduite, souvent coûteuse, pas adaptée au marché de l’emploi et à la réalité industrielle en Afrique centrale. ",
+            "The problem is that engineering courses are limited, often expensive and unsuited to the job market and the realities of industry in Central Africa. "
+          ],
+          [
+            "Alors comment former l’ingénieur africain de demain, pour les besoins du continent. ",
+            "So how can we train tomorrow's African engineers to meet the continent's needs? "
+          ],
+          [
+            "De leur côté, à quoi rêvent les jeunes ? ",
+            "What do young people dream of? "
+          ],
+          [
+            "Reportage à Douala, de Raphaëlle Constant. ",
+            "A report from Douala by Raphaëlle Constant. "
+          ],
+          [
+            "Bonjour Raphaëlle.",
+            "Hello, Raphaëlle."
+          ]
+        ],
+        [
+          [
+            "Raphaëlle Constant : Bonjour Emmanuelle.",
+            "Raphaëlle Constant : Hello, Emmanuelle."
+          ]
+        ],
+        [
+          [
+            "Emmanuelle Bastide : Au Cameroun donc, l’enseignement, le secteur de l’enseignement supérieur est en pleine expansion et il attire des écoles françaises qui veulent former les jeunes talents.",
+            "Emmanuelle Bastide : In Cameroon, then, higher education is expanding rapidly and attracting French schools that want to train young talent."
+          ]
+        ],
+        [
+          [
+            "Raphaëlle Constant : Oui Emmanuelle et c’est le cas de l’Icam, l’Institut catholique des arts et métiers, une école d’ingénieurs française, créée à Lille en 1898 et qui compte douze sites dans le monde, dont trois en Afrique. ",
+            "Raphaëlle Constant : Yes, Emmanuelle, and that is the case of Icam, the Catholic Institute of Arts and Trades, a French engineering school founded in Lille in 1898 with twelve sites worldwide, three of them in Africa. "
+          ],
+          [
+            "Déjà présent au Cameroun, et au Congo Brazzaville depuis 2002, l’Icam a inauguré son propre campus Yansoki à Douala en 2013. ",
+            "Already present in Cameroon and Congo-Brazzaville since 2002, Icam inaugurated its own Yansoki campus in Douala in 2013. "
+          ],
+          [
+            "Il est situé à l’écart du centre- ville, sur la rive nord du fleuve Dibamba dans un parc de deux hectares. ",
+            "It is located away from the city center, on the northern bank of the Dibamba River in a two-hectare park. "
+          ],
+          [
+            "Et cette année, 528 étudiants de sept nationalités se mélangent : Congo, Cameroun, Tchad, Gabon, France ou encore République Centrafricaine et Nigéria.",
+            "This year, 528 students of seven nationalities mix together: Congo, Cameroon, Chad, Gabon, France, the Central African Republic and Nigeria."
+          ]
+        ],
+        [
+          [
+            "Emmanuelle Bastide : Alors, pourquoi l’Icam a choisi de s’implanter en Afrique Centrale ?",
+            "Emmanuelle Bastide : So why did Icam choose to establish itself in Central Africa?"
+          ]
+        ],
+        [
+          [
+            "Raphaëlle Constant : Alors l’institut est en partenariat avec l’UCAC, c’est l’université catholique d’Afrique centrale qui avait besoin de mettre en place des formations d’ingénieurs de terrain. (...) L’UCAC a donc fait appel à l’Icam qui avait une expérience plus que centenaire dans la formation d’ingénieurs et techniciens ",
+            "Raphaëlle Constant : The institute works in partnership with UCAC, the Catholic University of Central Africa, which needed to set up training programs for practical, hands-on engineers. (...) UCAC therefore called on Icam, which had more than a century of experience training engineers and technicians. "
+          ],
+          [
+            "et donc, enseignants-chercheurs africains et français ont co- construit des programmes en fonction du contexte local pour ne surtout pas calquer des pédagogies sur le modèle européen. (RFI, 19/08/2022)",
+            "African and French teaching and research staff jointly developed programs according to the local context, specifically to avoid copying European teaching models. (RFI, 19 August 2022)"
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Emmanuelle Bastide",
+          "Raphaëlle Constant"
+        ],
+        "en": [
+          "Emmanuelle Bastide",
+          "Raphaëlle Constant"
+        ]
+      }
+    },
+    {
+      "id": "b1-u07-h",
+      "document_label": "H",
+      "title_fr": "Besoin de changement ?",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Qu’est-ce que les Français attendent d’une reconversion professionnelle ? Les actifs qui envisagent de se reconvertir veulent surtout le faire pour changer de secteur d’activité (28 %), pour apprendre un nouveau métier (24 %) ou pour devenir indépendants (8 %). Mais au-delà de leur projet de reconversion, les Français espèrent en priorité gagner en liberté afin de mieux concilier leur vie professionnelle et privée (23 %), obtenir une meilleure rémunération (22 %) et se sentir plus utiles et redonner du sens à leur travail (également 22 %). Audrey, https://academy.visiplus.com, 11 juin 2021",
+          "en": "What do French people expect from a career change? Working people considering a career change mainly want to switch sectors (28%), learn a new profession (24%) or become self-employed (8%). Beyond their career-change plans, French people primarily hope to gain freedom to better reconcile professional and private life (23%), obtain better pay (22%) and feel more useful and give meaning back to their work (also 22%). Audrey, Visiplus Academy, 11 June 2021.",
+          "zh_tw": "轉職動機包括產業轉換、學新技能、工作生活平衡、薪酬及工作意義。"
+        },
+        {
+          "fr": "49 % : La reconversion professionnelle, envisagée ou réalisée par près d’1 actif sur 2.",
+          "en": "49%: career change considered or undertaken by nearly one in two working people.",
+          "zh_tw": "將近半數受訪在職者考慮過或已進行轉職。"
+        },
+        {
+          "fr": "17 % ont déjà réalisé une reconversion ; 6 % sont en cours ; 12 % ont commencé à se renseigner ; 14 % l’ont juste envisagée.",
+          "en": "17% have already changed careers; 6% are in the process; 12% have started looking into it; 14% have merely considered it.",
+          "zh_tw": "四種轉職進度。"
+        },
+        {
+          "fr": "En particulier : 62 % parmi les 25–34 ans ; 69 % parmi les demandeurs d’emploi ; 62 % parmi les actifs dans le commerce, les transports, l’hébergement et la restauration.",
+          "en": "In particular: 62% among 25–34-year-olds; 69% among jobseekers; 62% among working people in commerce, transport, accommodation and food services.",
+          "zh_tw": "這些群體的轉職比例較突出。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "visual_text_translated",
+      "text_status": "article_and_chart_transcribed",
+      "pairs": [
+        [
+          "Qu’est-ce que les Français attendent d’une reconversion professionnelle ? Les actifs qui envisagent de se reconvertir veulent surtout le faire pour changer de secteur d’activité (28 %), pour apprendre un nouveau métier (24 %) ou pour devenir indépendants (8 %). Mais au-delà de leur projet de reconversion, les Français espèrent en priorité gagner en liberté afin de mieux concilier leur vie professionnelle et privée (23 %), obtenir une meilleure rémunération (22 %) et se sentir plus utiles et redonner du sens à leur travail (également 22 %). Audrey, https://academy.visiplus.com, 11 juin 2021",
+          "What do French people expect from a career change? Working people considering a career change mainly want to switch sectors (28%), learn a new profession (24%) or become self-employed (8%). Beyond their career-change plans, French people primarily hope to gain freedom to better reconcile professional and private life (23%), obtain better pay (22%) and feel more useful and give meaning back to their work (also 22%). Audrey, Visiplus Academy, 11 June 2021."
+        ],
+        [
+          "49 % : La reconversion professionnelle, envisagée ou réalisée par près d’1 actif sur 2.",
+          "49%: career change considered or undertaken by nearly one in two working people."
+        ],
+        [
+          "17 % ont déjà réalisé une reconversion ; 6 % sont en cours ; 12 % ont commencé à se renseigner ; 14 % l’ont juste envisagée.",
+          "17% have already changed careers; 6% are in the process; 12% have started looking into it; 14% have merely considered it."
+        ],
+        [
+          "En particulier : 62 % parmi les 25–34 ans ; 69 % parmi les demandeurs d’emploi ; 62 % parmi les actifs dans le commerce, les transports, l’hébergement et la restauration.",
+          "In particular: 62% among 25–34-year-olds; 69% among jobseekers; 62% among working people in commerce, transport, accommodation and food services."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Qu’est-ce que les Français attendent d’une reconversion professionnelle ? ",
+            "What do French people expect from a career change? "
+          ],
+          [
+            "Les actifs qui envisagent de se reconvertir veulent surtout le faire pour changer de secteur d’activité (28 %), pour apprendre un nouveau métier (24 %) ou pour devenir indépendants (8 %). ",
+            "Working people considering a career change mainly want to switch sectors (28%), learn a new profession (24%) or become self-employed (8%). "
+          ],
+          [
+            "Mais au-delà de leur projet de reconversion, les Français espèrent en priorité gagner en liberté afin de mieux concilier leur vie professionnelle et privée (23 %), obtenir une meilleure rémunération (22 %) et se sentir plus utiles et redonner du sens à leur travail (également 22 %). ",
+            "Beyond their career-change plans, French people primarily hope to gain freedom to better reconcile professional and private life (23%), obtain better pay (22%) and feel more useful and give meaning back to their work (also 22%). "
+          ],
+          [
+            "Audrey, https://academy.visiplus.com, 11 juin 2021",
+            "Audrey, Visiplus Academy, 11 June 2021."
+          ]
+        ],
+        [
+          [
+            "49 % : La reconversion professionnelle, envisagée ou réalisée par près d’1 actif sur 2.",
+            "49%: career change considered or undertaken by nearly one in two working people."
+          ]
+        ],
+        [
+          [
+            "17 % ont déjà réalisé une reconversion ; ",
+            "17% have already changed careers; "
+          ],
+          [
+            "6 % sont en cours ; ",
+            "6% are in the process; "
+          ],
+          [
+            "12 % ont commencé à se renseigner ; ",
+            "12% have started looking into it; "
+          ],
+          [
+            "14 % l’ont juste envisagée.",
+            "14% have merely considered it."
+          ]
+        ],
+        [
+          [
+            "En particulier : 62 % parmi les 25–34 ans ; ",
+            "In particular: 62% among 25–34-year-olds; "
+          ],
+          [
+            "69 % parmi les demandeurs d’emploi ; ",
+            "69% among jobseekers; "
+          ],
+          [
+            "62 % parmi les actifs dans le commerce, les transports, l’hébergement et la restauration.",
+            "62% among working people in commerce, transport, accommodation and food services."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u07-i",
+      "document_label": "I",
+      "title_fr": "Se reconvertir dans le stand-up",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Voix off : Gagner sa vie en faisant rire les autres, c’est le rêve de plus en plus de Français.",
+          "en": "Voix off : Making a living by making others laugh is the dream of more and more French people.",
+          "zh_tw": "Voix off : 越來越多法國人夢想成為喜劇演員。",
+          "speaker": "Voix off"
+        },
+        {
+          "fr": "Marie Leroy : Je m’appelle Marie, j’ai 40 ans, j’ai travaillé plus de dix ans dans la communication, chez Chanel et j’ai quitté mon job pour devenir humoriste. Je suis en formation à l’école du one man show pour apprendre à écrire des blagues. (...) C’est une formation qui se fait en deux ans, moi je suis en deuxième année, là. (...) Moi, mon objectif c’est d’avoir une heure de spectacle écrite d’ici le mois de juin. On a des cours d’interprétation, des cours de technique vocale, des cours de chant, des cours de clown, on a des cours d’écriture, des cours d’impro. (...) Sans les cours et sans l’école, c’est sûr que jamais je n’aurais osé aller raconter des blagues, je n’avais pas du tout, ni confiance en moi, ni... enfin voilà, c’est l’école qui m’a fait me dire « Ah... ben, peut-être ».",
+          "en": "Marie Leroy : My name is Marie, I'm 40, I worked in communications at Chanel for more than ten years, and I left my job to become a comedian. I'm training at a stand-up comedy school to learn how to write jokes. (...) It's a two-year program, and I'm in my second year now. (...) My goal is to have an hour-long show written by June. We have acting classes, vocal technique classes, singing classes, clowning classes, writing classes, and improvisation classes. (...) Without the classes and the school, I definitely would never have dared to go and tell jokes. I had no self-confidence at all, nor... well, it was the school that made me say to myself, “Oh... well, maybe.”",
+          "zh_tw": "Marie Leroy : Marie 離開 Chanel 的公關工作，學習單口喜劇，透過表演、聲音、寫作及即興課建立自信。",
+          "speaker": "Marie Leroy"
+        },
+        {
+          "fr": "Voix off : Mais Marie veut y croire, motivée par la réussite d’anciens élèves. Marina Rollman, Gaspard Proust et Bérengère Krief sont tous les trois passés par cette école. (...)",
+          "en": "Voix off : But Marie wants to believe in it, motivated by the success of former students. Marina Rollman, Gaspard Proust and Bérengère Krief all attended this school. (...)",
+          "zh_tw": "Voix off : 成功校友給她信心。",
+          "speaker": "Voix off"
+        },
+        {
+          "fr": "Marie Leroy : Ma reconversion professionnelle, elle a forcément eu un impact sur ma vie familiale. Je suis assez peu là le soir, puisque le stand-up ça se joue plus le soir que le matin. (...) À un moment, je n’ai plus eu le choix, parce que je me suis vraiment dit « il faut que tu arrêtes de passer à côté de ta vie, tu ne fais que ça depuis le début ». (...) Je suis quand même quelqu’un d’assez... enfin, je veux bien faire, donc j’essayais mais à l’intérieur j’étais morte, vraiment. C’était... ah ouais c’était hyper dur et oui j’ai fini, vraiment pas bien du tout. (...)",
+          "en": "Marie Leroy : My career change inevitably had an impact on my family life. I'm not home much in the evenings, because stand-up is performed more often at night than in the morning. (...) At one point I no longer had a choice, because I really told myself, “You have to stop missing out on your life; that's all you've done from the beginning.” (...) I'm still someone who's quite... well, I want to do things well, so I tried, but inside I was dead, really. It was... oh yes, it was extremely hard, and yes, I ended up feeling really terrible. (...)",
+          "zh_tw": "Marie Leroy : 轉職影響家庭生活，但她不想再錯過自己的人生；先前工作讓她內心非常痛苦。",
+          "speaker": "Marie Leroy"
+        },
+        {
+          "fr": "Amie 1 : Quand elle m’a dit « je fais une école de one man show, je suis comédienne, j’ai toujours rêvé de faire ça », j’étais hyper étonnée, non mais j’avoue, j’étais hyper étonnée.",
+          "en": "Amie 1 : When she told me, “I'm going to a stand-up school, I'm an actress, I've always dreamed of doing this,” I was really surprised, honestly, really surprised.",
+          "zh_tw": "Amie 1 : 朋友對她追求喜劇夢想感到非常意外。",
+          "speaker": "Amie 1"
+        },
+        {
+          "fr": "Marie Leroy : Même moi, j’ai mis du temps à y croire, donc...",
+          "en": "Marie Leroy : Even I took some time to believe it, so...",
+          "zh_tw": "Marie Leroy : 連我自己也花了一段時間才相信。",
+          "speaker": "Marie Leroy"
+        },
+        {
+          "fr": "Amie 2 : Il te reste combien de mois de formation, d’école ?",
+          "en": "Amie 2 : How many months of training, of school, do you have left?",
+          "zh_tw": "Amie 2 : 還有幾個月要上課？",
+          "speaker": "Amie 2"
+        },
+        {
+          "fr": "Marie Leroy : Eh ben jusqu’en juin.",
+          "en": "Marie Leroy : Well, until June.",
+          "zh_tw": "Marie Leroy : 到六月。",
+          "speaker": "Marie Leroy"
+        },
+        {
+          "fr": "Amie 2 : La finalité, c’est ?",
+          "en": "Amie 2 : What's the ultimate goal?",
+          "zh_tw": "Amie 2 : 最終目標是什麼？",
+          "speaker": "Amie 2"
+        },
+        {
+          "fr": "Marie : La première étape, c’est d’avoir écrit son spectacle. (...)",
+          "en": "Marie : The first step is to have written your show. (...)",
+          "zh_tw": "Marie : 第一步是完成自己的表演稿。",
+          "speaker": "Marie"
+        },
+        {
+          "fr": "Voix off : Dans quelques jours, Marie va tester ses sketchs pour la première fois devant un vrai public, dans un café-théâtre. Réussira-t-elle à faire rire ? (France 2, 12/05/2022)",
+          "en": "Voix off : In a few days, Marie will test her sketches for the first time in front of a real audience at a café-theatre. Will she manage to make them laugh? (France 2, 12 May 2022)",
+          "zh_tw": "Voix off : 幾天後她將首次在真正觀眾面前測試表演。",
+          "speaker": "Voix off"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread",
+      "pairs": [
+        [
+          "Voix off : Gagner sa vie en faisant rire les autres, c’est le rêve de plus en plus de Français.",
+          "Voix off : Making a living by making others laugh is the dream of more and more French people."
+        ],
+        [
+          "Marie Leroy : Je m’appelle Marie, j’ai 40 ans, j’ai travaillé plus de dix ans dans la communication, chez Chanel et j’ai quitté mon job pour devenir humoriste. Je suis en formation à l’école du one man show pour apprendre à écrire des blagues. (...) C’est une formation qui se fait en deux ans, moi je suis en deuxième année, là. (...) Moi, mon objectif c’est d’avoir une heure de spectacle écrite d’ici le mois de juin. On a des cours d’interprétation, des cours de technique vocale, des cours de chant, des cours de clown, on a des cours d’écriture, des cours d’impro. (...) Sans les cours et sans l’école, c’est sûr que jamais je n’aurais osé aller raconter des blagues, je n’avais pas du tout, ni confiance en moi, ni... enfin voilà, c’est l’école qui m’a fait me dire « Ah... ben, peut-être ».",
+          "Marie Leroy : My name is Marie, I'm 40, I worked in communications at Chanel for more than ten years, and I left my job to become a comedian. I'm training at a stand-up comedy school to learn how to write jokes. (...) It's a two-year program, and I'm in my second year now. (...) My goal is to have an hour-long show written by June. We have acting classes, vocal technique classes, singing classes, clowning classes, writing classes, and improvisation classes. (...) Without the classes and the school, I definitely would never have dared to go and tell jokes. I had no self-confidence at all, nor... well, it was the school that made me say to myself, “Oh... well, maybe.”"
+        ],
+        [
+          "Voix off : Mais Marie veut y croire, motivée par la réussite d’anciens élèves. Marina Rollman, Gaspard Proust et Bérengère Krief sont tous les trois passés par cette école. (...)",
+          "Voix off : But Marie wants to believe in it, motivated by the success of former students. Marina Rollman, Gaspard Proust and Bérengère Krief all attended this school. (...)"
+        ],
+        [
+          "Marie Leroy : Ma reconversion professionnelle, elle a forcément eu un impact sur ma vie familiale. Je suis assez peu là le soir, puisque le stand-up ça se joue plus le soir que le matin. (...) À un moment, je n’ai plus eu le choix, parce que je me suis vraiment dit « il faut que tu arrêtes de passer à côté de ta vie, tu ne fais que ça depuis le début ». (...) Je suis quand même quelqu’un d’assez... enfin, je veux bien faire, donc j’essayais mais à l’intérieur j’étais morte, vraiment. C’était... ah ouais c’était hyper dur et oui j’ai fini, vraiment pas bien du tout. (...)",
+          "Marie Leroy : My career change inevitably had an impact on my family life. I'm not home much in the evenings, because stand-up is performed more often at night than in the morning. (...) At one point I no longer had a choice, because I really told myself, “You have to stop missing out on your life; that's all you've done from the beginning.” (...) I'm still someone who's quite... well, I want to do things well, so I tried, but inside I was dead, really. It was... oh yes, it was extremely hard, and yes, I ended up feeling really terrible. (...)"
+        ],
+        [
+          "Amie 1 : Quand elle m’a dit « je fais une école de one man show, je suis comédienne, j’ai toujours rêvé de faire ça », j’étais hyper étonnée, non mais j’avoue, j’étais hyper étonnée.",
+          "Amie 1 : When she told me, “I'm going to a stand-up school, I'm an actress, I've always dreamed of doing this,” I was really surprised, honestly, really surprised."
+        ],
+        [
+          "Marie Leroy : Même moi, j’ai mis du temps à y croire, donc...",
+          "Marie Leroy : Even I took some time to believe it, so..."
+        ],
+        [
+          "Amie 2 : Il te reste combien de mois de formation, d’école ?",
+          "Amie 2 : How many months of training, of school, do you have left?"
+        ],
+        [
+          "Marie Leroy : Eh ben jusqu’en juin.",
+          "Marie Leroy : Well, until June."
+        ],
+        [
+          "Amie 2 : La finalité, c’est ?",
+          "Amie 2 : What's the ultimate goal?"
+        ],
+        [
+          "Marie : La première étape, c’est d’avoir écrit son spectacle. (...)",
+          "Marie : The first step is to have written your show. (...)"
+        ],
+        [
+          "Voix off : Dans quelques jours, Marie va tester ses sketchs pour la première fois devant un vrai public, dans un café-théâtre. Réussira-t-elle à faire rire ? (France 2, 12/05/2022)",
+          "Voix off : In a few days, Marie will test her sketches for the first time in front of a real audience at a café-theatre. Will she manage to make them laugh? (France 2, 12 May 2022)"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Voix off : Gagner sa vie en faisant rire les autres, c’est le rêve de plus en plus de Français.",
+            "Voix off : Making a living by making others laugh is the dream of more and more French people."
+          ]
+        ],
+        [
+          [
+            "Marie Leroy : Je m’appelle Marie, j’ai 40 ans, j’ai travaillé plus de dix ans dans la communication, chez Chanel et j’ai quitté mon job pour devenir humoriste. ",
+            "Marie Leroy : My name is Marie, I'm 40, I worked in communications at Chanel for more than ten years, and I left my job to become a comedian. "
+          ],
+          [
+            "Je suis en formation à l’école du one man show pour apprendre à écrire des blagues. (...) C’est une formation qui se fait en deux ans, moi je suis en deuxième année, là. (...) Moi, mon objectif c’est d’avoir une heure de spectacle écrite d’ici le mois de juin. ",
+            "I'm training at a stand-up comedy school to learn how to write jokes. (...) It's a two-year program, and I'm in my second year now. (...) My goal is to have an hour-long show written by June. "
+          ],
+          [
+            "On a des cours d’interprétation, des cours de technique vocale, des cours de chant, des cours de clown, on a des cours d’écriture, des cours d’impro. (...) Sans les cours et sans l’école, c’est sûr que jamais je n’aurais osé aller raconter des blagues, ",
+            "We have acting classes, vocal technique classes, singing classes, clowning classes, writing classes, and improvisation classes. (...) Without the classes and the school, I definitely would never have dared to go and tell jokes. "
+          ],
+          [
+            "je n’avais pas du tout, ni confiance en moi, ni... enfin voilà, c’est l’école qui m’a fait me dire « Ah... ben, peut-être ».",
+            "I had no self-confidence at all, nor... well, it was the school that made me say to myself, “Oh... well, maybe.”"
+          ]
+        ],
+        [
+          [
+            "Voix off : Mais Marie veut y croire, motivée par la réussite d’anciens élèves. ",
+            "Voix off : But Marie wants to believe in it, motivated by the success of former students. "
+          ],
+          [
+            "Marina Rollman, Gaspard Proust et Bérengère Krief sont tous les trois passés par cette école. (...)",
+            "Marina Rollman, Gaspard Proust and Bérengère Krief all attended this school. (...)"
+          ]
+        ],
+        [
+          [
+            "Marie Leroy : Ma reconversion professionnelle, elle a forcément eu un impact sur ma vie familiale. ",
+            "Marie Leroy : My career change inevitably had an impact on my family life. "
+          ],
+          [
+            "Je suis assez peu là le soir, puisque le stand-up ça se joue plus le soir que le matin. (...) À un moment, je n’ai plus eu le choix, parce que je me suis vraiment dit « il faut que tu arrêtes de passer à côté de ta vie, ",
+            "I'm not home much in the evenings, because stand-up is performed more often at night than in the morning. (...) At one point I no longer had a choice, because I really told myself, “You have to stop missing out on your life; "
+          ],
+          [
+            "tu ne fais que ça depuis le début ». (...) Je suis quand même quelqu’un d’assez... enfin, je veux bien faire, donc j’essayais mais à l’intérieur j’étais morte, vraiment. ",
+            "that's all you've done from the beginning.” (...) I'm still someone who's quite... well, I want to do things well, so I tried, but inside I was dead, really. "
+          ],
+          [
+            "C’était... ah ouais c’était hyper dur et oui j’ai fini, vraiment pas bien du tout. (...)",
+            "It was... oh yes, it was extremely hard, and yes, I ended up feeling really terrible. (...)"
+          ]
+        ],
+        [
+          [
+            "Amie 1 : Quand elle m’a dit « je fais une école de one man show, je suis comédienne, j’ai toujours rêvé de faire ça », j’étais hyper étonnée, non mais j’avoue, j’étais hyper étonnée.",
+            "Amie 1 : When she told me, “I'm going to a stand-up school, I'm an actress, I've always dreamed of doing this,” I was really surprised, honestly, really surprised."
+          ]
+        ],
+        [
+          [
+            "Marie Leroy : Même moi, j’ai mis du temps à y croire, donc...",
+            "Marie Leroy : Even I took some time to believe it, so..."
+          ]
+        ],
+        [
+          [
+            "Amie 2 : Il te reste combien de mois de formation, d’école ?",
+            "Amie 2 : How many months of training, of school, do you have left?"
+          ]
+        ],
+        [
+          [
+            "Marie Leroy : Eh ben jusqu’en juin.",
+            "Marie Leroy : Well, until June."
+          ]
+        ],
+        [
+          [
+            "Amie 2 : La finalité, c’est ?",
+            "Amie 2 : What's the ultimate goal?"
+          ]
+        ],
+        [
+          [
+            "Marie : La première étape, c’est d’avoir écrit son spectacle. (...)",
+            "Marie : The first step is to have written your show. (...)"
+          ]
+        ],
+        [
+          [
+            "Voix off : Dans quelques jours, Marie va tester ses sketchs pour la première fois devant un vrai public, dans un café-théâtre. ",
+            "Voix off : In a few days, Marie will test her sketches for the first time in front of a real audience at a café-theatre. "
+          ],
+          [
+            "Réussira-t-elle à faire rire ? (France 2, 12/05/2022)",
+            "Will she manage to make them laugh? (France 2, 12 May 2022)"
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Voix off",
+          "Marie Leroy",
+          "Amie 1",
+          "Amie 2",
+          "Marie"
+        ],
+        "en": [
+          "Voix off",
+          "Marie Leroy",
+          "Amie 1",
+          "Amie 2",
+          "Marie"
+        ]
+      }
+    },
+    {
+      "id": "b1-u07-j",
+      "document_label": "J",
+      "title_fr": "Testez votre futur métier !",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Vous avez toujours rêvé de devenir pilote d’avion de ligne, chef cuisinier, développeur web, naturopathe, ou encore graphiste ? TestUnMetier.com propose au public de tester chez un professionnel une profession qui lui plaît. Le point avec Carine Celnik, fondatrice du concept.",
+          "en": "Have you always dreamed of becoming an airline pilot, chef, web developer, naturopath or graphic designer? TestUnMetier.com offers the public a chance to try a profession they like alongside a professional. We speak with founder Carine Celnik.",
+          "zh_tw": "讓有興趣轉職的人親身體驗工作。"
+        },
+        {
+          "fr": "TourMaG.com : Quel est le principe de TestUnMetier.com ?",
+          "en": "TourMaG.com : What is the principle behind TestUnMetier.com?",
+          "zh_tw": "TourMaG.com : 詢問服務理念。",
+          "speaker": "TourMaG.com"
+        },
+        {
+          "fr": "Carine Celnik : Aujourd’hui, on n’intègre plus une entreprise pour toute la vie. Tous les dispositifs qui accompagnent le changement de vie sont toujours basés sur de la visualisation, du coaching, du bilan. Selon moi, il manquait dans le paysage un dispositif qui permette d’essayer concrètement. Avec TestUnMetier.com, nous organisons des immersions dans différents métiers, pendant un à trente jours.",
+          "en": "Carine Celnik : Nowadays people no longer join a company for life. All schemes supporting life changes are based on visualisation, coaching and assessment. In my view, what was missing was a scheme that allowed people to try things out in practice. With TestUnMetier.com, we organise immersion experiences in various professions lasting one to thirty days.",
+          "zh_tw": "Carine Celnik : 讓轉職者真正體驗職業，而不只是想像或接受諮詢。",
+          "speaker": "Carine Celnik"
+        },
+        {
+          "fr": "TourMaG.com : Comment ça marche ?",
+          "en": "TourMaG.com : How does it work?",
+          "zh_tw": "TourMaG.com : 詢問運作方式。",
+          "speaker": "TourMaG.com"
+        },
+        {
+          "fr": "C.C. : Nous accompagnons le « testeur » vers un métier qu’il envisage de faire. Pour qu’il fasse un stage qui corresponde au mieux à son envie, il faut d’abord qu’on cerne la demande, avant de contacter les entreprises qui proposent cette activité. À l’issue du stage, nous faisons un bilan avec le stagiaire afin qu’il nous dise ce qu’il a ressenti et s’il a envie d’aller plus loin. Idem pour l’entreprise, qui fera savoir si la personne a les soft skills et l’agilité pour intégrer ce secteur.",
+          "en": "C.C. : We guide the tester towards a profession they are considering. So that they can do a placement that best matches their wishes, we must first identify their needs before contacting companies offering that activity. At the end of the placement, we conduct a review with the trainee so they can tell us how they felt and whether they want to go further. The same applies to the company, which will indicate whether the person has the soft skills and agility to enter the sector.",
+          "zh_tw": "C.C. : 先釐清需求、安排實習，最後由實習者及企業共同評估。pour que／afin que＋虛擬式。",
+          "speaker": "C.C."
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "main_text_translated",
+      "text_status": "manually_reconstructed_from_source",
+      "pairs": [
+        [
+          "Vous avez toujours rêvé de devenir pilote d’avion de ligne, chef cuisinier, développeur web, naturopathe, ou encore graphiste ? TestUnMetier.com propose au public de tester chez un professionnel une profession qui lui plaît. Le point avec Carine Celnik, fondatrice du concept.",
+          "Have you always dreamed of becoming an airline pilot, chef, web developer, naturopath or graphic designer? TestUnMetier.com offers the public a chance to try a profession they like alongside a professional. We speak with founder Carine Celnik."
+        ],
+        [
+          "TourMaG.com : Quel est le principe de TestUnMetier.com ?",
+          "TourMaG.com : What is the principle behind TestUnMetier.com?"
+        ],
+        [
+          "Carine Celnik : Aujourd’hui, on n’intègre plus une entreprise pour toute la vie. Tous les dispositifs qui accompagnent le changement de vie sont toujours basés sur de la visualisation, du coaching, du bilan. Selon moi, il manquait dans le paysage un dispositif qui permette d’essayer concrètement. Avec TestUnMetier.com, nous organisons des immersions dans différents métiers, pendant un à trente jours.",
+          "Carine Celnik : Nowadays people no longer join a company for life. All schemes supporting life changes are based on visualisation, coaching and assessment. In my view, what was missing was a scheme that allowed people to try things out in practice. With TestUnMetier.com, we organise immersion experiences in various professions lasting one to thirty days."
+        ],
+        [
+          "TourMaG.com : Comment ça marche ?",
+          "TourMaG.com : How does it work?"
+        ],
+        [
+          "C.C. : Nous accompagnons le « testeur » vers un métier qu’il envisage de faire. Pour qu’il fasse un stage qui corresponde au mieux à son envie, il faut d’abord qu’on cerne la demande, avant de contacter les entreprises qui proposent cette activité. À l’issue du stage, nous faisons un bilan avec le stagiaire afin qu’il nous dise ce qu’il a ressenti et s’il a envie d’aller plus loin. Idem pour l’entreprise, qui fera savoir si la personne a les soft skills et l’agilité pour intégrer ce secteur.",
+          "C.C. : We guide the tester towards a profession they are considering. So that they can do a placement that best matches their wishes, we must first identify their needs before contacting companies offering that activity. At the end of the placement, we conduct a review with the trainee so they can tell us how they felt and whether they want to go further. The same applies to the company, which will indicate whether the person has the soft skills and agility to enter the sector."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Vous avez toujours rêvé de devenir pilote d’avion de ligne, chef cuisinier, développeur web, naturopathe, ou encore graphiste ? ",
+            "Have you always dreamed of becoming an airline pilot, chef, web developer, naturopath or graphic designer? "
+          ],
+          [
+            "TestUnMetier.com propose au public de tester chez un professionnel une profession qui lui plaît. ",
+            "TestUnMetier.com offers the public a chance to try a profession they like alongside a professional. "
+          ],
+          [
+            "Le point avec Carine Celnik, fondatrice du concept.",
+            "We speak with founder Carine Celnik."
+          ]
+        ],
+        [
+          [
+            "TourMaG.com : Quel est le principe de TestUnMetier.com ?",
+            "TourMaG.com : What is the principle behind TestUnMetier.com?"
+          ]
+        ],
+        [
+          [
+            "Carine Celnik : Aujourd’hui, on n’intègre plus une entreprise pour toute la vie. ",
+            "Carine Celnik : Nowadays people no longer join a company for life. "
+          ],
+          [
+            "Tous les dispositifs qui accompagnent le changement de vie sont toujours basés sur de la visualisation, du coaching, du bilan. ",
+            "All schemes supporting life changes are based on visualisation, coaching and assessment. "
+          ],
+          [
+            "Selon moi, il manquait dans le paysage un dispositif qui permette d’essayer concrètement. ",
+            "In my view, what was missing was a scheme that allowed people to try things out in practice. "
+          ],
+          [
+            "Avec TestUnMetier.com, nous organisons des immersions dans différents métiers, pendant un à trente jours.",
+            "With TestUnMetier.com, we organise immersion experiences in various professions lasting one to thirty days."
+          ]
+        ],
+        [
+          [
+            "TourMaG.com : Comment ça marche ?",
+            "TourMaG.com : How does it work?"
+          ]
+        ],
+        [
+          [
+            "C.C. : Nous accompagnons le « testeur » vers un métier qu’il envisage de faire. ",
+            "C.C. : We guide the tester towards a profession they are considering. "
+          ],
+          [
+            "Pour qu’il fasse un stage qui corresponde au mieux à son envie, il faut d’abord qu’on cerne la demande, avant de contacter les entreprises qui proposent cette activité. ",
+            "So that they can do a placement that best matches their wishes, we must first identify their needs before contacting companies offering that activity. "
+          ],
+          [
+            "À l’issue du stage, nous faisons un bilan avec le stagiaire afin qu’il nous dise ce qu’il a ressenti et s’il a envie d’aller plus loin. ",
+            "At the end of the placement, we conduct a review with the trainee so they can tell us how they felt and whether they want to go further. "
+          ],
+          [
+            "Idem pour l’entreprise, qui fera savoir si la personne a les soft skills et l’agilité pour intégrer ce secteur.",
+            "The same applies to the company, which will indicate whether the person has the soft skills and agility to enter the sector."
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "TourMaG.com",
+          "Carine Celnik",
+          "C.C."
+        ],
+        "en": [
+          "TourMaG.com",
+          "Carine Celnik",
+          "C.C."
+        ]
+      }
+    },
+    {
+      "id": "b1-u07-k",
+      "document_label": "K",
+      "title_fr": "Une master class, ça vous tente ?",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Après les MOOC, les SPOC, les SOOC..., voici venu le temps des master class. À voir ou à écouter à distance, depuis son canapé, au bureau, dans les transports... ces témoignages intimistes cartonnent1. En France, quatre plateformes (Leaders Master Class, Majelan, Majors, Virtuoz) ont le vent en poupe2.",
+          "en": "After MOOCs, SPOCs and SOOCs, the age of masterclasses has arrived. To watch or listen to remotely, from your sofa, at the office or on public transport, these intimate testimonials are hugely successful. In France, four platforms (Leaders Master Class, Majelan, Majors, Virtuoz) are thriving.",
+          "zh_tw": "遠距大師課以專家分享經驗的形式走紅。avoir le vent en poupe＝發展勢頭良好。"
+        },
+        {
+          "fr": "Qu’est-ce qu’une master class ? C’est un audio ou une vidéo où une personnalité inspirante ou un expert témoigne de son expérience, délivre ses conseils sur une thématique ou raconte des inédits. Ce format au départ très connu et pratiqué par les musiciens, chefs cuisiniers, sportifs ou stars du grand écran... se décline aujourd’hui avec des stars de l’entrepreneuriat ou du développement personnel. Où trouver des master class ? Calqué sur le modèle du site américain Masterclass, de nombreuses plateformes (Majors, Virtuoz, Majelan...) se sont lancées en France sur ce créneau de l’auto-formation délivrée par des speakers de renom. Sur des formats courts ou longs, en vidéo (ou en audio pour Majelan), les speakers parlent d’eux en s’adressant directement au public. Cette proximité avec le spectateur rend la formation tout de suite impliquante et immersive.",
+          "en": "What is a masterclass? It is an audio or video recording in which an inspiring personality or expert shares their experience, gives advice on a topic or tells previously untold stories. Initially well known and used by musicians, chefs, athletes and film stars, this format now includes stars of entrepreneurship or personal development. Where can you find masterclasses? Modelled on the American site Masterclass, many platforms have launched in France in the niche of self-directed learning delivered by renowned speakers. In short or long video formats (or audio for Majelan), speakers talk about themselves while addressing the public directly. This closeness to the viewer immediately makes the training engaging and immersive.",
+          "zh_tw": "知名人士以影音直接分享經驗，提供自學途徑。"
+        },
+        {
+          "fr": "Une master class, ça remplace une formation ? Disons plutôt que cela complète l’offre des catalogues dédiés à la formation professionnelle. L’idée est que l’auditeur/ le spectateur puisse en retirer des bénéfices concrets et immédiats. Pour bien ancrer le discours, à chaque fin de vidéo, Virtuoz délivre des fiches qui synthétisent les principaux enseignements de l’épisode passé. Les avantages d’une master class ? D’abord l’accessibilité. L’autre point positif est que vous accédez à des speakers de haut vol3. La modularité est également un atout pour les pressés. Le découpage en épisodes donne à ces master class un petit côté série, avec le côté addictif qui va avec.",
+          "en": "Can a masterclass replace training? Rather, it complements professional training catalogues. The idea is for the listener or viewer to obtain concrete and immediate benefits. To reinforce the message, at the end of each video Virtuoz provides sheets summarising the main lessons of the previous episode. What are the advantages? First, accessibility. Another positive point is access to top-level speakers. Modularity is also an advantage for busy people. Dividing the course into episodes gives masterclasses a series-like quality, together with the addictive side that goes with it.",
+          "zh_tw": "大師課補充正式培訓，優勢在可近性、講師品質及模組化。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread",
+      "pairs": [
+        [
+          "Après les MOOC, les SPOC, les SOOC..., voici venu le temps des master class. À voir ou à écouter à distance, depuis son canapé, au bureau, dans les transports... ces témoignages intimistes cartonnent1. En France, quatre plateformes (Leaders Master Class, Majelan, Majors, Virtuoz) ont le vent en poupe2.",
+          "After MOOCs, SPOCs and SOOCs, the age of masterclasses has arrived. To watch or listen to remotely, from your sofa, at the office or on public transport, these intimate testimonials are hugely successful. In France, four platforms (Leaders Master Class, Majelan, Majors, Virtuoz) are thriving."
+        ],
+        [
+          "Qu’est-ce qu’une master class ? C’est un audio ou une vidéo où une personnalité inspirante ou un expert témoigne de son expérience, délivre ses conseils sur une thématique ou raconte des inédits. Ce format au départ très connu et pratiqué par les musiciens, chefs cuisiniers, sportifs ou stars du grand écran... se décline aujourd’hui avec des stars de l’entrepreneuriat ou du développement personnel. Où trouver des master class ? Calqué sur le modèle du site américain Masterclass, de nombreuses plateformes (Majors, Virtuoz, Majelan...) se sont lancées en France sur ce créneau de l’auto-formation délivrée par des speakers de renom. Sur des formats courts ou longs, en vidéo (ou en audio pour Majelan), les speakers parlent d’eux en s’adressant directement au public. Cette proximité avec le spectateur rend la formation tout de suite impliquante et immersive.",
+          "What is a masterclass? It is an audio or video recording in which an inspiring personality or expert shares their experience, gives advice on a topic or tells previously untold stories. Initially well known and used by musicians, chefs, athletes and film stars, this format now includes stars of entrepreneurship or personal development. Where can you find masterclasses? Modelled on the American site Masterclass, many platforms have launched in France in the niche of self-directed learning delivered by renowned speakers. In short or long video formats (or audio for Majelan), speakers talk about themselves while addressing the public directly. This closeness to the viewer immediately makes the training engaging and immersive."
+        ],
+        [
+          "Une master class, ça remplace une formation ? Disons plutôt que cela complète l’offre des catalogues dédiés à la formation professionnelle. L’idée est que l’auditeur/ le spectateur puisse en retirer des bénéfices concrets et immédiats. Pour bien ancrer le discours, à chaque fin de vidéo, Virtuoz délivre des fiches qui synthétisent les principaux enseignements de l’épisode passé. Les avantages d’une master class ? D’abord l’accessibilité. L’autre point positif est que vous accédez à des speakers de haut vol3. La modularité est également un atout pour les pressés. Le découpage en épisodes donne à ces master class un petit côté série, avec le côté addictif qui va avec.",
+          "Can a masterclass replace training? Rather, it complements professional training catalogues. The idea is for the listener or viewer to obtain concrete and immediate benefits. To reinforce the message, at the end of each video Virtuoz provides sheets summarising the main lessons of the previous episode. What are the advantages? First, accessibility. Another positive point is access to top-level speakers. Modularity is also an advantage for busy people. Dividing the course into episodes gives masterclasses a series-like quality, together with the addictive side that goes with it."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Après les MOOC, les SPOC, les SOOC..., voici venu le temps des master class. ",
+            "After MOOCs, SPOCs and SOOCs, the age of masterclasses has arrived. "
+          ],
+          [
+            "À voir ou à écouter à distance, depuis son canapé, au bureau, dans les transports... ces témoignages intimistes cartonnent1. ",
+            "To watch or listen to remotely, from your sofa, at the office or on public transport, these intimate testimonials are hugely successful. "
+          ],
+          [
+            "En France, quatre plateformes (Leaders Master Class, Majelan, Majors, Virtuoz) ont le vent en poupe2.",
+            "In France, four platforms (Leaders Master Class, Majelan, Majors, Virtuoz) are thriving."
+          ]
+        ],
+        [
+          [
+            "Qu’est-ce qu’une master class ? ",
+            "What is a masterclass? "
+          ],
+          [
+            "C’est un audio ou une vidéo où une personnalité inspirante ou un expert témoigne de son expérience, délivre ses conseils sur une thématique ou raconte des inédits. ",
+            "It is an audio or video recording in which an inspiring personality or expert shares their experience, gives advice on a topic or tells previously untold stories. "
+          ],
+          [
+            "Ce format au départ très connu et pratiqué par les musiciens, chefs cuisiniers, sportifs ou stars du grand écran... se décline aujourd’hui avec des stars de l’entrepreneuriat ou du développement personnel. ",
+            "Initially well known and used by musicians, chefs, athletes and film stars, this format now includes stars of entrepreneurship or personal development. "
+          ],
+          [
+            "Où trouver des master class ? ",
+            "Where can you find masterclasses? "
+          ],
+          [
+            "Calqué sur le modèle du site américain Masterclass, de nombreuses plateformes (Majors, Virtuoz, Majelan...) se sont lancées en France sur ce créneau de l’auto-formation délivrée par des speakers de renom. ",
+            "Modelled on the American site Masterclass, many platforms have launched in France in the niche of self-directed learning delivered by renowned speakers. "
+          ],
+          [
+            "Sur des formats courts ou longs, en vidéo (ou en audio pour Majelan), les speakers parlent d’eux en s’adressant directement au public. ",
+            "In short or long video formats (or audio for Majelan), speakers talk about themselves while addressing the public directly. "
+          ],
+          [
+            "Cette proximité avec le spectateur rend la formation tout de suite impliquante et immersive.",
+            "This closeness to the viewer immediately makes the training engaging and immersive."
+          ]
+        ],
+        [
+          [
+            "Une master class, ça remplace une formation ? ",
+            "Can a masterclass replace training? "
+          ],
+          [
+            "Disons plutôt que cela complète l’offre des catalogues dédiés à la formation professionnelle. ",
+            "Rather, it complements professional training catalogues. "
+          ],
+          [
+            "L’idée est que l’auditeur/ le spectateur puisse en retirer des bénéfices concrets et immédiats. ",
+            "The idea is for the listener or viewer to obtain concrete and immediate benefits. "
+          ],
+          [
+            "Pour bien ancrer le discours, à chaque fin de vidéo, Virtuoz délivre des fiches qui synthétisent les principaux enseignements de l’épisode passé. ",
+            "To reinforce the message, at the end of each video Virtuoz provides sheets summarising the main lessons of the previous episode. "
+          ],
+          [
+            "Les avantages d’une master class ? ",
+            "What are the advantages? "
+          ],
+          [
+            "D’abord l’accessibilité. ",
+            "First, accessibility. "
+          ],
+          [
+            "L’autre point positif est que vous accédez à des speakers de haut vol3. ",
+            "Another positive point is access to top-level speakers. "
+          ],
+          [
+            "La modularité est également un atout pour les pressés. ",
+            "Modularity is also an advantage for busy people. "
+          ],
+          [
+            "Le découpage en épisodes donne à ces master class un petit côté série, avec le côté addictif qui va avec.",
+            "Dividing the course into episodes gives masterclasses a series-like quality, together with the addictive side that goes with it."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u07-l",
+      "document_label": "L",
+      "title_fr": "Apprendre sous hypnose",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Catherine : Nicole, tu te réinscris à l’université inter-âges à la rentrée ?",
+          "en": "Catherine : Nicole, are you enrolling again at the all-ages university at the start of term?",
+          "zh_tw": "Catherine : 開學後還要報名跨齡大學嗎？",
+          "speaker": "Catherine"
+        },
+        {
+          "fr": "Nicole : Ah oui ! J’aime beaucoup leurs cours et puis j’adore être au contact de personnes plus jeunes. Ça change des retraités !",
+          "en": "Nicole : Oh yes! I really like their classes and I love being around younger people. It's a change from retirees!",
+          "zh_tw": "Nicole : 喜歡課程，也喜歡接觸年輕人。",
+          "speaker": "Nicole"
+        },
+        {
+          "fr": "Catherine : Ben merci...",
+          "en": "Catherine : Well, thanks...",
+          "zh_tw": "Catherine : 嗯，謝啦……（反諷）",
+          "speaker": "Catherine"
+        },
+        {
+          "fr": "Nicole : Je ne dis pas ça pour toi ! Mais reconnais que c’est sympa de partager ces cours avec des gens de tous les âges.",
+          "en": "Nicole : I don't mean you! But admit it's nice to share these classes with people of all ages.",
+          "zh_tw": "Nicole : 不是在說你！和各年齡層一起上課很棒。",
+          "speaker": "Nicole"
+        },
+        {
+          "fr": "Catherine : C’est vrai.",
+          "en": "Catherine : That's true.",
+          "zh_tw": "Catherine : 確實。",
+          "speaker": "Catherine"
+        },
+        {
+          "fr": "Nicole : Bon, alors, tu te réinscris ?",
+          "en": "Nicole : So, are you enrolling again?",
+          "zh_tw": "Nicole : 那你還會報名嗎？",
+          "speaker": "Nicole"
+        },
+        {
+          "fr": "Catherine : Oui parce que ça me permet de travailler la mémoire et la concentration, mais pas en cours de langues.",
+          "en": "Catherine : Yes, because it helps me work on my memory and concentration, but not for language classes.",
+          "zh_tw": "Catherine : 會，能訓練記憶及專注，但不報語言課。",
+          "speaker": "Catherine"
+        },
+        {
+          "fr": "Nicole : Ah bon ? Tu abandonnes l’espagnol ?",
+          "en": "Nicole : Really? Are you giving up Spanish?",
+          "zh_tw": "Nicole : 要放棄西班牙文嗎？",
+          "speaker": "Nicole"
+        },
+        {
+          "fr": "Catherine : Non ! J’ai toujours le projet de partir en Amérique latine ! Mais je vais l’apprendre d’une autre façon.",
+          "en": "Catherine : No! I'm still planning to go to Latin America! But I'm going to learn it in a different way.",
+          "zh_tw": "Catherine : 仍想去拉丁美洲，只是換學習方法。",
+          "speaker": "Catherine"
+        },
+        {
+          "fr": "Nicole : C’est-à-dire ?",
+          "en": "Nicole : Meaning what?",
+          "zh_tw": "Nicole : 什麼意思？",
+          "speaker": "Nicole"
+        },
+        {
+          "fr": "Catherine : Ben, en discutant avec ma petite-fille, j’ai découvert l’hypnocoaching. ça permet d’apprendre une langue étrangère sous hypnose !",
+          "en": "Catherine : Well, while talking with my granddaughter I discovered hypnocoaching. It allows you to learn a foreign language under hypnosis!",
+          "zh_tw": "Catherine : 她透過孫女認識催眠學習法。",
+          "speaker": "Catherine"
+        },
+        {
+          "fr": "Nicole : Ah bon ? Sous hypnose ! Et tu crois que ça marche ?",
+          "en": "Nicole : Really? Under hypnosis! And you think that works?",
+          "zh_tw": "Nicole : 催眠？你相信有效嗎？",
+          "speaker": "Nicole"
+        },
+        {
+          "fr": "Catherine : Écoute, ma petite-fille a essayé quand elle a repris ses études. Elle dit que ça a assez bien fonctionné sur elle, que ça a boosté son apprentissage de l’anglais.",
+          "en": "Catherine : Listen, my granddaughter tried it when she went back to school. She says it worked quite well for her, that it boosted her English learning.",
+          "zh_tw": "Catherine : 孫女復學時試過，認為對學英語有幫助。",
+          "speaker": "Catherine"
+        },
+        {
+          "fr": "Nicole : Pour être honnête, j’ai un peu de mal à y croire...",
+          "en": "Nicole : To be honest, I find it a little hard to believe...",
+          "zh_tw": "Nicole : 說實話，我不太相信。",
+          "speaker": "Nicole"
+        },
+        {
+          "fr": "Catherine : Ben, si on réfléchit, ce n’est pas si étonnant que ça marche parce qu’en étant sous hypnose, on est décomplexé ! On n’a plus honte de parler, on n’a plus peur de faire des erreurs...",
+          "en": "Catherine : Well, if you think about it, it's not so surprising it works because under hypnosis you lose your inhibitions! You're no longer ashamed to speak, no longer afraid of making mistakes...",
+          "zh_tw": "Catherine : 她認為催眠可減少羞恥感與犯錯恐懼。",
+          "speaker": "Catherine"
+        },
+        {
+          "fr": "Nicole : Peut-être que c’est efficace pour les personnes qui manquent de confiance en elles, mais personnellement, je ne crois pas aux recettes miracles ! J’ai appris le grec pendant des années, alors je sais de quoi je parle ! En travaillant tous les jours, on y arrive !",
+          "en": "Nicole : Maybe it's effective for people who lack self-confidence, but personally I don't believe in miracle solutions! I studied Greek for years, so I know what I'm talking about! By working every day, you get there!",
+          "zh_tw": "Nicole : 另一人認為沒有神奇捷徑，每天練習才是學習關鍵。",
+          "speaker": "Nicole"
+        },
+        {
+          "fr": "Catherine : Eh ben moi, j’ai bien envie d’essayer ! Je te rappelle que j’ai tout fait, des cours particuliers, en groupe, du e-learning... et je suis toujours aussi nulle en espagnol. Et là, on me dit que je peux apprendre en dormant ! Je n’ai rien à perdre, je vais me lancer dans l’aventure !",
+          "en": "Catherine : Well, I'd really like to try! Remember I've done everything: private classes, group classes, e-learning... and I'm still just as bad at Spanish. Now I'm being told I can learn while sleeping! I've got nothing to lose. I'm going to give it a go!",
+          "zh_tw": "Catherine : 她已嘗試多種方法仍覺得西語不好，想試試新方式，認為沒有損失。",
+          "speaker": "Catherine"
+        },
+        {
+          "fr": "Nicole : Après tout, pourquoi pas ! C’est peut-être ce qu’il te faut !",
+          "en": "Nicole : After all, why not! Maybe it's what you need!",
+          "zh_tw": "Nicole : 何不試試？也許正適合你。",
+          "speaker": "Nicole"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread",
+      "pairs": [
+        [
+          "Catherine : Nicole, tu te réinscris à l’université inter-âges à la rentrée ?",
+          "Catherine : Nicole, are you enrolling again at the all-ages university at the start of term?"
+        ],
+        [
+          "Nicole : Ah oui ! J’aime beaucoup leurs cours et puis j’adore être au contact de personnes plus jeunes. Ça change des retraités !",
+          "Nicole : Oh yes! I really like their classes and I love being around younger people. It's a change from retirees!"
+        ],
+        [
+          "Catherine : Ben merci...",
+          "Catherine : Well, thanks..."
+        ],
+        [
+          "Nicole : Je ne dis pas ça pour toi ! Mais reconnais que c’est sympa de partager ces cours avec des gens de tous les âges.",
+          "Nicole : I don't mean you! But admit it's nice to share these classes with people of all ages."
+        ],
+        [
+          "Catherine : C’est vrai.",
+          "Catherine : That's true."
+        ],
+        [
+          "Nicole : Bon, alors, tu te réinscris ?",
+          "Nicole : So, are you enrolling again?"
+        ],
+        [
+          "Catherine : Oui parce que ça me permet de travailler la mémoire et la concentration, mais pas en cours de langues.",
+          "Catherine : Yes, because it helps me work on my memory and concentration, but not for language classes."
+        ],
+        [
+          "Nicole : Ah bon ? Tu abandonnes l’espagnol ?",
+          "Nicole : Really? Are you giving up Spanish?"
+        ],
+        [
+          "Catherine : Non ! J’ai toujours le projet de partir en Amérique latine ! Mais je vais l’apprendre d’une autre façon.",
+          "Catherine : No! I'm still planning to go to Latin America! But I'm going to learn it in a different way."
+        ],
+        [
+          "Nicole : C’est-à-dire ?",
+          "Nicole : Meaning what?"
+        ],
+        [
+          "Catherine : Ben, en discutant avec ma petite-fille, j’ai découvert l’hypnocoaching. ça permet d’apprendre une langue étrangère sous hypnose !",
+          "Catherine : Well, while talking with my granddaughter I discovered hypnocoaching. It allows you to learn a foreign language under hypnosis!"
+        ],
+        [
+          "Nicole : Ah bon ? Sous hypnose ! Et tu crois que ça marche ?",
+          "Nicole : Really? Under hypnosis! And you think that works?"
+        ],
+        [
+          "Catherine : Écoute, ma petite-fille a essayé quand elle a repris ses études. Elle dit que ça a assez bien fonctionné sur elle, que ça a boosté son apprentissage de l’anglais.",
+          "Catherine : Listen, my granddaughter tried it when she went back to school. She says it worked quite well for her, that it boosted her English learning."
+        ],
+        [
+          "Nicole : Pour être honnête, j’ai un peu de mal à y croire...",
+          "Nicole : To be honest, I find it a little hard to believe..."
+        ],
+        [
+          "Catherine : Ben, si on réfléchit, ce n’est pas si étonnant que ça marche parce qu’en étant sous hypnose, on est décomplexé ! On n’a plus honte de parler, on n’a plus peur de faire des erreurs...",
+          "Catherine : Well, if you think about it, it's not so surprising it works because under hypnosis you lose your inhibitions! You're no longer ashamed to speak, no longer afraid of making mistakes..."
+        ],
+        [
+          "Nicole : Peut-être que c’est efficace pour les personnes qui manquent de confiance en elles, mais personnellement, je ne crois pas aux recettes miracles ! J’ai appris le grec pendant des années, alors je sais de quoi je parle ! En travaillant tous les jours, on y arrive !",
+          "Nicole : Maybe it's effective for people who lack self-confidence, but personally I don't believe in miracle solutions! I studied Greek for years, so I know what I'm talking about! By working every day, you get there!"
+        ],
+        [
+          "Catherine : Eh ben moi, j’ai bien envie d’essayer ! Je te rappelle que j’ai tout fait, des cours particuliers, en groupe, du e-learning... et je suis toujours aussi nulle en espagnol. Et là, on me dit que je peux apprendre en dormant ! Je n’ai rien à perdre, je vais me lancer dans l’aventure !",
+          "Catherine : Well, I'd really like to try! Remember I've done everything: private classes, group classes, e-learning... and I'm still just as bad at Spanish. Now I'm being told I can learn while sleeping! I've got nothing to lose. I'm going to give it a go!"
+        ],
+        [
+          "Nicole : Après tout, pourquoi pas ! C’est peut-être ce qu’il te faut !",
+          "Nicole : After all, why not! Maybe it's what you need!"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Catherine : Nicole, tu te réinscris à l’université inter-âges à la rentrée ?",
+            "Catherine : Nicole, are you enrolling again at the all-ages university at the start of term?"
+          ]
+        ],
+        [
+          [
+            "Nicole : Ah oui ! ",
+            "Nicole : Oh yes! "
+          ],
+          [
+            "J’aime beaucoup leurs cours et puis j’adore être au contact de personnes plus jeunes. ",
+            "I really like their classes and I love being around younger people. "
+          ],
+          [
+            "Ça change des retraités !",
+            "It's a change from retirees!"
+          ]
+        ],
+        [
+          [
+            "Catherine : Ben merci...",
+            "Catherine : Well, thanks..."
+          ]
+        ],
+        [
+          [
+            "Nicole : Je ne dis pas ça pour toi ! ",
+            "Nicole : I don't mean you! "
+          ],
+          [
+            "Mais reconnais que c’est sympa de partager ces cours avec des gens de tous les âges.",
+            "But admit it's nice to share these classes with people of all ages."
+          ]
+        ],
+        [
+          [
+            "Catherine : C’est vrai.",
+            "Catherine : That's true."
+          ]
+        ],
+        [
+          [
+            "Nicole : Bon, alors, tu te réinscris ?",
+            "Nicole : So, are you enrolling again?"
+          ]
+        ],
+        [
+          [
+            "Catherine : Oui parce que ça me permet de travailler la mémoire et la concentration, mais pas en cours de langues.",
+            "Catherine : Yes, because it helps me work on my memory and concentration, but not for language classes."
+          ]
+        ],
+        [
+          [
+            "Nicole : Ah bon ? ",
+            "Nicole : Really? "
+          ],
+          [
+            "Tu abandonnes l’espagnol ?",
+            "Are you giving up Spanish?"
+          ]
+        ],
+        [
+          [
+            "Catherine : Non ! ",
+            "Catherine : No! "
+          ],
+          [
+            "J’ai toujours le projet de partir en Amérique latine ! ",
+            "I'm still planning to go to Latin America! "
+          ],
+          [
+            "Mais je vais l’apprendre d’une autre façon.",
+            "But I'm going to learn it in a different way."
+          ]
+        ],
+        [
+          [
+            "Nicole : C’est-à-dire ?",
+            "Nicole : Meaning what?"
+          ]
+        ],
+        [
+          [
+            "Catherine : Ben, en discutant avec ma petite-fille, j’ai découvert l’hypnocoaching. ",
+            "Catherine : Well, while talking with my granddaughter I discovered hypnocoaching. "
+          ],
+          [
+            "ça permet d’apprendre une langue étrangère sous hypnose !",
+            "It allows you to learn a foreign language under hypnosis!"
+          ]
+        ],
+        [
+          [
+            "Nicole : Ah bon ? ",
+            "Nicole : Really? "
+          ],
+          [
+            "Sous hypnose ! ",
+            "Under hypnosis! "
+          ],
+          [
+            "Et tu crois que ça marche ?",
+            "And you think that works?"
+          ]
+        ],
+        [
+          [
+            "Catherine : Écoute, ma petite-fille a essayé quand elle a repris ses études. ",
+            "Catherine : Listen, my granddaughter tried it when she went back to school. "
+          ],
+          [
+            "Elle dit que ça a assez bien fonctionné sur elle, que ça a boosté son apprentissage de l’anglais.",
+            "She says it worked quite well for her, that it boosted her English learning."
+          ]
+        ],
+        [
+          [
+            "Nicole : Pour être honnête, j’ai un peu de mal à y croire...",
+            "Nicole : To be honest, I find it a little hard to believe..."
+          ]
+        ],
+        [
+          [
+            "Catherine : Ben, si on réfléchit, ce n’est pas si étonnant que ça marche parce qu’en étant sous hypnose, on est décomplexé ! ",
+            "Catherine : Well, if you think about it, it's not so surprising it works because under hypnosis you lose your inhibitions! "
+          ],
+          [
+            "On n’a plus honte de parler, on n’a plus peur de faire des erreurs...",
+            "You're no longer ashamed to speak, no longer afraid of making mistakes..."
+          ]
+        ],
+        [
+          [
+            "Nicole : Peut-être que c’est efficace pour les personnes qui manquent de confiance en elles, mais personnellement, je ne crois pas aux recettes miracles ! ",
+            "Nicole : Maybe it's effective for people who lack self-confidence, but personally I don't believe in miracle solutions! "
+          ],
+          [
+            "J’ai appris le grec pendant des années, alors je sais de quoi je parle ! ",
+            "I studied Greek for years, so I know what I'm talking about! "
+          ],
+          [
+            "En travaillant tous les jours, on y arrive !",
+            "By working every day, you get there!"
+          ]
+        ],
+        [
+          [
+            "Catherine : Eh ben moi, j’ai bien envie d’essayer ! ",
+            "Catherine : Well, I'd really like to try! "
+          ],
+          [
+            "Je te rappelle que j’ai tout fait, des cours particuliers, en groupe, du e-learning... et je suis toujours aussi nulle en espagnol. ",
+            "Remember I've done everything: private classes, group classes, e-learning... and I'm still just as bad at Spanish. "
+          ],
+          [
+            "Et là, on me dit que je peux apprendre en dormant ! ",
+            "Now I'm being told I can learn while sleeping! "
+          ],
+          [
+            "Je n’ai rien à perdre, ",
+            "I've got nothing to lose. "
+          ],
+          [
+            "je vais me lancer dans l’aventure !",
+            "I'm going to give it a go!"
+          ]
+        ],
+        [
+          [
+            "Nicole : Après tout, pourquoi pas ! ",
+            "Nicole : After all, why not! "
+          ],
+          [
+            "C’est peut-être ce qu’il te faut !",
+            "Maybe it's what you need!"
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Catherine",
+          "Nicole"
+        ],
+        "en": [
+          "Catherine",
+          "Nicole"
+        ]
+      }
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "b1-u07-v001",
+      "category": "Les études et l’apprentissage",
+      "fr": "le cursus",
+      "en": "course of study",
+      "zh_tw": "學程",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u07-v002",
+      "category": "Les études et l’apprentissage",
+      "fr": "la formation",
+      "en": "training",
+      "zh_tw": "培訓、課程",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u07-v003",
+      "category": "Les études et l’apprentissage",
+      "fr": "la candidature",
+      "en": "application",
+      "zh_tw": "申請",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u07-v004",
+      "category": "Les études et l’apprentissage",
+      "fr": "le/la doctorant(e)",
+      "en": "doctoral student",
+      "zh_tw": "博士生",
+      "part_of_speech": "noun",
+      "gender": "m/f"
+    },
+    {
+      "id": "b1-u07-v005",
+      "category": "Les études et l’apprentissage",
+      "fr": "la thèse",
+      "en": "thesis",
+      "zh_tw": "論文",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u07-v006",
+      "category": "Les études et l’apprentissage",
+      "fr": "l’auditoire",
+      "en": "audience",
+      "zh_tw": "聽眾",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u07-v007",
+      "category": "Les études et l’apprentissage",
+      "fr": "la vulgarisation",
+      "en": "popularization",
+      "zh_tw": "知識普及",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u07-v008",
+      "category": "Les études et l’apprentissage",
+      "fr": "la diapositive",
+      "en": "slide",
+      "zh_tw": "投影片",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u07-v009",
+      "category": "Les études et l’apprentissage",
+      "fr": "la reconversion",
+      "en": "career change",
+      "zh_tw": "轉職",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u07-v010",
+      "category": "Les études et l’apprentissage",
+      "fr": "la compétence",
+      "en": "skill",
+      "zh_tw": "能力",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u07-v011",
+      "category": "Les études et l’apprentissage",
+      "fr": "l’apprentissage",
+      "en": "learning",
+      "zh_tw": "學習",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u07-v012",
+      "category": "Les études et l’apprentissage",
+      "fr": "le concours",
+      "en": "competition, entrance exam",
+      "zh_tw": "競賽、考試",
+      "part_of_speech": "noun",
+      "gender": "m"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "b1-u07-e001",
+      "fr": "attirer l’attention sur",
+      "en": "to draw attention to",
+      "zh_tw": "引起對……的關注",
+      "example": {
+        "fr": "Ce concours attire l’attention sur la recherche.",
+        "en": "This competition draws attention to research.",
+        "zh_tw": "這場競賽引起大眾對研究的關注。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u07-e002",
+      "fr": "mettre en avant",
+      "en": "to highlight",
+      "zh_tw": "突顯",
+      "example": {
+        "fr": "Elle met en avant ses compétences.",
+        "en": "She highlights her skills.",
+        "zh_tw": "她突顯自己的能力。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u07-e003",
+      "fr": "trois années de suite",
+      "en": "three years in a row",
+      "zh_tw": "連續三年",
+      "example": {
+        "fr": "Il a participé trois années de suite.",
+        "en": "He took part three years in a row.",
+        "zh_tw": "他連續三年參加。"
+      },
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "communication": [
+    {
+      "id": "b1-u07-c01",
+      "function_fr": "Exprimer des intentions",
+      "function_zh_tw": "表達意圖",
+      "patterns": [
+        {
+          "fr": "J’ai l’intention de reprendre mes études.",
+          "en": "I intend to resume my studies.",
+          "zh_tw": "我打算重返校園。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u07-c02",
+      "function_fr": "Utiliser les rituels de la lettre formelle",
+      "function_zh_tw": "正式書信禮節",
+      "patterns": [
+        {
+          "fr": "Je vous prie d’agréer, Madame, Monsieur, mes salutations distinguées.",
+          "en": "Yours faithfully.",
+          "zh_tw": "敬上（正式信件結尾）。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u07-c03",
+      "function_fr": "Parler de ses projets",
+      "function_zh_tw": "談論計畫",
+      "patterns": [
+        {
+          "fr": "Je souhaite intégrer cette formation.",
+          "en": "I wish to join this course.",
+          "zh_tw": "我希望加入這項課程。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u07-c04",
+      "function_fr": "Développer une argumentation logique et cohérente",
+      "function_zh_tw": "有條理地論證",
+      "patterns": [
+        {
+          "fr": "Tout d’abord, ce programme correspond à mes objectifs.",
+          "en": "First of all, this programme matches my goals.",
+          "zh_tw": "首先，這項課程符合我的目標。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,930 @@
+{
+  "schema_version": "1.0.0",
+  "unit_id": "08",
+  "title_fr": "Mieux consommer !",
+  "level": "B1",
+  "learning_objectives": [
+    "表達同意及不同意",
+    "表達立場",
+    "表達驚訝",
+    "發展論點"
+  ],
+  "grammar": [
+    {
+      "id": "b1-u08-g01",
+      "title_fr": "L’expression de l’opinion",
+      "title_en": "Expressing opinions",
+      "title_zh_tw": "表達意見",
+      "explanation_zh_tw": "肯定的意見一般使用直陳式。",
+      "rules": [
+        {
+          "pattern": "je pense/crois/trouve que + indicatif",
+          "explanation_zh_tw": "肯定的意見一般使用直陳式。"
+        },
+        {
+          "pattern": "je ne pense pas / je ne crois pas que + subjonctif",
+          "explanation_zh_tw": "否定或疑問帶有懷疑時常用虛擬式；視語意也可用直陳式。"
+        },
+        {
+          "pattern": "à mon avis, selon moi, pour moi",
+          "explanation_zh_tw": "引出個人觀點；可搭配 parce que / car 提供理由。"
+        },
+        {
+          "pattern": "Il est probable que + indicatif / Il est possible que + subjonctif",
+          "explanation_zh_tw": "probable 表達較強的可能性，教材採直陳式；possible 表達不確定，用虛擬式。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Je pense que ce produit est utile.",
+          "en": "I think this product is useful.",
+          "zh_tw": "我認為這個產品有用。"
+        },
+        {
+          "fr": "Je ne crois pas que ce soit nécessaire.",
+          "en": "I do not think it is necessary.",
+          "zh_tw": "我不認為這有必要。"
+        },
+        {
+          "fr": "À mon avis, il faut réparer avant de jeter.",
+          "en": "In my opinion, we should repair before throwing things away.",
+          "zh_tw": "我認為丟掉前應先修理。"
+        },
+        {
+          "fr": "Il est possible que le colis arrive demain.",
+          "en": "The parcel may arrive tomorrow.",
+          "zh_tw": "包裹有可能明天到。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Je pense que ce soit utile.",
+          "correct": "Je pense que c’est utile.",
+          "why_zh_tw": "肯定的 penser que 一般用 indicatif。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u08-g02",
+      "title_fr": "Les pronoms y et en",
+      "title_en": "Pronouns y and en",
+      "title_zh_tw": "代名詞 y 與 en",
+      "explanation_zh_tw": "替代地點或 à 引出的非人事物；penser à quelqu’un 通常用 à lui/elle。",
+      "rules": [
+        {
+          "pattern": "y = lieu / à + chose",
+          "explanation_zh_tw": "替代地點或 à 引出的非人事物；penser à quelqu’un 通常用 à lui/elle。"
+        },
+        {
+          "pattern": "en = de + chose / quantité",
+          "explanation_zh_tw": "替代 de 引出的事物、部分冠詞或不定數量；數量詞要保留。"
+        },
+        {
+          "pattern": "pronom avant le verbe dont il dépend",
+          "explanation_zh_tw": "複合時態放助動詞前；不定詞結構放不定詞前；y/en 可替代整個命題。"
+        },
+        {
+          "pattern": "en remplace de + infinitif ; y remplace à + infinitif",
+          "explanation_zh_tw": "y 和 en 也可以取代介系詞引導的不定詞內容，不只是名詞。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Tu penses à ce projet ? Oui, j’y pense.",
+          "en": "Are you thinking about this project? Yes, I am.",
+          "zh_tw": "你有在考慮這個專案嗎？有。"
+        },
+        {
+          "fr": "Tu as besoin de ce sac ? Oui, j’en ai besoin.",
+          "en": "Do you need this bag? Yes, I do.",
+          "zh_tw": "你需要這個包嗎？需要。"
+        },
+        {
+          "fr": "J’en achète deux.",
+          "en": "I am buying two of them.",
+          "zh_tw": "我要買兩個。"
+        },
+        {
+          "fr": "Tu as pensé à acheter du pain ? Oui, j’y ai pensé.",
+          "en": "Did you remember to buy bread? Yes, I did.",
+          "zh_tw": "你有想到要買麵包嗎？有。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Je pense à elle → J’y pense. (personne)",
+          "correct": "Je pense à elle.",
+          "why_zh_tw": "penser à + 人通常使用重讀代名詞。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u08-g03",
+      "title_fr": "L’opposition et la concession",
+      "title_en": "Contrast and concession",
+      "title_zh_tw": "對比與讓步",
+      "explanation_zh_tw": "並列對比或意料外的結果。",
+      "rules": [
+        {
+          "pattern": "mais, pourtant, cependant, en revanche, au contraire",
+          "explanation_zh_tw": "並列對比或意料外的結果。"
+        },
+        {
+          "pattern": "alors que / tandis que + indicatif",
+          "explanation_zh_tw": "對照兩件事。"
+        },
+        {
+          "pattern": "bien que / quoique + subjonctif ; même si + indicatif",
+          "explanation_zh_tw": "雖然；bien que 用虛擬式，même si 用直陳式。"
+        },
+        {
+          "pattern": "malgré / en dépit de + nom",
+          "explanation_zh_tw": "儘管某因素，仍有另一結果。"
+        },
+        {
+          "pattern": "contrairement à / à l’opposé de / à l’inverse de + nom",
+          "explanation_zh_tw": "對立可用這些介系詞片語接名詞；alors que / tandis que 則接直陳式子句。"
+        },
+        {
+          "pattern": "bien que + subjonctif ; même si + indicatif ; malgré + nom",
+          "explanation_zh_tw": "讓步：即使存在某種情況，結果仍不如預期。注意連接詞後的語法。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Bien qu’il soit cher, je l’achète.",
+          "en": "Although it is expensive, I am buying it.",
+          "zh_tw": "儘管昂貴，我還是買。"
+        },
+        {
+          "fr": "Même s’il pleut, je sors.",
+          "en": "Even if it rains, I am going out.",
+          "zh_tw": "即使下雨我仍出門。"
+        },
+        {
+          "fr": "Malgré la pluie, nous avons marché.",
+          "en": "Despite the rain, we walked.",
+          "zh_tw": "儘管下雨，我們仍走路。"
+        },
+        {
+          "fr": "Contrairement à mon frère, je préfère réparer mes appareils.",
+          "en": "Unlike my brother, I prefer to repair my devices.",
+          "zh_tw": "與哥哥不同，我比較喜歡維修自己的設備。"
+        },
+        {
+          "fr": "Bien qu’il soit ancien, ce téléphone fonctionne encore.",
+          "en": "Although it is old, this phone still works.",
+          "zh_tw": "雖然這支手機很舊，但仍能使用。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Bien qu’il est cher…",
+          "correct": "Bien qu’il soit cher…",
+          "why_zh_tw": "bien que 後用 subjonctif。"
+        }
+      ]
+    }
+  ],
+  "readings": [
+    {
+      "id": "b1-u08-a",
+      "document_label": "A",
+      "title_fr": "Consommez solidaire",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Tradition d’origine italienne, le café ou le repas « suspendu » n’a rien à voir avec une invitation à dîner loufoque1 ou un café suspendu dans les airs. Il s’agit d’une action bien concrète qui s’est inscrite dans nos petits gestes du quotidien. Né à Naples après la Seconde Guerre mondiale, le caffè sospeso (« café suspendu ») est un geste solidaire qui consiste à commander un café et en payer deux, un pour soi et un autre pour un client démuni qui en fera la demande. La commande reste donc « en suspens2 » jusqu’à ce que quelqu’un vienne la réclamer. Depuis, qu’il s’agisse d’initiatives spontanées ou d’associations caritatives, le principe s’est exporté aux quatre coins du monde. En Argentine, on trouve des empanadas suspendues, en Belgique on propose des cafés mais aussi des frites suspendues tandis qu’en France s’est développée (sans surprise) la baguette suspendue ! Il existe des sites comme Coffeefunders qui répertorient les cafés et restaurants qui pratiquent le café ou le repas suspendu, mais les commerçants solidaires peuvent aussi afficher un label sur leur vitrine afin que les personnes dans le besoin sachent qu’elles sont les bienvenues dans le lieu. Sur place, elles peuvent y recevoir des biens ou des services suspendus : un café, une coupe de cheveux, et même une paire de lunettes de vue. De la même façon, les cafés solidaires indiquent à l’extérieur de leur établissement la présence de produits en suspens. La tradition du café suspendu fait partie des initiatives solidaires de proximité et permet aux plus démunis de se nourrir et de bénéficier de services essentiels gratuitement tout en créant un lien social. Et nous sommes convaincus que ce lien social est tout aussi essentiel pour ces populations marginalisées3.",
+          "en": "An Italian tradition, the suspended coffee or meal has nothing to do with a bizarre dinner invitation or coffee hanging in the air. It is a very practical action that has become one of our small everyday gestures. Born in Naples after the Second World War, the caffè sospeso (“suspended coffee”) is an act of solidarity consisting of ordering one coffee and paying for two, one for yourself and another for a person in need who asks for it. The order remains pending until someone comes to claim it. Since then, whether through spontaneous initiatives or charities, the principle has spread to the four corners of the world. In Argentina there are suspended empanadas; in Belgium, coffees and suspended fries; while in France, unsurprisingly, the suspended baguette has developed! There are websites like Coffeefunders listing cafés and restaurants that practise suspended coffee or meals, but participating shopkeepers can also display a label in their window so that people in need know that they are welcome there. On site, they can receive suspended goods or services: a coffee, a haircut and even a pair of prescription glasses. Similarly, solidarity cafés indicate outside their premises that products are waiting to be claimed. The suspended coffee tradition is one of the local solidarity initiatives and allows those most in need to eat and benefit from essential services free of charge while creating social connections. And we are convinced that these social connections are just as essential for these marginalised populations.",
+          "zh_tw": "待用咖啡：付兩杯的錢，留一杯給需要的人；afin que＋虛擬式。 善意預付不限於食物，也可提供理髮、眼鏡等服務，促進社會連結。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread"
+    },
+    {
+      "id": "b1-u08-b",
+      "document_label": "B",
+      "title_fr": "L’auto-stop organisé",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Le journaliste : Bonjour à tous et bienvenue dans notre émission « Mobilités ». Aujourd’hui nous allons parler de Rezo Pouce, un réseau d’auto-stop organisé. Il s’agit d’une société coopérative qui propose un dispositif de covoiturage local, de proximité. Et selon son fondateur, Alain Jean, il y a déjà 3 300 communes en France qui ont adhéré à ce réseau. Et votre commune, Robin, en fait partie.",
+          "en": "Le journaliste : Hello everyone and welcome to our program Mobility. Today we're going to talk about Rezo Pouce, an organized hitchhiking network. It's a cooperative that offers a local, neighborhood carpooling system. According to its founder, Alain Jean, 3,300 municipalities in France have already joined the network. And your municipality, Robin, is one of them.",
+          "zh_tw": "Le journaliste : Rezo Pouce 是合作社營運的地方共乘網絡，報導稱已有3300個市鎮加入。",
+          "speaker": "Le journaliste"
+        },
+        {
+          "fr": "Robin : C’est exact. J’habite une petite commune rurale en Savoie et le maire a effectivement fait appel à Rezo Pouce pour offrir une solution à ses habitants, qui, comme moi, avaient besoin de se déplacer.",
+          "en": "Robin : That's right. I live in a small rural municipality in Savoie, and the mayor did indeed call on Rezo Pouce to offer a solution to residents who, like me, needed to get around.",
+          "zh_tw": "Robin : 他住在薩瓦鄉村，市長引進服務解決居民交通需求。",
+          "speaker": "Robin"
+        },
+        {
+          "fr": "Le journaliste : De se déplacer à moindre coût.",
+          "en": "Le journaliste : To get around at a lower cost.",
+          "zh_tw": "Le journaliste : 以較低成本移動。",
+          "speaker": "Le journaliste"
+        },
+        {
+          "fr": "Robin : Absolument. Dans les zones rurales, le réseau des transports en commun n’est pas toujours très développé et les habitants se déplacent beaucoup en voiture. Cela représente des dépenses importantes.",
+          "en": "Robin : Absolutely. In rural areas, public transport networks aren't always very developed and residents travel a lot by car. That represents considerable expense.",
+          "zh_tw": "Robin : 鄉村大眾運輸不足，汽車交通支出高。",
+          "speaker": "Robin"
+        },
+        {
+          "fr": "Le journaliste : L’auto-stop organisé est donc une bonne solution économique ?",
+          "en": "Le journaliste : So organized hitchhiking is a good economic solution?",
+          "zh_tw": "Le journaliste : 有組織的搭便車是省錢的方案嗎？",
+          "speaker": "Le journaliste"
+        },
+        {
+          "fr": "Robin : Oui, il me semble que c’est une aide très précieuse pour les habitants parce qu’ils peuvent continuer à aller travailler sans trop perdre de pouvoir d’achat tout en agissant sur l’environnement.",
+          "en": "Robin : Yes, it seems to me to be very valuable help for residents because they can keep going to work without losing too much purchasing power while also taking action for the environment.",
+          "zh_tw": "Robin : 居民能兼顧通勤、購買力與環境。",
+          "speaker": "Robin"
+        },
+        {
+          "fr": "Le journaliste : Et au niveau relationnel ?",
+          "en": "Le journaliste : And what about social relationships?",
+          "zh_tw": "Le journaliste : 在人際關係方面呢？",
+          "speaker": "Le journaliste"
+        },
+        {
+          "fr": "Robin : Je pense que c’est un plus, parce que ça permet de développer l’entraide entre les habitants et aussi de créer du lien social. Et ça, ça n’a pas de prix !",
+          "en": "Robin : I think it's a plus because it helps develop mutual aid among residents and creates social bonds. And that's priceless!",
+          "zh_tw": "Robin : 增進居民互助與人際連結，這些價值無法用金錢衡量。",
+          "speaker": "Robin"
+        },
+        {
+          "fr": "Le journaliste : Mais comment ça marche exactement ?",
+          "en": "Le journaliste : But how exactly does it work?",
+          "zh_tw": "Le journaliste : 具體如何運作？",
+          "speaker": "Le journaliste"
+        },
+        {
+          "fr": "Robin : Eh bien, la commune installe des panneaux dans la ville. Les gens attendent sous ces panneaux en signalant leur destination aux automobilistes qui passent.",
+          "en": "Robin : Well, the municipality installs signs around town. People wait underneath the signs, indicating their destination to passing drivers.",
+          "zh_tw": "Robin : 市鎮設置共乘站牌，乘客向經過的駕駛表明目的地。",
+          "speaker": "Robin"
+        },
+        {
+          "fr": "Le journaliste : Mais... ils doivent attendre longtemps, non ?",
+          "en": "Le journaliste : But... they have to wait a long time, don't they?",
+          "zh_tw": "Le journaliste : 不過要等很久嗎？",
+          "speaker": "Le journaliste"
+        },
+        {
+          "fr": "Robin : Détrompez-vous... La durée moyenne d’attente est de cinq minutes. Et c’est très sûr parce que les automobilistes qui font partie du réseau ont un autocollant sur leur pare-brise qui prouve leur adhésion.",
+          "en": "Robin : Quite the opposite... The average waiting time is five minutes. And it's very safe because drivers in the network have a sticker on their windshield proving they're members.",
+          "zh_tw": "Robin : 受訪者稱平均等待五分鐘，駕駛車窗有會員標記。",
+          "speaker": "Robin"
+        },
+        {
+          "fr": "Le journaliste : Et financièrement, comment ça se passe ?",
+          "en": "Le journaliste : And how does it work financially?",
+          "zh_tw": "Le journaliste : 費用如何計算？",
+          "speaker": "Le journaliste"
+        },
+        {
+          "fr": "Robin : Les covoitureurs partagent juste les frais de déplacement entre eux. Il n’y a pas de commission ! Ça représente environ six centimes du kilomètre.",
+          "en": "Robin : The carpoolers simply share the travel expenses. There's no commission! It comes to about six cents per kilometer.",
+          "zh_tw": "Robin : 共乘者分攤費用，不收佣金，每公里約六歐分。",
+          "speaker": "Robin"
+        },
+        {
+          "fr": "Le journaliste : Et le paiement se fait en ligne ?",
+          "en": "Le journaliste : And payment is made online?",
+          "zh_tw": "Le journaliste : 在線上付款嗎？",
+          "speaker": "Le journaliste"
+        },
+        {
+          "fr": "Robin : En ligne ou dans la voiture.",
+          "en": "Robin : Online or in the car.",
+          "zh_tw": "Robin : 線上或車內皆可。",
+          "speaker": "Robin"
+        },
+        {
+          "fr": "Le journaliste : Alors, il est probable que ce réseau va avoir beaucoup de succès...",
+          "en": "Le journaliste : So the network is likely to be very successful...",
+          "zh_tw": "Le journaliste : 這個網絡很可能會成功。",
+          "speaker": "Le journaliste"
+        },
+        {
+          "fr": "Robin : Je suis tout à fait de cet avis ! Je suis sûr que les adhésions vont continuer d’augmenter ! Et si certains hésitent encore, je doute qu’ils le fassent très longtemps !",
+          "en": "Robin : I completely agree! I'm sure membership will continue to rise! And if some people are still hesitating, I doubt they will for very long!",
+          "zh_tw": "Robin : 他相信會員數會繼續增加，仍猶豫的人也會很快加入。",
+          "speaker": "Robin"
+        },
+        {
+          "fr": "Le journaliste : Voilà, chers auditeurs, il est possible que vous entendiez parler à nouveau de Rezo Pouce très bientôt !",
+          "en": "Le journaliste : There you go, dear listeners. You may well hear about Rezo Pouce again very soon!",
+          "zh_tw": "Le journaliste : 聽眾可能很快再次聽見這項服務。",
+          "speaker": "Le journaliste"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread"
+    },
+    {
+      "id": "b1-u08-c",
+      "document_label": "C",
+      "title_fr": "La livraison devient collaborative",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Vincent Chabbert, 29 ans a créé Tut Tut, une application de cotransportage. L’idée : utiliser les places disponibles d’un véhicule pour transporter, non pas des personnes, mais des colis. De toutes tailles. « Tut Tut, c’est un peu le BlaBlaCar1 des colis » explique Vincent Chabbert. C’est en sillonnant2 les routes en tant que responsable de plusieurs hôtels que cet habitant de Tavel (Gard) a eu l’idée de cette application. Pourquoi ne pas utiliser les places vacantes des voitures pour transporter des colis ? L’objectif est de mettre en relation des personnes qui veulent en expédier et celles qui veulent en recevoir. Une application qui s’adresse d’abord aux commerçants. « Vous avez par exemple un client qui veut commander et qui n’est pas chez lui avant 20 heures. Votre boutique, elle, ferme à 19 heures. Vous allez pouvoir demander l’enlèvement des produits chez vous avant 19 heures et livrer vos clients à partir de 20 heures. » L’originalité, c’est que ce sont des particuliers qui livrent, avec leur véhicule personnel. « Ils peuvent faire des transports à pied, à vélo, en voiture, en fourgon. En fonction du produit à transporter, c’est notre algorithme qui va aller solliciter le bon coursier-livreur. Pour un bouquet de fleurs, on sollicitera plutôt quelqu’un en scooter. Pour un frigo, ça sera quelqu’un qui est en fourgon. Chaque livraison est notée pour assurer un service de qualité. Pour les petits colis, c’est moins de trois kilomètres. Pour un colis taille XL, on va jusqu’à vingt kilomètres. » 70 % du prix de la course revient au coursier-livreur. « Ce n’est pas un statut d’autoentrepreneur. Tous les comptes seront bloqués à 500 euros par mois. On s’adresse donc aux personnes qui souhaitent arrondir leurs fins de mois ou aux étudiants qui souhaitent payer leurs études. Ça ne remplace pas un job. »",
+          "en": "Vincent Chabbert, 29, created Tut Tut, a collaborative transport app. The idea is to use available space in a vehicle to transport not people but parcels of all sizes. “Tut Tut is a bit like BlaBlaCar for parcels,” explains Vincent Chabbert. While travelling the roads as manager of several hotels, this resident of Tavel (Gard) came up with the app. Why not use empty spaces in cars to transport parcels? The goal is to connect people who want to send them with those who want to receive them. The app is aimed primarily at retailers. “For example, you have a customer who wants to order and will not be home before 8 pm. Your shop closes at 7 pm. You will be able to request collection of products before 7 pm and deliver to customers from 8 pm.” What is original is that private individuals deliver using their own vehicles. “They can transport on foot, by bike, by car or by van. Depending on the product to transport, our algorithm will contact the right courier. For a bunch of flowers we would rather contact someone on a scooter. For a fridge, it will be someone who is in a van. Each delivery is rated to ensure quality service. For small parcels, the distance is under three kilometres. For an XL parcel, we go up to twenty kilometres.” Seventy percent of the fare goes to the courier. “It is not a self-employed business status. All accounts will be capped at 500 euros per month. We therefore target people wanting to supplement their monthly income, or students wanting to pay for their studies. It does not replace a job.”",
+          "zh_tw": "利用閒置車內空間與個人交通工具配送，依物品大小配對配送者。 文章介紹平台當時的收入分配與兼職定位；arrondir ses fins de mois＝增加額外收入。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread"
+    },
+    {
+      "id": "b1-u08-d",
+      "document_label": "D",
+      "title_fr": "Analysez vos cosmétiques",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Faire attention à ce qu’on mange et limiter au maximum les produits qui contiennent des additifs ou trop caloriques est presque devenu un réflexe ces dernières années avec l’apparition d’applications alimentaires. Aujourd’hui, c’est au tour des cosmétiques d’être analysés afin d’informer les consommateurs des ingrédients dangereux et allergènes qui peuvent être introduits dans ces produits. L’application INCI Beauty vous permet de scanner le code-barres de produits cosmétiques (shampoings, crèmes pour la peau, vernis, maquillage, etc.) afin d’en connaître la composition précise et d’être alerté de la présence d’ingrédients toxiques ou allergènes.",
+          "en": "Paying attention to what we eat and limiting products containing additives or too many calories has almost become a reflex in recent years with the emergence of food apps. Today it is cosmetics’ turn to be analysed to inform consumers about dangerous and allergenic ingredients that may be included in these products. The INCI Beauty app allows you to scan the barcodes of cosmetics (shampoos, skin creams, nail polish, makeup and so on) to find out their precise composition and be alerted to the presence of toxic or allergenic ingredients.",
+          "zh_tw": "掃描化妝品條碼以了解成分與可能風險；afin de＝為了。"
+        },
+        {
+          "fr": "Pour chaque produit référencé dans la base de données, vous pouvez obtenir la liste INCI (International Nomenclature of Cosmetics Ingredients) associée à une note de santé globale et à un code couleur pour prévenir de la toxicité d’un produit. Vert pour un produit sain, orange pour un produit peu recommandé et rouge pour un produit à éviter fortement. Un moteur de recherche direct est mis à la disposition des utilisateurs, pour vérifier la liste d’ingrédients d’un produit si vous ne l’avez pas sous la main ou si vous ne pouvez pas le scanner. Une liste de produits alternatifs plus sains est proposée et un historique des produits consultés est disponible pour retrouver rapidement les références que vous avez recherchées. INCI Beauty est aussi une application mobile collaborative et participative, puisqu’il est possible pour les utilisateurs d’ajouter des produits qui ne sont pas encore dans la base de données en renseignant toutes les informations relatives à sa composition.",
+          "en": "For each product listed in the database, you can obtain the INCI list (International Nomenclature of Cosmetics Ingredients), associated with an overall health rating and a colour code warning of a product’s toxicity. Green for a healthy product, orange for one not recommended and red for one to strongly avoid. A direct search engine is available to users to check a product’s list of ingredients if they do not have it to hand or cannot scan it. A list of healthier alternative products is offered and a history of products viewed is available to quickly find references you have searched for. INCI Beauty is also a collaborative and participatory mobile app, since users can add products that are not yet in the database by entering all the information concerning their composition.",
+          "zh_tw": "平台提供成分列表、評分、色碼與替代選項；sous la main＝手邊。 使用者可自行新增產品及成分資訊。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread"
+    },
+    {
+      "id": "b1-u08-e",
+      "document_label": "E",
+      "title_fr": "Vrais ou faux avis ?",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Voix off : « Cinq étoiles », « vendeur au top », « hôtel bien placé », « très bon rapport qualité-prix », si vous aussi vous lisez les avis des consommateurs avant d’acheter ou de réserver vos vacances en Europe, bienvenue dans « Conso le dise ! », le podcast du Centre européen des consommateurs France. Je suis Elphège Tignel et aujourd’hui, je me demande comment faire confiance aux avis en ligne. Avant d’acheter sur Internet, de réserver un hôtel en Italie ou même de choisir un restaurant en Espagne, près de 90 % des consommateurs consulteraient les avis en ligne. (...) Mais face à leur succès, de nombreuses fraudes se sont développées et on a tous entendu parler des faux avis négatifs écrits par des concurrents ou (...) des faux avis positifs donnés par des employés. (...) Alors comment faire confiance aux avis en ligne ? Comment distinguer le vrai du faux avis sur Internet ? Pour répondre à ces questions j’ai rencontré Maxime Lager. Maxime est juriste au CEC France. (...)",
+          "en": "Voix off : “Five stars,” “great seller,” “well-located hotel,” “excellent value for money”: if you also read consumer reviews before buying or booking your holidays in Europe, welcome to Conso le dise!, the podcast of the European Consumer Centre France. I'm Elphège Tignel and today I'm wondering how we can trust online reviews. Before buying on the Internet, booking a hotel in Italy or even choosing a restaurant in Spain, nearly 90% of consumers reportedly consult online reviews. (...) But in the face of their success, many fraudulent practices have developed, and we've all heard of false negative reviews written by competitors or (...) false positive reviews given by employees. (...) So how can we trust online reviews? How do we distinguish real reviews from fake ones on the Internet? To answer these questions, I met Maxime Lager. Maxime is a lawyer at ECC France. (...)",
+          "zh_tw": "Voix off : 線上評論普遍影響消費決策，也衍生競爭者負評、員工假好評等造假問題。",
+          "speaker": "Voix off"
+        },
+        {
+          "fr": "Elphège : Bonjour Maxime.",
+          "en": "Elphège : Hello, Maxime.",
+          "zh_tw": "Elphège : 你好，Maxime。",
+          "speaker": "Elphège"
+        },
+        {
+          "fr": "Maxime : Bonjour Elphège.",
+          "en": "Maxime : Hello, Elphège.",
+          "zh_tw": "Maxime : 你好，Elphège。",
+          "speaker": "Maxime"
+        },
+        {
+          "fr": "Elphège : Maxime, est-ce que tu peux déjà me dire ce qu’on entend par « avis en ligne » ?",
+          "en": "Elphège : Maxime, can you first tell me what we mean by “online review”?",
+          "zh_tw": "Elphège : 什麼是線上評論？",
+          "speaker": "Elphège"
+        },
+        {
+          "fr": "Maxime : Un avis en ligne, c’est l’opinion laissée par un consommateur sur son expérience de consommation. (...)",
+          "en": "Maxime : An online review is the opinion a consumer leaves about their consumption experience. (...)",
+          "zh_tw": "Maxime : 消費者對自身消費經驗留下的意見。",
+          "speaker": "Maxime"
+        },
+        {
+          "fr": "Elphège : Mais tu me confirmes, on n’est pas obligé d’avoir acheté un produit ou séjourné dans un hôtel pour donner son avis ?",
+          "en": "Elphège : But can you confirm that we're not required to have bought a product or stayed in a hotel in order to leave a review?",
+          "zh_tw": "Elphège : 發表評論不一定要實際購買或入住飯店嗎？",
+          "speaker": "Elphège"
+        },
+        {
+          "fr": "Maxime : Non effectivement, on n’est pas obligé.",
+          "en": "Maxime : No, indeed, we're not required to.",
+          "zh_tw": "Maxime : 確實沒有這項必然要求。",
+          "speaker": "Maxime"
+        },
+        {
+          "fr": "Elphège : Alors est-ce qu’il y a des règles, par exemple pour les sites en français ? (...)",
+          "en": "Elphège : So are there any rules, for instance for websites in French? (...)",
+          "zh_tw": "Elphège : 法語網站有相關規則嗎？",
+          "speaker": "Elphège"
+        },
+        {
+          "fr": "Maxime : Il faut qu’on ait sur l’avis la date de publication de l’avis et la date d’expérience de consommation. Il faut aussi qu’on soit informé sur l’existence ou non d’une procédure de contrôle par rapport à ces avis-là, et enfin, il faut également qu’on soit informé sur les critères de classement de ces avis. Donc c’est par exemple l’ordre alphabétique ou chronologique de publication de l’avis.",
+          "en": "Maxime : The review must display the date of publication and the date of the consumer experience. We must also be informed whether or not a review verification procedure exists, and finally we must be informed of the criteria used to sort the reviews, for example alphabetical order or chronological order of publication.",
+          "zh_tw": "Maxime : 報導介紹評論公開日期、消費日期、驗證程序及排序準則等資訊要求。",
+          "speaker": "Maxime"
+        },
+        {
+          "fr": "Elphège : Et pour finir, Maxime, est-ce que tu as quelques conseils à nous donner pour distinguer le vrai du faux avis en ligne ?",
+          "en": "Elphège : And finally, Maxime, do you have some advice to help us distinguish genuine from fake online reviews?",
+          "zh_tw": "Elphège : 如何分辨真實與虛假評論？",
+          "speaker": "Elphège"
+        },
+        {
+          "fr": "Maxime : En tout premier lieu, moi je me méfierais vraiment des avis qui sont courts et très neutres parce qu’en fait, ils ne démontrent aucune expérience de consommation. Et aussi je me méfierais des avis qui sont semblables, par exemple, les avis où c’est marqué tout le temps « vendeur au top » et qui ont été publié dans un très court laps de temps parce que ça peut supposer que ça a été écrit par la même personne.",
+          "en": "Maxime : First of all, I would be very wary of short, very neutral reviews, because they don't demonstrate any consumption experience. I'd also be wary of similar reviews, for instance reviews that all say “great seller” and were published within a very short period, because this might suggest they were written by the same person.",
+          "zh_tw": "Maxime : 警惕缺乏實際細節的短評，以及短時間大量出現相同措辭的評論。",
+          "speaker": "Maxime"
+        },
+        {
+          "fr": "Elphège : Merci Maxime pour toutes ces informations et pour ton avis d’expert. (Centre européen des consommateurs France, 16/12/2021)",
+          "en": "Elphège : Thank you, Maxime, for all this information and your expert opinion. (European Consumer Centre France, 16 December 2021)",
+          "zh_tw": "Elphège : 感謝專家提供資訊與建議。",
+          "speaker": "Elphège"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread"
+    },
+    {
+      "id": "b1-u08-f",
+      "document_label": "F",
+      "title_fr": "Besoin d’authenticité",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Céramistes, couteliers ou encore vanniers, les artisans ont la cote. Les métiers manuels font leur retour en grâce et attirent autant les jeunes que les candidats à la reconversion.",
+          "en": "Ceramicists, knife makers and basket weavers are among the craftspeople enjoying popularity. Manual trades are coming back into favour and attracting young people as well as those seeking a career change.",
+          "zh_tw": "手工藝職業再度流行，吸引年輕人及轉職者。"
+        },
+        {
+          "fr": "L’artisanat connaît un regain d’intérêt en France. « C’est le fait de ne pas avoir forcément le même objet que tout le monde, et que ce soit fait vraiment à la main, et non pas par des machines », explique la cliente d’un magasin dédié à l’artisanat. Pour Jean Desplas, gérant de la boutique Pot Paris, « les gens veulent acheter plus français, faire du circuit court ».",
+          "en": "Craftsmanship is experiencing renewed interest in France. “It is about not necessarily having the same item as everyone else, and having something genuinely made by hand rather than by machines,” explains a customer at a craft shop. According to Jean Desplas, manager of Pot Paris, “people want to buy more French-made goods and use short supply chains.”",
+          "zh_tw": "消費者追求獨特手工產品及短供應鏈。"
+        },
+        {
+          "fr": "L’art s’invite dans l’artisanat. Les professionnels sont de plus en plus nombreux à valoriser la matière première. C’est le cas de Marion Baudelet à Tulle (Corrèze), qui perpétue le savoir-faire de son grand-père, le paillage. Elle réalise toutes sortes de chaises. « Quand on pense paillage, on pense chaise de cuisine marron, alors qu’au final non, la paille peut se décliner en plusieurs couleurs », explique-t-elle.",
+          "en": "Art is finding its way into craftsmanship. More and more professionals are highlighting their raw materials. This is the case for Marion Baudelet in Tulle (Corrèze), who carries on her grandfather’s craft of straw-seat weaving. She makes all kinds of chairs. “When we think of straw seating, we think of brown kitchen chairs, but actually straw can come in several colours,” she explains.",
+          "zh_tw": "傳承椅面編織技藝，同時創新材料及色彩。"
+        },
+        {
+          "fr": "Olivier Ton, lui, est vannier et tresse l’osier depuis près de dix ans. « Un de mes objectifs principaux, c’est pouvoir produire un matériau dans le respect de l’environnement », explique l’artisan. La création artistique aussi se développe, dans un secteur en plein renouveau.",
+          "en": "Olivier Ton is a basket weaver who has been weaving wicker for nearly ten years. “One of my main goals is to be able to produce a material while respecting the environment,” the craftsman explains. Artistic creation is also developing in this rapidly reviving sector.",
+          "zh_tw": "柳條編織工藝結合環境友善與藝術創作。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "main_text_translated_not_fully_proofread",
+      "text_status": "reviewed_main_text_not_line_verified"
+    },
+    {
+      "id": "b1-u08-g",
+      "document_label": "G",
+      "title_fr": "Art-isanat africain",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Voix off : Des sacs aux couleurs pop ornés de pierres d’Afrique de l’Ouest, c’est la signature de Meli Bodombossou, la grande gagnante du concours de Maroquinerie du Festival international de la mode en Afrique, le FIMA, qui s’est tenu à Niamey, au Niger en fin d’année dernière. À cette occasion, elle racontait son univers pétillant à Amélie Beaucour.",
+          "en": "Voix off : Bags in pop colors adorned with West African stones are the signature of Meli Bodombossou, the big winner of the leather goods competition at the International Festival of Fashion in Africa, FIMA, held in Niamey, Niger, late last year. On that occasion she told Amélie Beaucour about her vibrant world.",
+          "zh_tw": "Voix off : 多彩且使用西非石材的皮包，是非洲時裝節皮具競賽得獎設計師的特色。",
+          "speaker": "Voix off"
+        },
+        {
+          "fr": "Meli Bodombossu : Je suis panafricaine, je suis Togolaise, j’ai fait mes études au Sénégal, j’ai décidé d’aller faire l’anglais au Ghana, j’ai voyagé partout dans le monde, États-Unis, France, tout ça, donc je m’inspire à peu près de tout ça, c’est toute cette culture, plus celle de l’Afrique pour base que j’utilise dans mes conceptions.",
+          "en": "Meli Bodombossu : I'm Pan-African, I'm Togolese, I studied in Senegal, decided to study English in Ghana, and have traveled all around the world, the United States, France and so on. So I draw inspiration from more or less all of that. It's this whole culture, with African culture as the foundation, that I use in my designs.",
+          "zh_tw": "Meli Bodombossu : 她來自多哥，在不同國家學習旅行，以非洲文化為創作基礎並融合各地靈感。",
+          "speaker": "Meli Bodombossu"
+        },
+        {
+          "fr": "Voix off : La jeune créatrice, juriste maritime de formation, se réveille un matin avec une furieuse envie de lancer son affaire. Des bijoux, d’abord, puis des accessoires de mode confectionnés par des artisans locaux, la marque Mem Clah est née. Et puisque le sac de ses rêves n’existe pas, elle le conçoit de ses propres mains.",
+          "en": "Voix off : The young designer, trained as a maritime lawyer, woke up one morning with an intense desire to launch her own business. First jewelry, then fashion accessories made by local artisans: the brand Mem Clah was born. And since the bag of her dreams doesn't exist, she designs it with her own hands.",
+          "zh_tw": "Voix off : 原為海事法律工作者，創立品牌並與在地工匠合作，親自設計理想中的包款。",
+          "speaker": "Voix off"
+        },
+        {
+          "fr": "Meli Bodombossu : Quand vous voyez le sac Mem Clah, il est en cuir, devant le sac il y a une peinture avec des formes, des couleurs assez vives, j’aime bien tout ce qui est vif et il y a une finition en bois baoulé, en argent devant. (...) Je matérialise tout ce qui est africain, vous trouverez des éléphants, des rhinocéros, des perroquets, tout est tout, je touche à tout ce qui est africain, je veux promouvoir l’Afrique partout, partout, partout dans le monde.",
+          "en": "Meli Bodombossu : When you see a Mem Clah bag, it's leather; on the front there's a painting with shapes and quite bright colors. I really like anything vivid, and there's a finishing touch of Baoulé wood and silver at the front. (...) I give tangible form to everything African. You'll find elephants, rhinoceroses, parrots, everything, everything. I explore everything African. I want to promote Africa everywhere, everywhere, everywhere in the world.",
+          "zh_tw": "Meli Bodombossu : 皮革、鮮豔圖案、Baoulé 木材及銀飾展現非洲特色，目標是推廣非洲文化。",
+          "speaker": "Meli Bodombossu"
+        },
+        {
+          "fr": "Voix off : Et puisqu’elle aime jouer avec les formes, ses écrins peuvent être rectangulaires, ronds ou triangulaires avec à chaque fois, des surnoms qui font sourire : arc-en-ciel, Jennifer Lopez ou Neymar, voilà comment elle a appelé ses modèles. Son rêve : les voir adoptés par plus de personnalités africaines afin qu’elles portent, aux yeux du monde entier, la richesse et l’artisanat du continent. (RFI, 06/03/2022)",
+          "en": "Voix off : And because she likes playing with shapes, her cases may be rectangular, round or triangular, each with a nickname that makes you smile: Rainbow, Jennifer Lopez or Neymar, the names she has given her models. Her dream is to see them adopted by more African public figures so that they can carry the continent's wealth and craftsmanship in the eyes of the whole world. (RFI, 6 March 2022)",
+          "zh_tw": "Voix off : 以不同形狀與有趣名稱創造包款，希望非洲名人向世界展示當地工藝。",
+          "speaker": "Voix off"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread"
+    },
+    {
+      "id": "b1-u08-h",
+      "document_label": "H",
+      "title_fr": "Deux tonnes de CO₂, c’est… ?",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "2 tonnes de CO₂, ça représente quoi ? C’est autant d’émissions que pour fabriquer, consommer ou parcourir :",
+          "en": "Two tonnes of CO₂: what does that represent? It is the same amount of emissions as manufacturing, consuming or travelling the following:",
+          "zh_tw": "碳排換算圖表。"
+        },
+        {
+          "fr": "15 151 515 litres d’eau du robinet ; 847 458 km en TGV ; 9 191 km en voiture.",
+          "en": "15,151,515 litres of tap water; 847,458 km by high-speed train; 9,191 km by car.",
+          "zh_tw": "圖中不同交通與用水活動的等效排放量。"
+        },
+        {
+          "fr": "84 jeans ; 326 tee-shirts ; 64 smartphones.",
+          "en": "84 pairs of jeans; 326 T-shirts; 64 smartphones.",
+          "zh_tw": "服裝及手機製造的等效排放。"
+        },
+        {
+          "fr": "276 repas avec du bœuf ; 3 922 repas végétariens ; 12 ordinateurs portables.",
+          "en": "276 meals containing beef; 3,922 vegetarian meals; 12 laptops.",
+          "zh_tw": "飲食及電腦製造的等效排放。"
+        },
+        {
+          "fr": "8 tonnes à perdre. Aujourd’hui, un Français émet en moyenne dix tonnes de CO₂ par an. Pour atteindre l’objectif des Accords de Paris, il nous faut diviser cet impact par cinq et arriver à 2 tonnes d’ici 2050.",
+          "en": "Eight tonnes to lose. Today, a French person emits an average of ten tonnes of CO₂ a year. To reach the Paris Agreement’s objective, we must divide this impact by five and reach two tonnes by 2050.",
+          "zh_tw": "教材圖表中的減量目標。"
+        },
+        {
+          "fr": "Mais d’où vient cet impact ? Quels gestes et achats de mon quotidien en sont responsables ? Ce convertisseur vous aide à y voir plus clair. Ainsi vous pouvez comparer facilement différents gestes et voir ce qui compte vraiment.",
+          "en": "But where does this impact come from? Which everyday actions and purchases of mine are responsible for it? This converter helps you see more clearly. In this way you can compare different actions easily and see what really matters.",
+          "zh_tw": "換算工具能比較日常行為與購物的環境影響。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "visual_text_translated",
+      "text_status": "manually_reconstructed_from_source"
+    },
+    {
+      "id": "b1-u08-i",
+      "document_label": "I",
+      "title_fr": "Faites durer vos appareils !",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "La journaliste : Bonjour Camille Faure.",
+          "en": "La journaliste : Hello, Camille Faure.",
+          "zh_tw": "La journaliste : 你好。",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "Camille Faure : Bonjour.",
+          "en": "Camille Faure : Hello.",
+          "zh_tw": "Camille Faure : 你好。",
+          "speaker": "Camille Faure"
+        },
+        {
+          "fr": "La journaliste : Vous avez 36 ans, vous êtes la cofondatrice de Kazoo K-A-Z-deux O...",
+          "en": "La journaliste : You're 36 and co-founder of Kazoo, K-A-Z-double O...",
+          "zh_tw": "La journaliste : 介紹36歲的 Kazoo 共同創辦人。",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "Camille Faure : Tout à fait.",
+          "en": "Camille Faure : Exactly.",
+          "zh_tw": "Camille Faure : 沒錯。",
+          "speaker": "Camille Faure"
+        },
+        {
+          "fr": "La journaliste : ... une start-up qui permet de louer (...) ses appareils électroménagers. Alors vous, vous avez fait HEC, vous avez déjà créé une entreprise et vous vous êtes relancée... alors c’est quoi Kazoo ? C’est parti pour le pitch, une minute pour nous convaincre.",
+          "en": "La journaliste : ...a start-up that allows people to rent (...) household appliances. So you attended HEC, you've already started a company and you've started again... so what is Kazoo? Time for your pitch: one minute to convince us.",
+          "zh_tw": "La journaliste : 主持人請她用一分鐘介紹家電租賃新創。",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "Camille Faure : Alors Kazoo, c’est une plateforme de location de matériel électroménager et qui fonctionne sur un modèle circulaire, c’est-à-dire que nous, on garantit qu’on va réemployer les appareils entre deux locations. Comment ça marche concrètement ? Il suffit de se rendre sur notre site heykazoo.com pour choisir l’appareil qui vous fait envie, si je prends l’exemple par exemple d’une machine à café en grains, vous allez ensuite la recevoir chez vous, l’utiliser normalement. Si au bout de quelque temps vous êtes convaincu que vous allez effectivement en avoir un usage dans la durée, vous pouvez si vous le souhaitez l’acheter à prix occasion et selon une grille de prix qui est dégressive ou bien si au bout d’un certain temps vous n’en avez plus l’utilité, vous pouvez nous la renvoyer, et nous à réception, on se charge de la reconditionner dans un atelier qui est certifié pour qu’elle soit réemployée, réutilisée par quelqu’un d’autre. En fait notre objectif, c’est vraiment de prolonger la durée de vie et d’usage des appareils électroménagers et plus globalement, d’apporter notre pierre à l’édifice d’un changement de mode de consommation un peu plus vertueux. (...)",
+          "en": "Camille Faure : Kazoo is a household appliance rental platform that works on a circular model, meaning we guarantee that we'll reuse the appliances between rentals. How does it work in practice? You simply go to our site heykazoo.com to choose the appliance you want. Take, for instance, a bean-to-cup coffee machine: you'll then receive it at home and use it normally. If after some time you're convinced you'll use it long-term, you can buy it secondhand if you wish, according to a declining price scale. Or if after a certain time you no longer need it, you can return it to us. Once we receive it, we'll take care of refurbishing it in a certified workshop so it can be reused by somebody else. Our goal is really to extend the lifespan and use of household appliances and, more broadly, to make our contribution to a change toward more responsible consumption. (...)",
+          "zh_tw": "Camille Faure : 循環租賃模式：顧客在家使用家電，可選擇以遞減價格購入或歸還，由認證工坊翻新後再次出租，延長產品壽命。",
+          "speaker": "Camille Faure"
+        },
+        {
+          "fr": "La journaliste : Je rappelle que vous êtes la cofondatrice de Kazoo. Bravo pour le pitch, donc c’est un système d’abonnement, c’est ça que vous proposez ?",
+          "en": "La journaliste : Let me remind you that you're the co-founder of Kazoo. Well done on the pitch. So it's a subscription system you're offering, is that right?",
+          "zh_tw": "La journaliste : 這是一種訂閱制嗎？",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "Camille Faure : Oui, tout à fait.",
+          "en": "Camille Faure : Yes, exactly.",
+          "zh_tw": "Camille Faure : 完全正確。",
+          "speaker": "Camille Faure"
+        },
+        {
+          "fr": "La journaliste : Un système d’abonnement avec un coût entre 29 et 59 euros par mois.",
+          "en": "La journaliste : A subscription system costing between 29 and 59 euros per month.",
+          "zh_tw": "La journaliste : 報導時的訂閱費每月29至59歐元。",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "Camille Faure : Tout à fait, ça dépend de l’appareil que vous choisissez. (Europe 1, 09/02/2022)",
+          "en": "Camille Faure : Exactly, it depends on the appliance you choose. (Europe 1, 9 February 2022)",
+          "zh_tw": "Camille Faure : 價格視家電種類而定。",
+          "speaker": "Camille Faure"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread"
+    },
+    {
+      "id": "b1-u08-j",
+      "document_label": "J",
+      "title_fr": "Le reconditionnement, une autre solution !",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Selon une étude menée par l’Agence française pour la transition écologique (ADEME), tout acte de consommation a un impact direct sur notre écosystème et les ressources naturelles qui nous entourent. La fabrication, le transport, la distribution et tout cycle de vie d’un produit émettent en effet du CO2 (le dioxyde de carbone). C’est notamment le cas des smartphones dont la fabrication génère près de 60 kilos d’émissions de CO2 par appareil et 199 grammes de déchets électroniques. Et face à l’évolution ultra rapide des appareils proposés par les constructeurs, les Français sont 88 % à changer leur téléphone alors qu’il fonctionne encore. Ils le laissent la plupart du temps dormir au fond d’un tiroir : ils ne s’en servent plus et n’y pensent plus. Mais est-il possible d’avoir un téléphone récent tout en freinant notre empreinte carbone ? La réponse est oui. Il existe en effet des alternatives, à l’image de la seconde main qui rencontre aujourd’hui un franc succès. Habillement, mobilier, automobile... Tous les secteurs sont aujourd’hui concernés, tout comme la téléphonie !",
+          "en": "According to a study by the French ecological transition agency ADEME, every act of consumption has a direct impact on our ecosystem and surrounding natural resources. Manufacturing, transport, distribution and the entire life cycle of a product emit CO₂ (carbon dioxide). Smartphones in particular generate nearly 60 kilograms of CO₂ emissions per device during manufacture and 199 grams of electronic waste. And faced with the very rapid evolution of devices offered by manufacturers, 88% of French people change their phone while it still works. Most of the time they leave it lying at the bottom of a drawer: they no longer use it or think about it. But is it possible to have a recent phone while limiting our carbon footprint? The answer is yes. There are alternatives, such as second-hand goods, which are very successful today. Clothing, furniture, cars… All sectors are affected today, including telecommunications!",
+          "zh_tw": "智慧型手機的生命週期有環境成本；文中數字為教材引述的研究資料。 即使手機尚能使用，許多人仍更換；二手消費可作為替代方式。"
+        },
+        {
+          "fr": "Mais, près de 24 % des Français ne donnent ou ne revendent pas leur téléphone. Ils y renoncent par crainte qu’il soit piraté et leurs données volées. Et c’est dans ce contexte que le marché du reconditionné tire son épingle du jeu1. Le groupe Indexia s’attèle2 en effet à offrir à ses clients (vendeurs et acheteurs) un process ultra sécurisé qui permet de redonner vie à un smartphone. Challenges, 17 mai 2022",
+          "en": "However, nearly 24% of French people do not give away or resell their phone. They give up on doing so for fear that it will be hacked and their data stolen. In this context the refurbished market comes into its own. The Indexia group is working to offer its customers (sellers and buyers) a highly secure process to give a smartphone a new life. Challenges, 17 May 2022.",
+          "zh_tw": "個資安全疑慮阻礙二手手機流通，整新品業者提供重新處理服務。renoncer à → y renoncer。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread"
+    },
+    {
+      "id": "b1-u08-k",
+      "document_label": "K",
+      "title_fr": "Cliquer, c’est polluer",
+      "type": "video_transcript",
+      "segments": [
+        {
+          "fr": "Difficile aujourd’hui de se passer d’Internet tant son usage s’est répandu dans tous les pans de notre vie quotidienne. Or, si cette technologie virtuelle nous permet notamment de communiquer sans nous déplacer et de gaspiller moins de papier, son impact écologique est bien réel. (...) E-mails, réseaux sociaux, recherches d’informations, achats dématérialisés, séries en streaming, archivage de photos sur le cloud, jeux vidéo et musique en ligne... : de « Big », le Data est devenu géant ! La preuve par ces chiffres vertigineux : selon l’Agence de l’environnement et de la maîtrise de l’énergie dans le monde, en une heure, 8 à 10 milliards d’e-mails sont échangés, et 180 millions de recherches sont effectuées sur Google. Au total, le secteur informatique représente aujourd’hui 7 % de la consommation mondiale d’électricité. (...) La pollution invisible générée par l’industrie du net et son impact sur le climat équivaudrait à celle du secteur de l’aviation. Or, le nombre d’utilisateurs ne cesse de croître : de trois milliards aujourd’hui, il devrait passer à plus de quatre milliards d’ici à la fin de la décennie. (...) Heureusement, un autre Internet est possible ! Un data center écologique a par exemple été implanté en Norvège : ses salles de serveur informatique sont refroidies, non plus à partir d’énergies polluantes comme le gaz et le charbon, mais via l’énergie hydraulique, et à la température polaire. (...) À notre petite échelle, nous pouvons nous aussi agir. Il suffit de vider régulièrement la corbeille de sa boîte mails, d’installer un anti-spams, de compresser ses fichiers joints, de télécharger une vidéo au lieu de la regarder en streaming, ou encore, pour éviter de faire une recherche énergivore, d’enregistrer comme favoris les sites sur lesquels vous surfez souvent, comme celui de France TV éducation ! France TV, 05/04/2018",
+          "en": "It's difficult today to do without the Internet, as its use has spread into every area of our daily lives. Yet although this virtual technology notably enables us to communicate without traveling and waste less paper, its ecological impact is very real. (...) Emails, social media, information searches, digital purchases, streaming series, storing photographs in the cloud, online video games and music: data has gone from “big” to gigantic! These staggering figures prove it: according to the French Environment and Energy Management Agency, worldwide in one hour eight to ten billion emails are exchanged and 180 million Google searches are made. In total, the IT sector now represents 7% of global electricity consumption. (...) The invisible pollution generated by the Internet industry and its impact on the climate are estimated to be equivalent to those of aviation. Yet the number of users keeps growing: from three billion today it is expected to rise to more than four billion by the end of the decade. (...) Fortunately, another Internet is possible! An environmentally friendly data center has, for example, been established in Norway: its server rooms are cooled no longer using polluting energy sources such as gas and coal, but via hydropower and polar temperatures. (...) On our own small scale, we can act too. Simply empty your email trash regularly, install a spam filter, compress attachments, download a video instead of watching it via streaming, or, to avoid an energy-intensive search, bookmark the sites you visit often, such as France TV Éducation! (France TV, 5 April 2018)",
+          "zh_tw": "網路雖減少實體移動與紙張，仍需資料中心、電力及設備。報導以當年數據說明數位污染，舉挪威資料中心為例，也提出壓縮附件、管理郵件、收藏常用網站等個人行動。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread"
+    },
+    {
+      "id": "b1-u08-l",
+      "document_label": "L",
+      "title_fr": "Coup de balai numérique",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Bien que cela ne soit pas passionnant, il est grand temps de faire un ménage de printemps dans vos téléphones, tablettes et ordinateurs. Mails, fichiers, logiciels, cookies... Autant de données numériques que l’on peut nettoyer régulièrement, pour limiter la pollution numériqueffet maintenir la santé de nos appareils. Deux objectifs affichés lors de ce Cyber Cleanup Day, une journée mondiale de sensibilisation. Pour l’occasion, des ateliers pour adopter les bons gestes sont organisés dans certaines médiathèques d’Indre-et-Loire. Pourquoi nettoyer nos données numériques ? Même si on ne s’en rend pas compte, nos photos, vidéos, mails ou autres fichiers, prennent de la place. Tout est stocké dans de grands serveurs, alimentés en permanence. Résultat : nos données ont un coût énergétiqueffet polluent. Actuellement, cette pollution numérique représente 4 % des émissions de gaz à effet de serre. Mais, en quelques années, cette proportion pourrait doubler pour atteindre les 8 %. ",
+          "en": "Although it is not exciting, it is high time to do some spring cleaning on your phones, tablets and computers. Emails, files, software, cookies… all these digital data can be cleaned regularly to limit digital pollution and maintain the health of our devices. These are two objectives stated for Cyber Cleanup Day, a global awareness day. To mark the occasion, workshops on good practices are organised in certain media libraries in Indre-et-Loire. Why clean our digital data? Even if we do not realise it, photos, videos, emails and other files take up space. Everything is stored on large servers that are continuously powered. As a result, our data have an energy cost and cause pollution. Currently, this digital pollution accounts for 4% of greenhouse gas emissions. But in a few years that proportion could double to 8%.",
+          "zh_tw": "數位資料需要儲存及能源；bien que＋虛擬式、même si＋直陳式。"
+        },
+        {
+          "fr": "L’accumulation de données a aussi des conséquences sur nos appareils. « Plus nos smartphones, tablettes ou ordinateurs sont chargés de données, plus ça va réduire leur durée de vie... » indique Clément Massé, responsable du numérique à la médiathèque de Joué- lès-Tours.",
+          "en": "Data accumulation also has consequences for our devices. “The more data our smartphones, tablets or computers are loaded with, the more it will reduce their lifespan,” says Clément Massé, digital manager at the Joué-lès-Tours media library.",
+          "zh_tw": "文章指出資料累積可能影響裝置壽命；plus… plus…＝越……越……。"
+        },
+        {
+          "fr": "Quelles données trier, nettoyer et effacer ? Vous pouvez tout d’abord effacer vos données de navigation. Ceux qui ont une consommation intense d’Internet doivent le faire toutes les deux semaines, alors que ceux qui en ont une plus raisonnée doivent le faire seulement une fois par mois. Vous pouvez ensuite faire le tri dans vos applications ou logiciels. « Il y a plein de choses qui ne vous servent pas. Donc autant les supprimer », ajoute le responsable du numérique. L’occasion aussi de trier vos photos, vidéos, et d’en supprimer après une sauvegarde. Enfin, vous pouvez vous attaquer à vos boîtes mails en supprimant les plus anciens.",
+          "en": "Which data should be sorted, cleaned and deleted? First, you can delete browsing data. Heavy Internet users should do it every two weeks, while those with more moderate use should do it only once a month. Then you can sort your apps or software. “There are lots of things you do not use. You might as well delete them,” adds the digital manager. It is also an opportunity to sort photos and videos and delete some after backing them up. Finally, you can tackle your mailboxes by deleting the oldest emails.",
+          "zh_tw": "整理瀏覽資料、應用程式、備份後的照片及舊信件。autant＋不定詞＝不如直接……。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "b1-u08-v001",
+      "category": "La consommation et l’environnement",
+      "fr": "la consommation",
+      "en": "consumption",
+      "zh_tw": "消費",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u08-v002",
+      "category": "La consommation et l’environnement",
+      "fr": "la livraison",
+      "en": "delivery",
+      "zh_tw": "配送",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u08-v003",
+      "category": "La consommation et l’environnement",
+      "fr": "le/la consommateur(-trice)",
+      "en": "consumer",
+      "zh_tw": "消費者",
+      "part_of_speech": "noun",
+      "gender": "m/f"
+    },
+    {
+      "id": "b1-u08-v004",
+      "category": "La consommation et l’environnement",
+      "fr": "le reconditionnement",
+      "en": "refurbishment",
+      "zh_tw": "整新",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u08-v005",
+      "category": "La consommation et l’environnement",
+      "fr": "l’artisanat",
+      "en": "craftsmanship",
+      "zh_tw": "手工藝",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u08-v006",
+      "category": "La consommation et l’environnement",
+      "fr": "le/la céramiste",
+      "en": "ceramicist",
+      "zh_tw": "陶藝師",
+      "part_of_speech": "noun",
+      "gender": "m/f"
+    },
+    {
+      "id": "b1-u08-v007",
+      "category": "La consommation et l’environnement",
+      "fr": "le vannier, la vannière",
+      "en": "basket weaver",
+      "zh_tw": "編籃工藝師",
+      "part_of_speech": "noun",
+      "gender": "m/f"
+    },
+    {
+      "id": "b1-u08-v008",
+      "category": "La consommation et l’environnement",
+      "fr": "le savoir-faire",
+      "en": "expertise, know-how",
+      "zh_tw": "專業技藝",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u08-v009",
+      "category": "La consommation et l’environnement",
+      "fr": "la matière première",
+      "en": "raw material",
+      "zh_tw": "原材料",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u08-v010",
+      "category": "La consommation et l’environnement",
+      "fr": "le circuit court",
+      "en": "short supply chain",
+      "zh_tw": "短供應鏈",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u08-v011",
+      "category": "La consommation et l’environnement",
+      "fr": "le regain",
+      "en": "renewal, resurgence",
+      "zh_tw": "復甦",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u08-v012",
+      "category": "La consommation et l’environnement",
+      "fr": "le renouveau",
+      "en": "revival",
+      "zh_tw": "復興",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u08-v013",
+      "category": "La consommation et l’environnement",
+      "fr": "la pollution numérique",
+      "en": "digital pollution",
+      "zh_tw": "數位污染",
+      "part_of_speech": "noun",
+      "gender": "f"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "b1-u08-e001",
+      "fr": "avoir la cote",
+      "en": "to be popular",
+      "zh_tw": "很受歡迎",
+      "example": {
+        "fr": "Les produits faits main ont la cote.",
+        "en": "Handmade products are popular.",
+        "zh_tw": "手工產品很受歡迎。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u08-e002",
+      "fr": "dans le respect de",
+      "en": "with respect for",
+      "zh_tw": "在尊重……的前提下",
+      "example": {
+        "fr": "Elle produit dans le respect de l’environnement.",
+        "en": "She produces goods with respect for the environment.",
+        "zh_tw": "她以尊重環境的方式生產。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u08-e003",
+      "fr": "se décliner en",
+      "en": "to come in a range of",
+      "zh_tw": "有不同款式、版本",
+      "example": {
+        "fr": "Ce modèle se décline en trois couleurs.",
+        "en": "This model comes in three colours.",
+        "zh_tw": "這款有三種顏色。"
+      },
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "communication": [
+    {
+      "id": "b1-u08-c01",
+      "function_fr": "Exprimer son accord et son désaccord",
+      "function_zh_tw": "表達同意及不同意",
+      "patterns": [
+        {
+          "fr": "Je partage votre point de vue.",
+          "en": "I share your point of view.",
+          "zh_tw": "我同意您的看法。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u08-c02",
+      "function_fr": "Exprimer son point de vue",
+      "function_zh_tw": "表達立場",
+      "patterns": [
+        {
+          "fr": "Je pense qu’il faut consommer moins.",
+          "en": "I think we should consume less.",
+          "zh_tw": "我認為應該減少消費。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u08-c03",
+      "function_fr": "Exprimer sa surprise",
+      "function_zh_tw": "表達驚訝",
+      "patterns": [
+        {
+          "fr": "Ça m’étonne que ce soit si cher.",
+          "en": "I am surprised that it is so expensive.",
+          "zh_tw": "這麼貴讓我很驚訝。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u08-c04",
+      "function_fr": "Développer un raisonnement simple",
+      "function_zh_tw": "發展論點",
+      "patterns": [
+        {
+          "fr": "D’une part, c’est moins cher ; d’autre part, c’est plus écologique.",
+          "en": "On the one hand, it is cheaper; on the other, it is greener.",
+          "zh_tw": "一方面較便宜，另一方面較環保。"
+        }
+      ]
+    }
+  ]
+}

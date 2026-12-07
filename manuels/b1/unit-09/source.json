@@ -1,0 +1,1157 @@
+{
+  "schema_version": "1.0.0",
+  "unit_id": "09",
+  "title_fr": "Mieux-être au travail",
+  "level": "B1",
+  "learning_objectives": [
+    "進行面試",
+    "描述職涯經歷",
+    "介紹倡議"
+  ],
+  "grammar": [
+    {
+      "id": "b1-u09-g01",
+      "title_fr": "La condition et l’hypothèse",
+      "title_en": "Condition and hypothesis",
+      "title_zh_tw": "條件與假設",
+      "explanation_zh_tw": "可能實現的條件，主句可為現在、命令式或未來式。",
+      "rules": [
+        {
+          "pattern": "si + présent → présent / impératif / futur",
+          "explanation_zh_tw": "可能實現的條件，主句可為現在、命令式或未來式。"
+        },
+        {
+          "pattern": "si + imparfait → conditionnel présent",
+          "explanation_zh_tw": "較難實現或與現在情況相反的假設。"
+        },
+        {
+          "pattern": "si + plus-que-parfait → conditionnel passé",
+          "explanation_zh_tw": "補充：與過去事實相反的假設。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Si tu es libre, appelle-moi.",
+          "en": "If you are free, call me.",
+          "zh_tw": "如果有空就打給我。"
+        },
+        {
+          "fr": "Si j’obtiens ce poste, je déménagerai.",
+          "en": "If I get this job, I will move.",
+          "zh_tw": "如果得到職位，我會搬家。"
+        },
+        {
+          "fr": "Si j’avais plus de temps, je voyagerais.",
+          "en": "If I had more time, I would travel.",
+          "zh_tw": "假如我有更多時間，我會旅行。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Si tu viendras, je serai content.",
+          "correct": "Si tu viens, je serai content.",
+          "why_zh_tw": "條件 si 子句不用未來式。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u09-g02",
+      "title_fr": "Les adverbes de manière en -ment",
+      "title_en": "Manner adverbs in -ment",
+      "title_zh_tw": "方式副詞 -ment",
+      "explanation_zh_tw": "陽性形容詞以子音結尾，先變陰性，再加 -ment：lent → lente → lentement。",
+      "rules": [
+        {
+          "pattern": "adjectif féminin + -ment",
+          "explanation_zh_tw": "陽性形容詞以子音結尾，先變陰性，再加 -ment：lent → lente → lentement。"
+        },
+        {
+          "pattern": "adjectif terminé par une voyelle + -ment",
+          "explanation_zh_tw": "例如 vrai → vraiment、simple → simplement。"
+        },
+        {
+          "pattern": "-ant → -amment ; -ent → -emment",
+          "explanation_zh_tw": "例如 méchant → méchamment、prudent → prudemment；例外 lentement。"
+        },
+        {
+          "pattern": "exceptions",
+          "explanation_zh_tw": "brièvement, gentiment, énormément, précisément, profondément。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Elle travaille efficacement.",
+          "en": "She works efficiently.",
+          "zh_tw": "她有效率地工作。"
+        },
+        {
+          "fr": "Il répond gentiment.",
+          "en": "He replies kindly.",
+          "zh_tw": "他親切地回答。"
+        },
+        {
+          "fr": "Nous parlons fréquemment.",
+          "en": "We speak frequently.",
+          "zh_tw": "我們經常交談。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Fréquentement.",
+          "correct": "Fréquemment.",
+          "why_zh_tw": "-ent 通常改為 -emment。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u09-g03",
+      "title_fr": "L’antériorité, la simultanéité, la postériorité",
+      "title_en": "Temporal sequencing",
+      "title_zh_tw": "先後與同時關係",
+      "explanation_zh_tw": "在……之前；jusqu’à ce que、en attendant que 也用虛擬式。",
+      "rules": [
+        {
+          "pattern": "avant + nom / avant de + infinitif / avant que + subjonctif",
+          "explanation_zh_tw": "在……之前；jusqu’à ce que、en attendant que 也用虛擬式。"
+        },
+        {
+          "pattern": "pendant que / chaque fois que / la première fois que + indicatif",
+          "explanation_zh_tw": "同時或反覆發生。"
+        },
+        {
+          "pattern": "après + nom / après avoir ou être + participe passé / après que + indicatif",
+          "explanation_zh_tw": "在……之後；après que 規範用直陳式。"
+        },
+        {
+          "pattern": "depuis que, dès que, une fois que + indicatif",
+          "explanation_zh_tw": "自從、一旦；談未來時，時間子句可用未來式或先未來式。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Avant de partir, ferme la porte.",
+          "en": "Before leaving, close the door.",
+          "zh_tw": "離開前關門。"
+        },
+        {
+          "fr": "Attends jusqu’à ce qu’il arrive.",
+          "en": "Wait until he arrives.",
+          "zh_tw": "等他到。"
+        },
+        {
+          "fr": "Après avoir fini, je suis sorti.",
+          "en": "After finishing, I went out.",
+          "zh_tw": "完成後我出門了。"
+        },
+        {
+          "fr": "Dès que tu arriveras, appelle-moi.",
+          "en": "As soon as you arrive, call me.",
+          "zh_tw": "你一到就打給我。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Après qu’il soit parti…",
+          "correct": "Après qu’il est parti…",
+          "why_zh_tw": "規範用法 après que 接 indicatif。"
+        }
+      ]
+    }
+  ],
+  "readings": [
+    {
+      "id": "b1-u09-a",
+      "document_label": "A",
+      "title_fr": "Parlez-moi de vous",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Une fois dans son bureau, Mathilde proposa du thé, du café, de l’eau, ce qu’il voulait à vrai dire, mais Antoine préféra dire non merci, non merci, non merci. Alors, elle commença :",
+          "en": "Once in her office, Mathilde offered tea, coffee, water, anything he wanted really, but Antoine preferred to say no thank you, no thank you, no thank you. Then she began:",
+          "zh_tw": "面試場景；passé simple 為文學敘事常用時態。"
+        },
+        {
+          "fr": "Mathilde : Je dois vous dire que j’ai été très surprise en recevant votre CV.",
+          "en": "Mathilde : I must tell you I was very surprised when I received your CV.",
+          "zh_tw": "Mathilde : 看到履歷時感到驚訝。",
+          "speaker": "Mathilde"
+        },
+        {
+          "fr": "Antoine : Pourquoi ?",
+          "en": "Antoine : Why?",
+          "zh_tw": "Antoine : 為什麼？",
+          "speaker": "Antoine"
+        },
+        {
+          "fr": "Mathilde : Pourquoi ? Vous me demandez pourquoi ? Vous êtes maître de conférences...",
+          "en": "Mathilde : Why? You’re asking me why? You’re a university lecturer…",
+          "zh_tw": "Mathilde : 你是大學講師。",
+          "speaker": "Mathilde"
+        },
+        {
+          "fr": "Antoine : …",
+          "en": "Antoine : …",
+          "zh_tw": "Antoine : 沉默。",
+          "speaker": "Antoine"
+        },
+        {
+          "fr": "Mathilde : Vous avez même une certaine renommée. Je suis déjà tombée sur l’un de vos articles, il me semble. Et vous postulez... pour être gardien de salle.",
+          "en": "Mathilde : You are even fairly well known. I think I have come across one of your articles. And you are applying… to be a gallery attendant.",
+          "zh_tw": "Mathilde : 有一定知名度卻應徵展廳看守員。",
+          "speaker": "Mathilde"
+        },
+        {
+          "fr": "Antoine : Oui.",
+          "en": "Antoine : Yes.",
+          "zh_tw": "Antoine : 是。",
+          "speaker": "Antoine"
+        },
+        {
+          "fr": "Mathilde : Cela ne vous paraît pas étrange ?",
+          "en": "Mathilde : Doesn’t that seem strange to you?",
+          "zh_tw": "Mathilde : 不覺得奇怪嗎？",
+          "speaker": "Mathilde"
+        },
+        {
+          "fr": "Antoine : Pas spécialement.",
+          "en": "Antoine : Not particularly.",
+          "zh_tw": "Antoine : 並沒有特別覺得。",
+          "speaker": "Antoine"
+        },
+        {
+          "fr": "Mathilde : Je me suis permis d’appeler l’ENSBA, avoua Mathilde après un temps.",
+          "en": "Mathilde : I took the liberty of calling ENSBA, Mathilde admitted after a while.",
+          "zh_tw": "Mathilde : 她坦言曾聯繫藝術學院。",
+          "speaker": "Mathilde"
+        },
+        {
+          "fr": "Antoine : …",
+          "en": "Antoine : …",
+          "zh_tw": "Antoine : 沉默。",
+          "speaker": "Antoine"
+        },
+        {
+          "fr": "Mathilde : On m’a confirmé que vous aviez décidé de quitter votre emploi. Du jour au lendemain, comme ça, sans la moindre raison.",
+          "en": "Mathilde : They confirmed that you had decided to leave your job. From one day to the next, just like that, without the slightest reason.",
+          "zh_tw": "Mathilde : 突然辭職且沒說明理由。",
+          "speaker": "Mathilde"
+        },
+        {
+          "fr": "Antoine : …",
+          "en": "Antoine : …",
+          "zh_tw": "Antoine : 沉默。",
+          "speaker": "Antoine"
+        },
+        {
+          "fr": "Mathilde : Vous en aviez marre d’enseigner ?",
+          "en": "Mathilde : Were you fed up with teaching?",
+          "zh_tw": "Mathilde : 厭倦教學了嗎？",
+          "speaker": "Mathilde"
+        },
+        {
+          "fr": "Antoine : …",
+          "en": "Antoine : …",
+          "zh_tw": "Antoine : 沉默。",
+          "speaker": "Antoine"
+        },
+        {
+          "fr": "Mathilde : Vous avez fait... comme une dépression ? Je peux comprendre. Le burn-out, c’est de plus en plus fréquent.",
+          "en": "Mathilde : Did you have… something like depression? I can understand. Burnout is increasingly common.",
+          "zh_tw": "Mathilde : 詢問是否因心理或工作耗竭。",
+          "speaker": "Mathilde"
+        },
+        {
+          "fr": "Antoine : Non. Non. Je voulais arrêter. C’est comme ça. J’y retournerai sûrement plus tard, mais...",
+          "en": "Antoine : No. No. I wanted to stop. That’s just how it is. I will surely go back later, but…",
+          "zh_tw": "Antoine : 只是想停下來。",
+          "speaker": "Antoine"
+        },
+        {
+          "fr": "Mathilde : Mais quoi ?",
+          "en": "Mathilde : But what?",
+          "zh_tw": "Mathilde : 但是什麼？",
+          "speaker": "Mathilde"
+        },
+        {
+          "fr": "Antoine : Écoutez, Madame, j’ai postulé à un emploi et je voudrais savoir si j’ai déjà des chances de l’avoir.",
+          "en": "Antoine : Listen, Madam, I applied for a job and I would like to know whether I have a chance of getting it.",
+          "zh_tw": "Antoine : 想知道是否有錄取機會。",
+          "speaker": "Antoine"
+        },
+        {
+          "fr": "Mathilde : Vous ne vous sentez pas trop qualifié ?",
+          "en": "Mathilde : Don’t you feel overqualified?",
+          "zh_tw": "Mathilde : 不覺得資格過高嗎？",
+          "speaker": "Mathilde"
+        },
+        {
+          "fr": "Antoine : J’aime l’art. Je l’ai étudié, je l’ai enseigné, d’accord, mais j’ai simplement envie maintenant d’être assis dans une salle au milieu des tableaux.",
+          "en": "Antoine : I love art. I studied it, I taught it, all right, but now I simply want to sit in a room surrounded by paintings.",
+          "zh_tw": "Antoine : 希望直接與藝術作品相處。",
+          "speaker": "Antoine"
+        },
+        {
+          "fr": "Mathilde : Ce n’est pas un métier reposant. On vous pose des questions tout le temps. Et puis ici, à Orsay, il y a beaucoup de touristes. Il faut toujours être vigilant.",
+          "en": "Mathilde : It is not a relaxing job. People ask you questions all the time. And here at Orsay there are a lot of tourists. You must always be vigilant.",
+          "zh_tw": "Mathilde : 工作不輕鬆，需隨時警覺。",
+          "speaker": "Mathilde"
+        },
+        {
+          "fr": "Antoine : Prenez-moi à l’essai, si vous avez des doutes.",
+          "en": "Antoine : Take me on trial if you have doubts.",
+          "zh_tw": "Antoine : 若有疑慮，可先試用我。",
+          "speaker": "Antoine"
+        },
+        {
+          "fr": "David Foenkinos, Vers la beauté, 2019.",
+          "en": "David Foenkinos, Vers la beauté, 2019.",
+          "zh_tw": "作品出處。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "main_text_translated",
+      "text_status": "manually_reconstructed_from_source"
+    },
+    {
+      "id": "b1-u09-b",
+      "document_label": "B",
+      "title_fr": "Embauché ?",
+      "type": "video_transcript",
+      "segments": [
+        {
+          "fr": "La femme : Vous feriez donc partie de notre équipe communication qui est déjà implantée depuis un petit moment dans notre entreprise. Donc vous, monsieur Vincent et trois collaborateurs...",
+          "en": "La femme : So you would be part of our communications team, which has already been established in our company for a little while. So you, Mr. Vincent, and three colleagues...",
+          "zh_tw": "La femme : 你將加入已有一段時間的公關團隊，共三位同事。",
+          "speaker": "La femme"
+        },
+        {
+          "fr": "L’homme : Alors, moi c’est monsieur Bernard.",
+          "en": "L’homme : Well, I'm Mr. Bernard.",
+          "zh_tw": "L’homme : 我是 Bernard 先生。",
+          "speaker": "L’homme"
+        },
+        {
+          "fr": "La femme : Monsieur Bernard ?",
+          "en": "La femme : Mr. Bernard?",
+          "zh_tw": "La femme : Bernard 先生？",
+          "speaker": "La femme"
+        },
+        {
+          "fr": "L’homme : Oui.",
+          "en": "L’homme : Yes.",
+          "zh_tw": "L’homme : 是的。",
+          "speaker": "L’homme"
+        },
+        {
+          "fr": "La femme : Votre prénom c’est Vincent ?",
+          "en": "La femme : Your first name is Vincent?",
+          "zh_tw": "La femme : 你的名字是 Vincent？",
+          "speaker": "La femme"
+        },
+        {
+          "fr": "L’homme : Vincent Bernard.",
+          "en": "L’homme : Vincent Bernard.",
+          "zh_tw": "L’homme : Vincent Bernard。",
+          "speaker": "L’homme"
+        },
+        {
+          "fr": "La femme : Pardon !",
+          "en": "La femme : Sorry!",
+          "zh_tw": "La femme : 抱歉！",
+          "speaker": "La femme"
+        },
+        {
+          "fr": "L’homme : Ça fait deux fois, attention !",
+          "en": "L’homme : That's twice now, watch out!",
+          "zh_tw": "L’homme : 已經第二次了，小心喔！",
+          "speaker": "L’homme"
+        },
+        {
+          "fr": "La femme : Ça fait deux... pardon ! Je suis désolée, je vais faire attention la prochaine fois.",
+          "en": "La femme : That's twice... sorry! I'm sorry, I'll pay attention next time.",
+          "zh_tw": "La femme : 第二次……抱歉，下次會注意。",
+          "speaker": "La femme"
+        },
+        {
+          "fr": "L’homme : Non mais je ne vous en veux pas ! Si vous m’embauchez, je ne vous en veux pas !",
+          "en": "L’homme : No, I don't hold it against you! If you hire me, I won't hold it against you!",
+          "zh_tw": "L’homme : 我不怪你，只要你錄取我就不怪你！",
+          "speaker": "L’homme"
+        },
+        {
+          "fr": "La femme : Et c’est bien parti, entre nous, je vous le cache pas...",
+          "en": "La femme : And things are looking good, between us, I won't hide that from you...",
+          "zh_tw": "La femme : 私下跟你說，目前錄取機會不錯。",
+          "speaker": "La femme"
+        },
+        {
+          "fr": "L’homme : Merci beaucoup !",
+          "en": "L’homme : Thank you very much!",
+          "zh_tw": "L’homme : 非常感謝！",
+          "speaker": "L’homme"
+        },
+        {
+          "fr": "La femme : Je vais pousser votre dossier parce que votre profil est quand même très intéressant. En plus je vois que vous avez fait cinq ans à Harvard !",
+          "en": "La femme : I'll push your application forward because your profile is really quite interesting. Plus I see you spent five years at Harvard!",
+          "zh_tw": "La femme : 我會推薦你的履歷，你的背景很有趣，還在哈佛待了五年！",
+          "speaker": "La femme"
+        },
+        {
+          "fr": "L’homme : Oui.",
+          "en": "L’homme : Yes.",
+          "zh_tw": "L’homme : 是的。",
+          "speaker": "L’homme"
+        },
+        {
+          "fr": "La femme : What do you think about working with our customers and business partners?",
+          "en": "La femme : What do you think about working with our customers and business partners?",
+          "zh_tw": "La femme : 你對與客戶和商業夥伴合作有什麼看法？（原文直接使用英文。）",
+          "speaker": "La femme"
+        },
+        {
+          "fr": "L’homme : Well ! Hum... Ya I’m... You know... Hum... Well hum hum... You know... I’m a... It’s a... it’s a... What about... You know... It’s... My name... is an... What about... sunshine and a...",
+          "en": "L’homme : Well! Um... Yeah, I'm... You know... Um... Well, um um... You know... I'm a... It's a... it's a... What about... You know... It's... My name... is an... What about... sunshine and a...",
+          "zh_tw": "L’homme : 他語無倫次地使用英文，無法回答問題；刻意保留喜劇中的結巴。",
+          "speaker": "L’homme"
+        },
+        {
+          "fr": "La femme : Alors... Okay.",
+          "en": "La femme : So... Okay.",
+          "zh_tw": "La femme : 那麼……好吧。",
+          "speaker": "La femme"
+        },
+        {
+          "fr": "L’homme : What about sunshine?",
+          "en": "L’homme : What about sunshine?",
+          "zh_tw": "L’homme : 那陽光呢？",
+          "speaker": "L’homme"
+        },
+        {
+          "fr": "La femme : Thank you, merci... Peut-être que vous avez plus de facilités en espagnol ? Je vois que vous avez fait dix ans à Madrid.",
+          "en": "La femme : Thank you, thanks... Perhaps Spanish comes more easily to you? I see you spent ten years in Madrid.",
+          "zh_tw": "La femme : 或許你比較擅長西班牙文？我看到你在馬德里待了十年。",
+          "speaker": "La femme"
+        },
+        {
+          "fr": "L’homme : Heu... Si ! Claro !",
+          "en": "L’homme : Uh... Yes! Of course!",
+          "zh_tw": "L’homme : 呃……是！當然！（西班牙文。）",
+          "speaker": "L’homme"
+        },
+        {
+          "fr": "La femme : Si ? Que piensas de trabajar con nuestros clientes y socios comerciales ?",
+          "en": "La femme : Yes? What do you think about working with our clients and business partners?",
+          "zh_tw": "La femme : 用西班牙文再次問對客戶與商業夥伴合作的看法。",
+          "speaker": "La femme"
+        },
+        {
+          "fr": "L’homme : Comerciales... É... Si... Porque... porque tu... tù... tù... Porque... te vas ? É...",
+          "en": "L’homme : Commercial... Uh... Yes... Because... because you... you... you... Because... are you leaving? Uh...",
+          "zh_tw": "L’homme : 他仍然語無倫次，無法作答。（西班牙文片段。）",
+          "speaker": "L’homme"
+        },
+        {
+          "fr": "La femme : Vale !",
+          "en": "La femme : Okay!",
+          "zh_tw": "La femme : 好！",
+          "speaker": "La femme"
+        },
+        {
+          "fr": "L’homme : Por... Vale, vale de la izquierda...",
+          "en": "L’homme : For... Okay, okay, on the left...",
+          "zh_tw": "L’homme : 為了……好、好、左邊的……（無連貫語意。）",
+          "speaker": "L’homme"
+        },
+        {
+          "fr": "La femme : Vale vale vale !",
+          "en": "La femme : Okay, okay, okay!",
+          "zh_tw": "La femme : 好、好、好！",
+          "speaker": "La femme"
+        },
+        {
+          "fr": "L’homme : Y donde esta la estación de ferrocarril ?",
+          "en": "L’homme : And where is the railway station?",
+          "zh_tw": "L’homme : 火車站在哪裡？（他突然問起無關問題。）",
+          "speaker": "L’homme"
+        },
+        {
+          "fr": "La femme : Vale vale vale !",
+          "en": "La femme : Okay, okay, okay!",
+          "zh_tw": "La femme : 好、好、好！",
+          "speaker": "La femme"
+        },
+        {
+          "fr": "L’homme : Vale vale vale !",
+          "en": "L’homme : Okay, okay, okay!",
+          "zh_tw": "L’homme : 好、好、好！",
+          "speaker": "L’homme"
+        },
+        {
+          "fr": "La femme : Oui !",
+          "en": "La femme : Yes!",
+          "zh_tw": "La femme : 是的！",
+          "speaker": "La femme"
+        },
+        {
+          "fr": "L’homme : J’ai un peu perdu, hein... en espagnol.",
+          "en": "L’homme : I've lost a bit of my Spanish, you know...",
+          "zh_tw": "L’homme : 我的西班牙文退步了一點……",
+          "speaker": "L’homme"
+        },
+        {
+          "fr": "La femme : Oui ! Bon... Je pense qu’on ne va pas poser la question en allemand même si vous avez fait deux ans à Munich.",
+          "en": "La femme : Yes! Well... I think we won't ask the question in German, even though you spent two years in Munich.",
+          "zh_tw": "La femme : 即使你在慕尼黑待過兩年，我們還是不要用德文問了。",
+          "speaker": "La femme"
+        },
+        {
+          "fr": "L’homme : Ah... und... und...",
+          "en": "L’homme : Ah... and... and...",
+          "zh_tw": "L’homme : 啊……和……和……（德文 und。）",
+          "speaker": "L’homme"
+        },
+        {
+          "fr": "La femme : Non !",
+          "en": "La femme : No!",
+          "zh_tw": "La femme : 不用！",
+          "speaker": "La femme"
+        },
+        {
+          "fr": "L’homme : Non.",
+          "en": "L’homme : No.",
+          "zh_tw": "L’homme : 好，不用。",
+          "speaker": "L’homme"
+        },
+        {
+          "fr": "La femme : Bon bah écoutez, moi j’ai tout ce qu’il faut...",
+          "en": "La femme : Well, listen, I have everything I need...",
+          "zh_tw": "La femme : 好了，我需要的資訊都有了。",
+          "speaker": "La femme"
+        },
+        {
+          "fr": "L’homme : Parfait ! Pour la réponse vous m’avez dit dans une semaine ?",
+          "en": "L’homme : Perfect! You said I'd hear back in a week?",
+          "zh_tw": "L’homme : 太好了！你說一週後有結果？",
+          "speaker": "L’homme"
+        },
+        {
+          "fr": "La femme : En tus sueños pobrecito.",
+          "en": "La femme : In your dreams, poor little guy.",
+          "zh_tw": "La femme : 做夢吧，可憐的小傢伙。（西班牙文 En tus sueños pobrecito。）",
+          "speaker": "La femme"
+        },
+        {
+          "fr": "L’homme : Voilà ! Suzy Deschamps, Mathieu Lestrade, 09/09/2021",
+          "en": "L’homme : There you go! (Suzy Deschamps, Mathieu Lestrade, 9 September 2021)",
+          "zh_tw": "L’homme : 就是這樣！",
+          "speaker": "L’homme"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread"
+    },
+    {
+      "id": "b1-u09-c",
+      "document_label": "C",
+      "title_fr": "Réussir son entretien",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Bonjour je suis Karim. Aujourd’hui, je vais te donner quelques conseils et astuces pour te préparer à l’entretien d’embauche ! On y va ? C’est parti ! D’abord, fais des recherches sur l’entreprise pour en avoir une connaissance globale avant le jour J. Si tu consultes son site web, cela te permettra d’avoir des informations générales : le secteur d’activités, les clients, les produits proposés, etc. Jette un œil aussi sur l’Instagram de l’entreprise si elle en possède un. De plus en plus d’entreprises utilisent ce réseau social. Tu en apprendras beaucoup sur l’ambiance de travail, la convivialité, les événements. En fait, tu devras être capable d’expliquer à ton interlocuteur ce qui t’intéresse dans l’entreprise. Entraîne-toi à l’oral, cela va t’aider ! Et ton recruteur ne va pas simplement regarder ton CV. Oh là là non. Il regardera aussi tes profils publics, si tu en as, sur les réseaux sociaux. Tu dois donc être conscient de l’image que tu donnes sur Internet car ton recruteur te posera sans doute des questions en fonction de tes activités et des photos que tu publies sur Insta, Facebook ou autre. Et de ton côté, prépare les réponses aux questions que l’on pose assez souvent en entretien, telles que « Quelles sont vos principales qualités et vos défauts ? » ou encore « Quels sont vos objectifs ? » Entraîne-toi donc à répondre à ces questions de façon adaptée au poste et à l’entreprise. Très très important aussi : la ponctualité ! Il ne faut surtout pas arriver en retard. Et si tu as un imprévu, il faut prévenir l’entreprise. Conseil suivant : choisis une tenue a-dap-tée : une tenue pas trop stricte, pas trop décontractée non plus. Une tenue dans laquelle tu te sens à l’aise. Quelque chose en adéquation avec le poste visé, et qui reflète ta personnalité. Enfin, rappelle-toi que si tu es là, c’est parce que ton profil correspond au poste, que ce soient tes compétences, les études que tu as faites ou ton expérience précédente. Ce qui fera la vraie différence, c’est ce que tu vas ramener en plus : ta personnalité par exemple ou alors un projet que tu as mené en dehors du cadre professionnel. En tout cas j’espère que ces conseils te seront utiles pour ton entretien d’embauche. Je te dis à bientôt pour d’autres tutos sur YouTube ! En attendant, prends soin de toi !",
+          "en": "Hello, I'm Karim. Today I'm going to give you some tips and tricks for preparing for a job interview! Shall we go? Let's get started! First, do some research on the company to get an overall understanding of it before the big day. If you visit its website, you'll get general information: its business sector, customers, products on offer and so on. Take a look at the company's Instagram too, if it has one. More and more companies use this social network. You'll learn a lot about the working atmosphere, friendliness and events. Basically, you need to be able to explain to the person interviewing you what interests you about the company. Practice speaking aloud; it will help! And your recruiter won't simply look at your CV. Oh no. They'll also look at your public social media profiles, if you have any. So you must be aware of the image you present on the Internet, because your recruiter will probably ask you questions based on your activities and the photos you post on Instagram, Facebook or elsewhere. For your part, prepare answers to questions that are asked quite often in interviews, such as “What are your main strengths and weaknesses?” or “What are your goals?” So practice answering these questions in a way that suits the position and company. Another very, very important thing is punctuality! Above all, don't arrive late. And if something unexpected happens, you must notify the company. Next tip: choose an appropriate outfit, neither too formal nor too casual. An outfit you feel comfortable in, something that suits the position you're aiming for and reflects your personality. Finally, remember that if you're there, it's because your profile matches the position, whether in terms of your skills, your studies or your previous experience. What will really make a difference is what else you bring: your personality, for example, or a project you carried out outside the professional setting. In any case, I hope these tips will be useful for your job interview. See you soon for more tutorials on YouTube! In the meantime, take care of yourself!",
+          "zh_tw": "面試準備：研究公司網站和社群、了解職務及企業文化、練習口頭回答常見問題、留意公開社群形象、準時及穿著得體。獲得面試代表履歷已符合職缺，個人特質與額外經歷可建立差異。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread"
+    },
+    {
+      "id": "b1-u09-d",
+      "document_label": "D",
+      "title_fr": "Préparez vos réponses !",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Parlez-moi de vous. Qui êtes-vous et que faites-vous dans la vie ?",
+          "en": "Tell me about yourself. Who are you and what do you do?",
+          "zh_tw": "請自我介紹。"
+        },
+        {
+          "fr": "Quels sont vos objectifs liés à ce poste ?",
+          "en": "What are your goals in relation to this position?",
+          "zh_tw": "你對這個職位的目標是什麼？"
+        },
+        {
+          "fr": "Pourquoi avez-vous quitté votre dernier employeur ?",
+          "en": "Why did you leave your last employer?",
+          "zh_tw": "為什麼離開前公司？"
+        },
+        {
+          "fr": "Si vous deviez embaucher quelqu’un pour ce poste, quelles qualités rechercheriez-vous ?",
+          "en": "If you had to hire someone for this position, what qualities would you look for?",
+          "zh_tw": "假如你負責招募，會看重什麼特質？"
+        },
+        {
+          "fr": "Pourquoi devrions-nous vous engager ?",
+          "en": "Why should we hire you?",
+          "zh_tw": "為什麼應該錄用你？"
+        },
+        {
+          "fr": "Où vous voyez-vous dans cinq ans ?",
+          "en": "Where do you see yourself in five years?",
+          "zh_tw": "五年後的職涯規劃。"
+        },
+        {
+          "fr": "Seriez-vous prêt(e) à déménager si nous vous proposions un poste à l’étranger ?",
+          "en": "Would you be willing to relocate if we offered you a position abroad?",
+          "zh_tw": "若有海外職位，是否願意搬遷？"
+        },
+        {
+          "fr": "Avez-vous des questions ?",
+          "en": "Do you have any questions?",
+          "zh_tw": "你有問題想問嗎？"
+        },
+        {
+          "fr": "Qu’allez-vous nous apporter ?",
+          "en": "What will you bring to our organization?",
+          "zh_tw": "你可以為公司帶來什麼？"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "main_text_translated_not_fully_proofread",
+      "text_status": "reviewed_main_text_not_line_verified"
+    },
+    {
+      "id": "b1-u09-e",
+      "document_label": "E",
+      "title_fr": "Des Québécois(es) engagé(e)s",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Différents chemins mènent au milieu communautaire, mais l’élément qui fait que l’on y reste est assurément le sentiment de faire la différence.",
+          "en": "Different paths lead to community work, but what makes people stay is certainly the feeling of making a difference.",
+          "zh_tw": "留在社區服務領域的動機是為他人帶來改變。"
+        },
+        {
+          "fr": "Témoignage 1 : « Pour moi, travailler dans le communautaire c’est l’opportunité de faire une différence dans la vie des familles que je rencontre et la chance de faire partie d’une belle mission. Avec peu de ressources, le communautaire peut faire grand ! Il me permet de développer mes compétences, mon sens de l’initiative, ma créativité et il fait preuve de flexibilité et d’écoute. »",
+          "en": "Testimonial 1: “For me, working in the community sector is an opportunity to make a difference in the lives of the families I meet and a chance to be part of a wonderful mission. With few resources, the community sector can achieve great things! It enables me to develop my skills, initiative and creativity, and it shows flexibility and a willingness to listen.”",
+          "zh_tw": "社區工作資源有限，卻能培養主動性與創造力。"
+        },
+        {
+          "fr": "Témoignage 2 : « Après mon arrivée au Canada, des événements m’ont amenée à réaliser un changement de carrière. Aujourd’hui, je remercie la vie et l’équipe de Connexion emploi de me donner la chance d’exercer mon métier de rêve. Être conseillère en développement de carrière dans le milieu communautaire m’offre le privilège d’accompagner des individus uniques vers l’atteinte de leur « X » professionnel*. Participer à l’amélioration du bien-être des gens est ma priorité ! »",
+          "en": "Testimonial 2: “After arriving in Canada, events led me to change careers. Today I thank life and the Connexion emploi team for giving me the chance to do my dream job. Being a career development counsellor in the community sector gives me the privilege of helping unique individuals reach their professional ‘X’. Helping improve people’s well-being is my priority!”",
+          "zh_tw": "轉職成職涯顧問，幫助他人找到適合自己的職業方向。"
+        },
+        {
+          "fr": "Témoignage 3 : « Ce n’est pas d’aujourd’hui que je fais du bénévolat. Quand j’ai commencé la distribution alimentaire, cela m’a donné l’occasion de continuer à faire du bénévolat pour servir les plus démunis. Cela fait 18 ans que je suis avec le Carrefour dignité St-Jean en tant que responsable d’un centre de distribution. » Monsieur Jean Benoît",
+          "en": "Testimonial 3: “I have been volunteering for a long time. When I started food distribution, it gave me the chance to continue volunteering to serve those most in need. I have been with Carrefour dignité St-Jean for eighteen years as the manager of a distribution centre.” Mr Jean Benoît.",
+          "zh_tw": "長期參與食物分發志工服務。"
+        },
+        {
+          "fr": "Témoignage 4 : « Travailler à la maison des jeunes est tellement enrichissant. Nous pouvons laisser libre cours à notre imagination et notre créativité, tout en fournissant des activités captivantes et éducatives aux jeunes. Être à l’écoute des jeunes, leur fournir les ressources nécessaires ainsi que les divertir est notre motivation première à la maison des jeunes. » Canada Français, 30 décembre 2021",
+          "en": "Testimonial 4: “Working at the youth centre is so rewarding. We can give free rein to our imagination and creativity while providing engaging and educational activities for young people. Listening to young people, providing them with the necessary resources and entertaining them is our primary motivation at the youth centre.” Canada Français, 30 December 2021.",
+          "zh_tw": "青年中心工作兼具教育、創意與傾聽陪伴。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread"
+    },
+    {
+      "id": "b1-u09-f",
+      "document_label": "F",
+      "title_fr": "Trouver sa passion",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Eileen : J’ai fait plein de choses assez différentes et assez passionnantes. J’ai travaillé dans la vente aux enchères, dans le cinéma, dans l’hôtellerie, dans l’organisation de mariage. À chaque fois, des domaines hyper intéressants. Et puis, il y a eu un moment où j’ai eu un peu envie d’autre chose. Et puis j’ai déménagé, donc j’ai eu une expérience professionnelle qui s’est terminée. Donc je me suis retrouvée, voilà à devoir rechercher du travail. Je suis devenue maman aussi, donc ça a fait bouger pas mal de choses. Et la réflexion, c’était de me dire que j’avais envie, par mon métier, de mettre de la beauté dans la vie des gens. Ça, ça a été le point de départ. Donc après il y a eu plein de pistes qui partaient de là. La volonté aussi de se rapprocher un peu de la nature. De fil en aiguille, j’étais au chômage à cette époque-là, donc j’ai fait un stage de découverte. En fait, avec Pôle Emploi on peut faire des petits stages d’immersion d’une semaine. Donc j’avais fait une liste de tous les métiers que j’avais un peu envie de découvrir. Donc il y avait la décoration d’intérieur, fleuriste... J’ai commencé par fleuriste. Je suis venue faire un stage donc dans cette boutique. En fait, j’avais plusieurs alternatives, j’avais plusieurs pistes, et j’ai commencé à explorer celle de fleuriste et ça a été une évidence. En vrai, c’est très très simple. Moi, j’ai trouvé que ce soit sur les plateformes ou que ce soient les procédures, j’ai trouvé qu’il y avait beaucoup d’informations disponibles et très rapidement. (...) Ça a été vraiment très rapide parce que moi j’ai suivi une formation en ligne, donc j’ai eu un conseiller pour cette formation en ligne. (...) Donc moi, je me suis inscrite en mars 2019 pour suivre cette formation à distance. J’ai passé mon CAP en juin 2020, donc en à peu près un an, et j’ai été embauchée ici en septembre 2020. Donc j’ai passé mon CAP quasi un an après. (Groupe Caisse des Dépôts, 28/01/2022)",
+          "en": "Eileen : I've done lots of quite different and rather fascinating things. I worked in auctions, cinema, hospitality and wedding planning, each time in extremely interesting fields. And then there was a moment when I wanted something a little different. Then I moved, so a professional experience came to an end. I found myself having to look for work. I also became a mother, so quite a lot changed. And my reflection was that I wanted, through my work, to bring beauty into people's lives. That was the starting point. From there, lots of possibilities emerged, along with a desire to get a little closer to nature. One thing led to another; I was unemployed at that time, so I did a discovery internship. In fact, with Pôle Emploi you can do short, week-long immersion placements. I'd made a list of all the jobs I was interested in discovering. There was interior decoration, floristry... I started with floristry. I came to do an internship in this shop. I had several alternatives, several avenues, and I began exploring floristry, and it became an obvious choice. Actually, it's very, very simple. Whether on platforms or in terms of procedures, I found there was a lot of information available very quickly. (...) It was really very fast because I took an online course, so I had an adviser for that online training. (...) I enrolled in March 2019 for this distance-learning course. I took my CAP in June 2020, so in about a year, and I was hired here in September 2020. So I took my CAP almost a year later. (Groupe Caisse des Dépôts, 28 January 2022)",
+          "zh_tw": "Eileen : Eileen 曾在拍賣、電影、旅館及婚禮產業工作，搬家與成為母親後思考職涯，想透過工作為人帶來美感並接近自然。她透過 Pôle Emploi 體驗花藝工作，再遠距進修取得 CAP 並獲聘。",
+          "speaker": "Eileen"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread"
+    },
+    {
+      "id": "b1-u09-g",
+      "document_label": "G",
+      "title_fr": "Qui sont vos collègues de bureau ?",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Profil : Il est ce collègue qui a TOUJOURS quelque chose à raconter à ses collègues d’open space. Si tu le croises, tu es foutu. Ses interlocuteurs/victimes favoris sont ses voisins de bureau, à qui il peut faire vivre un enfer.",
+          "en": "Profile. He is the colleague who ALWAYS has something to tell his open-plan office colleagues. If you run into him, you’re done for. His favourite conversation partners/victims are his desk neighbours, whose lives he can make hell.",
+          "zh_tw": "愛聊天的同事；être foutu＝完蛋了（口語）。"
+        },
+        {
+          "fr": "Profil : Il ne s’énerve jamais. Il te supporte quoi qu’il arrive, même lors de tes « petites » sautes d’humeur caractéristiques. Souriant, il a toujours un mot gentil, et il est sans cesse prêt à rendre service. C’est un Bisounours version open space, qui ne semble jamais gavé par son taf.",
+          "en": "Profile. He never gets angry. He puts up with you whatever happens, even during your characteristic “little” mood swings. Smiling, he always has a kind word and is constantly ready to help. He is a Care Bear in an open-plan office, who never seems fed up with his job.",
+          "zh_tw": "總是和善、願意幫忙的人；rendre service＝幫忙。"
+        },
+        {
+          "fr": "Profil : Il semble être sur Terre uniquement pour te faire sentir comme le dernier des ringards à son contact.",
+          "en": "Profile. He seems to be on Earth solely to make you feel like the biggest square whenever you come into contact with him.",
+          "zh_tw": "讓其他人感覺自己落伍的人；ringard＝過時的人。"
+        },
+        {
+          "fr": "Profil : C’est celui qui parvient, à lui seul et en un temps record, à semer la panique dans un open space entier.",
+          "en": "Profile. He is the one who manages all by himself, in record time, to sow panic throughout an entire open-plan office.",
+          "zh_tw": "製造辦公室恐慌的人；semer la panique＝引發恐慌。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread"
+    },
+    {
+      "id": "b1-u09-h",
+      "document_label": "H",
+      "title_fr": "Le bocal",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Dans le bureau B19, nous sommes deux : mon collègue et moi. Quatre pas sur sept, c’est étroit. Mon collègue connaît toutes les chansons de Sylvie Vartan. Mon collègue a tatoué « je t’aime » en chinois sur sa cheville. Wǒ ài nǐ. Mon collègue aurait voulu être un artiste. Mon collègue jette des sorts dans le dos des filles qu’il déteste. « Tu veux dire ça... » Et il fait du charme à l’archi chef en imitant les clients : « Gnin gnin gnin gnin quoi ». Mon collègue parle bien italien, allemand, anglais et même un peu de chinois. Mon collègue ne me parle pas. Quand je rentre, mon amoureux m’explique : « T’en fais pas, c’est normal. Ton collègue est un calamar. Un gigantesque calamar hors de son milieu naturel. Alors il est malheureux. » Je visualise mon collègue à tête de calamar. Assis devant son ordinateur. Dans le bureau B19. Tout d’un coup ça va mieux. La première semaine, « Calamar » ne me parle pas. Il écoute de la techno italienne. Il chante les paroles et il me tourne le dos. Il appelle la jeune femme enceinte que je remplace. Il lui dit qu’elle lui manque, qu’il va passer la voir et il lui envoie des chansons. Chaque matin, il prépare une grande théière de thé à la menthe, qui lui rappelle les départs en vacances avec sa mère, à cause des chewing-gums Hollywood qu’elle mâchait dans la voiture. Il boit la théière entière. Seul. Petit à petit. Il dit : « J’aime bien le thé froid ». À la fin de la deuxième semaine, « Calamar » me dit : « tu [ne] comprends rien. ». (Arte Radio, « Le Bocal », épisode 3)",
+          "en": "There are two of us in office B19: my colleague and me. Four paces by seven, it's cramped. My colleague knows all of Sylvie Vartan's songs. My colleague has “I love you” tattooed in Chinese on his ankle. Wǒ ài nǐ. My colleague would have liked to be an artist. My colleague casts spells behind the backs of girls he hates. “You mean this...” And he charms the super-boss by imitating customers: “Nya nya nya nya, you know.” My colleague speaks Italian, German, English and even a little Chinese well. My colleague doesn't talk to me. When I get home, my boyfriend explains: “Don't worry, it's normal. Your colleague is a squid. A giant squid outside its natural habitat. So he's unhappy.” I picture my colleague with a squid's head, sitting in front of his computer, in office B19. Suddenly things feel better. The first week, “Squid” doesn't talk to me. He listens to Italian techno. He sings along and turns his back on me. He calls the pregnant young woman I'm replacing. He tells her he misses her, that he'll come and see her, and sends her songs. Every morning, he makes a large pot of mint tea, which reminds him of leaving on holiday with his mother because of the Hollywood chewing gum she used to chew in the car. He drinks the whole pot. Alone. Little by little. He says, “I like cold tea.” At the end of the second week, “Squid” tells me, “You don't understand anything.” (Arte Radio, Le Bocal, episode 3)",
+          "zh_tw": "狹小辦公室中，敘事者的同事多才多藝卻冷漠，男友把他比喻為離開自然棲地的巨大魷魚，使她用幽默方式理解其行為。同事仍思念被她替代的懷孕員工，兩週後才對她說話。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread"
+    },
+    {
+      "id": "b1-u09-i",
+      "document_label": "I",
+      "title_fr": "L’engagement, un atout sur son CV",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Facultés et grandes écoles encouragent à s’engager dans la vie associative. Pour être utiles, mais aussi pour plaire aux recruteurs. En 2020 et 2021, tout en se préparant, en DUT* « action sociale », aux métiers de l’animation socio-culturelle, Fanette Herbreteau rejoignait régulièrement les locaux bordelais des Restos du Cœur, pour confectionner des repas pour les bénéficiaires. Une expérience formatrice. « J’ai appris sur l’action sociale », note Fanette. « J’ai par exemple compris qu’il faut prendre du recul quand certains bénéficiaires se montrent agressifs. Cela ne veut pas dire qu’ils ne sont pas reconnaissants, mais ils ont une colère à exprimer. Il ne faut pas la prendre pour soi. » Fanette est loin d’être une exception dans sa génération. Le bénévolat est désormais institutionnellement encouragé par beaucoup d’établissements d’enseignement supérieur. Parfois reconnu dans le cadre de diplômes, et même recommandé pour accéder à certaines grandes écoles. « C’est devenu un plus dans un parcours : à travers l’engagement associatif, les étudiants développent concrètement leur aptitude à l’ouverture, l’empathie, l’adaptation, apprennent à décider dans un cadre collectif, à piloter certaines actions », explique Céline Salle, responsable, à l’école de commerce et management Kedge (12 000 étudiants) des programmes de « learning by doing », apprentissage par l’action. « Ici, tous les étudiants en formation initiale doivent réaliser en parallèle de leurs cours au moins un pro-act, un projet-action d’engagement, humanitaire, associatif, artistique. Nous veillons à ce que ces initiatives impliquent vraiment un travail de terrain : il ne doit pas s’agir, par exemple, de simplement concevoir une campagne de com’ ». Céline Salle ajoute : « C’est un atout sur un CV. Au-delà des compétences techniques, les recruteurs sont de plus en plus en recherche de compétences comportementales, les “soft skills” (savoir-être, NDLR). Un engagement associatif illustre le fait que l’étudiant a déjà une expérience de ces compétences. »",
+          "en": "Universities and grandes écoles encourage involvement in associations, both to be useful and to appeal to recruiters. In 2020 and 2021, while preparing in a social-action DUT for careers in sociocultural activities, Fanette Herbreteau regularly went to the Bordeaux premises of Restos du Cœur to make meals for recipients. A formative experience. “I learned about social action,” Fanette notes. “For example, I understood that you need to step back when some recipients behave aggressively. That does not mean they are not grateful, but they have anger to express. You must not take it personally.” Fanette is far from an exception in her generation. Volunteering is now institutionally encouraged by many higher education establishments. Sometimes recognised as part of qualifications, it is even recommended to gain entry to certain grandes écoles. “It has become an advantage in a career path: through involvement in associations, students develop in concrete terms their ability to be open, empathetic and adaptable, learn to make decisions in a group setting and manage certain activities,” explains Céline Salle, responsible for learning-by-doing programmes at Kedge business and management school (12,000 students). “Here all full-time students must carry out, alongside their courses, at least one pro-act, an action project involving humanitarian, associative or artistic engagement. We ensure these initiatives involve real fieldwork: it must not, for example, be simply designing a communications campaign.” Céline Salle adds: “It is an asset on a CV. Beyond technical skills, recruiters increasingly seek behavioural skills, ‘soft skills’. Association involvement illustrates that the student already has experience of these skills.”",
+          "zh_tw": "志工經驗有助於培養情緒理解與實際工作能力，並受到高教機構鼓勵。 實際的社團與公益活動能展現軟實力：適應力、同理心、集體決策與執行能力。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread"
+    },
+    {
+      "id": "b1-u09-j",
+      "document_label": "J",
+      "title_fr": "Burundi : une initiative contre le chômage",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Nathalie Amar : Et ce matin, on vous parle d’un programme pour aider les jeunes à trouver un emploi. On est au Burundi avec vous, Yvan Darcy, bonjour.",
+          "en": "Nathalie Amar : This morning we're talking about a program to help young people find employment. We're in Burundi with you, Yvan Darcy. Hello.",
+          "zh_tw": "Nathalie Amar : 介紹蒲隆地青年就業計畫。",
+          "speaker": "Nathalie Amar"
+        },
+        {
+          "fr": "Yvan Darcy : Bonjour Nathalie.",
+          "en": "Yvan Darcy : Hello, Nathalie.",
+          "zh_tw": "Yvan Darcy : 你好。",
+          "speaker": "Yvan Darcy"
+        },
+        {
+          "fr": "Nathalie Amar : Alors d’abord, présentez-vous à nos auditeurs.",
+          "en": "Nathalie Amar : First, introduce yourself to our listeners.",
+          "zh_tw": "Nathalie Amar : 先向聽眾自我介紹。",
+          "speaker": "Nathalie Amar"
+        },
+        {
+          "fr": "Yvan Darcy : Je m’appelle Yvan, j’ai 20 ans et je suis un jeune Burundais qui est aussi un entrepreneur. J’étais en classe de terminale lorsque j’ai commencé à me poser des questions sur mon orientation professionnelle et mes études postbac. Et en ce temps-là il y avait mon frère aîné qui terminait son master. Et comme beaucoup de jeunes Burundais, il craignait le chômage, la peur qu’il n’ait pas un emploi. Parce qu’ici, 5 à 10 % de ces jeunes seulement ont un travail. Et ça représente beaucoup de monde, puisque ici deux Burundais sur trois ont moins de 30 ans.",
+          "en": "Yvan Darcy : My name is Yvan, I'm 20, and I'm a young Burundian who is also an entrepreneur. I was in my final year of high school when I began asking myself questions about my career orientation and post-baccalaureate studies. At the time my older brother was finishing his master's degree. Like many young Burundians, he feared unemployment, that he wouldn't have a job. Because here, only 5 to 10% of these young people have a job. And that represents a lot of people, since here two out of three Burundians are under 30.",
+          "zh_tw": "Yvan Darcy : 20歲創業者看到哥哥面臨失業風險，開始思考青年職涯問題；報導引述就業比例及年輕人口占比。",
+          "speaker": "Yvan Darcy"
+        },
+        {
+          "fr": "Nathalie Amar : À ce moment-là vous vous êtes dit, plutôt que de se laisser accablé par les statistiques, pourquoi ne pas créer un programme pour aider ces jeunes ? Et ce programme a vu le jour.",
+          "en": "Nathalie Amar : At that point you thought, rather than letting yourself be overwhelmed by statistics, why not create a program to help these young people? And that program came into being.",
+          "zh_tw": "Nathalie Amar : 他不願被失業統計數字打擊，於是創立青年支援方案。",
+          "speaker": "Nathalie Amar"
+        },
+        {
+          "fr": "Yvan Darcy : Le programme a vu le jour. Et ce programme, il s’appelle Eloquentia, ce qui signifie « éloquent in act ». En action. Parce qu’au départ, en 2019, j’avais des grandes idées mais je n’avais pas d’expérience ni de formation adaptée à l’entreprenariat social. Mais je me suis dit « les belles idées c’est bien, mais les actions c’est mieux aussi ». Et je me suis lancé. Et depuis, le programme s’est bien développé. L’idée en fait, c’est de fournir un accompagnement, un suivi et du mentorat aux jeunes afin de les insérer sur le plan professionnel. Et aussi d’élargir leurs compétences pour qu’à leur tour, ils puissent participer au développement local, ainsi qu’économique de leur pays.",
+          "en": "Yvan Darcy : The program came into being. It's called Eloquentia, meaning “eloquent in act,” in action. Because at the beginning, in 2019, I had big ideas but neither experience nor training suited to social entrepreneurship. But I told myself, “Good ideas are fine, but action is better too.” And I got started. Since then the program has developed well. The idea is to provide guidance, follow-up and mentoring to young people so they can enter the workforce. And also to broaden their skills so that they, in turn, can participate in their country's local and economic development.",
+          "zh_tw": "Yvan Darcy : Eloquentia 強調付諸行動，提供職涯陪伴、追蹤與導師制度，培養技能並促進在地經濟發展。",
+          "speaker": "Yvan Darcy"
+        },
+        {
+          "fr": "Nathalie Amar : Yvan, quelles sont les formations que vous avez déjà organisées ?",
+          "en": "Nathalie Amar : Yvan, what training courses have you already organized?",
+          "zh_tw": "Nathalie Amar : 已舉辦哪些培訓？",
+          "speaker": "Nathalie Amar"
+        },
+        {
+          "fr": "Yvan Darcy : À ce jour, nous en avons organisé cinq. Des formations à distance sur l’entreprenariat social, la gestion de projet, le leadership. Les sciences sont amenées par des professionnels expérimentés européens et africains. Nous avons même créé une plateforme où nous mettons en ligne nos formations et nos cours.",
+          "en": "Yvan Darcy : To date, we have organized five: distance-learning courses on social entrepreneurship, project management and leadership. The knowledge is provided by experienced European and African professionals. We've even created a platform where we put our training and classes online.",
+          "zh_tw": "Yvan Darcy : 已舉辦五次遠距培訓，涉及社會創業、專案管理、領導力，並建置線上平台。",
+          "speaker": "Yvan Darcy"
+        },
+        {
+          "fr": "Nathalie Amar : Et donc ces formations sont accessibles sur Internet. Elles sont évidemment gratuites. Vous avez confiance dans l’évolution du projet ?",
+          "en": "Nathalie Amar : So these courses are accessible on the Internet. Obviously they're free. Are you confident about the project's future development?",
+          "zh_tw": "Nathalie Amar : 課程免費上網取得，你對未來發展有信心嗎？",
+          "speaker": "Nathalie Amar"
+        },
+        {
+          "fr": "Yvan Darcy : Oui aujourd’hui j’ai la chance de pouvoir m’appuyer sur un réseau important de partenaires au Maroc, qui sont aussi en Tunisie, en France, en Angleterre et en Irlande. Nous travaillons pour l’instant avec des jeunes Burundais, mais à l’avenir je pense m’élargir à d’autres pays. Et conquérir le monde. J’ai 20 ans et je pense qu’il y a beaucoup de choses à faire pour les jeunes de mon pays. D’ailleurs, à la fin de ma formation en 2022, je me concentrerai exclusivement pour la réussite de ce projet. Et j’espère en faire quelque chose de bien pour toute la jeunesse burundaise.",
+          "en": "Yvan Darcy : Yes, today I'm fortunate to be able to rely on a significant network of partners in Morocco, Tunisia, France, England and Ireland. For now we work with young Burundians, but in the future I think I'll expand to other countries. And conquer the world. I'm 20 and I think there are many things to do for the young people of my country. In fact, at the end of my training in 2022 I'll focus exclusively on making this project a success. And I hope to make something good out of it for all young Burundians.",
+          "zh_tw": "Yvan Darcy : 他已有跨國夥伴網絡，希望完成學業後專注計畫，從蒲隆地擴大到其他國家。",
+          "speaker": "Yvan Darcy"
+        },
+        {
+          "fr": "Nathalie Amar : Eh ben vous nous tiendrez au courant. Merci Yvan Darcy d’avoir été avec nous. On trouvera sur notre site Internet le lien vers la plateforme qui reprend le contenu de vos formations. À bientôt !",
+          "en": "Nathalie Amar : Well, you'll keep us posted. Thank you, Yvan Darcy, for joining us. On our website you'll find the link to the platform containing your training materials. See you soon!",
+          "zh_tw": "Nathalie Amar : 主持人請他保持聯繫，並告知聽眾可在節目網站找到平台。",
+          "speaker": "Nathalie Amar"
+        },
+        {
+          "fr": "Ivan Darcy : À bientôt Nathalie. (RFI, 30/03/2022)",
+          "en": "Ivan Darcy : See you soon, Nathalie. (RFI, 30 March 2022)",
+          "zh_tw": "Ivan Darcy : 再見。",
+          "speaker": "Ivan Darcy"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread"
+    },
+    {
+      "id": "b1-u09-k",
+      "document_label": "K",
+      "title_fr": "Halte à la surchauffe mentale",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Mails, appels, notifications... le volume d’informations à traiter a explosé ces dernières décennies, bien trop pour que notre cerveau d’Homo sapiens ait pu s’y adapter. Constamment sursollicité, il peut difficilement faire face. Manque de concentration et stress sont alors au rendez-vous. Quelques clés pour limiter la surchauffe mentale.",
+          "en": "Emails, calls, notifications… the volume of information to process has exploded over the last few decades, far too much for our Homo sapiens brains to have adapted to it. Constantly overstimulated, the brain can hardly cope. Lack of concentration and stress follow. Here are some tips to limit mental overload.",
+          "zh_tw": "資訊過載可能帶來專注力下降與壓力；faire face＝應對。"
+        },
+        {
+          "fr": "• Concentrez-vous sur une tâche... et une seule à la fois. • Quand le smartphone est à portée de main, il est toujours tentant d’aller faire un petit tour sur les réseaux sociaux, a fortiori en télétravail... La parade ? Avant de consulter votre smartphone, posez-vous la question : est-ce par réflexe ou est- ce vraiment nécessaire ? À la maison, mettez-le dans une autre pièce, ou du moins loin des yeux... • Faites des pauses chaque fois que vous en avez le besoin. Lorsque vous sentez votre concentration baisser, accordez- vous un petit break. Repousser une pause nécessaire ne fera que diminuer l’efficacité du temps qui la précède.",
+          "en": "Focus on one task, and only one at a time. When your smartphone is within reach, it is always tempting to have a quick look at social media, especially when working remotely. The solution? Before checking your phone, ask yourself whether it is a reflex or really necessary. At home, put it in another room or at least out of sight. Take breaks whenever you need them. When you feel your concentration decreasing, give yourself a short break. Putting off a necessary break will only reduce the effectiveness of the time before it.",
+          "zh_tw": "一次專注一件事、手機遠離視線、需要時休息。"
+        },
+        {
+          "fr": "• Récompensez-vous avec un chapitre de votre livre, un sudoku, un coloriage zen, un jeu en ligne, un petit quart d’heure sur les réseaux sociaux – après avoir terminé la tâche que vous vous étiez fixée (pas avant !). • Autorisez-vous des petits moments de vagabondage mental, les yeux dans le vide, en particulier jusqu’à ce que vous trouviez une solution ou une nouvelle idée. Si vous êtes en télétravail, faites le tour du pâté de maison ou allez regarder le ciel dans votre jardin.",
+          "en": "Reward yourself with a chapter of your book, a sudoku, a relaxing colouring activity, an online game or a quarter of an hour on social media, after finishing the task you had set yourself (not before!). Allow yourself little moments of mind-wandering, staring into space, particularly until you find a solution or a new idea. If working remotely, walk around the block or go and look at the sky in your garden.",
+          "zh_tw": "完成任務後獎勵自己，並留白給思考。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread"
+    },
+    {
+      "id": "b1-u09-l",
+      "document_label": "L",
+      "title_fr": "Les bienfaits de la pause",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "La journaliste : Ma première question va être assez simple : pourquoi notre cerveau a-t-il besoin de faire des pauses au travail ?",
+          "en": "La journaliste : My first question will be quite simple: why does our brain need to take breaks at work?",
+          "zh_tw": "La journaliste : 為什麼大腦在工作時需要休息？",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "Erwan Deveze : Alors notre cerveau, il est formidable, mais il se fatigue très rapidement. Et en particulier, une partie du cerveau qui s’appelle le cortex préfrontal, qui nous sert à réfléchir, à analyser, à soupeser, etc. Et donc c’est une partie très élaborée du cerveau et évidemment très utile. Mais cette partie, elle se fatigue. Elle se fatigue vite, en fonction de notre activité, en fonction finalement de ce qu’on va lui donner à ingérer. Donc il est absolument primordial, nécessaire, de faire des pauses très régulières. Et quand je dis très régulières, c’est pas une fois toutes les trois heures.",
+          "en": "Erwan Deveze : Well, our brain is wonderful, but it gets tired very quickly, especially a part called the prefrontal cortex, which we use to think, analyze, weigh things up and so on. It's a very sophisticated and obviously very useful part of the brain. But it gets tired. It gets tired quickly, depending on our activity, ultimately depending on what we give it to absorb. So it is absolutely essential, necessary, to take very regular breaks. And when I say very regular, I don't mean once every three hours.",
+          "zh_tw": "Erwan Deveze : 前額葉皮質參與思考分析及權衡，受訪者認為其負荷增加時需要頻繁休息。",
+          "speaker": "Erwan Deveze"
+        },
+        {
+          "fr": "La journaliste : Concrètement, quelle serait la journée idéale pour que notre cerveau ait le temps de se régénérer, de se ressourcer ?",
+          "en": "La journaliste : In practical terms, what would the ideal day be like to give our brain time to regenerate and recharge?",
+          "zh_tw": "La journaliste : 理想的一天應如何安排以讓大腦恢復？",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "Erwan Deveze : Alors la journée idéale, elle est très différente de nos journées habituelles. On commence en général nos journées en lisant nos mails. C’est le meilleur moyen de traumatiser notre cerveau, puisqu’en fait qu’est-ce qu’on va faire en lisant nos mails, nos cinq, dix, quinze mails, déjà on va accabler notre cerveau qui par rapport à sa ressource mentale disponible, eh bien elle va tout de suite être finalement absorbée par cette lecture des mails. Et en plus, vous pouvez être sûr que dans les cinq ou dix ou quinze mails, il y aura bien quelques mails qui seront un petit peu générateurs de stress et donc la journée commence de la plus mal des façons. Donc si on devait recalibrer nos journées en fonction de la réalité de notre cerveau, on serait beaucoup plus en fait précautionneux. On arrêterait les plages horaires de deux heures, trois heures, quatre heures de travail sans discontinuer, puisque le cerveau n’est pas constitué pour travailler de cette façon-là. Le rythme idéal, il est complexe parce qu’évidemment nous ne sommes pas tous égaux. Mais enfin on peut quand même dire que travailler sur des plages de quarante, quarante-cinq minutes, et puis ensuite faire des pauses. Alors les pauses, c’est pas forcément une demi-heure, hein ! Non parce que vous allez pas vous arrêter une demi-heure toutes les trente minutes. Mais le simple fait de faire une pause de deux, trois, cinq minutes, boire un verre d’eau, aller marcher, faire un petit exercice de cohérence cardiaque, c’est-à-dire de respiration. Ça fait un bien fou.",
+          "en": "Erwan Deveze : Well, the ideal day is very different from our usual days. We generally start our days by reading emails. That's the best way to traumatize our brain, because what will we do in reading our five, ten, fifteen emails? First, we'll overwhelm our brain, whose available mental resources will immediately be absorbed by reading those emails. And what's more, you can be sure that among those five, ten or fifteen emails, there will be a few that generate some stress, so the day starts in the worst possible way. So if we were to recalibrate our days according to the reality of our brain, we'd actually be much more careful. We would stop working in blocks of two, three or four hours without interruption, because the brain isn't built to work that way. The ideal rhythm is complicated because obviously we're not all the same. Still, we can say that we should work in blocks of forty or forty-five minutes and then take breaks. Breaks aren't necessarily half an hour, mind you! No, because you're not going to stop for half an hour every thirty minutes. But simply taking a two-, three- or five-minute break, drinking a glass of water, going for a walk, doing a little cardiac coherence exercise, that is, a breathing exercise, does a world of good.",
+          "zh_tw": "Erwan Deveze : 受訪者建議別一早讓郵件耗盡注意力，避免連續工作數小時；可試40至45分鐘工作後短休息，喝水、走動或做呼吸練習，並依個人差異調整。",
+          "speaker": "Erwan Deveze"
+        },
+        {
+          "fr": "La journaliste : Donc des pauses régulières mais pas forcément très longues.",
+          "en": "La journaliste : So regular breaks, but not necessarily very long ones.",
+          "zh_tw": "La journaliste : 規律休息，但不必每次都很久。",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "Erwan Deveze : Absolument. ( , My Happy Job Paus’itive, épisode 2, 10/02/2020)",
+          "en": "Erwan Deveze : Absolutely. (My Happy Job, Paus'itive, episode 2, 10 February 2020)",
+          "zh_tw": "Erwan Deveze : 完全正確。",
+          "speaker": "Erwan Deveze"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread"
+    },
+    {
+      "id": "b1-u09-m",
+      "document_label": "M",
+      "title_fr": "Les Français et la déconnexion en vacances",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Pendant vos congés, vous êtes-vous connecté(e) pour travailler ?",
+          "en": "During your holidays, did you connect to work?",
+          "zh_tw": "假期是否登入工作？"
+        },
+        {
+          "fr": "10,2 % : Oui, plusieurs fois par jour.",
+          "en": "10.2%: Yes, several times a day.",
+          "zh_tw": "每天多次。"
+        },
+        {
+          "fr": "23,3 % : Oui, de temps en temps.",
+          "en": "23.3%: Yes, from time to time.",
+          "zh_tw": "偶爾連線。"
+        },
+        {
+          "fr": "21,4 % : Non, par principe.",
+          "en": "21.4%: No, as a matter of principle.",
+          "zh_tw": "基於原則不連線。"
+        },
+        {
+          "fr": "45,1 % : Non, ce n’était pas nécessaire.",
+          "en": "45.1%: No, it was not necessary.",
+          "zh_tw": "不需要連線。"
+        },
+        {
+          "fr": "Pourquoi continuer à se connecter pour le travail pendant ses congés ? 31 % des actifs par « obligation professionnelle » ; 26 % des actifs par crainte de la charge de travail à la rentrée. 1/10 admet se connecter par contrainte et par pression subie par la hiérarchie.",
+          "en": "Why continue connecting for work during holidays? 31% of working people because of “professional obligation”; 26% because they fear the workload on returning. One in ten admits connecting under constraint and pressure from management.",
+          "zh_tw": "部分人士因職業義務、返工負擔及主管壓力而在假期繼續工作。"
+        },
+        {
+          "fr": "Le droit à la déconnexion est inscrit dans la loi française pour permettre aux salarié(e)s de conserver un équilibre entre leur vie personnelle et leur vie professionnelle.",
+          "en": "The right to disconnect is enshrined in French law to enable employees to maintain a balance between their personal and working lives.",
+          "zh_tw": "教材的補充說明：離線權與工作生活平衡。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "visual_text_translated",
+      "text_status": "manually_reconstructed_from_source"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "b1-u09-v001",
+      "category": "Le travail et la santé",
+      "fr": "l’embauche",
+      "en": "hiring",
+      "zh_tw": "錄用",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u09-v002",
+      "category": "Le travail et la santé",
+      "fr": "l’entretien d’embauche",
+      "en": "job interview",
+      "zh_tw": "求職面試",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u09-v003",
+      "category": "Le travail et la santé",
+      "fr": "le poste",
+      "en": "position",
+      "zh_tw": "職位",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u09-v004",
+      "category": "Le travail et la santé",
+      "fr": "le/la collègue",
+      "en": "colleague",
+      "zh_tw": "同事",
+      "part_of_speech": "noun",
+      "gender": "m/f"
+    },
+    {
+      "id": "b1-u09-v005",
+      "category": "Le travail et la santé",
+      "fr": "le/la recruteur(-euse)",
+      "en": "recruiter",
+      "zh_tw": "招募者",
+      "part_of_speech": "noun",
+      "gender": "m/f"
+    },
+    {
+      "id": "b1-u09-v006",
+      "category": "Le travail et la santé",
+      "fr": "le chômage",
+      "en": "unemployment",
+      "zh_tw": "失業",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u09-v007",
+      "category": "Le travail et la santé",
+      "fr": "le parcours professionnel",
+      "en": "career path",
+      "zh_tw": "職涯經歷",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u09-v008",
+      "category": "Le travail et la santé",
+      "fr": "l’engagement associatif",
+      "en": "community involvement",
+      "zh_tw": "社團參與",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u09-v009",
+      "category": "Le travail et la santé",
+      "fr": "la déconnexion",
+      "en": "disconnection",
+      "zh_tw": "離線",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u09-v010",
+      "category": "Le travail et la santé",
+      "fr": "la surchauffe mentale",
+      "en": "mental overload",
+      "zh_tw": "心理過載",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u09-v011",
+      "category": "Le travail et la santé",
+      "fr": "la pause",
+      "en": "break",
+      "zh_tw": "休息",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u09-v012",
+      "category": "Le travail et la santé",
+      "fr": "le bien-être",
+      "en": "well-being",
+      "zh_tw": "身心健康",
+      "part_of_speech": "noun",
+      "gender": "m"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "b1-u09-e001",
+      "fr": "postuler à un poste",
+      "en": "to apply for a position",
+      "zh_tw": "申請職位",
+      "example": {
+        "fr": "Je souhaite postuler à ce poste.",
+        "en": "I would like to apply for this position.",
+        "zh_tw": "我想申請這個職位。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u09-e002",
+      "fr": "être prêt(e) à",
+      "en": "to be ready or willing to",
+      "zh_tw": "準備好、願意",
+      "example": {
+        "fr": "Je suis prête à déménager.",
+        "en": "I am willing to relocate.",
+        "zh_tw": "我願意搬遷。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u09-e003",
+      "fr": "prendre une pause",
+      "en": "to take a break",
+      "zh_tw": "休息一下",
+      "example": {
+        "fr": "Il est temps de prendre une pause.",
+        "en": "It is time to take a break.",
+        "zh_tw": "該休息一下了。"
+      },
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "communication": [
+    {
+      "id": "b1-u09-c01",
+      "function_fr": "Réaliser un entretien",
+      "function_zh_tw": "進行面試",
+      "patterns": [
+        {
+          "fr": "Pourquoi souhaitez-vous rejoindre notre équipe ?",
+          "en": "Why would you like to join our team?",
+          "zh_tw": "為什麼想加入我們團隊？"
+        }
+      ]
+    },
+    {
+      "id": "b1-u09-c02",
+      "function_fr": "Parler de son expérience professionnelle",
+      "function_zh_tw": "描述職涯經歷",
+      "patterns": [
+        {
+          "fr": "J’ai travaillé pendant deux ans dans ce secteur.",
+          "en": "I worked in this sector for two years.",
+          "zh_tw": "我在這個產業工作過兩年。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u09-c03",
+      "function_fr": "Décrire une initiative",
+      "function_zh_tw": "介紹倡議",
+      "patterns": [
+        {
+          "fr": "Cette initiative vise à améliorer le bien-être.",
+          "en": "This initiative aims to improve well-being.",
+          "zh_tw": "這個倡議旨在改善身心健康。"
+        }
+      ]
+    }
+  ]
+}

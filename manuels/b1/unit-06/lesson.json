@@ -1,0 +1,2712 @@
+{
+  "schema_version": "1.0.0",
+  "unit_id": "06",
+  "title_fr": "En route !",
+  "level": "B1",
+  "learning_objectives": [
+    "描述旅行",
+    "介紹優點",
+    "提醒資訊"
+  ],
+  "grammar": [
+    {
+      "id": "b1-u06-g01",
+      "title_fr": "Le plus-que-parfait et les temps du passé",
+      "title_en": "Pluperfect and past tenses",
+      "title_zh_tw": "愈過去式與過去時態",
+      "explanation_zh_tw": "更早已完成的動作以愈過去式表達；passé composé 敘述主事件，imparfait 補充背景。",
+      "rules": [
+        {
+          "pattern": "plus-que-parfait → événement antérieur",
+          "explanation_zh_tw": "更早已完成的動作以愈過去式表達；passé composé 敘述主事件，imparfait 補充背景。"
+        },
+        {
+          "pattern": "auxiliaire à l’imparfait + participe passé",
+          "explanation_zh_tw": "已完成的時間關係取決於敘事參考點，不一定是實際發生多久以前。"
+        },
+        {
+          "pattern": "avoir/être à l’imparfait + participe passé",
+          "explanation_zh_tw": "愈過去式的助動詞使用 avais、avais、avait、avions、aviez、avaient 或 étais、étais、était、étions、étiez、étaient。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Il faisait froid quand nous sommes arrivés ; il avait neigé la veille.",
+          "en": "It was cold when we arrived; it had snowed the day before.",
+          "zh_tw": "抵達時很冷，前一天已下雪。",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "faisait"
+            },
+            {
+              "kind": "structure",
+              "text": "sommes"
+            },
+            {
+              "kind": "form",
+              "text": "arrivés"
+            },
+            {
+              "kind": "structure",
+              "text": "avait"
+            },
+            {
+              "kind": "form",
+              "text": "neigé"
+            }
+          ]
+        },
+        {
+          "fr": "J’ai retrouvé le sac que j’avais perdu.",
+          "en": "I found the bag I had lost.",
+          "zh_tw": "我找回之前弄丟的包。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "avais"
+            },
+            {
+              "kind": "form",
+              "text": "perdu"
+            }
+          ]
+        },
+        {
+          "fr": "Elles étaient déjà parties quand nous avons appelé.",
+          "en": "They had already left when we called.",
+          "zh_tw": "我們打電話時，她們早已出發。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "étaient"
+            },
+            {
+              "kind": "form",
+              "text": "parties"
+            },
+            {
+              "kind": "structure",
+              "text": "avons"
+            },
+            {
+              "kind": "form",
+              "text": "appelé"
+            }
+          ]
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Quand je suis arrivé, il est déjà parti. (antériorité)",
+          "correct": "Quand je suis arrivé, il était déjà parti.",
+          "why_zh_tw": "更早動作以 plus-que-parfait 表示。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u06-g02",
+      "title_fr": "Les indicateurs de temps (2)",
+      "title_en": "Time expressions (2)",
+      "title_zh_tw": "時間指標（二）",
+      "explanation_zh_tw": "以現在說話的時間為基準：昨天、今天、明天。",
+      "rules": [
+        {
+          "pattern": "hier / aujourd’hui / demain",
+          "explanation_zh_tw": "以現在說話的時間為基準：昨天、今天、明天。"
+        },
+        {
+          "pattern": "la veille / ce jour-là / le lendemain",
+          "explanation_zh_tw": "以另一敘事時間為基準：前一天、那一天、隔天。"
+        },
+        {
+          "pattern": "la semaine dernière / la semaine précédente ; la semaine prochaine / la semaine suivante",
+          "explanation_zh_tw": "同理，區分現在與敘事基準。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Je suis rentrée hier.",
+          "en": "I came back yesterday.",
+          "zh_tw": "我昨天回來。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "hier"
+            }
+          ]
+        },
+        {
+          "fr": "Il est arrivé lundi. La veille, il était à Rome.",
+          "en": "He arrived on Monday. The day before, he was in Rome.",
+          "zh_tw": "他週一抵達，前一天在羅馬。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "lundi"
+            },
+            {
+              "kind": "structure",
+              "text": "La veille"
+            }
+          ]
+        },
+        {
+          "fr": "Elle partira demain ; elle reviendra la semaine suivante.",
+          "en": "She will leave tomorrow; she will return the following week.",
+          "zh_tw": "她明天離開，下一週回來。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "demain"
+            },
+            {
+              "kind": "structure",
+              "text": "la semaine suivante"
+            }
+          ]
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "En 2020, il a déménagé. Hier, il avait signé le contrat.",
+          "correct": "En 2020, il a déménagé. La veille, il avait signé le contrat.",
+          "why_zh_tw": "敘述 2020 的前一天用 la veille。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u06-g03",
+      "title_fr": "Les prépositions et adverbes de lieu",
+      "title_en": "Prepositions and adverbs of place",
+      "title_zh_tw": "地點介系詞與副詞",
+      "explanation_zh_tw": "城市用 à/de；陰性國名與母音開頭的陽性國名常用 en/de；陽性國名 au/du；複數 aux/des。",
+      "rules": [
+        {
+          "pattern": "à, en, au, aux / de, du, des",
+          "explanation_zh_tw": "城市用 à/de；陰性國名與母音開頭的陽性國名常用 en/de；陽性國名 au/du；複數 aux/des。"
+        },
+        {
+          "pattern": "dans, sur, sous, devant, derrière, entre, près de, loin de, à côté de",
+          "explanation_zh_tw": "描述位置關係；près de 等遇 le/les 要縮合。"
+        },
+        {
+          "pattern": "ici, là, là-bas, ailleurs, partout, nulle part",
+          "explanation_zh_tw": "地點副詞可獨立使用；ne… nulle part 表示哪裡都不。"
+        },
+        {
+          "pattern": "à / en / au / aux ; chez ; près de / loin de",
+          "explanation_zh_tw": "à 接城市、en 接陰性國名或母音開頭的陽性國名、au 接其他陽性國名、aux 接複數國名。chez 指某人的住處或職業場所。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Je vais au Canada et je reviens du Canada.",
+          "en": "I am going to Canada and coming back from Canada.",
+          "zh_tw": "我要去加拿大，再從加拿大回來。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "au"
+            },
+            {
+              "kind": "structure",
+              "text": "du"
+            }
+          ]
+        },
+        {
+          "fr": "Le musée se trouve près de la gare.",
+          "en": "The museum is near the station.",
+          "zh_tw": "博物館在車站附近。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "près de"
+            }
+          ]
+        },
+        {
+          "fr": "Nous avons marché le long de la rivière.",
+          "en": "We walked along the river.",
+          "zh_tw": "我們沿河走。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "le long de"
+            }
+          ]
+        },
+        {
+          "fr": "Nous allons au Canada, puis chez des amis à Montréal.",
+          "en": "We’re going to Canada, then to some friends’ place in Montreal.",
+          "zh_tw": "我們去加拿大，接著到蒙特婁的朋友家。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "au"
+            },
+            {
+              "kind": "structure",
+              "text": "chez"
+            },
+            {
+              "kind": "structure",
+              "text": "à"
+            }
+          ]
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Je vais à France.",
+          "correct": "Je vais en France.",
+          "why_zh_tw": "陰性國名目的地用 en。"
+        }
+      ]
+    }
+  ],
+  "readings": [
+    {
+      "id": "b1-u06-a",
+      "document_label": "A",
+      "title_fr": "Viens, je t’emmène !",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Voici la drôle d’histoire vraie d’une petite-fille qui enlève sa grand-mère centenaire d’un Ehpad1 pour l’emmener voir du pays. Elles vont parcourir 15 000 km à travers l’Europe... en camping-car. Roulez jeunesse ! « Ma grand-mère de 100 ans était en Ehpad depuis un an quand l’établissement nous a appelés », se souvient Fiona Lauriol. La jeune femme décide d’aller chercher « mémé » Dominique et de la ramener chez elle, en Vendée, pour s’occuper d’elle pendant ses derniers jours. « Finalement, nous avons passé trois ans, trois mois et trois semaines ensemble ! » Si on imagine que les deux femmes ont toujours été très proches et complices, on a tort. « Mais, très vite, on a commencé à partager et à s’apprivoiser un peu. Avant, ma mère s’était beaucoup occupée d’elle et je n’avais pas été très présente. J’ai toujours beaucoup voyagé et ma grand-mère ne comprenait pas trop mon style de vie. (...) Grâce à nos soins, en six mois, elle allait déjà mieux. J’ai alors eu l’idée de l’emmener en camping-car parcourir un peu le monde. » La mamie est ravie de ce projet. « Notre premier essai devait durer quarante jours. Nous avons dû nous arrêter avant à cause d’une chute. Mais à peine étions-nous rentrées qu’elle a demandé à repartir ! »",
+          "en": "Here is the amusing true story of a granddaughter who takes her hundred-year-old grandmother out of a residential care home to show her the world. They are going to travel 15,000 kilometres across Europe… in a camper van. Off we go! “My 100-year-old grandmother had been in a care home for a year when the establishment called us,” Fiona Lauriol recalls. The young woman decided to fetch Grandma Dominique and take her back to her home in Vendée to care for her during her final days. “In the end, we spent three years, three months and three weeks together!” If we imagine that the two women had always been very close and understood each other well, we are mistaken. “But very quickly, we began to share things and get to know each other. Before that, my mother had looked after her a great deal and I had not been very present. I had always travelled a lot and my grandmother did not really understand my lifestyle. (…) Thanks to our care, in six months she was already doing better. I then had the idea of taking her around the world a little in a camper van.” Grandma was delighted with the plan. “Our first attempt was supposed to last forty days. We had to stop early because of a fall. But we had barely returned when she asked to set off again!”",
+          "zh_tw": "百歲祖母與孫女的真實旅行故事。 孫女接祖母回家照顧，健康改善後一起旅行。à peine… que＝才剛……就……。"
+        },
+        {
+          "fr": "En tout, les deux femmes vont partir quatre fois et parcourir ensemble près de 15 000 km à travers l’Europe en camping-car. Leur deuxième voyage les emmène en Espagne, sur les routes ibériques où Dominique fêtera ses 102 ans dans le parc naturel de Cabo de Gata. « C’était émouvant et réjouissant. Elle avait attrapé le virus du voyage. Elle m’a dit : “On part où tu veux du moment qu’on est ensemble”. Elle n’avait jamais beaucoup voyagé et elle a compris pourquoi j’aimais tant cela. » Ensemble, elles vont contempler des paysages à couper le souffle, prendre des chemins de traverse3 vers les mines d’or de Rodalquilar, manger des churros... Mémé revit. Le troisième voyage emmène le duo sur les chemins de Saint-Jacques-de-Compostelle. C’est le quatrième périple, au printemps 2020, qui leur réservera le plus de surprises.",
+          "en": "In all, the two women will set off four times and travel nearly 15,000 kilometres across Europe together in a camper van. Their second trip takes them to Spain, along Iberian roads, where Dominique celebrates her 102nd birthday in Cabo de Gata Natural Park. “It was moving and joyful. She had caught the travel bug. She told me, ‘We can go wherever you want as long as we’re together.’ She had never travelled much and understood why I loved it so much.” Together they admire breathtaking landscapes, take side roads to the gold mines of Rodalquilar and eat churros… Grandma comes back to life. The third trip takes the duo along the routes of the Camino de Santiago. The fourth journey, in spring 2020, will bring them the most surprises.",
+          "zh_tw": "四趟旅行使祖母重新感受生活的樂趣。du moment que＝只要。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread",
+      "pairs": [
+        [
+          "Voici la drôle d’histoire vraie d’une petite-fille qui enlève sa grand-mère centenaire d’un Ehpad1 pour l’emmener voir du pays. Elles vont parcourir 15 000 km à travers l’Europe... en camping-car. Roulez jeunesse ! « Ma grand-mère de 100 ans était en Ehpad depuis un an quand l’établissement nous a appelés », se souvient Fiona Lauriol. La jeune femme décide d’aller chercher « mémé » Dominique et de la ramener chez elle, en Vendée, pour s’occuper d’elle pendant ses derniers jours. « Finalement, nous avons passé trois ans, trois mois et trois semaines ensemble ! » Si on imagine que les deux femmes ont toujours été très proches et complices, on a tort. « Mais, très vite, on a commencé à partager et à s’apprivoiser un peu. Avant, ma mère s’était beaucoup occupée d’elle et je n’avais pas été très présente. J’ai toujours beaucoup voyagé et ma grand-mère ne comprenait pas trop mon style de vie. (...) Grâce à nos soins, en six mois, elle allait déjà mieux. J’ai alors eu l’idée de l’emmener en camping-car parcourir un peu le monde. » La mamie est ravie de ce projet. « Notre premier essai devait durer quarante jours. Nous avons dû nous arrêter avant à cause d’une chute. Mais à peine étions-nous rentrées qu’elle a demandé à repartir ! »",
+          "Here is the amusing true story of a granddaughter who takes her hundred-year-old grandmother out of a residential care home to show her the world. They are going to travel 15,000 kilometres across Europe… in a camper van. Off we go! “My 100-year-old grandmother had been in a care home for a year when the establishment called us,” Fiona Lauriol recalls. The young woman decided to fetch Grandma Dominique and take her back to her home in Vendée to care for her during her final days. “In the end, we spent three years, three months and three weeks together!” If we imagine that the two women had always been very close and understood each other well, we are mistaken. “But very quickly, we began to share things and get to know each other. Before that, my mother had looked after her a great deal and I had not been very present. I had always travelled a lot and my grandmother did not really understand my lifestyle. (…) Thanks to our care, in six months she was already doing better. I then had the idea of taking her around the world a little in a camper van.” Grandma was delighted with the plan. “Our first attempt was supposed to last forty days. We had to stop early because of a fall. But we had barely returned when she asked to set off again!”"
+        ],
+        [
+          "En tout, les deux femmes vont partir quatre fois et parcourir ensemble près de 15 000 km à travers l’Europe en camping-car. Leur deuxième voyage les emmène en Espagne, sur les routes ibériques où Dominique fêtera ses 102 ans dans le parc naturel de Cabo de Gata. « C’était émouvant et réjouissant. Elle avait attrapé le virus du voyage. Elle m’a dit : “On part où tu veux du moment qu’on est ensemble”. Elle n’avait jamais beaucoup voyagé et elle a compris pourquoi j’aimais tant cela. » Ensemble, elles vont contempler des paysages à couper le souffle, prendre des chemins de traverse3 vers les mines d’or de Rodalquilar, manger des churros... Mémé revit. Le troisième voyage emmène le duo sur les chemins de Saint-Jacques-de-Compostelle. C’est le quatrième périple, au printemps 2020, qui leur réservera le plus de surprises.",
+          "In all, the two women will set off four times and travel nearly 15,000 kilometres across Europe together in a camper van. Their second trip takes them to Spain, along Iberian roads, where Dominique celebrates her 102nd birthday in Cabo de Gata Natural Park. “It was moving and joyful. She had caught the travel bug. She told me, ‘We can go wherever you want as long as we’re together.’ She had never travelled much and understood why I loved it so much.” Together they admire breathtaking landscapes, take side roads to the gold mines of Rodalquilar and eat churros… Grandma comes back to life. The third trip takes the duo along the routes of the Camino de Santiago. The fourth journey, in spring 2020, will bring them the most surprises."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Voici la drôle d’histoire vraie d’une petite-fille qui enlève sa grand-mère centenaire d’un Ehpad1 pour l’emmener voir du pays. ",
+            "Here is the amusing true story of a granddaughter who takes her hundred-year-old grandmother out of a residential care home to show her the world. "
+          ],
+          [
+            "Elles vont parcourir 15 000 km à travers l’Europe... en camping-car. ",
+            "They are going to travel 15,000 kilometres across Europe… in a camper van. "
+          ],
+          [
+            "Roulez jeunesse ! ",
+            "Off we go! "
+          ],
+          [
+            "« Ma grand-mère de 100 ans était en Ehpad depuis un an quand l’établissement nous a appelés », se souvient Fiona Lauriol. ",
+            "“My 100-year-old grandmother had been in a care home for a year when the establishment called us,” Fiona Lauriol recalls. "
+          ],
+          [
+            "La jeune femme décide d’aller chercher « mémé » Dominique et de la ramener chez elle, en Vendée, pour s’occuper d’elle pendant ses derniers jours. ",
+            "The young woman decided to fetch Grandma Dominique and take her back to her home in Vendée to care for her during her final days. "
+          ],
+          [
+            "« Finalement, nous avons passé trois ans, trois mois et trois semaines ensemble ! » ",
+            "“In the end, we spent three years, three months and three weeks together!” "
+          ],
+          [
+            "Si on imagine que les deux femmes ont toujours été très proches et complices, on a tort. ",
+            "If we imagine that the two women had always been very close and understood each other well, we are mistaken. "
+          ],
+          [
+            "« Mais, très vite, on a commencé à partager et à s’apprivoiser un peu. ",
+            "“But very quickly, we began to share things and get to know each other. "
+          ],
+          [
+            "Avant, ma mère s’était beaucoup occupée d’elle et je n’avais pas été très présente. ",
+            "Before that, my mother had looked after her a great deal and I had not been very present. "
+          ],
+          [
+            "J’ai toujours beaucoup voyagé et ma grand-mère ne comprenait pas trop mon style de vie. (...) Grâce à nos soins, en six mois, elle allait déjà mieux. ",
+            "I had always travelled a lot and my grandmother did not really understand my lifestyle. (…) Thanks to our care, in six months she was already doing better. "
+          ],
+          [
+            "J’ai alors eu l’idée de l’emmener en camping-car parcourir un peu le monde. » ",
+            "I then had the idea of taking her around the world a little in a camper van.” "
+          ],
+          [
+            "La mamie est ravie de ce projet. ",
+            "Grandma was delighted with the plan. "
+          ],
+          [
+            "« Notre premier essai devait durer quarante jours. ",
+            "“Our first attempt was supposed to last forty days. "
+          ],
+          [
+            "Nous avons dû nous arrêter avant à cause d’une chute. ",
+            "We had to stop early because of a fall. "
+          ],
+          [
+            "Mais à peine étions-nous rentrées qu’elle a demandé à repartir ! »",
+            "But we had barely returned when she asked to set off again!”"
+          ]
+        ],
+        [
+          [
+            "En tout, les deux femmes vont partir quatre fois et parcourir ensemble près de 15 000 km à travers l’Europe en camping-car. ",
+            "In all, the two women will set off four times and travel nearly 15,000 kilometres across Europe together in a camper van. "
+          ],
+          [
+            "Leur deuxième voyage les emmène en Espagne, sur les routes ibériques où Dominique fêtera ses 102 ans dans le parc naturel de Cabo de Gata. ",
+            "Their second trip takes them to Spain, along Iberian roads, where Dominique celebrates her 102nd birthday in Cabo de Gata Natural Park. "
+          ],
+          [
+            "« C’était émouvant et réjouissant. ",
+            "“It was moving and joyful. "
+          ],
+          [
+            "Elle avait attrapé le virus du voyage. ",
+            "She had caught the travel bug. "
+          ],
+          [
+            "Elle m’a dit : “On part où tu veux du moment qu’on est ensemble”. ",
+            "She told me, ‘We can go wherever you want as long as we’re together.’ "
+          ],
+          [
+            "Elle n’avait jamais beaucoup voyagé et elle a compris pourquoi j’aimais tant cela. » ",
+            "She had never travelled much and understood why I loved it so much.” "
+          ],
+          [
+            "Ensemble, elles vont contempler des paysages à couper le souffle, prendre des chemins de traverse3 vers les mines d’or de Rodalquilar, manger des churros... ",
+            "Together they admire breathtaking landscapes, take side roads to the gold mines of Rodalquilar and eat churros… "
+          ],
+          [
+            "Mémé revit. ",
+            "Grandma comes back to life. "
+          ],
+          [
+            "Le troisième voyage emmène le duo sur les chemins de Saint-Jacques-de-Compostelle. ",
+            "The third trip takes the duo along the routes of the Camino de Santiago. "
+          ],
+          [
+            "C’est le quatrième périple, au printemps 2020, qui leur réservera le plus de surprises.",
+            "The fourth journey, in spring 2020, will bring them the most surprises."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u06-b",
+      "document_label": "B",
+      "title_fr": "Le voyage en famille, c’est mémorable !",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Générique : C’est déjà demain. Le magazine de la famille. Tous les jours sur France Bleu. Frédérique Le Teurnier.",
+          "en": "Générique : It's Already Tomorrow. The family magazine. Every day on France Bleu. Frédérique Le Teurnier.",
+          "zh_tw": "Générique : France Bleu 家庭節目開場。",
+          "speaker": "Générique"
+        },
+        {
+          "fr": "Frédérique Le Teurnier : Le voyage en famille est la chose la plus belle et la plus forte à offrir à ses enfants. C’est ce que nous dit notre invitée Caroline Krauze, la créatrice du blog voyagefamily.com qui nous accompagne jusqu’à 16 h 00. Et on voudrait savoir si vous aussi vous partagez cette idée, si vous avez envie d’emmener vos enfants vers d’autres cultures, d’autres endroits pour des moments d’exception. On vous attend : 0810 055 056. C’est le numéro qu’a composé Marise qui nous appelle depuis le Lot-et-Garonne. Bonjour Marise !",
+          "en": "Frédérique Le Teurnier : Family travel is the most beautiful and powerful thing you can offer your children. That's what our guest Caroline Krauze, founder of the blog voyagefamily.com, who is with us until 4 p.m., tells us. We'd like to know whether you share this idea too, whether you want to take your children to other cultures and places for exceptional moments. We're waiting for you: 0810 055 056. That's the number Marise dialed, calling us from Lot-et-Garonne. Hello, Marise!",
+          "zh_tw": "Frédérique Le Teurnier : 主持人邀聽眾討論親子旅行，認識不同文化、共創特殊回憶。",
+          "speaker": "Frédérique Le Teurnier"
+        },
+        {
+          "fr": "Marise : Bonjour ! Donc voilà je vous appelais parce que j’ai un merveilleux souvenir de voyage que j’ai fait il y a quelques années de ça avec ma fille qui était âgée de 11 ans et quelques mois. Donc, on a pris l’avion donc à Paris par une agence. On a fait un circuit en Turquie de quinze jours. Donc, on est arrivées à Istanbul. Après, on a pris un bus et on a remonté. On a fait tout le tour de la Turquie. (...) On s’arrêtait dans les endroits différents. Et là c’était vraiment un dépaysement total. (...) Et on a terminé le voyage à Istanbul. Et le guide, je lui avais dit, enfin il avait demandé s’il y avait des événements particuliers. Donc, moi je lui avais dit que ma fille elle fêtait ses 12 ans le lendemain. Donc, il y a eu un grand repas dans une salle immense avec des gens de différents pays. Vous voyez ?",
+          "en": "Marise : Hello! I'm calling because I have a wonderful memory of a trip I took several years ago with my daughter, who was eleven and a few months old. We took a plane from Paris through a travel agency. We went on a fifteen-day tour of Turkey. We arrived in Istanbul. Then we took a bus and went north. We toured all around Turkey. (...) We stopped in different places. It was truly a complete change of scenery. (...) We ended the trip in Istanbul. The guide had asked whether there were any special occasions. So I'd told him my daughter was celebrating her twelfth birthday the next day. There was a big meal in an enormous room with people from different countries. You see?",
+          "zh_tw": "Marise : 她與即將滿12歲的女兒參加土耳其15天旅行團，告訴導遊女兒生日，最後在伊斯坦堡與各國旅客共進晚餐。",
+          "speaker": "Marise"
+        },
+        {
+          "fr": "Frédérique Le Teurnier : Oui.",
+          "en": "Frédérique Le Teurnier : Yes.",
+          "zh_tw": "Frédérique Le Teurnier : 是的。",
+          "speaker": "Frédérique Le Teurnier"
+        },
+        {
+          "fr": "Marise : Et ils lui ont souhaité son anniversaire pour ses 12 ans. Et ils lui ont chanté en différentes langues « Bon anniversaire ». Voilà.",
+          "en": "Marise : And they wished her a happy twelfth birthday. They sang Happy Birthday to her in different languages. That's it.",
+          "zh_tw": "Marise : 大家用不同語言為她唱生日歌。",
+          "speaker": "Marise"
+        },
+        {
+          "fr": "Frédérique Le Teurnier : Et Marise, je peux vous demander quel âge elle a votre fille aujourd’hui ?",
+          "en": "Frédérique Le Teurnier : And Marise, may I ask how old your daughter is today?",
+          "zh_tw": "Frédérique Le Teurnier : 你女兒現在幾歲？",
+          "speaker": "Frédérique Le Teurnier"
+        },
+        {
+          "fr": "Marise : Aujourd’hui elle a 37 ans.",
+          "en": "Marise : She's 37 today.",
+          "zh_tw": "Marise : 現在37歲。",
+          "speaker": "Marise"
+        },
+        {
+          "fr": "Frédérique Le Teurnier : Et elle s’en souvient bien de ce voyage ? Ça l’a marquée ?",
+          "en": "Frédérique Le Teurnier : And does she remember that trip well? Did it leave an impression on her?",
+          "zh_tw": "Frédérique Le Teurnier : 她還記得那次旅行嗎？有留下深刻印象嗎？",
+          "speaker": "Frédérique Le Teurnier"
+        },
+        {
+          "fr": "Marise : Elle se souvient de tout ! Et d’ailleurs avec son mari maintenant ce sont des accros de voyages ! (...)",
+          "en": "Marise : She remembers everything! And now she and her husband are travel addicts! (...)",
+          "zh_tw": "Marise : 她全都記得，現在夫妻倆都熱愛旅行。",
+          "speaker": "Marise"
+        },
+        {
+          "fr": "Frédérique Le Teurnier : Quel beau souvenir ! J’ai envie de faire réagir Caroline Krauze qui est avec nous, qui est notre invitée cet après-midi. On l’entend, des années après, la fille de Marise se souvient de ces moments. Est-ce que vous pensez que ça a pu, comme nous dit Marise, lui donner le goût et l’envie de voyager plus tard, une fois adulte ?",
+          "en": "Frédérique Le Teurnier : What a lovely memory! I'd like to hear Caroline Krauze's reaction, our guest this afternoon. We hear that years later, Marise's daughter remembers those moments. Do you think it could have given her, as Marise tells us, a taste and desire for traveling later in adulthood?",
+          "zh_tw": "Frédérique Le Teurnier : 親子旅行是否讓孩子成年後更熱愛旅行？",
+          "speaker": "Frédérique Le Teurnier"
+        },
+        {
+          "fr": "Caroline Krauze : C’est sûr ! Enfin, moi c’est vraiment ce que je crois. (...) Je pense vraiment que de partir ensemble, et de montrer à nos enfants comment nous on voit le monde, comment on se comporte avec les étrangers, comment on se comporte face à l’inconnu, comment on se comporte face à la différence. Tout ça, c’est des choses qu’on inculque, qu’on transmet à nos enfants. (France Bleu, 11/04/2022)",
+          "en": "Caroline Krauze : Absolutely! Well, that's really what I believe. (...) I really think that going away together and showing our children how we see the world, how we behave with foreigners, how we deal with the unknown and with differences, all these things are things we instill in and pass on to our children. (France Bleu, 11 April 2022)",
+          "zh_tw": "Caroline Krauze : 一起旅行能示範如何面對陌生文化、未知及差異，將價值觀傳承給孩子。",
+          "speaker": "Caroline Krauze"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread",
+      "pairs": [
+        [
+          "Générique : C’est déjà demain. Le magazine de la famille. Tous les jours sur France Bleu. Frédérique Le Teurnier.",
+          "Générique : It's Already Tomorrow. The family magazine. Every day on France Bleu. Frédérique Le Teurnier."
+        ],
+        [
+          "Frédérique Le Teurnier : Le voyage en famille est la chose la plus belle et la plus forte à offrir à ses enfants. C’est ce que nous dit notre invitée Caroline Krauze, la créatrice du blog voyagefamily.com qui nous accompagne jusqu’à 16 h 00. Et on voudrait savoir si vous aussi vous partagez cette idée, si vous avez envie d’emmener vos enfants vers d’autres cultures, d’autres endroits pour des moments d’exception. On vous attend : 0810 055 056. C’est le numéro qu’a composé Marise qui nous appelle depuis le Lot-et-Garonne. Bonjour Marise !",
+          "Frédérique Le Teurnier : Family travel is the most beautiful and powerful thing you can offer your children. That's what our guest Caroline Krauze, founder of the blog voyagefamily.com, who is with us until 4 p.m., tells us. We'd like to know whether you share this idea too, whether you want to take your children to other cultures and places for exceptional moments. We're waiting for you: 0810 055 056. That's the number Marise dialed, calling us from Lot-et-Garonne. Hello, Marise!"
+        ],
+        [
+          "Marise : Bonjour ! Donc voilà je vous appelais parce que j’ai un merveilleux souvenir de voyage que j’ai fait il y a quelques années de ça avec ma fille qui était âgée de 11 ans et quelques mois. Donc, on a pris l’avion donc à Paris par une agence. On a fait un circuit en Turquie de quinze jours. Donc, on est arrivées à Istanbul. Après, on a pris un bus et on a remonté. On a fait tout le tour de la Turquie. (...) On s’arrêtait dans les endroits différents. Et là c’était vraiment un dépaysement total. (...) Et on a terminé le voyage à Istanbul. Et le guide, je lui avais dit, enfin il avait demandé s’il y avait des événements particuliers. Donc, moi je lui avais dit que ma fille elle fêtait ses 12 ans le lendemain. Donc, il y a eu un grand repas dans une salle immense avec des gens de différents pays. Vous voyez ?",
+          "Marise : Hello! I'm calling because I have a wonderful memory of a trip I took several years ago with my daughter, who was eleven and a few months old. We took a plane from Paris through a travel agency. We went on a fifteen-day tour of Turkey. We arrived in Istanbul. Then we took a bus and went north. We toured all around Turkey. (...) We stopped in different places. It was truly a complete change of scenery. (...) We ended the trip in Istanbul. The guide had asked whether there were any special occasions. So I'd told him my daughter was celebrating her twelfth birthday the next day. There was a big meal in an enormous room with people from different countries. You see?"
+        ],
+        [
+          "Frédérique Le Teurnier : Oui.",
+          "Frédérique Le Teurnier : Yes."
+        ],
+        [
+          "Marise : Et ils lui ont souhaité son anniversaire pour ses 12 ans. Et ils lui ont chanté en différentes langues « Bon anniversaire ». Voilà.",
+          "Marise : And they wished her a happy twelfth birthday. They sang Happy Birthday to her in different languages. That's it."
+        ],
+        [
+          "Frédérique Le Teurnier : Et Marise, je peux vous demander quel âge elle a votre fille aujourd’hui ?",
+          "Frédérique Le Teurnier : And Marise, may I ask how old your daughter is today?"
+        ],
+        [
+          "Marise : Aujourd’hui elle a 37 ans.",
+          "Marise : She's 37 today."
+        ],
+        [
+          "Frédérique Le Teurnier : Et elle s’en souvient bien de ce voyage ? Ça l’a marquée ?",
+          "Frédérique Le Teurnier : And does she remember that trip well? Did it leave an impression on her?"
+        ],
+        [
+          "Marise : Elle se souvient de tout ! Et d’ailleurs avec son mari maintenant ce sont des accros de voyages ! (...)",
+          "Marise : She remembers everything! And now she and her husband are travel addicts! (...)"
+        ],
+        [
+          "Frédérique Le Teurnier : Quel beau souvenir ! J’ai envie de faire réagir Caroline Krauze qui est avec nous, qui est notre invitée cet après-midi. On l’entend, des années après, la fille de Marise se souvient de ces moments. Est-ce que vous pensez que ça a pu, comme nous dit Marise, lui donner le goût et l’envie de voyager plus tard, une fois adulte ?",
+          "Frédérique Le Teurnier : What a lovely memory! I'd like to hear Caroline Krauze's reaction, our guest this afternoon. We hear that years later, Marise's daughter remembers those moments. Do you think it could have given her, as Marise tells us, a taste and desire for traveling later in adulthood?"
+        ],
+        [
+          "Caroline Krauze : C’est sûr ! Enfin, moi c’est vraiment ce que je crois. (...) Je pense vraiment que de partir ensemble, et de montrer à nos enfants comment nous on voit le monde, comment on se comporte avec les étrangers, comment on se comporte face à l’inconnu, comment on se comporte face à la différence. Tout ça, c’est des choses qu’on inculque, qu’on transmet à nos enfants. (France Bleu, 11/04/2022)",
+          "Caroline Krauze : Absolutely! Well, that's really what I believe. (...) I really think that going away together and showing our children how we see the world, how we behave with foreigners, how we deal with the unknown and with differences, all these things are things we instill in and pass on to our children. (France Bleu, 11 April 2022)"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Générique : C’est déjà demain. ",
+            "Générique : It's Already Tomorrow. "
+          ],
+          [
+            "Le magazine de la famille. ",
+            "The family magazine. "
+          ],
+          [
+            "Tous les jours sur France Bleu. ",
+            "Every day on France Bleu. "
+          ],
+          [
+            "Frédérique Le Teurnier.",
+            "Frédérique Le Teurnier."
+          ]
+        ],
+        [
+          [
+            "Frédérique Le Teurnier : Le voyage en famille est la chose la plus belle et la plus forte à offrir à ses enfants. ",
+            "Frédérique Le Teurnier : Family travel is the most beautiful and powerful thing you can offer your children. "
+          ],
+          [
+            "C’est ce que nous dit notre invitée Caroline Krauze, la créatrice du blog voyagefamily.com qui nous accompagne jusqu’à 16 h 00. ",
+            "That's what our guest Caroline Krauze, founder of the blog voyagefamily.com, who is with us until 4 p.m., tells us. "
+          ],
+          [
+            "Et on voudrait savoir si vous aussi vous partagez cette idée, si vous avez envie d’emmener vos enfants vers d’autres cultures, d’autres endroits pour des moments d’exception. ",
+            "We'd like to know whether you share this idea too, whether you want to take your children to other cultures and places for exceptional moments. "
+          ],
+          [
+            "On vous attend : 0810 055 056. ",
+            "We're waiting for you: 0810 055 056. "
+          ],
+          [
+            "C’est le numéro qu’a composé Marise qui nous appelle depuis le Lot-et-Garonne. ",
+            "That's the number Marise dialed, calling us from Lot-et-Garonne. "
+          ],
+          [
+            "Bonjour Marise !",
+            "Hello, Marise!"
+          ]
+        ],
+        [
+          [
+            "Marise : Bonjour ! ",
+            "Marise : Hello! "
+          ],
+          [
+            "Donc voilà je vous appelais parce que j’ai un merveilleux souvenir de voyage que j’ai fait il y a quelques années de ça avec ma fille qui était âgée de 11 ans et quelques mois. ",
+            "I'm calling because I have a wonderful memory of a trip I took several years ago with my daughter, who was eleven and a few months old. "
+          ],
+          [
+            "Donc, on a pris l’avion donc à Paris par une agence. ",
+            "We took a plane from Paris through a travel agency. "
+          ],
+          [
+            "On a fait un circuit en Turquie de quinze jours. ",
+            "We went on a fifteen-day tour of Turkey. "
+          ],
+          [
+            "Donc, on est arrivées à Istanbul. ",
+            "We arrived in Istanbul. "
+          ],
+          [
+            "Après, on a pris un bus et on a remonté. ",
+            "Then we took a bus and went north. "
+          ],
+          [
+            "On a fait tout le tour de la Turquie. (...) On s’arrêtait dans les endroits différents. ",
+            "We toured all around Turkey. (...) We stopped in different places. "
+          ],
+          [
+            "Et là c’était vraiment un dépaysement total. (...) Et on a terminé le voyage à Istanbul. ",
+            "It was truly a complete change of scenery. (...) We ended the trip in Istanbul. "
+          ],
+          [
+            "Et le guide, je lui avais dit, enfin il avait demandé s’il y avait des événements particuliers. ",
+            "The guide had asked whether there were any special occasions. "
+          ],
+          [
+            "Donc, moi je lui avais dit que ma fille elle fêtait ses 12 ans le lendemain. ",
+            "So I'd told him my daughter was celebrating her twelfth birthday the next day. "
+          ],
+          [
+            "Donc, il y a eu un grand repas dans une salle immense avec des gens de différents pays. ",
+            "There was a big meal in an enormous room with people from different countries. "
+          ],
+          [
+            "Vous voyez ?",
+            "You see?"
+          ]
+        ],
+        [
+          [
+            "Frédérique Le Teurnier : Oui.",
+            "Frédérique Le Teurnier : Yes."
+          ]
+        ],
+        [
+          [
+            "Marise : Et ils lui ont souhaité son anniversaire pour ses 12 ans. ",
+            "Marise : And they wished her a happy twelfth birthday. "
+          ],
+          [
+            "Et ils lui ont chanté en différentes langues « Bon anniversaire ». ",
+            "They sang Happy Birthday to her in different languages. "
+          ],
+          [
+            "Voilà.",
+            "That's it."
+          ]
+        ],
+        [
+          [
+            "Frédérique Le Teurnier : Et Marise, je peux vous demander quel âge elle a votre fille aujourd’hui ?",
+            "Frédérique Le Teurnier : And Marise, may I ask how old your daughter is today?"
+          ]
+        ],
+        [
+          [
+            "Marise : Aujourd’hui elle a 37 ans.",
+            "Marise : She's 37 today."
+          ]
+        ],
+        [
+          [
+            "Frédérique Le Teurnier : Et elle s’en souvient bien de ce voyage ? ",
+            "Frédérique Le Teurnier : And does she remember that trip well? "
+          ],
+          [
+            "Ça l’a marquée ?",
+            "Did it leave an impression on her?"
+          ]
+        ],
+        [
+          [
+            "Marise : Elle se souvient de tout ! ",
+            "Marise : She remembers everything! "
+          ],
+          [
+            "Et d’ailleurs avec son mari maintenant ce sont des accros de voyages ! (...)",
+            "And now she and her husband are travel addicts! (...)"
+          ]
+        ],
+        [
+          [
+            "Frédérique Le Teurnier : Quel beau souvenir ! ",
+            "Frédérique Le Teurnier : What a lovely memory! "
+          ],
+          [
+            "J’ai envie de faire réagir Caroline Krauze qui est avec nous, qui est notre invitée cet après-midi. ",
+            "I'd like to hear Caroline Krauze's reaction, our guest this afternoon. "
+          ],
+          [
+            "On l’entend, des années après, la fille de Marise se souvient de ces moments. ",
+            "We hear that years later, Marise's daughter remembers those moments. "
+          ],
+          [
+            "Est-ce que vous pensez que ça a pu, comme nous dit Marise, lui donner le goût et l’envie de voyager plus tard, une fois adulte ?",
+            "Do you think it could have given her, as Marise tells us, a taste and desire for traveling later in adulthood?"
+          ]
+        ],
+        [
+          [
+            "Caroline Krauze : C’est sûr ! ",
+            "Caroline Krauze : Absolutely! "
+          ],
+          [
+            "Enfin, moi c’est vraiment ce que je crois. (...) Je pense vraiment que de partir ensemble, et de montrer à nos enfants comment nous on voit le monde, comment on se comporte avec les étrangers, comment on se comporte face à l’inconnu, comment on se comporte face à la différence. ",
+            "Well, that's really what I believe. (...) I really think that going away together and showing our children how we see the world, how we behave with foreigners, how we deal with the unknown and with differences, "
+          ],
+          [
+            "Tout ça, c’est des choses qu’on inculque, qu’on transmet à nos enfants. (France Bleu, 11/04/2022)",
+            "all these things are things we instill in and pass on to our children. (France Bleu, 11 April 2022)"
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Générique",
+          "Frédérique Le Teurnier",
+          "Marise",
+          "Caroline Krauze"
+        ],
+        "en": [
+          "Générique",
+          "Frédérique Le Teurnier",
+          "Marise",
+          "Caroline Krauze"
+        ]
+      }
+    },
+    {
+      "id": "b1-u06-c",
+      "document_label": "C",
+      "title_fr": "Retour de vacances",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Moi, je suis rentré de vacances ; j’étais dans une colo, et c’était très bien. Quand nous sommes arrivés à la gare avec le train, il y avait tous les papas et toutes les mamans qui nous attendaient.",
+          "en": "I came back from my holidays; I had been at a summer camp, and it was great. When our train arrived at the station, all the dads and mums were there waiting for us.",
+          "zh_tw": "孩子從夏令營搭火車回來，父母在車站等候。"
+        },
+        {
+          "fr": "C’était terrible : tout le monde criait, il y en avait qui pleuraient parce qu’ils n’avaient pas encore retrouvé leurs mamans et leurs papas, d’autres qui les avaient retrouvés, les chefs d’équipe qui nous accompagnaient sifflaient pour que nous restions en rang, les employés de la gare sifflaient pour que les chefs d’équipe ne sifflent plus, ils avaient peur qu’ils fassent partir les trains, et puis j’ai vu mon papa et ma maman, et là, ça a été chouette comme je ne peux pas vous dire.",
+          "en": "It was dreadful: everyone was shouting, some were crying because they had not found their mums and dads yet, others had found them, the group leaders accompanying us were whistling to keep us in line, and the station staff were whistling to make the leaders stop whistling because they were afraid they would make the trains leave. Then I saw my dad and mum, and it was so wonderful I cannot tell you how much.",
+          "zh_tw": "車站一片混亂；未完成過去式描寫背景，愈過去式表示此前發生的事。"
+        },
+        {
+          "fr": "J’ai sauté dans les bras de ma maman, et puis dans ceux de mon papa, et on s’est embrassés, et ils m’ont dit que j’avais grandi, que j’étais tout brun, et maman avait les yeux mouillés et papa il rigolait doucement en faisant « hé hé » et il me passait sa main sur les cheveux, moi j’ai commencé à leur raconter mes vacances, et nous sommes partis de la gare, et papa a perdu ma valise.",
+          "en": "I jumped into my mum’s arms and then my dad’s, and we kissed each other, and they told me I had grown and was very tanned. Mum’s eyes were wet and Dad was chuckling softly, going “heh heh”, and running his hand over my hair. I started telling them about my holidays, and we left the station, and Dad lost my suitcase.",
+          "zh_tw": "一家團聚的溫馨場景以爸爸弄丟行李的幽默結尾。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "main_text_translated_not_fully_proofread",
+      "text_status": "reviewed_main_text_not_line_verified",
+      "pairs": [
+        [
+          "Moi, je suis rentré de vacances ; j’étais dans une colo, et c’était très bien. Quand nous sommes arrivés à la gare avec le train, il y avait tous les papas et toutes les mamans qui nous attendaient.",
+          "I came back from my holidays; I had been at a summer camp, and it was great. When our train arrived at the station, all the dads and mums were there waiting for us."
+        ],
+        [
+          "C’était terrible : tout le monde criait, il y en avait qui pleuraient parce qu’ils n’avaient pas encore retrouvé leurs mamans et leurs papas, d’autres qui les avaient retrouvés, les chefs d’équipe qui nous accompagnaient sifflaient pour que nous restions en rang, les employés de la gare sifflaient pour que les chefs d’équipe ne sifflent plus, ils avaient peur qu’ils fassent partir les trains, et puis j’ai vu mon papa et ma maman, et là, ça a été chouette comme je ne peux pas vous dire.",
+          "It was dreadful: everyone was shouting, some were crying because they had not found their mums and dads yet, others had found them, the group leaders accompanying us were whistling to keep us in line, and the station staff were whistling to make the leaders stop whistling because they were afraid they would make the trains leave. Then I saw my dad and mum, and it was so wonderful I cannot tell you how much."
+        ],
+        [
+          "J’ai sauté dans les bras de ma maman, et puis dans ceux de mon papa, et on s’est embrassés, et ils m’ont dit que j’avais grandi, que j’étais tout brun, et maman avait les yeux mouillés et papa il rigolait doucement en faisant « hé hé » et il me passait sa main sur les cheveux, moi j’ai commencé à leur raconter mes vacances, et nous sommes partis de la gare, et papa a perdu ma valise.",
+          "I jumped into my mum’s arms and then my dad’s, and we kissed each other, and they told me I had grown and was very tanned. Mum’s eyes were wet and Dad was chuckling softly, going “heh heh”, and running his hand over my hair. I started telling them about my holidays, and we left the station, and Dad lost my suitcase."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Moi, je suis rentré de vacances ; ",
+            "I came back from my holidays; "
+          ],
+          [
+            "j’étais dans une colo, et c’était très bien. ",
+            "I had been at a summer camp, and it was great. "
+          ],
+          [
+            "Quand nous sommes arrivés à la gare avec le train, il y avait tous les papas et toutes les mamans qui nous attendaient.",
+            "When our train arrived at the station, all the dads and mums were there waiting for us."
+          ]
+        ],
+        [
+          [
+            "C’était terrible : tout le monde criait, ",
+            "It was dreadful: everyone was shouting, "
+          ],
+          [
+            "il y en avait qui pleuraient parce qu’ils n’avaient pas encore retrouvé leurs mamans et leurs papas, ",
+            "some were crying because they had not found their mums and dads yet, "
+          ],
+          [
+            "d’autres qui les avaient retrouvés, ",
+            "others had found them, "
+          ],
+          [
+            "les chefs d’équipe qui nous accompagnaient sifflaient pour que nous restions en rang, ",
+            "the group leaders accompanying us were whistling to keep us in line, "
+          ],
+          [
+            "les employés de la gare sifflaient pour que les chefs d’équipe ne sifflent plus, ils avaient peur qu’ils fassent partir les trains, ",
+            "and the station staff were whistling to make the leaders stop whistling because they were afraid they would make the trains leave. "
+          ],
+          [
+            "et puis j’ai vu mon papa et ma maman, et là, ça a été chouette comme je ne peux pas vous dire.",
+            "Then I saw my dad and mum, and it was so wonderful I cannot tell you how much."
+          ]
+        ],
+        [
+          [
+            "J’ai sauté dans les bras de ma maman, et puis dans ceux de mon papa, et on s’est embrassés, et ils m’ont dit que j’avais grandi, que j’étais tout brun, ",
+            "I jumped into my mum’s arms and then my dad’s, and we kissed each other, and they told me I had grown and was very tanned. "
+          ],
+          [
+            "et maman avait les yeux mouillés et papa il rigolait doucement en faisant « hé hé » et il me passait sa main sur les cheveux, ",
+            "Mum’s eyes were wet and Dad was chuckling softly, going “heh heh”, and running his hand over my hair. "
+          ],
+          [
+            "moi j’ai commencé à leur raconter mes vacances, et nous sommes partis de la gare, et papa a perdu ma valise.",
+            "I started telling them about my holidays, and we left the station, and Dad lost my suitcase."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u06-d",
+      "document_label": "D",
+      "title_fr": "Du projet au voyage",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Marie et Arnaud Epagneau-Comte, tous deux 28 ans, ont quitté leur job pour marcher pendant une année de Dijon jusqu’à Istanbul, en Turquie. « En faisant le chemin de Saint-Jacques-de-Compostelle en 2018, on est tombés amoureux de la marche. (...) De là est née notre envie d’aller plus loin et de marcher plus longtemps. Deux ans plus tard, on a arrêté notre choix sur Istanbul comme destination finale, en traversant toute l’Europe de l’Est. La préparation de notre voyage s’est intensifiée six mois avant le grand départ. Il a fallu établir notre itinéraire, acheter du matériel de qualité (tente, duvet, matelas, etc.), se remettre en forme pour prévenir le risque de blessures. Pour faire ce voyage, nous avons mis 15 000 euros de côté. Un tiers de notre budget est passé dans l’équipement. On a choisi de voyager en bivouac et avec une certaine autonomie, c’est pourquoi le poste du matériel est si important.",
+          "en": "Marie and Arnaud Epagneau-Comte, both aged 28, left their jobs to walk for a year from Dijon to Istanbul, Turkey. “While walking the Camino de Santiago in 2018, we fell in love with walking. (…) That is where our desire to go further and walk for longer came from. Two years later, we settled on Istanbul as our final destination, crossing all of Eastern Europe. Our travel preparations intensified six months before the big departure. We had to establish our itinerary, buy quality equipment (tent, sleeping bag, mattress and so on) and get back into shape to prevent injuries. To make the trip, we put 15,000 euros aside. One third of our budget went on equipment. We chose to travel by camping outdoors and with a degree of autonomy, which is why the equipment expense is so significant.",
+          "zh_tw": "兩人辭職進行長距離徒步旅行，預先規劃路線、裝備與預算。"
+        },
+        {
+          "fr": "Mais, au jour le jour, on ne dépense pas beaucoup. Une fois tous les 36 du mois*, on prend un hôtel ou une pension. Il nous arrive aussi de demander l’hospitalité. C’est arrivé en Allemagne l’été dernier, au moment des inondations. Jusqu’ici on a marché 2 600 km sur les 4 500 km que l’on doit parcourir pour rejoindre Istanbul. Au début du voyage, ça faisait huit ans qu’on était ensemble, on s’était mariés l’année précédente, on savait que notre couple était prêt pour cette aventure. »",
+          "en": "But on a day-to-day basis, we do not spend much. Once in a blue moon, we stay in a hotel or guesthouse. Sometimes we also ask for hospitality. That happened in Germany last summer during the floods. So far we have walked 2,600 of the 4,500 kilometres we need to cover to reach Istanbul. At the beginning of the trip, we had been together for eight years, had married the previous year and knew our relationship was ready for this adventure.”",
+          "zh_tw": "日常花費不高，偶爾住旅館或請人收留；愈過去式表示出發前已結婚。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread",
+      "pairs": [
+        [
+          "Marie et Arnaud Epagneau-Comte, tous deux 28 ans, ont quitté leur job pour marcher pendant une année de Dijon jusqu’à Istanbul, en Turquie. « En faisant le chemin de Saint-Jacques-de-Compostelle en 2018, on est tombés amoureux de la marche. (...) De là est née notre envie d’aller plus loin et de marcher plus longtemps. Deux ans plus tard, on a arrêté notre choix sur Istanbul comme destination finale, en traversant toute l’Europe de l’Est. La préparation de notre voyage s’est intensifiée six mois avant le grand départ. Il a fallu établir notre itinéraire, acheter du matériel de qualité (tente, duvet, matelas, etc.), se remettre en forme pour prévenir le risque de blessures. Pour faire ce voyage, nous avons mis 15 000 euros de côté. Un tiers de notre budget est passé dans l’équipement. On a choisi de voyager en bivouac et avec une certaine autonomie, c’est pourquoi le poste du matériel est si important.",
+          "Marie and Arnaud Epagneau-Comte, both aged 28, left their jobs to walk for a year from Dijon to Istanbul, Turkey. “While walking the Camino de Santiago in 2018, we fell in love with walking. (…) That is where our desire to go further and walk for longer came from. Two years later, we settled on Istanbul as our final destination, crossing all of Eastern Europe. Our travel preparations intensified six months before the big departure. We had to establish our itinerary, buy quality equipment (tent, sleeping bag, mattress and so on) and get back into shape to prevent injuries. To make the trip, we put 15,000 euros aside. One third of our budget went on equipment. We chose to travel by camping outdoors and with a degree of autonomy, which is why the equipment expense is so significant."
+        ],
+        [
+          "Mais, au jour le jour, on ne dépense pas beaucoup. Une fois tous les 36 du mois*, on prend un hôtel ou une pension. Il nous arrive aussi de demander l’hospitalité. C’est arrivé en Allemagne l’été dernier, au moment des inondations. Jusqu’ici on a marché 2 600 km sur les 4 500 km que l’on doit parcourir pour rejoindre Istanbul. Au début du voyage, ça faisait huit ans qu’on était ensemble, on s’était mariés l’année précédente, on savait que notre couple était prêt pour cette aventure. »",
+          "But on a day-to-day basis, we do not spend much. Once in a blue moon, we stay in a hotel or guesthouse. Sometimes we also ask for hospitality. That happened in Germany last summer during the floods. So far we have walked 2,600 of the 4,500 kilometres we need to cover to reach Istanbul. At the beginning of the trip, we had been together for eight years, had married the previous year and knew our relationship was ready for this adventure.”"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Marie et Arnaud Epagneau-Comte, tous deux 28 ans, ont quitté leur job pour marcher pendant une année de Dijon jusqu’à Istanbul, en Turquie. ",
+            "Marie and Arnaud Epagneau-Comte, both aged 28, left their jobs to walk for a year from Dijon to Istanbul, Turkey. "
+          ],
+          [
+            "« En faisant le chemin de Saint-Jacques-de-Compostelle en 2018, on est tombés amoureux de la marche. (...) De là est née notre envie d’aller plus loin et de marcher plus longtemps. ",
+            "“While walking the Camino de Santiago in 2018, we fell in love with walking. (…) That is where our desire to go further and walk for longer came from. "
+          ],
+          [
+            "Deux ans plus tard, on a arrêté notre choix sur Istanbul comme destination finale, en traversant toute l’Europe de l’Est. ",
+            "Two years later, we settled on Istanbul as our final destination, crossing all of Eastern Europe. "
+          ],
+          [
+            "La préparation de notre voyage s’est intensifiée six mois avant le grand départ. ",
+            "Our travel preparations intensified six months before the big departure. "
+          ],
+          [
+            "Il a fallu établir notre itinéraire, acheter du matériel de qualité (tente, duvet, matelas, etc.), se remettre en forme pour prévenir le risque de blessures. ",
+            "We had to establish our itinerary, buy quality equipment (tent, sleeping bag, mattress and so on) and get back into shape to prevent injuries. "
+          ],
+          [
+            "Pour faire ce voyage, nous avons mis 15 000 euros de côté. ",
+            "To make the trip, we put 15,000 euros aside. "
+          ],
+          [
+            "Un tiers de notre budget est passé dans l’équipement. ",
+            "One third of our budget went on equipment. "
+          ],
+          [
+            "On a choisi de voyager en bivouac et avec une certaine autonomie, c’est pourquoi le poste du matériel est si important.",
+            "We chose to travel by camping outdoors and with a degree of autonomy, which is why the equipment expense is so significant."
+          ]
+        ],
+        [
+          [
+            "Mais, au jour le jour, on ne dépense pas beaucoup. ",
+            "But on a day-to-day basis, we do not spend much. "
+          ],
+          [
+            "Une fois tous les 36 du mois*, on prend un hôtel ou une pension. ",
+            "Once in a blue moon, we stay in a hotel or guesthouse. "
+          ],
+          [
+            "Il nous arrive aussi de demander l’hospitalité. ",
+            "Sometimes we also ask for hospitality. "
+          ],
+          [
+            "C’est arrivé en Allemagne l’été dernier, au moment des inondations. ",
+            "That happened in Germany last summer during the floods. "
+          ],
+          [
+            "Jusqu’ici on a marché 2 600 km sur les 4 500 km que l’on doit parcourir pour rejoindre Istanbul. ",
+            "So far we have walked 2,600 of the 4,500 kilometres we need to cover to reach Istanbul. "
+          ],
+          [
+            "Au début du voyage, ça faisait huit ans qu’on était ensemble, on s’était mariés l’année précédente, on savait que notre couple était prêt pour cette aventure. »",
+            "At the beginning of the trip, we had been together for eight years, had married the previous year and knew our relationship was ready for this adventure.”"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u06-e",
+      "document_label": "E",
+      "title_fr": "Trésors africains sur Insta",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Instagram lance la campagne Visa to Africa, qui met en scène dix créateurs de contenus pour promouvoir le voyage en Afrique. Instagram lance aujourd’hui Visa To Africa, une campagne qui tire avantage du pouvoir des plateformes sociales pour mettre en lumière les trésors touristiques africains. L’initiative vise à encourager la reprise économique grâce au secteur du tourisme, tout en mettant en lumière les formidables attraits du continent africain. Dix créateurs venus du Sénégal, de la Côte d’Ivoire, du Cameroun, de la République Démocratique du Congo et de la diaspora vont grâce à leurs contenus, embarquer le public dans un voyage virtuel à travers les paysages inexplorés et les cultures méconnues d’Afrique francophone. Il s’agit de Sandy Abena, Lee Litumbe, Nader Fakhry, Nkeng Stephens, Chouchou Mpacko, Travel with Ziggy, Cheikh Moustapha, Mariam N’Diaye, Laëtitia Kandolo, mais également de Peintre Obou qui a assuré la conception d’un filtre Instagram dédié. Pour Elcia Grandcourt, Directrice du Département Régional Afrique à l’Organisation Mondiale du Tourisme, « les nouvelles technologies de l’information, en particulier Facebook et Instagram, ont contribué à populariser certains attraits touristiques et culturels de notre continent, l’Afrique, par le phénomène des selfies, des stories et des challenges parfois partagés des centaines de fois. À l’OMT, nous sommes extrêmement encouragés par cette énergie et ce nouvel élan pour montrer la diversité de l’Afrique à un public mondial. » www.afrimag.net, 17 décembre 2021",
+          "en": "Instagram launches the Visa to Africa campaign, featuring ten content creators to promote travel in Africa. Instagram is launching Visa to Africa today, a campaign that uses the power of social platforms to highlight African tourism treasures. The initiative aims to encourage economic recovery through tourism while showcasing the African continent’s wonderful attractions. Ten creators from Senegal, Côte d’Ivoire, Cameroon, the Democratic Republic of the Congo and the diaspora will, through their content, take the public on a virtual journey through unexplored landscapes and little-known cultures of French-speaking Africa. They are Sandy Abena, Lee Litumbe, Nader Fakhry, Nkeng Stephens, Chouchou Mpacko, Travel with Ziggy, Cheikh Moustapha, Mariam N’Diaye, Laëtitia Kandolo, and Peintre Obou, who designed a dedicated Instagram filter. According to Elcia Grandcourt, Director of the Regional Department for Africa at the World Tourism Organization, “New information technologies, especially Facebook and Instagram, have helped popularise certain tourist and cultural attractions of our continent, Africa, through selfies, stories and challenges sometimes shared hundreds of times. At the UNWTO, we are extremely encouraged by this energy and renewed momentum to show Africa’s diversity to a global audience.” Afrimag, 17 December 2021.",
+          "zh_tw": "透過創作者及社群媒體宣傳非洲觀光文化，以促進旅遊業復甦。mettre en lumière＝突顯。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread",
+      "pairs": [
+        [
+          "Instagram lance la campagne Visa to Africa, qui met en scène dix créateurs de contenus pour promouvoir le voyage en Afrique. Instagram lance aujourd’hui Visa To Africa, une campagne qui tire avantage du pouvoir des plateformes sociales pour mettre en lumière les trésors touristiques africains. L’initiative vise à encourager la reprise économique grâce au secteur du tourisme, tout en mettant en lumière les formidables attraits du continent africain. Dix créateurs venus du Sénégal, de la Côte d’Ivoire, du Cameroun, de la République Démocratique du Congo et de la diaspora vont grâce à leurs contenus, embarquer le public dans un voyage virtuel à travers les paysages inexplorés et les cultures méconnues d’Afrique francophone. Il s’agit de Sandy Abena, Lee Litumbe, Nader Fakhry, Nkeng Stephens, Chouchou Mpacko, Travel with Ziggy, Cheikh Moustapha, Mariam N’Diaye, Laëtitia Kandolo, mais également de Peintre Obou qui a assuré la conception d’un filtre Instagram dédié. Pour Elcia Grandcourt, Directrice du Département Régional Afrique à l’Organisation Mondiale du Tourisme, « les nouvelles technologies de l’information, en particulier Facebook et Instagram, ont contribué à populariser certains attraits touristiques et culturels de notre continent, l’Afrique, par le phénomène des selfies, des stories et des challenges parfois partagés des centaines de fois. À l’OMT, nous sommes extrêmement encouragés par cette énergie et ce nouvel élan pour montrer la diversité de l’Afrique à un public mondial. » www.afrimag.net, 17 décembre 2021",
+          "Instagram launches the Visa to Africa campaign, featuring ten content creators to promote travel in Africa. Instagram is launching Visa to Africa today, a campaign that uses the power of social platforms to highlight African tourism treasures. The initiative aims to encourage economic recovery through tourism while showcasing the African continent’s wonderful attractions. Ten creators from Senegal, Côte d’Ivoire, Cameroon, the Democratic Republic of the Congo and the diaspora will, through their content, take the public on a virtual journey through unexplored landscapes and little-known cultures of French-speaking Africa. They are Sandy Abena, Lee Litumbe, Nader Fakhry, Nkeng Stephens, Chouchou Mpacko, Travel with Ziggy, Cheikh Moustapha, Mariam N’Diaye, Laëtitia Kandolo, and Peintre Obou, who designed a dedicated Instagram filter. According to Elcia Grandcourt, Director of the Regional Department for Africa at the World Tourism Organization, “New information technologies, especially Facebook and Instagram, have helped popularise certain tourist and cultural attractions of our continent, Africa, through selfies, stories and challenges sometimes shared hundreds of times. At the UNWTO, we are extremely encouraged by this energy and renewed momentum to show Africa’s diversity to a global audience.” Afrimag, 17 December 2021."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Instagram lance la campagne Visa to Africa, qui met en scène dix créateurs de contenus pour promouvoir le voyage en Afrique. ",
+            "Instagram launches the Visa to Africa campaign, featuring ten content creators to promote travel in Africa. "
+          ],
+          [
+            "Instagram lance aujourd’hui Visa To Africa, une campagne qui tire avantage du pouvoir des plateformes sociales pour mettre en lumière les trésors touristiques africains. ",
+            "Instagram is launching Visa to Africa today, a campaign that uses the power of social platforms to highlight African tourism treasures. "
+          ],
+          [
+            "L’initiative vise à encourager la reprise économique grâce au secteur du tourisme, tout en mettant en lumière les formidables attraits du continent africain. ",
+            "The initiative aims to encourage economic recovery through tourism while showcasing the African continent’s wonderful attractions. "
+          ],
+          [
+            "Dix créateurs venus du Sénégal, de la Côte d’Ivoire, du Cameroun, de la République Démocratique du Congo et de la diaspora vont grâce à leurs contenus, embarquer le public dans un voyage virtuel à travers les paysages inexplorés et les cultures méconnues d’Afrique francophone. ",
+            "Ten creators from Senegal, Côte d’Ivoire, Cameroon, the Democratic Republic of the Congo and the diaspora will, through their content, take the public on a virtual journey through unexplored landscapes and little-known cultures of French-speaking Africa. "
+          ],
+          [
+            "Il s’agit de Sandy Abena, Lee Litumbe, Nader Fakhry, Nkeng Stephens, Chouchou Mpacko, Travel with Ziggy, Cheikh Moustapha, Mariam N’Diaye, Laëtitia Kandolo, mais également de Peintre Obou qui a assuré la conception d’un filtre Instagram dédié. ",
+            "They are Sandy Abena, Lee Litumbe, Nader Fakhry, Nkeng Stephens, Chouchou Mpacko, Travel with Ziggy, Cheikh Moustapha, Mariam N’Diaye, Laëtitia Kandolo, and Peintre Obou, who designed a dedicated Instagram filter. "
+          ],
+          [
+            "Pour Elcia Grandcourt, Directrice du Département Régional Afrique à l’Organisation Mondiale du Tourisme, « les nouvelles technologies de l’information, en particulier Facebook et Instagram, ont contribué à populariser certains attraits touristiques et culturels de notre continent, l’Afrique, par le phénomène des selfies, des stories et des challenges parfois partagés des centaines de fois. ",
+            "According to Elcia Grandcourt, Director of the Regional Department for Africa at the World Tourism Organization, “New information technologies, especially Facebook and Instagram, have helped popularise certain tourist and cultural attractions of our continent, Africa, through selfies, stories and challenges sometimes shared hundreds of times. "
+          ],
+          [
+            "À l’OMT, nous sommes extrêmement encouragés par cette énergie et ce nouvel élan pour montrer la diversité de l’Afrique à un public mondial. » ",
+            "At the UNWTO, we are extremely encouraged by this energy and renewed momentum to show Africa’s diversity to a global audience.” "
+          ],
+          [
+            "www.afrimag.net, 17 décembre 2021",
+            "Afrimag, 17 December 2021."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u06-f",
+      "document_label": "F",
+      "title_fr": "Chouchou nous emmène au Cameroun !",
+      "type": "video_transcript",
+      "segments": [
+        {
+          "fr": "Alors, ma passion pour le tourisme n’a pas été calculée. Vraiment pas du tout. Je me suis retrouvée il y a neuf ans à tout simplement commencer à admirer la beauté de mon pays. Et j’ai commencé à voyager. De fil en aiguille, la passion est venue. Et elle n’est jamais partie. Elle n’a pas cessé. Je suis Chouchou Mpacko, créatrice de contenus vidéos tourisme, et je vis au Cameroun. Le Cameroun est un pays situé en Afrique centrale. Il compte dix régions et s’articule autour de quatre grandes aires culturelles : l’aire culturelle soudano-sahélienne, Sawa, Grassfield et Fang-Béti-Boulou. Voyager au Cameroun est une très très belle aventure, où chaque voyage revient en fait à écrire une nouvelle page de sa propre vie, de sa propre histoire. Parce que le Cameroun, comme on l’appelle communément « l’Afrique en miniature » regroupe différents climats et paysages d’Afrique. Concernant le tourisme gastronomique, le Cameroun a l’une des plus belles diversités culinaires. Vous pouvez arriver dans ce pays, et manger pratiquement un plat différent par jour, et ce pendant toute une année. Je ne suis pas la seule traveller du Cameroun. Nous sommes assez nombreux. Et parce que je ne travaille pas seule, je m’entoure de beaucoup de personnes. Et c’était important pour nous justement d’avoir un canal d’expression, nous les travellers. Et c’est là que l’opportunité Instagram est arrivée dans le côté marketing du tourisme au Cameroun. Parce que nous avons pu justement bénéficier de la visibilité qu’Instagram nous donnait. Moi, par exemple, c’est grâce à Instagram que j’ai vraiment développé le côté tourisme local, tourisme domestique au Cameroun. Je parcours les différentes régions selon mes envies. Ensuite, je me suis spécialisée en tourisme durable, c’est-à-dire le tourisme qui relève de l’écoresponsabilité, du respect des cultures, du respect des héritages et de l’environnement. (...) Avec le développement justement du marketing digital, on arrive à montrer des endroits souvent méconnus, mais très beaux. Et on continue avec plaisir d’être ces courroies de transmission des valeurs touristiques, des valeurs marketing, des régions que l’on peut justement visiter au Cameroun. C’est Chouchou Mpacko pour Visa to Africa by Instagram. Chouchou Mpacko, 2021",
+          "en": "Well, my passion for tourism wasn't planned. Really not at all. Nine years ago I simply found myself beginning to admire the beauty of my country. And I started traveling. One thing led to another and the passion came. It has never left me. It hasn't stopped. I'm Chouchou Mpacko, a tourism video content creator, and I live in Cameroon. Cameroon is a country in Central Africa. It has ten regions and is organized around four major cultural areas: the Sudano-Sahelian, Sawa, Grassfield and Fang-Béti-Boulou cultural areas. Traveling in Cameroon is a really, really beautiful adventure, where every trip amounts to writing a new page in your own life, your own story. Because Cameroon, commonly called “Africa in miniature,” brings together different African climates and landscapes. As for culinary tourism, Cameroon has one of the richest culinary diversities. You can arrive in this country and eat practically a different dish each day for a whole year. I'm not Cameroon's only traveler. There are quite a few of us. And because I don't work alone, I surround myself with many people. It was important for us travelers to have a channel for expressing ourselves. That's where the Instagram opportunity came in on the tourism marketing side in Cameroon. Because we were able to benefit from the visibility Instagram gave us. For example, it's thanks to Instagram that I really developed local, domestic tourism in Cameroon. I travel through different regions according to my wishes. Then I specialized in sustainable tourism, meaning tourism based on environmental responsibility, respect for cultures, heritage and the environment. (...) With the development of digital marketing, we manage to show often little-known but very beautiful places. And we happily continue to be those links that transmit the tourism and marketing values of the regions one can visit in Cameroon. This is Chouchou Mpacko for Visa to Africa by Instagram. (Chouchou Mpacko, 2021)",
+          "zh_tw": "她從欣賞祖國美景開始旅行，成為喀麥隆觀光影音創作者。喀麥隆有多元氣候、文化與飲食，被稱為非洲縮影；Instagram 幫助在地觀光曝光，她後來專注尊重文化、傳承及環境的永續旅行。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread",
+      "pairs": [
+        [
+          "Alors, ma passion pour le tourisme n’a pas été calculée. Vraiment pas du tout. Je me suis retrouvée il y a neuf ans à tout simplement commencer à admirer la beauté de mon pays. Et j’ai commencé à voyager. De fil en aiguille, la passion est venue. Et elle n’est jamais partie. Elle n’a pas cessé. Je suis Chouchou Mpacko, créatrice de contenus vidéos tourisme, et je vis au Cameroun. Le Cameroun est un pays situé en Afrique centrale. Il compte dix régions et s’articule autour de quatre grandes aires culturelles : l’aire culturelle soudano-sahélienne, Sawa, Grassfield et Fang-Béti-Boulou. Voyager au Cameroun est une très très belle aventure, où chaque voyage revient en fait à écrire une nouvelle page de sa propre vie, de sa propre histoire. Parce que le Cameroun, comme on l’appelle communément « l’Afrique en miniature » regroupe différents climats et paysages d’Afrique. Concernant le tourisme gastronomique, le Cameroun a l’une des plus belles diversités culinaires. Vous pouvez arriver dans ce pays, et manger pratiquement un plat différent par jour, et ce pendant toute une année. Je ne suis pas la seule traveller du Cameroun. Nous sommes assez nombreux. Et parce que je ne travaille pas seule, je m’entoure de beaucoup de personnes. Et c’était important pour nous justement d’avoir un canal d’expression, nous les travellers. Et c’est là que l’opportunité Instagram est arrivée dans le côté marketing du tourisme au Cameroun. Parce que nous avons pu justement bénéficier de la visibilité qu’Instagram nous donnait. Moi, par exemple, c’est grâce à Instagram que j’ai vraiment développé le côté tourisme local, tourisme domestique au Cameroun. Je parcours les différentes régions selon mes envies. Ensuite, je me suis spécialisée en tourisme durable, c’est-à-dire le tourisme qui relève de l’écoresponsabilité, du respect des cultures, du respect des héritages et de l’environnement. (...) Avec le développement justement du marketing digital, on arrive à montrer des endroits souvent méconnus, mais très beaux. Et on continue avec plaisir d’être ces courroies de transmission des valeurs touristiques, des valeurs marketing, des régions que l’on peut justement visiter au Cameroun. C’est Chouchou Mpacko pour Visa to Africa by Instagram. Chouchou Mpacko, 2021",
+          "Well, my passion for tourism wasn't planned. Really not at all. Nine years ago I simply found myself beginning to admire the beauty of my country. And I started traveling. One thing led to another and the passion came. It has never left me. It hasn't stopped. I'm Chouchou Mpacko, a tourism video content creator, and I live in Cameroon. Cameroon is a country in Central Africa. It has ten regions and is organized around four major cultural areas: the Sudano-Sahelian, Sawa, Grassfield and Fang-Béti-Boulou cultural areas. Traveling in Cameroon is a really, really beautiful adventure, where every trip amounts to writing a new page in your own life, your own story. Because Cameroon, commonly called “Africa in miniature,” brings together different African climates and landscapes. As for culinary tourism, Cameroon has one of the richest culinary diversities. You can arrive in this country and eat practically a different dish each day for a whole year. I'm not Cameroon's only traveler. There are quite a few of us. And because I don't work alone, I surround myself with many people. It was important for us travelers to have a channel for expressing ourselves. That's where the Instagram opportunity came in on the tourism marketing side in Cameroon. Because we were able to benefit from the visibility Instagram gave us. For example, it's thanks to Instagram that I really developed local, domestic tourism in Cameroon. I travel through different regions according to my wishes. Then I specialized in sustainable tourism, meaning tourism based on environmental responsibility, respect for cultures, heritage and the environment. (...) With the development of digital marketing, we manage to show often little-known but very beautiful places. And we happily continue to be those links that transmit the tourism and marketing values of the regions one can visit in Cameroon. This is Chouchou Mpacko for Visa to Africa by Instagram. (Chouchou Mpacko, 2021)"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Alors, ma passion pour le tourisme n’a pas été calculée. ",
+            "Well, my passion for tourism wasn't planned. "
+          ],
+          [
+            "Vraiment pas du tout. ",
+            "Really not at all. "
+          ],
+          [
+            "Je me suis retrouvée il y a neuf ans à tout simplement commencer à admirer la beauté de mon pays. ",
+            "Nine years ago I simply found myself beginning to admire the beauty of my country. "
+          ],
+          [
+            "Et j’ai commencé à voyager. ",
+            "And I started traveling. "
+          ],
+          [
+            "De fil en aiguille, la passion est venue. ",
+            "One thing led to another and the passion came. "
+          ],
+          [
+            "Et elle n’est jamais partie. ",
+            "It has never left me. "
+          ],
+          [
+            "Elle n’a pas cessé. ",
+            "It hasn't stopped. "
+          ],
+          [
+            "Je suis Chouchou Mpacko, créatrice de contenus vidéos tourisme, et je vis au Cameroun. ",
+            "I'm Chouchou Mpacko, a tourism video content creator, and I live in Cameroon. "
+          ],
+          [
+            "Le Cameroun est un pays situé en Afrique centrale. ",
+            "Cameroon is a country in Central Africa. "
+          ],
+          [
+            "Il compte dix régions et s’articule autour de quatre grandes aires culturelles : l’aire culturelle soudano-sahélienne, Sawa, Grassfield et Fang-Béti-Boulou. ",
+            "It has ten regions and is organized around four major cultural areas: the Sudano-Sahelian, Sawa, Grassfield and Fang-Béti-Boulou cultural areas. "
+          ],
+          [
+            "Voyager au Cameroun est une très très belle aventure, où chaque voyage revient en fait à écrire une nouvelle page de sa propre vie, de sa propre histoire. ",
+            "Traveling in Cameroon is a really, really beautiful adventure, where every trip amounts to writing a new page in your own life, your own story. "
+          ],
+          [
+            "Parce que le Cameroun, comme on l’appelle communément « l’Afrique en miniature » regroupe différents climats et paysages d’Afrique. ",
+            "Because Cameroon, commonly called “Africa in miniature,” brings together different African climates and landscapes. "
+          ],
+          [
+            "Concernant le tourisme gastronomique, le Cameroun a l’une des plus belles diversités culinaires. ",
+            "As for culinary tourism, Cameroon has one of the richest culinary diversities. "
+          ],
+          [
+            "Vous pouvez arriver dans ce pays, et manger pratiquement un plat différent par jour, et ce pendant toute une année. ",
+            "You can arrive in this country and eat practically a different dish each day for a whole year. "
+          ],
+          [
+            "Je ne suis pas la seule traveller du Cameroun. ",
+            "I'm not Cameroon's only traveler. "
+          ],
+          [
+            "Nous sommes assez nombreux. ",
+            "There are quite a few of us. "
+          ],
+          [
+            "Et parce que je ne travaille pas seule, je m’entoure de beaucoup de personnes. ",
+            "And because I don't work alone, I surround myself with many people. "
+          ],
+          [
+            "Et c’était important pour nous justement d’avoir un canal d’expression, nous les travellers. ",
+            "It was important for us travelers to have a channel for expressing ourselves. "
+          ],
+          [
+            "Et c’est là que l’opportunité Instagram est arrivée dans le côté marketing du tourisme au Cameroun. ",
+            "That's where the Instagram opportunity came in on the tourism marketing side in Cameroon. "
+          ],
+          [
+            "Parce que nous avons pu justement bénéficier de la visibilité qu’Instagram nous donnait. ",
+            "Because we were able to benefit from the visibility Instagram gave us. "
+          ],
+          [
+            "Moi, par exemple, c’est grâce à Instagram que j’ai vraiment développé le côté tourisme local, tourisme domestique au Cameroun. ",
+            "For example, it's thanks to Instagram that I really developed local, domestic tourism in Cameroon. "
+          ],
+          [
+            "Je parcours les différentes régions selon mes envies. ",
+            "I travel through different regions according to my wishes. "
+          ],
+          [
+            "Ensuite, je me suis spécialisée en tourisme durable, c’est-à-dire le tourisme qui relève de l’écoresponsabilité, du respect des cultures, du respect des héritages et de l’environnement. (...) Avec le développement justement du marketing digital, on arrive à montrer des endroits souvent méconnus, mais très beaux. ",
+            "Then I specialized in sustainable tourism, meaning tourism based on environmental responsibility, respect for cultures, heritage and the environment. (...) With the development of digital marketing, we manage to show often little-known but very beautiful places. "
+          ],
+          [
+            "Et on continue avec plaisir d’être ces courroies de transmission des valeurs touristiques, des valeurs marketing, des régions que l’on peut justement visiter au Cameroun. ",
+            "And we happily continue to be those links that transmit the tourism and marketing values of the regions one can visit in Cameroon. "
+          ],
+          [
+            "C’est Chouchou Mpacko pour Visa to Africa by Instagram. ",
+            "This is Chouchou Mpacko for Visa to Africa by Instagram. "
+          ],
+          [
+            "Chouchou Mpacko, 2021",
+            "(Chouchou Mpacko, 2021)"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u06-g",
+      "document_label": "G",
+      "title_fr": "Le tour du monde en train",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Marina Mielczarek : Thibault Constant, bonjour !",
+          "en": "Marina Mielczarek : Hello, Thibault Constant!",
+          "zh_tw": "Marina Mielczarek : 你好！",
+          "speaker": "Marina Mielczarek"
+        },
+        {
+          "fr": "Thibault Constant : Bonjour !",
+          "en": "Thibault Constant : Hello!",
+          "zh_tw": "Thibault Constant : 你好！",
+          "speaker": "Thibault Constant"
+        },
+        {
+          "fr": "Marina Mielczarek : Alors, vous êtes...on peut dire « influenceur » ou « blogueur » sur les trains internationaux ?",
+          "en": "Marina Mielczarek : So you're... can we say an influencer or blogger about international trains?",
+          "zh_tw": "Marina Mielczarek : 你是國際鐵路的網紅或部落客嗎？",
+          "speaker": "Marina Mielczarek"
+        },
+        {
+          "fr": "Thibault Constant : « Youtubeur » aussi on peut dire.",
+          "en": "Thibault Constant : You can say YouTuber too.",
+          "zh_tw": "Thibault Constant : 也可以說是 YouTuber。",
+          "speaker": "Thibault Constant"
+        },
+        {
+          "fr": "Marina Mielczarek : Vous venez d’écrire un ouvrage. On vous voit dans tous les trains du monde, dont un en Afrique, au Maroc, entre Casablanca. Racontez-nous !",
+          "en": "Marina Mielczarek : You've just written a book. We see you on trains all over the world, including one in Africa, in Morocco, between Casablanca... Tell us about it!",
+          "zh_tw": "Marina Mielczarek : 他出版了新書，請他分享摩洛哥鐵路經驗。（原文地點句未完。）",
+          "speaker": "Marina Mielczarek"
+        },
+        {
+          "fr": "Thibault Constant : Il y en a plusieurs au Maroc. Il y a le « Al Boraq », qui est le nouveau TGV marocain, qui a été fabriqué en France d’ailleurs. Et puis après, on a les trains qui s’appellent « Al Atlas », donc qui traversent le Maroc de long en large, des anciens trains français. On passe à travers le désert et c’est juste incroyable.",
+          "en": "Thibault Constant : There are several in Morocco. There's Al Boraq, the new Moroccan high-speed train, which was manufactured in France, by the way. And then there are the trains called Al Atlas, which cross Morocco from end to end; they're old French trains. You go through the desert and it's just incredible.",
+          "zh_tw": "Thibault Constant : 摩洛哥有法國製造的高鐵 Al Boraq，也有橫越國土、穿過沙漠的 Al Atlas。",
+          "speaker": "Thibault Constant"
+        },
+        {
+          "fr": "Marina Mielczarek : Dans un pays comme le Maroc, on voit que les gares sont modernes, les trains... Voilà, vous opinez du chef.",
+          "en": "Marina Mielczarek : In a country like Morocco, we see that the stations are modern, the trains... Yes, you're nodding.",
+          "zh_tw": "Marina Mielczarek : 摩洛哥車站與列車很現代化，你也點頭認同。",
+          "speaker": "Marina Mielczarek"
+        },
+        {
+          "fr": "Thibault Constant : Alors, le Maroc a une politique qui est très tournée vers le ferroviaire. Leurs gares sont très belles sur les grosses gares : Marrakech, Tanger ou Casablanca. Et leur infrastructure aussi est très très belle. Je vois leurs rails, leurs caténaires, il y a eu de l’investissement. On voit qu’ils pensent au train.",
+          "en": "Thibault Constant : Well, Morocco has a policy that's very focused on rail. Their stations are very beautiful, the major stations in Marrakech, Tangier or Casablanca. And their infrastructure is also very, very good. When I look at their tracks and overhead lines, there's been investment. You can see that they're thinking about trains.",
+          "zh_tw": "Thibault Constant : 摩洛哥重視鐵路投資，主要車站、軌道及電纜品質佳。",
+          "speaker": "Thibault Constant"
+        },
+        {
+          "fr": "Marina Mielczarek : Ce qui est bien avec vous, Thibault Constant, c’est que vous pouvez comparer. En Afrique, quels pays vous tentent ?",
+          "en": "Marina Mielczarek : What's good about you, Thibault Constant, is that you can compare. Which countries in Africa appeal to you?",
+          "zh_tw": "Marina Mielczarek : 你有比較各國鐵路的經驗，非洲哪些國家吸引你？",
+          "speaker": "Marina Mielczarek"
+        },
+        {
+          "fr": "Thibault Constant : Afrique du Sud. L’Égypte aussi. Ils ont des beaux trains de nuit le long du Nil. Le problème, c’est qu’il n’y a pas une grosse grosse infrastructure ferroviaire en Afrique. Ça limite un peu les choix.",
+          "en": "Thibault Constant : South Africa. Egypt too. They have beautiful night trains along the Nile. The problem is there isn't a very extensive rail infrastructure in Africa. That limits the choices a little.",
+          "zh_tw": "Thibault Constant : 南非與埃及，尼羅河沿線有夜車，但非洲鐵路網相對有限。",
+          "speaker": "Thibault Constant"
+        },
+        {
+          "fr": "Marina Mielczarek : Donc, vous savez ce que les trains de nuit veulent dire. La France vient de relancer son plan « trains de nuit ». Qu’est-ce que vous en pensez ? Parce qu’on a l’impression avec tout ce que vous nous montrez en images on est un petit peu vieillots.",
+          "en": "Marina Mielczarek : So you know what night trains are all about. France has just relaunched its night train plan. What do you think about it? Because looking at all the images you show us, we get the impression we're a bit old-fashioned.",
+          "zh_tw": "Marina Mielczarek : 法國重啟夜車計畫；主持人詢問是否相對落伍。",
+          "speaker": "Marina Mielczarek"
+        },
+        {
+          "fr": "Thibault Constant : Complètement. Alors, on est très...",
+          "en": "Thibault Constant : Completely. Well, we're very...",
+          "zh_tw": "Thibault Constant : 完全是。嗯，我們很……",
+          "speaker": "Thibault Constant"
+        },
+        {
+          "fr": "Marina Mielczarek : Complètement, vous dites !",
+          "en": "Marina Mielczarek : Completely, you say!",
+          "zh_tw": "Marina Mielczarek : 你說完全是！",
+          "speaker": "Marina Mielczarek"
+        },
+        {
+          "fr": "Thibault Constant : Alors, oui et non. La SNCF est en train de rénover 90 voitures couchettes. Il n’y avait pas de prise...",
+          "en": "Thibault Constant : Well, yes and no. The SNCF is renovating ninety sleeper cars. There weren't any sockets...",
+          "zh_tw": "Thibault Constant : 法國國鐵正在翻修90節臥鋪車廂，以前沒有插座。",
+          "speaker": "Thibault Constant"
+        },
+        {
+          "fr": "Marina Mielczarek : Prise pour ?",
+          "en": "Marina Mielczarek : Sockets for what?",
+          "zh_tw": "Marina Mielczarek : 什麼插座？",
+          "speaker": "Marina Mielczarek"
+        },
+        {
+          "fr": "Thibault Constant : De prise électrique par exemple. Parce que maintenant on a tous un téléphone, et on a besoin de recharger son téléphone. (...)",
+          "en": "Thibault Constant : Electrical outlets, for example. Because now we all have phones and need to charge them. (...)",
+          "zh_tw": "Thibault Constant : 電源插座，現在乘客需要充手機。",
+          "speaker": "Thibault Constant"
+        },
+        {
+          "fr": "Marina Mielczarek : Vous êtes fils de cheminot ?",
+          "en": "Marina Mielczarek : Are you the son of a railway worker?",
+          "zh_tw": "Marina Mielczarek : 你是鐵路員工的兒子嗎？",
+          "speaker": "Marina Mielczarek"
+        },
+        {
+          "fr": "Thibault Constant : Oui, c’est ça.",
+          "en": "Thibault Constant : Yes, that's right.",
+          "zh_tw": "Thibault Constant : 對，沒錯。",
+          "speaker": "Thibault Constant"
+        },
+        {
+          "fr": "Marina Mielczarek : Ce qui est intéressant, c’est que dans votre blog et dans vos livres, vous parlez aussi de ce qu’on voit très peu. C’est comment on nettoie un TGV... Ça intéresse des gens ?",
+          "en": "Marina Mielczarek : What's interesting is that in your blog and books you also talk about things we rarely see, like how a high-speed train is cleaned. Are people interested in that?",
+          "zh_tw": "Marina Mielczarek : 他的部落格也介紹少有人看見的高鐵清潔過程；有人感興趣嗎？",
+          "speaker": "Marina Mielczarek"
+        },
+        {
+          "fr": "Thibault Constant : Alors, ça m’étonne un peu mais ils sont très intéressés par ça, et je suis très content de pouvoir partager mon savoir.",
+          "en": "Thibault Constant : Well, it surprises me a little, but they're very interested in it, and I'm very happy to be able to share my knowledge.",
+          "zh_tw": "Thibault Constant : 意外地很多人有興趣，他很高興分享知識。",
+          "speaker": "Thibault Constant"
+        },
+        {
+          "fr": "Marina Mielczarek : Thibault Constant, merci infiniment. Merci.",
+          "en": "Marina Mielczarek : Thibault Constant, thank you very much. Thank you.",
+          "zh_tw": "Marina Mielczarek : 非常感謝。",
+          "speaker": "Marina Mielczarek"
+        },
+        {
+          "fr": "Thibault Constant : Avec plaisir. (RFI, 08/01/2022)",
+          "en": "Thibault Constant : My pleasure. (RFI, 8 January 2022)",
+          "zh_tw": "Thibault Constant : 不客氣。",
+          "speaker": "Thibault Constant"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread",
+      "pairs": [
+        [
+          "Marina Mielczarek : Thibault Constant, bonjour !",
+          "Marina Mielczarek : Hello, Thibault Constant!"
+        ],
+        [
+          "Thibault Constant : Bonjour !",
+          "Thibault Constant : Hello!"
+        ],
+        [
+          "Marina Mielczarek : Alors, vous êtes...on peut dire « influenceur » ou « blogueur » sur les trains internationaux ?",
+          "Marina Mielczarek : So you're... can we say an influencer or blogger about international trains?"
+        ],
+        [
+          "Thibault Constant : « Youtubeur » aussi on peut dire.",
+          "Thibault Constant : You can say YouTuber too."
+        ],
+        [
+          "Marina Mielczarek : Vous venez d’écrire un ouvrage. On vous voit dans tous les trains du monde, dont un en Afrique, au Maroc, entre Casablanca. Racontez-nous !",
+          "Marina Mielczarek : You've just written a book. We see you on trains all over the world, including one in Africa, in Morocco, between Casablanca... Tell us about it!"
+        ],
+        [
+          "Thibault Constant : Il y en a plusieurs au Maroc. Il y a le « Al Boraq », qui est le nouveau TGV marocain, qui a été fabriqué en France d’ailleurs. Et puis après, on a les trains qui s’appellent « Al Atlas », donc qui traversent le Maroc de long en large, des anciens trains français. On passe à travers le désert et c’est juste incroyable.",
+          "Thibault Constant : There are several in Morocco. There's Al Boraq, the new Moroccan high-speed train, which was manufactured in France, by the way. And then there are the trains called Al Atlas, which cross Morocco from end to end; they're old French trains. You go through the desert and it's just incredible."
+        ],
+        [
+          "Marina Mielczarek : Dans un pays comme le Maroc, on voit que les gares sont modernes, les trains... Voilà, vous opinez du chef.",
+          "Marina Mielczarek : In a country like Morocco, we see that the stations are modern, the trains... Yes, you're nodding."
+        ],
+        [
+          "Thibault Constant : Alors, le Maroc a une politique qui est très tournée vers le ferroviaire. Leurs gares sont très belles sur les grosses gares : Marrakech, Tanger ou Casablanca. Et leur infrastructure aussi est très très belle. Je vois leurs rails, leurs caténaires, il y a eu de l’investissement. On voit qu’ils pensent au train.",
+          "Thibault Constant : Well, Morocco has a policy that's very focused on rail. Their stations are very beautiful, the major stations in Marrakech, Tangier or Casablanca. And their infrastructure is also very, very good. When I look at their tracks and overhead lines, there's been investment. You can see that they're thinking about trains."
+        ],
+        [
+          "Marina Mielczarek : Ce qui est bien avec vous, Thibault Constant, c’est que vous pouvez comparer. En Afrique, quels pays vous tentent ?",
+          "Marina Mielczarek : What's good about you, Thibault Constant, is that you can compare. Which countries in Africa appeal to you?"
+        ],
+        [
+          "Thibault Constant : Afrique du Sud. L’Égypte aussi. Ils ont des beaux trains de nuit le long du Nil. Le problème, c’est qu’il n’y a pas une grosse grosse infrastructure ferroviaire en Afrique. Ça limite un peu les choix.",
+          "Thibault Constant : South Africa. Egypt too. They have beautiful night trains along the Nile. The problem is there isn't a very extensive rail infrastructure in Africa. That limits the choices a little."
+        ],
+        [
+          "Marina Mielczarek : Donc, vous savez ce que les trains de nuit veulent dire. La France vient de relancer son plan « trains de nuit ». Qu’est-ce que vous en pensez ? Parce qu’on a l’impression avec tout ce que vous nous montrez en images on est un petit peu vieillots.",
+          "Marina Mielczarek : So you know what night trains are all about. France has just relaunched its night train plan. What do you think about it? Because looking at all the images you show us, we get the impression we're a bit old-fashioned."
+        ],
+        [
+          "Thibault Constant : Complètement. Alors, on est très...",
+          "Thibault Constant : Completely. Well, we're very..."
+        ],
+        [
+          "Marina Mielczarek : Complètement, vous dites !",
+          "Marina Mielczarek : Completely, you say!"
+        ],
+        [
+          "Thibault Constant : Alors, oui et non. La SNCF est en train de rénover 90 voitures couchettes. Il n’y avait pas de prise...",
+          "Thibault Constant : Well, yes and no. The SNCF is renovating ninety sleeper cars. There weren't any sockets..."
+        ],
+        [
+          "Marina Mielczarek : Prise pour ?",
+          "Marina Mielczarek : Sockets for what?"
+        ],
+        [
+          "Thibault Constant : De prise électrique par exemple. Parce que maintenant on a tous un téléphone, et on a besoin de recharger son téléphone. (...)",
+          "Thibault Constant : Electrical outlets, for example. Because now we all have phones and need to charge them. (...)"
+        ],
+        [
+          "Marina Mielczarek : Vous êtes fils de cheminot ?",
+          "Marina Mielczarek : Are you the son of a railway worker?"
+        ],
+        [
+          "Thibault Constant : Oui, c’est ça.",
+          "Thibault Constant : Yes, that's right."
+        ],
+        [
+          "Marina Mielczarek : Ce qui est intéressant, c’est que dans votre blog et dans vos livres, vous parlez aussi de ce qu’on voit très peu. C’est comment on nettoie un TGV... Ça intéresse des gens ?",
+          "Marina Mielczarek : What's interesting is that in your blog and books you also talk about things we rarely see, like how a high-speed train is cleaned. Are people interested in that?"
+        ],
+        [
+          "Thibault Constant : Alors, ça m’étonne un peu mais ils sont très intéressés par ça, et je suis très content de pouvoir partager mon savoir.",
+          "Thibault Constant : Well, it surprises me a little, but they're very interested in it, and I'm very happy to be able to share my knowledge."
+        ],
+        [
+          "Marina Mielczarek : Thibault Constant, merci infiniment. Merci.",
+          "Marina Mielczarek : Thibault Constant, thank you very much. Thank you."
+        ],
+        [
+          "Thibault Constant : Avec plaisir. (RFI, 08/01/2022)",
+          "Thibault Constant : My pleasure. (RFI, 8 January 2022)"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Marina Mielczarek : Thibault Constant, bonjour !",
+            "Marina Mielczarek : Hello, Thibault Constant!"
+          ]
+        ],
+        [
+          [
+            "Thibault Constant : Bonjour !",
+            "Thibault Constant : Hello!"
+          ]
+        ],
+        [
+          [
+            "Marina Mielczarek : Alors, vous êtes...on peut dire « influenceur » ou « blogueur » sur les trains internationaux ?",
+            "Marina Mielczarek : So you're... can we say an influencer or blogger about international trains?"
+          ]
+        ],
+        [
+          [
+            "Thibault Constant : « Youtubeur » aussi on peut dire.",
+            "Thibault Constant : You can say YouTuber too."
+          ]
+        ],
+        [
+          [
+            "Marina Mielczarek : Vous venez d’écrire un ouvrage. ",
+            "Marina Mielczarek : You've just written a book. "
+          ],
+          [
+            "On vous voit dans tous les trains du monde, dont un en Afrique, au Maroc, entre Casablanca. ",
+            "We see you on trains all over the world, including one in Africa, in Morocco, between Casablanca... "
+          ],
+          [
+            "Racontez-nous !",
+            "Tell us about it!"
+          ]
+        ],
+        [
+          [
+            "Thibault Constant : Il y en a plusieurs au Maroc. ",
+            "Thibault Constant : There are several in Morocco. "
+          ],
+          [
+            "Il y a le « Al Boraq », qui est le nouveau TGV marocain, qui a été fabriqué en France d’ailleurs. ",
+            "There's Al Boraq, the new Moroccan high-speed train, which was manufactured in France, by the way. "
+          ],
+          [
+            "Et puis après, on a les trains qui s’appellent « Al Atlas », donc qui traversent le Maroc de long en large, ",
+            "And then there are the trains called Al Atlas, which cross Morocco from end to end; "
+          ],
+          [
+            "des anciens trains français. ",
+            "they're old French trains. "
+          ],
+          [
+            "On passe à travers le désert et c’est juste incroyable.",
+            "You go through the desert and it's just incredible."
+          ]
+        ],
+        [
+          [
+            "Marina Mielczarek : Dans un pays comme le Maroc, on voit que les gares sont modernes, les trains... ",
+            "Marina Mielczarek : In a country like Morocco, we see that the stations are modern, the trains... "
+          ],
+          [
+            "Voilà, vous opinez du chef.",
+            "Yes, you're nodding."
+          ]
+        ],
+        [
+          [
+            "Thibault Constant : Alors, le Maroc a une politique qui est très tournée vers le ferroviaire. ",
+            "Thibault Constant : Well, Morocco has a policy that's very focused on rail. "
+          ],
+          [
+            "Leurs gares sont très belles sur les grosses gares : Marrakech, Tanger ou Casablanca. ",
+            "Their stations are very beautiful, the major stations in Marrakech, Tangier or Casablanca. "
+          ],
+          [
+            "Et leur infrastructure aussi est très très belle. ",
+            "And their infrastructure is also very, very good. "
+          ],
+          [
+            "Je vois leurs rails, leurs caténaires, il y a eu de l’investissement. ",
+            "When I look at their tracks and overhead lines, there's been investment. "
+          ],
+          [
+            "On voit qu’ils pensent au train.",
+            "You can see that they're thinking about trains."
+          ]
+        ],
+        [
+          [
+            "Marina Mielczarek : Ce qui est bien avec vous, Thibault Constant, c’est que vous pouvez comparer. ",
+            "Marina Mielczarek : What's good about you, Thibault Constant, is that you can compare. "
+          ],
+          [
+            "En Afrique, quels pays vous tentent ?",
+            "Which countries in Africa appeal to you?"
+          ]
+        ],
+        [
+          [
+            "Thibault Constant : Afrique du Sud. ",
+            "Thibault Constant : South Africa. "
+          ],
+          [
+            "L’Égypte aussi. ",
+            "Egypt too. "
+          ],
+          [
+            "Ils ont des beaux trains de nuit le long du Nil. ",
+            "They have beautiful night trains along the Nile. "
+          ],
+          [
+            "Le problème, c’est qu’il n’y a pas une grosse grosse infrastructure ferroviaire en Afrique. ",
+            "The problem is there isn't a very extensive rail infrastructure in Africa. "
+          ],
+          [
+            "Ça limite un peu les choix.",
+            "That limits the choices a little."
+          ]
+        ],
+        [
+          [
+            "Marina Mielczarek : Donc, vous savez ce que les trains de nuit veulent dire. ",
+            "Marina Mielczarek : So you know what night trains are all about. "
+          ],
+          [
+            "La France vient de relancer son plan « trains de nuit ». ",
+            "France has just relaunched its night train plan. "
+          ],
+          [
+            "Qu’est-ce que vous en pensez ? ",
+            "What do you think about it? "
+          ],
+          [
+            "Parce qu’on a l’impression avec tout ce que vous nous montrez en images on est un petit peu vieillots.",
+            "Because looking at all the images you show us, we get the impression we're a bit old-fashioned."
+          ]
+        ],
+        [
+          [
+            "Thibault Constant : Complètement. ",
+            "Thibault Constant : Completely. "
+          ],
+          [
+            "Alors, on est très...",
+            "Well, we're very..."
+          ]
+        ],
+        [
+          [
+            "Marina Mielczarek : Complètement, vous dites !",
+            "Marina Mielczarek : Completely, you say!"
+          ]
+        ],
+        [
+          [
+            "Thibault Constant : Alors, oui et non. ",
+            "Thibault Constant : Well, yes and no. "
+          ],
+          [
+            "La SNCF est en train de rénover 90 voitures couchettes. ",
+            "The SNCF is renovating ninety sleeper cars. "
+          ],
+          [
+            "Il n’y avait pas de prise...",
+            "There weren't any sockets..."
+          ]
+        ],
+        [
+          [
+            "Marina Mielczarek : Prise pour ?",
+            "Marina Mielczarek : Sockets for what?"
+          ]
+        ],
+        [
+          [
+            "Thibault Constant : De prise électrique par exemple. ",
+            "Thibault Constant : Electrical outlets, for example. "
+          ],
+          [
+            "Parce que maintenant on a tous un téléphone, et on a besoin de recharger son téléphone. (...)",
+            "Because now we all have phones and need to charge them. (...)"
+          ]
+        ],
+        [
+          [
+            "Marina Mielczarek : Vous êtes fils de cheminot ?",
+            "Marina Mielczarek : Are you the son of a railway worker?"
+          ]
+        ],
+        [
+          [
+            "Thibault Constant : Oui, c’est ça.",
+            "Thibault Constant : Yes, that's right."
+          ]
+        ],
+        [
+          [
+            "Marina Mielczarek : Ce qui est intéressant, c’est que dans votre blog et dans vos livres, vous parlez aussi de ce qu’on voit très peu. ",
+            "Marina Mielczarek : What's interesting is that in your blog and books you also talk about things we rarely see, "
+          ],
+          [
+            "C’est comment on nettoie un TGV... ",
+            "like how a high-speed train is cleaned. "
+          ],
+          [
+            "Ça intéresse des gens ?",
+            "Are people interested in that?"
+          ]
+        ],
+        [
+          [
+            "Thibault Constant : Alors, ça m’étonne un peu mais ils sont très intéressés par ça, et je suis très content de pouvoir partager mon savoir.",
+            "Thibault Constant : Well, it surprises me a little, but they're very interested in it, and I'm very happy to be able to share my knowledge."
+          ]
+        ],
+        [
+          [
+            "Marina Mielczarek : Thibault Constant, merci infiniment. ",
+            "Marina Mielczarek : Thibault Constant, thank you very much. "
+          ],
+          [
+            "Merci.",
+            "Thank you."
+          ]
+        ],
+        [
+          [
+            "Thibault Constant : Avec plaisir. (RFI, 08/01/2022)",
+            "Thibault Constant : My pleasure. (RFI, 8 January 2022)"
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Marina Mielczarek",
+          "Thibault Constant"
+        ],
+        "en": [
+          "Marina Mielczarek",
+          "Thibault Constant"
+        ]
+      }
+    },
+    {
+      "id": "b1-u06-h",
+      "document_label": "H",
+      "title_fr": "On tente la micro-aventure ?",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Avez-vous déjà pensé à explorer ce qui est autour de chez vous ? Non ? Pourtant il existe aujourd’hui de nombreuses micro-aventures qui permettent d’être dépaysés à quelques kilomètres de chez soi. Alors pourquoi partir loin quand l’aventure est partout ? La micro-aventure : une alternative au tourisme de masse Le concept est simple : l’expédition à deux pas de chez soi. Alors que notre conception du voyage est dans le lointain, la micro-aventure consiste à changer notre vision du monde et à nous émerveiller de lieux magnifiques au coin de notre rue. Cette tendance permet non seulement de franchir des barrières en vivant le voyage autrement, mais elle est aussi respectueuse de l’environnement. En effet, alors que l’écologie prend une place de plus en plus importante dans nos sociétés,",
+          "en": "Have you ever thought about exploring what is around your home? No? Yet nowadays there are many micro-adventures that let you experience a change of scenery only a few kilometres from home. So why go far away when adventure is everywhere? The micro-adventure: an alternative to mass tourism. The concept is simple: an expedition just a stone’s throw from home. Whereas our idea of travel involves distant places, a micro-adventure consists in changing our view of the world and marvelling at magnificent places around the corner. This trend not only breaks barriers by allowing us to travel differently; it is also environmentally friendly. Indeed, as ecology plays an increasingly important role in our societies,",
+          "zh_tw": "微冒險是家附近的小型旅行，重點是改變觀看熟悉環境的方式。"
+        },
+        {
+          "fr": "le tourisme doit aussi s’y adapter et encourager les excursions hors des sentiers battus. Finis les vols low cost au bout du monde et les destinations saturées de touristes ! La création de l’immersion Pour ressentir le dépaysement, il suffit de prendre une carte routière, monter dans un bus, faire du camping en pleine nature et chercher les chemins de traverse. Laissons la voiture au garage et le téléphone à la maison. Prenons le temps de regarder autour de nous et de nous immerger pleinement. En plus de découvrir que nous vivons",
+          "en": "tourism must also adapt and encourage excursions off the beaten track. No more low-cost flights to the other side of the world and destinations saturated with tourists! Creating immersion: to experience a change of scenery, you simply need to take a road map, get on a bus, camp in nature and look for side roads. Let’s leave the car in the garage and the phone at home. Let’s take the time to look around us and fully immerse ourselves. Besides discovering that we live",
+          "zh_tw": "鼓勵搭大眾運輸、遠離手機、真正沉浸於旅程。hors des sentiers battus＝不走尋常路。"
+        },
+        {
+          "fr": "à côté de merveilles méconnues, nous pourrions en apprendre davantage sur l’histoire et la culture de notre région. Une tendance aux nombreuses plateformes Par son côté économique et écologique, la micro-aventure séduit de plus en plus d’aventuriers en quête de frissons à leur porte. Et les entreprises l’ont bien compris : face à cette nouvelle tendance, les plateformes se multiplient. Elles proposent des itinéraires originaux, à proximité de chez soi et accessibles en transports en commun. La priorité, c’est l’expérience !",
+          "en": "next to little-known wonders, we could learn more about the history and culture of our region. A trend with many platforms: thanks to its economical and ecological side, the micro-adventure attracts more and more adventurers looking for thrills on their doorstep. Businesses have understood this: in response to the new trend, platforms are multiplying. They offer original itineraries near home that can be reached by public transport. The priority is the experience!",
+          "zh_tw": "新型旅遊平台提供近距離、低成本的探索體驗。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread",
+      "pairs": [
+        [
+          "Avez-vous déjà pensé à explorer ce qui est autour de chez vous ? Non ? Pourtant il existe aujourd’hui de nombreuses micro-aventures qui permettent d’être dépaysés à quelques kilomètres de chez soi. Alors pourquoi partir loin quand l’aventure est partout ? La micro-aventure : une alternative au tourisme de masse Le concept est simple : l’expédition à deux pas de chez soi. Alors que notre conception du voyage est dans le lointain, la micro-aventure consiste à changer notre vision du monde et à nous émerveiller de lieux magnifiques au coin de notre rue. Cette tendance permet non seulement de franchir des barrières en vivant le voyage autrement, mais elle est aussi respectueuse de l’environnement. En effet, alors que l’écologie prend une place de plus en plus importante dans nos sociétés,",
+          "Have you ever thought about exploring what is around your home? No? Yet nowadays there are many micro-adventures that let you experience a change of scenery only a few kilometres from home. So why go far away when adventure is everywhere? The micro-adventure: an alternative to mass tourism. The concept is simple: an expedition just a stone’s throw from home. Whereas our idea of travel involves distant places, a micro-adventure consists in changing our view of the world and marvelling at magnificent places around the corner. This trend not only breaks barriers by allowing us to travel differently; it is also environmentally friendly. Indeed, as ecology plays an increasingly important role in our societies,"
+        ],
+        [
+          "le tourisme doit aussi s’y adapter et encourager les excursions hors des sentiers battus. Finis les vols low cost au bout du monde et les destinations saturées de touristes ! La création de l’immersion Pour ressentir le dépaysement, il suffit de prendre une carte routière, monter dans un bus, faire du camping en pleine nature et chercher les chemins de traverse. Laissons la voiture au garage et le téléphone à la maison. Prenons le temps de regarder autour de nous et de nous immerger pleinement. En plus de découvrir que nous vivons",
+          "tourism must also adapt and encourage excursions off the beaten track. No more low-cost flights to the other side of the world and destinations saturated with tourists! Creating immersion: to experience a change of scenery, you simply need to take a road map, get on a bus, camp in nature and look for side roads. Let’s leave the car in the garage and the phone at home. Let’s take the time to look around us and fully immerse ourselves. Besides discovering that we live"
+        ],
+        [
+          "à côté de merveilles méconnues, nous pourrions en apprendre davantage sur l’histoire et la culture de notre région. Une tendance aux nombreuses plateformes Par son côté économique et écologique, la micro-aventure séduit de plus en plus d’aventuriers en quête de frissons à leur porte. Et les entreprises l’ont bien compris : face à cette nouvelle tendance, les plateformes se multiplient. Elles proposent des itinéraires originaux, à proximité de chez soi et accessibles en transports en commun. La priorité, c’est l’expérience !",
+          "next to little-known wonders, we could learn more about the history and culture of our region. A trend with many platforms: thanks to its economical and ecological side, the micro-adventure attracts more and more adventurers looking for thrills on their doorstep. Businesses have understood this: in response to the new trend, platforms are multiplying. They offer original itineraries near home that can be reached by public transport. The priority is the experience!"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Avez-vous déjà pensé à explorer ce qui est autour de chez vous ? ",
+            "Have you ever thought about exploring what is around your home? "
+          ],
+          [
+            "Non ? ",
+            "No? "
+          ],
+          [
+            "Pourtant il existe aujourd’hui de nombreuses micro-aventures qui permettent d’être dépaysés à quelques kilomètres de chez soi. ",
+            "Yet nowadays there are many micro-adventures that let you experience a change of scenery only a few kilometres from home. "
+          ],
+          [
+            "Alors pourquoi partir loin quand l’aventure est partout ? ",
+            "So why go far away when adventure is everywhere? "
+          ],
+          [
+            "La micro-aventure : une alternative au tourisme de masse ",
+            "The micro-adventure: an alternative to mass tourism. "
+          ],
+          [
+            "Le concept est simple : l’expédition à deux pas de chez soi. ",
+            "The concept is simple: an expedition just a stone’s throw from home. "
+          ],
+          [
+            "Alors que notre conception du voyage est dans le lointain, la micro-aventure consiste à changer notre vision du monde et à nous émerveiller de lieux magnifiques au coin de notre rue. ",
+            "Whereas our idea of travel involves distant places, a micro-adventure consists in changing our view of the world and marvelling at magnificent places around the corner. "
+          ],
+          [
+            "Cette tendance permet non seulement de franchir des barrières en vivant le voyage autrement, ",
+            "This trend not only breaks barriers by allowing us to travel differently; "
+          ],
+          [
+            "mais elle est aussi respectueuse de l’environnement. ",
+            "it is also environmentally friendly. "
+          ],
+          [
+            "En effet, alors que l’écologie prend une place de plus en plus importante dans nos sociétés,",
+            "Indeed, as ecology plays an increasingly important role in our societies,"
+          ]
+        ],
+        [
+          [
+            "le tourisme doit aussi s’y adapter et encourager les excursions hors des sentiers battus. ",
+            "tourism must also adapt and encourage excursions off the beaten track. "
+          ],
+          [
+            "Finis les vols low cost au bout du monde et les destinations saturées de touristes ! ",
+            "No more low-cost flights to the other side of the world and destinations saturated with tourists! "
+          ],
+          [
+            "La création de l’immersion Pour ressentir le dépaysement, il suffit de prendre une carte routière, monter dans un bus, faire du camping en pleine nature et chercher les chemins de traverse. ",
+            "Creating immersion: to experience a change of scenery, you simply need to take a road map, get on a bus, camp in nature and look for side roads. "
+          ],
+          [
+            "Laissons la voiture au garage et le téléphone à la maison. ",
+            "Let’s leave the car in the garage and the phone at home. "
+          ],
+          [
+            "Prenons le temps de regarder autour de nous et de nous immerger pleinement. ",
+            "Let’s take the time to look around us and fully immerse ourselves. "
+          ],
+          [
+            "En plus de découvrir que nous vivons",
+            "Besides discovering that we live"
+          ]
+        ],
+        [
+          [
+            "à côté de merveilles méconnues, nous pourrions en apprendre davantage sur l’histoire et la culture de notre région. ",
+            "next to little-known wonders, we could learn more about the history and culture of our region. "
+          ],
+          [
+            "Une tendance aux nombreuses plateformes Par son côté économique et écologique, la micro-aventure séduit de plus en plus d’aventuriers en quête de frissons à leur porte. ",
+            "A trend with many platforms: thanks to its economical and ecological side, the micro-adventure attracts more and more adventurers looking for thrills on their doorstep. "
+          ],
+          [
+            "Et les entreprises l’ont bien compris : face à cette nouvelle tendance, les plateformes se multiplient. ",
+            "Businesses have understood this: in response to the new trend, platforms are multiplying. "
+          ],
+          [
+            "Elles proposent des itinéraires originaux, à proximité de chez soi et accessibles en transports en commun. ",
+            "They offer original itineraries near home that can be reached by public transport. "
+          ],
+          [
+            "La priorité, c’est l’expérience !",
+            "The priority is the experience!"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u06-i",
+      "document_label": "I",
+      "title_fr": "Une odyssée à vélo solaire",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Camille Crosnier : Et aujourd’hui, je démarre en chanson et en pédalant. Vous allez comprendre. Attention, ça réveille !",
+          "en": "Camille Crosnier : And today I'm starting with a song and some pedaling. You'll understand. Watch out, it's a wake-up call!",
+          "zh_tw": "Camille Crosnier : 主持人用音樂與踩踏開場。",
+          "speaker": "Camille Crosnier"
+        },
+        {
+          "fr": "Jérôme Zindy : Ça s’appelle un vélo solaire. Donc, en fait c’est un vélo électrique auquel on a ajouté un panneau solaire sur l’avant du vélo, puisque l’objectif évidemment c’est d’être autonome en énergie, c’est-à-dire que le vélo produise lui-même sa propre énergie grâce au soleil.",
+          "en": "Jérôme Zindy : It's called a solar bicycle. Basically it's an electric bike to which we've added a solar panel at the front, since the aim is obviously to be energy-independent, that is, for the bike to produce its own energy from the sun.",
+          "zh_tw": "Jérôme Zindy : 太陽能電動自行車在前方加裝太陽能板，自行產電。",
+          "speaker": "Jérôme Zindy"
+        },
+        {
+          "fr": "Camille Crosnier : Voilà, un vélo solaire qui appartient à Jérôme Zindy. Et lui alors ?",
+          "en": "Camille Crosnier : There you go, a solar bicycle belonging to Jérôme Zindy. And what about the bike itself?",
+          "zh_tw": "Camille Crosnier : 這輛車屬於 Jérôme Zindy，它叫什麼？",
+          "speaker": "Camille Crosnier"
+        },
+        {
+          "fr": "Jérôme Zindy : Et bah il a un petit nom, il s’appelle « Ulysse ».",
+          "en": "Jérôme Zindy : Well, it has a little name. It's called Ulysses.",
+          "zh_tw": "Jérôme Zindy : 它叫 Ulysse（尤利西斯）。",
+          "speaker": "Jérôme Zindy"
+        },
+        {
+          "fr": "Camille Crosnier : « Ulysse » en référence à l’Odyssée bien sûr parce que Jérôme Zindy s’apprête à lancer son odyssée à lui en mars prochain : L’odyssée pour demain.",
+          "en": "Camille Crosnier : Ulysses, in reference to the Odyssey, of course, because Jérôme Zindy is getting ready to launch his own odyssey next March: The Odyssey for Tomorrow.",
+          "zh_tw": "Camille Crosnier : 名稱呼應《奧德賽》，他將展開自己的明日之旅。",
+          "speaker": "Camille Crosnier"
+        },
+        {
+          "fr": "Jérôme Zindy : En fait, je me lance dans un tour de France à vélo solaire pour aller découvrir des solutions durables pour réduire concrètement notre impact environnemental.",
+          "en": "Jérôme Zindy : Basically I'm embarking on a tour of France by solar bicycle to discover sustainable solutions for concretely reducing our environmental impact.",
+          "zh_tw": "Jérôme Zindy : 騎太陽能車環法，尋找降低環境影響的永續方案。",
+          "speaker": "Jérôme Zindy"
+        },
+        {
+          "fr": "Camille Crosnier : Et son vélo solaire est avant tout un ambassadeur, parce que pour les déplacements de tous les jours c’est un peu moins pratique : trente kilos et deux mètres de long.",
+          "en": "Camille Crosnier : And his solar bicycle is above all an ambassador, because for everyday travel it's a little less practical: thirty kilograms and two meters long.",
+          "zh_tw": "Camille Crosnier : 這輛30公斤、兩公尺長的車主要作為理念宣傳，而非便利日常代步。",
+          "speaker": "Camille Crosnier"
+        },
+        {
+          "fr": "Jérôme Zindy : C’est un vélo qui n’est absolument pas discret. Mais, justement, c’est l’objectif aussi. C’est de faire passer des messages. C’est d’attirer l’attention sur ces nouvelles formes de mobilité, sur le fait que chacun à notre niveau on peut changer les choses. Changer nos modes de déplacement pour des modes de déplacement qui soient moins polluants, moins impactants.",
+          "en": "Jérôme Zindy : It's a bike that is absolutely not discreet. But that's precisely the goal too. It's to get messages across, to draw attention to these new forms of mobility and the fact that each of us can change things at our own level. Change our modes of travel to modes that are less polluting, have less impact.",
+          "zh_tw": "Jérôme Zindy : 醒目的外型能引起注意，傳遞每個人都可選擇低污染移動方式的訊息。",
+          "speaker": "Jérôme Zindy"
+        },
+        {
+          "fr": "Camille Crosnier : Ce qu’a fait le trentenaire depuis 2018, lui qui était jusque-là habitué aux voyages en avion et au bout du monde. C’était même son travail.",
+          "en": "Camille Crosnier : Which is what the man in his thirties has done since 2018, having previously been used to flying and traveling to the other side of the world. It was even his job.",
+          "zh_tw": "Camille Crosnier : 他原以遠距旅行為工作，自2018年開始改變。",
+          "speaker": "Camille Crosnier"
+        },
+        {
+          "fr": "Jérôme Zindy : J’ai eu dix ans de carrière dans ce milieu de l’aventure et du voyage, à différents postes. Et puis, un peu comme tout le monde en ce moment, j’ai pris conscience de l’impact de tout ça. Il y a eu une véritable remise en question parce que moi toute ma vie était basée sur ce voyage lointain, que ce soit ma vie personnelle et ma vie professionnelle. Et du coup, j’ai décidé d’agir, de changer, de repartir à zéro, et apprendre à voyager en ralentissant évidemment. On parle beaucoup de « slow tourisme », de prendre plus de temps aussi pour voyager. Finalement, la destination lointaine, elle se mérite. On est aujourd’hui dans un monde, un monde qui est un grand village. On peut prendre l’avion, faire dix heures d’avion, aller au bout du monde très facilement. Et est-ce que finalement, en prenant l’avion facilement, en allant sur la banquise, en prenant une compagnie qui nous emmène etc. pour aller voir les pingouins sur la banquise, est-ce qu’on n’a pas totalement perdu l’essence même de l’exploration et du voyage ? Pour moi, le voyage, il est dans le déplacement. Il n’est pas au sommet, il est dans l’ascension du sommet. (France Inter, 13/09/2021)",
+          "en": "Jérôme Zindy : I had a ten-year career in the adventure and travel field, in different roles. Then, a bit like everyone at the moment, I became aware of the impact of all this. There was a real questioning because my whole life was based on long-distance travel, both my personal and professional lives. So I decided to act, change, start from scratch, and learn to travel by slowing down, of course. We talk a lot about slow tourism, also taking more time to travel. Ultimately, a distant destination has to be earned. Today we live in a world that's a global village. We can take a plane, fly for ten hours and easily go to the other side of the world. And ultimately, by flying easily, going onto the ice floe, taking a company that brings us there to see penguins, haven't we completely lost the very essence of exploration and travel? For me, travel lies in the journey. It's not at the summit; it's in climbing the summit. (France Inter, 13 September 2021)",
+          "zh_tw": "Jérôme Zindy : 反思十年冒險旅遊工作的環境影響後，他選擇慢旅行；旅行價值在移動與探索過程，而非快速抵達遠方目的地。",
+          "speaker": "Jérôme Zindy"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread",
+      "pairs": [
+        [
+          "Camille Crosnier : Et aujourd’hui, je démarre en chanson et en pédalant. Vous allez comprendre. Attention, ça réveille !",
+          "Camille Crosnier : And today I'm starting with a song and some pedaling. You'll understand. Watch out, it's a wake-up call!"
+        ],
+        [
+          "Jérôme Zindy : Ça s’appelle un vélo solaire. Donc, en fait c’est un vélo électrique auquel on a ajouté un panneau solaire sur l’avant du vélo, puisque l’objectif évidemment c’est d’être autonome en énergie, c’est-à-dire que le vélo produise lui-même sa propre énergie grâce au soleil.",
+          "Jérôme Zindy : It's called a solar bicycle. Basically it's an electric bike to which we've added a solar panel at the front, since the aim is obviously to be energy-independent, that is, for the bike to produce its own energy from the sun."
+        ],
+        [
+          "Camille Crosnier : Voilà, un vélo solaire qui appartient à Jérôme Zindy. Et lui alors ?",
+          "Camille Crosnier : There you go, a solar bicycle belonging to Jérôme Zindy. And what about the bike itself?"
+        ],
+        [
+          "Jérôme Zindy : Et bah il a un petit nom, il s’appelle « Ulysse ».",
+          "Jérôme Zindy : Well, it has a little name. It's called Ulysses."
+        ],
+        [
+          "Camille Crosnier : « Ulysse » en référence à l’Odyssée bien sûr parce que Jérôme Zindy s’apprête à lancer son odyssée à lui en mars prochain : L’odyssée pour demain.",
+          "Camille Crosnier : Ulysses, in reference to the Odyssey, of course, because Jérôme Zindy is getting ready to launch his own odyssey next March: The Odyssey for Tomorrow."
+        ],
+        [
+          "Jérôme Zindy : En fait, je me lance dans un tour de France à vélo solaire pour aller découvrir des solutions durables pour réduire concrètement notre impact environnemental.",
+          "Jérôme Zindy : Basically I'm embarking on a tour of France by solar bicycle to discover sustainable solutions for concretely reducing our environmental impact."
+        ],
+        [
+          "Camille Crosnier : Et son vélo solaire est avant tout un ambassadeur, parce que pour les déplacements de tous les jours c’est un peu moins pratique : trente kilos et deux mètres de long.",
+          "Camille Crosnier : And his solar bicycle is above all an ambassador, because for everyday travel it's a little less practical: thirty kilograms and two meters long."
+        ],
+        [
+          "Jérôme Zindy : C’est un vélo qui n’est absolument pas discret. Mais, justement, c’est l’objectif aussi. C’est de faire passer des messages. C’est d’attirer l’attention sur ces nouvelles formes de mobilité, sur le fait que chacun à notre niveau on peut changer les choses. Changer nos modes de déplacement pour des modes de déplacement qui soient moins polluants, moins impactants.",
+          "Jérôme Zindy : It's a bike that is absolutely not discreet. But that's precisely the goal too. It's to get messages across, to draw attention to these new forms of mobility and the fact that each of us can change things at our own level. Change our modes of travel to modes that are less polluting, have less impact."
+        ],
+        [
+          "Camille Crosnier : Ce qu’a fait le trentenaire depuis 2018, lui qui était jusque-là habitué aux voyages en avion et au bout du monde. C’était même son travail.",
+          "Camille Crosnier : Which is what the man in his thirties has done since 2018, having previously been used to flying and traveling to the other side of the world. It was even his job."
+        ],
+        [
+          "Jérôme Zindy : J’ai eu dix ans de carrière dans ce milieu de l’aventure et du voyage, à différents postes. Et puis, un peu comme tout le monde en ce moment, j’ai pris conscience de l’impact de tout ça. Il y a eu une véritable remise en question parce que moi toute ma vie était basée sur ce voyage lointain, que ce soit ma vie personnelle et ma vie professionnelle. Et du coup, j’ai décidé d’agir, de changer, de repartir à zéro, et apprendre à voyager en ralentissant évidemment. On parle beaucoup de « slow tourisme », de prendre plus de temps aussi pour voyager. Finalement, la destination lointaine, elle se mérite. On est aujourd’hui dans un monde, un monde qui est un grand village. On peut prendre l’avion, faire dix heures d’avion, aller au bout du monde très facilement. Et est-ce que finalement, en prenant l’avion facilement, en allant sur la banquise, en prenant une compagnie qui nous emmène etc. pour aller voir les pingouins sur la banquise, est-ce qu’on n’a pas totalement perdu l’essence même de l’exploration et du voyage ? Pour moi, le voyage, il est dans le déplacement. Il n’est pas au sommet, il est dans l’ascension du sommet. (France Inter, 13/09/2021)",
+          "Jérôme Zindy : I had a ten-year career in the adventure and travel field, in different roles. Then, a bit like everyone at the moment, I became aware of the impact of all this. There was a real questioning because my whole life was based on long-distance travel, both my personal and professional lives. So I decided to act, change, start from scratch, and learn to travel by slowing down, of course. We talk a lot about slow tourism, also taking more time to travel. Ultimately, a distant destination has to be earned. Today we live in a world that's a global village. We can take a plane, fly for ten hours and easily go to the other side of the world. And ultimately, by flying easily, going onto the ice floe, taking a company that brings us there to see penguins, haven't we completely lost the very essence of exploration and travel? For me, travel lies in the journey. It's not at the summit; it's in climbing the summit. (France Inter, 13 September 2021)"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Camille Crosnier : Et aujourd’hui, je démarre en chanson et en pédalant. ",
+            "Camille Crosnier : And today I'm starting with a song and some pedaling. "
+          ],
+          [
+            "Vous allez comprendre. ",
+            "You'll understand. "
+          ],
+          [
+            "Attention, ça réveille !",
+            "Watch out, it's a wake-up call!"
+          ]
+        ],
+        [
+          [
+            "Jérôme Zindy : Ça s’appelle un vélo solaire. ",
+            "Jérôme Zindy : It's called a solar bicycle. "
+          ],
+          [
+            "Donc, en fait c’est un vélo électrique auquel on a ajouté un panneau solaire sur l’avant du vélo, puisque l’objectif évidemment c’est d’être autonome en énergie, c’est-à-dire que le vélo produise lui-même sa propre énergie grâce au soleil.",
+            "Basically it's an electric bike to which we've added a solar panel at the front, since the aim is obviously to be energy-independent, that is, for the bike to produce its own energy from the sun."
+          ]
+        ],
+        [
+          [
+            "Camille Crosnier : Voilà, un vélo solaire qui appartient à Jérôme Zindy. ",
+            "Camille Crosnier : There you go, a solar bicycle belonging to Jérôme Zindy. "
+          ],
+          [
+            "Et lui alors ?",
+            "And what about the bike itself?"
+          ]
+        ],
+        [
+          [
+            "Jérôme Zindy : Et bah il a un petit nom, ",
+            "Jérôme Zindy : Well, it has a little name. "
+          ],
+          [
+            "il s’appelle « Ulysse ».",
+            "It's called Ulysses."
+          ]
+        ],
+        [
+          [
+            "Camille Crosnier : « Ulysse » en référence à l’Odyssée bien sûr parce que Jérôme Zindy s’apprête à lancer son odyssée à lui en mars prochain : L’odyssée pour demain.",
+            "Camille Crosnier : Ulysses, in reference to the Odyssey, of course, because Jérôme Zindy is getting ready to launch his own odyssey next March: The Odyssey for Tomorrow."
+          ]
+        ],
+        [
+          [
+            "Jérôme Zindy : En fait, je me lance dans un tour de France à vélo solaire pour aller découvrir des solutions durables pour réduire concrètement notre impact environnemental.",
+            "Jérôme Zindy : Basically I'm embarking on a tour of France by solar bicycle to discover sustainable solutions for concretely reducing our environmental impact."
+          ]
+        ],
+        [
+          [
+            "Camille Crosnier : Et son vélo solaire est avant tout un ambassadeur, parce que pour les déplacements de tous les jours c’est un peu moins pratique : trente kilos et deux mètres de long.",
+            "Camille Crosnier : And his solar bicycle is above all an ambassador, because for everyday travel it's a little less practical: thirty kilograms and two meters long."
+          ]
+        ],
+        [
+          [
+            "Jérôme Zindy : C’est un vélo qui n’est absolument pas discret. ",
+            "Jérôme Zindy : It's a bike that is absolutely not discreet. "
+          ],
+          [
+            "Mais, justement, c’est l’objectif aussi. ",
+            "But that's precisely the goal too. "
+          ],
+          [
+            "C’est de faire passer des messages. ",
+            "It's to get messages across, "
+          ],
+          [
+            "C’est d’attirer l’attention sur ces nouvelles formes de mobilité, sur le fait que chacun à notre niveau on peut changer les choses. ",
+            "to draw attention to these new forms of mobility and the fact that each of us can change things at our own level. "
+          ],
+          [
+            "Changer nos modes de déplacement pour des modes de déplacement qui soient moins polluants, moins impactants.",
+            "Change our modes of travel to modes that are less polluting, have less impact."
+          ]
+        ],
+        [
+          [
+            "Camille Crosnier : Ce qu’a fait le trentenaire depuis 2018, lui qui était jusque-là habitué aux voyages en avion et au bout du monde. ",
+            "Camille Crosnier : Which is what the man in his thirties has done since 2018, having previously been used to flying and traveling to the other side of the world. "
+          ],
+          [
+            "C’était même son travail.",
+            "It was even his job."
+          ]
+        ],
+        [
+          [
+            "Jérôme Zindy : J’ai eu dix ans de carrière dans ce milieu de l’aventure et du voyage, à différents postes. ",
+            "Jérôme Zindy : I had a ten-year career in the adventure and travel field, in different roles. "
+          ],
+          [
+            "Et puis, un peu comme tout le monde en ce moment, j’ai pris conscience de l’impact de tout ça. ",
+            "Then, a bit like everyone at the moment, I became aware of the impact of all this. "
+          ],
+          [
+            "Il y a eu une véritable remise en question parce que moi toute ma vie était basée sur ce voyage lointain, que ce soit ma vie personnelle et ma vie professionnelle. ",
+            "There was a real questioning because my whole life was based on long-distance travel, both my personal and professional lives. "
+          ],
+          [
+            "Et du coup, j’ai décidé d’agir, de changer, de repartir à zéro, et apprendre à voyager en ralentissant évidemment. ",
+            "So I decided to act, change, start from scratch, and learn to travel by slowing down, of course. "
+          ],
+          [
+            "On parle beaucoup de « slow tourisme », de prendre plus de temps aussi pour voyager. ",
+            "We talk a lot about slow tourism, also taking more time to travel. "
+          ],
+          [
+            "Finalement, la destination lointaine, elle se mérite. ",
+            "Ultimately, a distant destination has to be earned. "
+          ],
+          [
+            "On est aujourd’hui dans un monde, un monde qui est un grand village. ",
+            "Today we live in a world that's a global village. "
+          ],
+          [
+            "On peut prendre l’avion, faire dix heures d’avion, aller au bout du monde très facilement. ",
+            "We can take a plane, fly for ten hours and easily go to the other side of the world. "
+          ],
+          [
+            "Et est-ce que finalement, en prenant l’avion facilement, en allant sur la banquise, en prenant une compagnie qui nous emmène etc. pour aller voir les pingouins sur la banquise, est-ce qu’on n’a pas totalement perdu l’essence même de l’exploration et du voyage ? ",
+            "And ultimately, by flying easily, going onto the ice floe, taking a company that brings us there to see penguins, haven't we completely lost the very essence of exploration and travel? "
+          ],
+          [
+            "Pour moi, le voyage, il est dans le déplacement. ",
+            "For me, travel lies in the journey. "
+          ],
+          [
+            "Il n’est pas au sommet, ",
+            "It's not at the summit; "
+          ],
+          [
+            "il est dans l’ascension du sommet. (France Inter, 13/09/2021)",
+            "it's in climbing the summit. (France Inter, 13 September 2021)"
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Camille Crosnier",
+          "Jérôme Zindy"
+        ],
+        "en": [
+          "Camille Crosnier",
+          "Jérôme Zindy"
+        ]
+      }
+    },
+    {
+      "id": "b1-u06-j",
+      "document_label": "J",
+      "title_fr": "Vers un tourisme plus vert ?",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Pour prendre en compte les enjeux environnementaux, avez-vous modifié votre manière de voyager ces dernières années sur…",
+          "en": "To take environmental issues into account, have you changed the way you travel in recent years with respect to…",
+          "zh_tw": "圖表比較旅行的五個面向；第一個百分比為總計回答是，第二個為完全同意。"
+        },
+        {
+          "fr": "Le choix de la destination : total oui 55 %, oui tout à fait 18 %. 18–34 ans : 25 % ; CSP- : 23 % ; foyer avec enfant : 23 % ; voyage France à proximité : 26 %.",
+          "en": "Choice of destination: total yes 55%, definitely yes 18%. Ages 18–34: 25%; lower socio-professional categories: 23%; households with children: 23%; nearby travel in France: 26%.",
+          "zh_tw": "目的地選擇。"
+        },
+        {
+          "fr": "Le mode de transport pour s’y rendre : total oui 46 %, oui tout à fait 15 %. 18–34 ans : 25 % ; CSP- : 21 % ; gros voyageurs : 20 % ; voyage France à proximité : 20 %.",
+          "en": "Mode of transport to get there: total yes 46%, definitely yes 15%. Ages 18–34: 25%; lower socio-professional categories: 21%; frequent travellers: 20%; nearby travel in France: 20%.",
+          "zh_tw": "前往目的地的交通方式。"
+        },
+        {
+          "fr": "Le type d’hébergement : total oui 48 %, oui tout à fait 14 %. 18–34 ans : 19 % ; CSP- : 18 % ; gros voyageurs : 19 % ; voyage France à proximité : 19 %.",
+          "en": "Type of accommodation: total yes 48%, definitely yes 14%. Ages 18–34: 19%; lower socio-professional categories: 18%; frequent travellers: 19%; nearby travel in France: 19%.",
+          "zh_tw": "住宿類型。"
+        },
+        {
+          "fr": "Le mode de transport utilisé sur place : total oui 55 %, oui tout à fait 18 %. 18–34 ans : 23 % ; CSP- : 21 % ; gros voyageurs : 23 % ; voyage France à proximité : 22 %.",
+          "en": "Mode of transport used at the destination: total yes 55%, definitely yes 18%. Ages 18–34: 23%; lower socio-professional categories: 21%; frequent travellers: 23%; nearby travel in France: 22%.",
+          "zh_tw": "當地交通工具。"
+        },
+        {
+          "fr": "Les activités réalisées sur place : total oui 58 %, oui tout à fait 18 %. 18–34 ans : 25 % ; gros voyageurs : 25 % ; voyage France à proximité : 24 %.",
+          "en": "Activities carried out at the destination: total yes 58%, definitely yes 18%. Ages 18–34: 25%; frequent travellers: 25%; nearby travel in France: 24%.",
+          "zh_tw": "活動選擇是五個面向中總計回答是比例最高的項目。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "visual_text_translated",
+      "text_status": "manually_reconstructed_from_source",
+      "pairs": [
+        [
+          "Pour prendre en compte les enjeux environnementaux, avez-vous modifié votre manière de voyager ces dernières années sur…",
+          "To take environmental issues into account, have you changed the way you travel in recent years with respect to…"
+        ],
+        [
+          "Le choix de la destination : total oui 55 %, oui tout à fait 18 %. 18–34 ans : 25 % ; CSP- : 23 % ; foyer avec enfant : 23 % ; voyage France à proximité : 26 %.",
+          "Choice of destination: total yes 55%, definitely yes 18%. Ages 18–34: 25%; lower socio-professional categories: 23%; households with children: 23%; nearby travel in France: 26%."
+        ],
+        [
+          "Le mode de transport pour s’y rendre : total oui 46 %, oui tout à fait 15 %. 18–34 ans : 25 % ; CSP- : 21 % ; gros voyageurs : 20 % ; voyage France à proximité : 20 %.",
+          "Mode of transport to get there: total yes 46%, definitely yes 15%. Ages 18–34: 25%; lower socio-professional categories: 21%; frequent travellers: 20%; nearby travel in France: 20%."
+        ],
+        [
+          "Le type d’hébergement : total oui 48 %, oui tout à fait 14 %. 18–34 ans : 19 % ; CSP- : 18 % ; gros voyageurs : 19 % ; voyage France à proximité : 19 %.",
+          "Type of accommodation: total yes 48%, definitely yes 14%. Ages 18–34: 19%; lower socio-professional categories: 18%; frequent travellers: 19%; nearby travel in France: 19%."
+        ],
+        [
+          "Le mode de transport utilisé sur place : total oui 55 %, oui tout à fait 18 %. 18–34 ans : 23 % ; CSP- : 21 % ; gros voyageurs : 23 % ; voyage France à proximité : 22 %.",
+          "Mode of transport used at the destination: total yes 55%, definitely yes 18%. Ages 18–34: 23%; lower socio-professional categories: 21%; frequent travellers: 23%; nearby travel in France: 22%."
+        ],
+        [
+          "Les activités réalisées sur place : total oui 58 %, oui tout à fait 18 %. 18–34 ans : 25 % ; gros voyageurs : 25 % ; voyage France à proximité : 24 %.",
+          "Activities carried out at the destination: total yes 58%, definitely yes 18%. Ages 18–34: 25%; frequent travellers: 25%; nearby travel in France: 24%."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Pour prendre en compte les enjeux environnementaux, avez-vous modifié votre manière de voyager ces dernières années sur…",
+            "To take environmental issues into account, have you changed the way you travel in recent years with respect to…"
+          ]
+        ],
+        [
+          [
+            "Le choix de la destination : total oui 55 %, oui tout à fait 18 %. ",
+            "Choice of destination: total yes 55%, definitely yes 18%. "
+          ],
+          [
+            "18–34 ans : 25 % ; ",
+            "Ages 18–34: 25%; "
+          ],
+          [
+            "CSP- : 23 % ; ",
+            "lower socio-professional categories: 23%; "
+          ],
+          [
+            "foyer avec enfant : 23 % ; ",
+            "households with children: 23%; "
+          ],
+          [
+            "voyage France à proximité : 26 %.",
+            "nearby travel in France: 26%."
+          ]
+        ],
+        [
+          [
+            "Le mode de transport pour s’y rendre : total oui 46 %, oui tout à fait 15 %. ",
+            "Mode of transport to get there: total yes 46%, definitely yes 15%. "
+          ],
+          [
+            "18–34 ans : 25 % ; ",
+            "Ages 18–34: 25%; "
+          ],
+          [
+            "CSP- : 21 % ; ",
+            "lower socio-professional categories: 21%; "
+          ],
+          [
+            "gros voyageurs : 20 % ; ",
+            "frequent travellers: 20%; "
+          ],
+          [
+            "voyage France à proximité : 20 %.",
+            "nearby travel in France: 20%."
+          ]
+        ],
+        [
+          [
+            "Le type d’hébergement : total oui 48 %, oui tout à fait 14 %. ",
+            "Type of accommodation: total yes 48%, definitely yes 14%. "
+          ],
+          [
+            "18–34 ans : 19 % ; ",
+            "Ages 18–34: 19%; "
+          ],
+          [
+            "CSP- : 18 % ; ",
+            "lower socio-professional categories: 18%; "
+          ],
+          [
+            "gros voyageurs : 19 % ; ",
+            "frequent travellers: 19%; "
+          ],
+          [
+            "voyage France à proximité : 19 %.",
+            "nearby travel in France: 19%."
+          ]
+        ],
+        [
+          [
+            "Le mode de transport utilisé sur place : total oui 55 %, oui tout à fait 18 %. ",
+            "Mode of transport used at the destination: total yes 55%, definitely yes 18%. "
+          ],
+          [
+            "18–34 ans : 23 % ; ",
+            "Ages 18–34: 23%; "
+          ],
+          [
+            "CSP- : 21 % ; ",
+            "lower socio-professional categories: 21%; "
+          ],
+          [
+            "gros voyageurs : 23 % ; ",
+            "frequent travellers: 23%; "
+          ],
+          [
+            "voyage France à proximité : 22 %.",
+            "nearby travel in France: 22%."
+          ]
+        ],
+        [
+          [
+            "Les activités réalisées sur place : total oui 58 %, oui tout à fait 18 %. ",
+            "Activities carried out at the destination: total yes 58%, definitely yes 18%. "
+          ],
+          [
+            "18–34 ans : 25 % ; ",
+            "Ages 18–34: 25%; "
+          ],
+          [
+            "gros voyageurs : 25 % ; ",
+            "frequent travellers: 25%; "
+          ],
+          [
+            "voyage France à proximité : 24 %.",
+            "nearby travel in France: 24%."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u06-k",
+      "document_label": "K",
+      "title_fr": "On a testé pour vous les vacances en 2050",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Bienvenue en 2050, époque où l’intégralité de vos vacances doit être réservée à l’avance. Utopie pour l’écotourisme ou dystopie* pour les aventuriers ?",
+          "en": "Welcome to 2050, a time when every part of your holiday must be booked in advance. A utopia for ecotourism or a dystopia for adventurers?",
+          "zh_tw": "虛構的未來旅遊情境：一切必須預約。"
+        },
+        {
+          "fr": "De notre envoyé spécial dans le futur. 17 juillet 2050, Peter Miran est un peu stressé car ce matin il a décidé d’offrir à sa femme Noémie son cadeau de leurs 30 ans de mariage : une place sur les hauteurs de Santorin entre 19 h 05 et 21 h 30 pour voir le coucher de soleil l’année prochaine, le 29 avril 2051. Deux tickets qu’il a dû difficilement négocier au marché noir, les couchers de soleil dans la ville grecque étant complets jusqu’en 2123. Après tant d’efforts, il espère que cela plaira à son épouse, pourtant pas vraiment fan de ce genre de voyage planifié.",
+          "en": "From our special correspondent in the future. 17 July 2050: Peter Miran is a little stressed because this morning he decided to give his wife Noémie a gift for their thirtieth wedding anniversary: a spot on the heights of Santorini between 7:05 pm and 9:30 pm to watch the sunset next year, on 29 April 2051. Two tickets he had difficulty negotiating on the black market, since sunsets in the Greek town are fully booked until 2123. After so much effort, he hopes his wife will like it, although she is not really a fan of this kind of planned travel.",
+          "zh_tw": "以誇張的預約制度諷刺大眾觀光與旅遊管控。"
+        },
+        {
+          "fr": "Elle se souvient du temps-où-c’était-mieux-avant, dans sa jeunesse, lorsqu’on pouvait décider de prendre la voiture et rouler toute la nuit pour se réveiller dans les gorges du Verdon, ou flâner en couple à Venise après un mois de relation. Maintenant, pour arpenter les célèbres canaux, il faut réserver cinq ans en avance – ou faire partie des heureux gagnants du tirage au sort mondial annuel organisé par la mairie – et payer. Quant au mot « flâner », il a disparu du langage. Pas le choix si l’on veut préserver ces célèbres sites du tourisme de masse, une véritable catastrophe qui, au tournant des années 2020, les avaient très sérieusement menacés.",
+          "en": "She remembers the days when things were better, in her youth, when you could decide to take the car and drive all night to wake up in the Verdon Gorge, or stroll around Venice as a couple after a month together. Now, to walk along the famous canals, you must book five years ahead – or be among the lucky winners of the annual worldwide lottery organised by the municipality – and pay. As for the word “stroll”, it has disappeared from the language. There is no choice if we want to protect these famous sites from mass tourism, a real catastrophe that seriously threatened them at the turn of the 2020s.",
+          "zh_tw": "昔日自由旅行與未來管制形成反差；flâner＝悠閒漫步。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread",
+      "pairs": [
+        [
+          "Bienvenue en 2050, époque où l’intégralité de vos vacances doit être réservée à l’avance. Utopie pour l’écotourisme ou dystopie* pour les aventuriers ?",
+          "Welcome to 2050, a time when every part of your holiday must be booked in advance. A utopia for ecotourism or a dystopia for adventurers?"
+        ],
+        [
+          "De notre envoyé spécial dans le futur. 17 juillet 2050, Peter Miran est un peu stressé car ce matin il a décidé d’offrir à sa femme Noémie son cadeau de leurs 30 ans de mariage : une place sur les hauteurs de Santorin entre 19 h 05 et 21 h 30 pour voir le coucher de soleil l’année prochaine, le 29 avril 2051. Deux tickets qu’il a dû difficilement négocier au marché noir, les couchers de soleil dans la ville grecque étant complets jusqu’en 2123. Après tant d’efforts, il espère que cela plaira à son épouse, pourtant pas vraiment fan de ce genre de voyage planifié.",
+          "From our special correspondent in the future. 17 July 2050: Peter Miran is a little stressed because this morning he decided to give his wife Noémie a gift for their thirtieth wedding anniversary: a spot on the heights of Santorini between 7:05 pm and 9:30 pm to watch the sunset next year, on 29 April 2051. Two tickets he had difficulty negotiating on the black market, since sunsets in the Greek town are fully booked until 2123. After so much effort, he hopes his wife will like it, although she is not really a fan of this kind of planned travel."
+        ],
+        [
+          "Elle se souvient du temps-où-c’était-mieux-avant, dans sa jeunesse, lorsqu’on pouvait décider de prendre la voiture et rouler toute la nuit pour se réveiller dans les gorges du Verdon, ou flâner en couple à Venise après un mois de relation. Maintenant, pour arpenter les célèbres canaux, il faut réserver cinq ans en avance – ou faire partie des heureux gagnants du tirage au sort mondial annuel organisé par la mairie – et payer. Quant au mot « flâner », il a disparu du langage. Pas le choix si l’on veut préserver ces célèbres sites du tourisme de masse, une véritable catastrophe qui, au tournant des années 2020, les avaient très sérieusement menacés.",
+          "She remembers the days when things were better, in her youth, when you could decide to take the car and drive all night to wake up in the Verdon Gorge, or stroll around Venice as a couple after a month together. Now, to walk along the famous canals, you must book five years ahead – or be among the lucky winners of the annual worldwide lottery organised by the municipality – and pay. As for the word “stroll”, it has disappeared from the language. There is no choice if we want to protect these famous sites from mass tourism, a real catastrophe that seriously threatened them at the turn of the 2020s."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Bienvenue en 2050, époque où l’intégralité de vos vacances doit être réservée à l’avance. ",
+            "Welcome to 2050, a time when every part of your holiday must be booked in advance. "
+          ],
+          [
+            "Utopie pour l’écotourisme ou dystopie* pour les aventuriers ?",
+            "A utopia for ecotourism or a dystopia for adventurers?"
+          ]
+        ],
+        [
+          [
+            "De notre envoyé spécial dans le futur. ",
+            "From our special correspondent in the future. "
+          ],
+          [
+            "17 juillet 2050, Peter Miran est un peu stressé car ce matin il a décidé d’offrir à sa femme Noémie son cadeau de leurs 30 ans de mariage : ",
+            "17 July 2050: Peter Miran is a little stressed because this morning he decided to give his wife Noémie a gift for their thirtieth wedding anniversary: "
+          ],
+          [
+            "une place sur les hauteurs de Santorin entre 19 h 05 et 21 h 30 pour voir le coucher de soleil l’année prochaine, le 29 avril 2051. ",
+            "a spot on the heights of Santorini between 7:05 pm and 9:30 pm to watch the sunset next year, on 29 April 2051. "
+          ],
+          [
+            "Deux tickets qu’il a dû difficilement négocier au marché noir, les couchers de soleil dans la ville grecque étant complets jusqu’en 2123. ",
+            "Two tickets he had difficulty negotiating on the black market, since sunsets in the Greek town are fully booked until 2123. "
+          ],
+          [
+            "Après tant d’efforts, il espère que cela plaira à son épouse, pourtant pas vraiment fan de ce genre de voyage planifié.",
+            "After so much effort, he hopes his wife will like it, although she is not really a fan of this kind of planned travel."
+          ]
+        ],
+        [
+          [
+            "Elle se souvient du temps-où-c’était-mieux-avant, dans sa jeunesse, lorsqu’on pouvait décider de prendre la voiture et rouler toute la nuit pour se réveiller dans les gorges du Verdon, ou flâner en couple à Venise après un mois de relation. ",
+            "She remembers the days when things were better, in her youth, when you could decide to take the car and drive all night to wake up in the Verdon Gorge, or stroll around Venice as a couple after a month together. "
+          ],
+          [
+            "Maintenant, pour arpenter les célèbres canaux, il faut réserver cinq ans en avance – ou faire partie des heureux gagnants du tirage au sort mondial annuel organisé par la mairie – et payer. ",
+            "Now, to walk along the famous canals, you must book five years ahead – or be among the lucky winners of the annual worldwide lottery organised by the municipality – and pay. "
+          ],
+          [
+            "Quant au mot « flâner », il a disparu du langage. ",
+            "As for the word “stroll”, it has disappeared from the language. "
+          ],
+          [
+            "Pas le choix si l’on veut préserver ces célèbres sites du tourisme de masse, une véritable catastrophe qui, au tournant des années 2020, les avaient très sérieusement menacés.",
+            "There is no choice if we want to protect these famous sites from mass tourism, a real catastrophe that seriously threatened them at the turn of the 2020s."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u06-l",
+      "document_label": "L",
+      "title_fr": "On part en vacances dans l’espace ?",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Sophie Fay : Et c’est avec Boris Manenti, de l’Obs. Ce matin, Boris, vous nous emmenez en voyage dans l’espace en ballon, tiens.",
+          "en": "Sophie Fay : And now with Boris Manenti from L'Obs. This morning, Boris, you're taking us on a journey into space by balloon, of all things.",
+          "zh_tw": "Sophie Fay : 介紹以氣球進行的太空旅行構想。",
+          "speaker": "Sophie Fay"
+        },
+        {
+          "fr": "Boris Manenti : Oui on a tous déjà rêvé d’imiter Thomas Pesquet et de contempler la Terre d’en haut. Sauf que devenir astronaute, c’est pas pour tout le monde. Il faut suivre un important entraînement physique pour résister à la puissance d’un décollage de fusée. Et rien que ça, eh bien moi ben ça me freine. Sans oublier que s’envoler dans l’espace représente 429 tonnes de CO2 par passager, l’équivalent de 40 fois ce qu’émet un Français sur toute une année. Pour autant est-ce qu’il faut s’arrêter de rêver ? Pas forcément. Zephalto nous montre qu’une autre voie est possible. Cette start-up a été fondée par Vincent Farret d’Astiès, un ingénieur de 41 ans, dans un village de l’Hérault. Je le cite : « J’ai le rêve d’aller vers les étoiles de la plus belle façon possible, comme si l’on pouvait naviguer dans l’espace avec un voilier. » Avec cette idée, l’ingénieur s’est penché sur une vieille tradition française : le vol en ballon. Il remonte à 1783, lorsque les frères Montgolfier font voler un ballon rempli d’air chaud en Ardèche.",
+          "en": "Boris Manenti : Yes, we've all dreamed of imitating Thomas Pesquet and looking down at Earth. Except becoming an astronaut isn't for everyone. You have to undergo substantial physical training to withstand the force of a rocket launch. That alone puts me off. Not to mention that flying into space represents 429 tonnes of CO2 per passenger, equivalent to forty times what a French person emits in an entire year. Even so, should we stop dreaming? Not necessarily. Zephalto shows us that another path is possible. This start-up was founded by Vincent Farret d'Astiès, a 41-year-old engineer, in a village in Hérault. I quote him: “I dream of going toward the stars in the most beautiful way possible, as if we could sail through space in a sailboat.” With this idea, the engineer looked into an old French tradition: balloon flight. It goes back to 1783, when the Montgolfier brothers flew a hot-air balloon in Ardèche.",
+          "zh_tw": "Boris Manenti : 火箭太空旅行需體能訓練且排放高；Zephalto 創辦人想借鑑1783年法國熱氣球傳統，探索不同方式。",
+          "speaker": "Boris Manenti"
+        },
+        {
+          "fr": "Sophie Fay : Et l’idée c’est d’aller en montgolfière dans l’espace ?",
+          "en": "Sophie Fay : And the idea is to go into space in a hot-air balloon?",
+          "zh_tw": "Sophie Fay : 所以是乘熱氣球去太空嗎？",
+          "speaker": "Sophie Fay"
+        },
+        {
+          "fr": "Boris Manenti : Pas exactement, parce que la technique de l’air chauffé plafonne la montée à quelques kilomètres. Mais il existe une autre méthode avec de l’hélium, ce gaz inerte plus léger que l’air. Et l’expert de cet usage, c’est le centre toulousain du CNES qui envoie déjà des ballons géants à 40 kilomètres d’altitude pour, par exemple, surveiller les feux de forêts. C’est avec eux que travaille Zephalto, pour développer son immense ballon - il fera 150 mètres de haut - et une nacelle pressurisée qui pourra transporter six passagers et deux pilotes. L’ensemble montera à 25 kilomètres d’altitude dans la stratosphère. C’est un petit peu les portes de l’espace, au-dessus des nuages, où l’on voit la courbure de la Terre et le ciel noir comme dans un vol orbital. En revanche, il n’y aura pas d’apesanteur. Comme il s’agit d’un ballon, tout sera calme et progressif. Pas de tête collée au siège lors du décollage - donc pas d’entraînement physique - et surtout pas d’émission de CO2 ! Au total, le voyage durera au moins six heures. Pour rappel : quand Jeff Bezos a été dans l’espace avec sa propre fusée Blue Origin, ça n’a duré qu’une dizaine de minutes.",
+          "en": "Boris Manenti : Not exactly, because heated-air technology limits the climb to a few kilometers. But there's another method using helium, an inert gas lighter than air. The expert in this use is the CNES center in Toulouse, which already sends giant balloons to an altitude of forty kilometers, for example to monitor forest fires. Zephalto is working with them to develop its enormous balloon, which will be 150 meters high, and a pressurized capsule that can carry six passengers and two pilots. The whole thing will climb to 25 kilometers in the stratosphere. It's a bit like the gateway to space, above the clouds, where you see the Earth's curvature and black sky like in an orbital flight. However, there won't be weightlessness. As it's a balloon, everything will be calm and gradual. No head pressed against the seat during takeoff, so no physical training, and above all no CO2 emissions! In total the journey will last at least six hours. As a reminder, when Jeff Bezos went into space in his own Blue Origin rocket, it lasted only about ten minutes.",
+          "zh_tw": "Boris Manenti : 報導描述氦氣球搭載加壓艙上升至25公里平流層，可觀察地球弧度，但沒有失重；與火箭相比，升空緩慢、旅程較長。此為當時報導的方案與宣稱。",
+          "speaker": "Boris Manenti"
+        },
+        {
+          "fr": "Sophie Fay : Bon alors on y va ?",
+          "en": "Sophie Fay : Well then, shall we go?",
+          "zh_tw": "Sophie Fay : 那我們去吧？",
+          "speaker": "Sophie Fay"
+        },
+        {
+          "fr": "Boris Manenti : J’aimerais bien ! (...) Malheureusement, tout le monde ne pourra pas être du voyage. Même si leur approche du tourisme spatial est plus écolo et plus poétique, elle restera réservée aux plus riches : un billet coûtera environ 200 000 euros.",
+          "en": "Boris Manenti : I'd love to! (...) Unfortunately, not everyone will be able to join the trip. Even though their approach to space tourism is greener and more poetic, it will remain reserved for the wealthiest: a ticket will cost about 200,000 euros.",
+          "zh_tw": "Boris Manenti : 即使理念更環保浪漫，預估20萬歐元的票價仍使其限於富裕人士。",
+          "speaker": "Boris Manenti"
+        },
+        {
+          "fr": "Sophie Fay : Ah oui !",
+          "en": "Sophie Fay : Oh yes!",
+          "zh_tw": "Sophie Fay : 天啊！",
+          "speaker": "Sophie Fay"
+        },
+        {
+          "fr": "Boris Manenti : Vous vous en doutez, ça ne freine pas tout le monde : la start-up a déjà reçu plus de 400 réservations, et ses vols sont pleins pour deux ans... (France Inter, 23/12/2021)",
+          "en": "Boris Manenti : As you can imagine, it doesn't put everyone off: the start-up has already received more than 400 reservations and its flights are full for two years... (France Inter, 23 December 2021)",
+          "zh_tw": "Boris Manenti : 當時報導稱已收到逾400筆預訂、兩年班次額滿。",
+          "speaker": "Boris Manenti"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread",
+      "pairs": [
+        [
+          "Sophie Fay : Et c’est avec Boris Manenti, de l’Obs. Ce matin, Boris, vous nous emmenez en voyage dans l’espace en ballon, tiens.",
+          "Sophie Fay : And now with Boris Manenti from L'Obs. This morning, Boris, you're taking us on a journey into space by balloon, of all things."
+        ],
+        [
+          "Boris Manenti : Oui on a tous déjà rêvé d’imiter Thomas Pesquet et de contempler la Terre d’en haut. Sauf que devenir astronaute, c’est pas pour tout le monde. Il faut suivre un important entraînement physique pour résister à la puissance d’un décollage de fusée. Et rien que ça, eh bien moi ben ça me freine. Sans oublier que s’envoler dans l’espace représente 429 tonnes de CO2 par passager, l’équivalent de 40 fois ce qu’émet un Français sur toute une année. Pour autant est-ce qu’il faut s’arrêter de rêver ? Pas forcément. Zephalto nous montre qu’une autre voie est possible. Cette start-up a été fondée par Vincent Farret d’Astiès, un ingénieur de 41 ans, dans un village de l’Hérault. Je le cite : « J’ai le rêve d’aller vers les étoiles de la plus belle façon possible, comme si l’on pouvait naviguer dans l’espace avec un voilier. » Avec cette idée, l’ingénieur s’est penché sur une vieille tradition française : le vol en ballon. Il remonte à 1783, lorsque les frères Montgolfier font voler un ballon rempli d’air chaud en Ardèche.",
+          "Boris Manenti : Yes, we've all dreamed of imitating Thomas Pesquet and looking down at Earth. Except becoming an astronaut isn't for everyone. You have to undergo substantial physical training to withstand the force of a rocket launch. That alone puts me off. Not to mention that flying into space represents 429 tonnes of CO2 per passenger, equivalent to forty times what a French person emits in an entire year. Even so, should we stop dreaming? Not necessarily. Zephalto shows us that another path is possible. This start-up was founded by Vincent Farret d'Astiès, a 41-year-old engineer, in a village in Hérault. I quote him: “I dream of going toward the stars in the most beautiful way possible, as if we could sail through space in a sailboat.” With this idea, the engineer looked into an old French tradition: balloon flight. It goes back to 1783, when the Montgolfier brothers flew a hot-air balloon in Ardèche."
+        ],
+        [
+          "Sophie Fay : Et l’idée c’est d’aller en montgolfière dans l’espace ?",
+          "Sophie Fay : And the idea is to go into space in a hot-air balloon?"
+        ],
+        [
+          "Boris Manenti : Pas exactement, parce que la technique de l’air chauffé plafonne la montée à quelques kilomètres. Mais il existe une autre méthode avec de l’hélium, ce gaz inerte plus léger que l’air. Et l’expert de cet usage, c’est le centre toulousain du CNES qui envoie déjà des ballons géants à 40 kilomètres d’altitude pour, par exemple, surveiller les feux de forêts. C’est avec eux que travaille Zephalto, pour développer son immense ballon - il fera 150 mètres de haut - et une nacelle pressurisée qui pourra transporter six passagers et deux pilotes. L’ensemble montera à 25 kilomètres d’altitude dans la stratosphère. C’est un petit peu les portes de l’espace, au-dessus des nuages, où l’on voit la courbure de la Terre et le ciel noir comme dans un vol orbital. En revanche, il n’y aura pas d’apesanteur. Comme il s’agit d’un ballon, tout sera calme et progressif. Pas de tête collée au siège lors du décollage - donc pas d’entraînement physique - et surtout pas d’émission de CO2 ! Au total, le voyage durera au moins six heures. Pour rappel : quand Jeff Bezos a été dans l’espace avec sa propre fusée Blue Origin, ça n’a duré qu’une dizaine de minutes.",
+          "Boris Manenti : Not exactly, because heated-air technology limits the climb to a few kilometers. But there's another method using helium, an inert gas lighter than air. The expert in this use is the CNES center in Toulouse, which already sends giant balloons to an altitude of forty kilometers, for example to monitor forest fires. Zephalto is working with them to develop its enormous balloon, which will be 150 meters high, and a pressurized capsule that can carry six passengers and two pilots. The whole thing will climb to 25 kilometers in the stratosphere. It's a bit like the gateway to space, above the clouds, where you see the Earth's curvature and black sky like in an orbital flight. However, there won't be weightlessness. As it's a balloon, everything will be calm and gradual. No head pressed against the seat during takeoff, so no physical training, and above all no CO2 emissions! In total the journey will last at least six hours. As a reminder, when Jeff Bezos went into space in his own Blue Origin rocket, it lasted only about ten minutes."
+        ],
+        [
+          "Sophie Fay : Bon alors on y va ?",
+          "Sophie Fay : Well then, shall we go?"
+        ],
+        [
+          "Boris Manenti : J’aimerais bien ! (...) Malheureusement, tout le monde ne pourra pas être du voyage. Même si leur approche du tourisme spatial est plus écolo et plus poétique, elle restera réservée aux plus riches : un billet coûtera environ 200 000 euros.",
+          "Boris Manenti : I'd love to! (...) Unfortunately, not everyone will be able to join the trip. Even though their approach to space tourism is greener and more poetic, it will remain reserved for the wealthiest: a ticket will cost about 200,000 euros."
+        ],
+        [
+          "Sophie Fay : Ah oui !",
+          "Sophie Fay : Oh yes!"
+        ],
+        [
+          "Boris Manenti : Vous vous en doutez, ça ne freine pas tout le monde : la start-up a déjà reçu plus de 400 réservations, et ses vols sont pleins pour deux ans... (France Inter, 23/12/2021)",
+          "Boris Manenti : As you can imagine, it doesn't put everyone off: the start-up has already received more than 400 reservations and its flights are full for two years... (France Inter, 23 December 2021)"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Sophie Fay : Et c’est avec Boris Manenti, de l’Obs. ",
+            "Sophie Fay : And now with Boris Manenti from L'Obs. "
+          ],
+          [
+            "Ce matin, Boris, vous nous emmenez en voyage dans l’espace en ballon, tiens.",
+            "This morning, Boris, you're taking us on a journey into space by balloon, of all things."
+          ]
+        ],
+        [
+          [
+            "Boris Manenti : Oui on a tous déjà rêvé d’imiter Thomas Pesquet et de contempler la Terre d’en haut. ",
+            "Boris Manenti : Yes, we've all dreamed of imitating Thomas Pesquet and looking down at Earth. "
+          ],
+          [
+            "Sauf que devenir astronaute, c’est pas pour tout le monde. ",
+            "Except becoming an astronaut isn't for everyone. "
+          ],
+          [
+            "Il faut suivre un important entraînement physique pour résister à la puissance d’un décollage de fusée. ",
+            "You have to undergo substantial physical training to withstand the force of a rocket launch. "
+          ],
+          [
+            "Et rien que ça, eh bien moi ben ça me freine. ",
+            "That alone puts me off. "
+          ],
+          [
+            "Sans oublier que s’envoler dans l’espace représente 429 tonnes de CO2 par passager, l’équivalent de 40 fois ce qu’émet un Français sur toute une année. ",
+            "Not to mention that flying into space represents 429 tonnes of CO2 per passenger, equivalent to forty times what a French person emits in an entire year. "
+          ],
+          [
+            "Pour autant est-ce qu’il faut s’arrêter de rêver ? ",
+            "Even so, should we stop dreaming? "
+          ],
+          [
+            "Pas forcément. ",
+            "Not necessarily. "
+          ],
+          [
+            "Zephalto nous montre qu’une autre voie est possible. ",
+            "Zephalto shows us that another path is possible. "
+          ],
+          [
+            "Cette start-up a été fondée par Vincent Farret d’Astiès, un ingénieur de 41 ans, dans un village de l’Hérault. ",
+            "This start-up was founded by Vincent Farret d'Astiès, a 41-year-old engineer, in a village in Hérault. "
+          ],
+          [
+            "Je le cite : « J’ai le rêve d’aller vers les étoiles de la plus belle façon possible, comme si l’on pouvait naviguer dans l’espace avec un voilier. » ",
+            "I quote him: “I dream of going toward the stars in the most beautiful way possible, as if we could sail through space in a sailboat.” "
+          ],
+          [
+            "Avec cette idée, l’ingénieur s’est penché sur une vieille tradition française : le vol en ballon. ",
+            "With this idea, the engineer looked into an old French tradition: balloon flight. "
+          ],
+          [
+            "Il remonte à 1783, lorsque les frères Montgolfier font voler un ballon rempli d’air chaud en Ardèche.",
+            "It goes back to 1783, when the Montgolfier brothers flew a hot-air balloon in Ardèche."
+          ]
+        ],
+        [
+          [
+            "Sophie Fay : Et l’idée c’est d’aller en montgolfière dans l’espace ?",
+            "Sophie Fay : And the idea is to go into space in a hot-air balloon?"
+          ]
+        ],
+        [
+          [
+            "Boris Manenti : Pas exactement, parce que la technique de l’air chauffé plafonne la montée à quelques kilomètres. ",
+            "Boris Manenti : Not exactly, because heated-air technology limits the climb to a few kilometers. "
+          ],
+          [
+            "Mais il existe une autre méthode avec de l’hélium, ce gaz inerte plus léger que l’air. ",
+            "But there's another method using helium, an inert gas lighter than air. "
+          ],
+          [
+            "Et l’expert de cet usage, c’est le centre toulousain du CNES qui envoie déjà des ballons géants à 40 kilomètres d’altitude pour, par exemple, surveiller les feux de forêts. ",
+            "The expert in this use is the CNES center in Toulouse, which already sends giant balloons to an altitude of forty kilometers, for example to monitor forest fires. "
+          ],
+          [
+            "C’est avec eux que travaille Zephalto, pour développer son immense ballon - il fera 150 mètres de haut - et une nacelle pressurisée qui pourra transporter six passagers et deux pilotes. ",
+            "Zephalto is working with them to develop its enormous balloon, which will be 150 meters high, and a pressurized capsule that can carry six passengers and two pilots. "
+          ],
+          [
+            "L’ensemble montera à 25 kilomètres d’altitude dans la stratosphère. ",
+            "The whole thing will climb to 25 kilometers in the stratosphere. "
+          ],
+          [
+            "C’est un petit peu les portes de l’espace, au-dessus des nuages, où l’on voit la courbure de la Terre et le ciel noir comme dans un vol orbital. ",
+            "It's a bit like the gateway to space, above the clouds, where you see the Earth's curvature and black sky like in an orbital flight. "
+          ],
+          [
+            "En revanche, il n’y aura pas d’apesanteur. ",
+            "However, there won't be weightlessness. "
+          ],
+          [
+            "Comme il s’agit d’un ballon, tout sera calme et progressif. ",
+            "As it's a balloon, everything will be calm and gradual. "
+          ],
+          [
+            "Pas de tête collée au siège lors du décollage - donc pas d’entraînement physique - et surtout pas d’émission de CO2 ! ",
+            "No head pressed against the seat during takeoff, so no physical training, and above all no CO2 emissions! "
+          ],
+          [
+            "Au total, le voyage durera au moins six heures. ",
+            "In total the journey will last at least six hours. "
+          ],
+          [
+            "Pour rappel : quand Jeff Bezos a été dans l’espace avec sa propre fusée Blue Origin, ça n’a duré qu’une dizaine de minutes.",
+            "As a reminder, when Jeff Bezos went into space in his own Blue Origin rocket, it lasted only about ten minutes."
+          ]
+        ],
+        [
+          [
+            "Sophie Fay : Bon alors on y va ?",
+            "Sophie Fay : Well then, shall we go?"
+          ]
+        ],
+        [
+          [
+            "Boris Manenti : J’aimerais bien ! (...) Malheureusement, tout le monde ne pourra pas être du voyage. ",
+            "Boris Manenti : I'd love to! (...) Unfortunately, not everyone will be able to join the trip. "
+          ],
+          [
+            "Même si leur approche du tourisme spatial est plus écolo et plus poétique, elle restera réservée aux plus riches : un billet coûtera environ 200 000 euros.",
+            "Even though their approach to space tourism is greener and more poetic, it will remain reserved for the wealthiest: a ticket will cost about 200,000 euros."
+          ]
+        ],
+        [
+          [
+            "Sophie Fay : Ah oui !",
+            "Sophie Fay : Oh yes!"
+          ]
+        ],
+        [
+          [
+            "Boris Manenti : Vous vous en doutez, ça ne freine pas tout le monde : la start-up a déjà reçu plus de 400 réservations, et ses vols sont pleins pour deux ans... (France Inter, 23/12/2021)",
+            "Boris Manenti : As you can imagine, it doesn't put everyone off: the start-up has already received more than 400 reservations and its flights are full for two years... (France Inter, 23 December 2021)"
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Sophie Fay",
+          "Boris Manenti"
+        ],
+        "en": [
+          "Sophie Fay",
+          "Boris Manenti"
+        ]
+      }
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "b1-u06-v001",
+      "category": "Le voyage et le tourisme",
+      "fr": "le séjour",
+      "en": "stay",
+      "zh_tw": "旅居",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u06-v002",
+      "category": "Le voyage et le tourisme",
+      "fr": "l’hébergement",
+      "en": "accommodation",
+      "zh_tw": "住宿",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u06-v003",
+      "category": "Le voyage et le tourisme",
+      "fr": "la valise",
+      "en": "suitcase",
+      "zh_tw": "行李箱",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u06-v004",
+      "category": "Le voyage et le tourisme",
+      "fr": "la gare",
+      "en": "train station",
+      "zh_tw": "車站",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u06-v005",
+      "category": "Le voyage et le tourisme",
+      "fr": "la colo",
+      "en": "summer camp",
+      "zh_tw": "夏令營（口語）",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u06-v006",
+      "category": "Le voyage et le tourisme",
+      "fr": "le trajet",
+      "en": "journey",
+      "zh_tw": "路程",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u06-v007",
+      "category": "Le voyage et le tourisme",
+      "fr": "l’itinéraire",
+      "en": "itinerary",
+      "zh_tw": "行程",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u06-v008",
+      "category": "Le voyage et le tourisme",
+      "fr": "la destination",
+      "en": "destination",
+      "zh_tw": "目的地",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u06-v009",
+      "category": "Le voyage et le tourisme",
+      "fr": "le tourisme durable",
+      "en": "sustainable tourism",
+      "zh_tw": "永續旅遊",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u06-v010",
+      "category": "Le voyage et le tourisme",
+      "fr": "la micro-aventure",
+      "en": "microadventure",
+      "zh_tw": "短程微旅行",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u06-v011",
+      "category": "Le voyage et le tourisme",
+      "fr": "le déplacement",
+      "en": "travel, movement",
+      "zh_tw": "移動",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u06-v012",
+      "category": "Le voyage et le tourisme",
+      "fr": "la contrainte",
+      "en": "constraint",
+      "zh_tw": "限制",
+      "part_of_speech": "noun",
+      "gender": "f"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "b1-u06-e001",
+      "fr": "partir en vacances",
+      "en": "to go on holiday",
+      "zh_tw": "去度假",
+      "example": {
+        "fr": "On part en vacances demain.",
+        "en": "We are going on holiday tomorrow.",
+        "zh_tw": "我們明天去度假。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u06-e002",
+      "fr": "se mettre en route",
+      "en": "to set off",
+      "zh_tw": "出發",
+      "example": {
+        "fr": "Nous nous sommes mis en route tôt.",
+        "en": "We set off early.",
+        "zh_tw": "我們很早就出發了。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u06-e003",
+      "fr": "sauter dans les bras de",
+      "en": "to jump into someone’s arms",
+      "zh_tw": "撲進懷裡",
+      "example": {
+        "fr": "Elle a sauté dans les bras de sa mère.",
+        "en": "She jumped into her mother’s arms.",
+        "zh_tw": "她撲進媽媽的懷裡。"
+      },
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "communication": [
+    {
+      "id": "b1-u06-c01",
+      "function_fr": "Raconter un voyage",
+      "function_zh_tw": "描述旅行",
+      "patterns": [
+        {
+          "fr": "Nous avions réservé avant de partir.",
+          "en": "We had booked before leaving.",
+          "zh_tw": "我們出發前已預訂。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u06-c02",
+      "function_fr": "Présenter les avantages d’une initiative",
+      "function_zh_tw": "介紹優點",
+      "patterns": [
+        {
+          "fr": "Ce projet permet de réduire la pollution.",
+          "en": "This project helps reduce pollution.",
+          "zh_tw": "這個專案有助於減少污染。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u06-c03",
+      "function_fr": "Rappeler une information",
+      "function_zh_tw": "提醒資訊",
+      "patterns": [
+        {
+          "fr": "N’oublie pas que le train part à huit heures.",
+          "en": "Remember that the train leaves at eight.",
+          "zh_tw": "別忘了火車八點出發。"
+        }
+      ]
+    }
+  ]
+}

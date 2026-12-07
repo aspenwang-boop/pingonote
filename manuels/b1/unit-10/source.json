@@ -1,0 +1,989 @@
+{
+  "schema_version": "1.0.0",
+  "unit_id": "10",
+  "title_fr": "Du neuf dans les loisirs",
+  "level": "B1",
+  "learning_objectives": [
+    "解釋並提供細節",
+    "確認資訊",
+    "描述社會現象",
+    "描述事物",
+    "強化論點"
+  ],
+  "grammar": [
+    {
+      "id": "b1-u10-g01",
+      "title_fr": "Le discours rapporté au présent",
+      "title_en": "Reported speech in the present",
+      "title_zh_tw": "現在式間接引語",
+      "explanation_zh_tw": "報導陳述句，去掉引號、改人稱、所有形容詞。",
+      "rules": [
+        {
+          "pattern": "dire / annoncer / expliquer + que",
+          "explanation_zh_tw": "報導陳述句，去掉引號、改人稱、所有形容詞。"
+        },
+        {
+          "pattern": "demander + si / interrogatif",
+          "explanation_zh_tw": "是非問句變 si；où, quand, comment, pourquoi 保留，通常不倒裝。"
+        },
+        {
+          "pattern": "qu’est-ce que → ce que ; qu’est-ce qui → ce qui",
+          "explanation_zh_tw": "間接疑問中改用 ce que / ce qui。"
+        },
+        {
+          "pattern": "ordonner / demander + de + infinitif",
+          "explanation_zh_tw": "命令式改不定詞。引述動詞在現在式時，通常不需改原時態。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Elle dit : « Je suis prête. » → Elle dit qu’elle est prête.",
+          "en": "She says that she is ready.",
+          "zh_tw": "她說她準備好了。"
+        },
+        {
+          "fr": "Il demande si tu viens.",
+          "en": "He asks whether you are coming.",
+          "zh_tw": "他問你是否會來。"
+        },
+        {
+          "fr": "Elle demande ce que je fais.",
+          "en": "She asks what I am doing.",
+          "zh_tw": "她問我在做什麼。"
+        },
+        {
+          "fr": "Il me demande de patienter.",
+          "en": "He asks me to wait.",
+          "zh_tw": "他請我等候。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Il demande est-ce que tu viens.",
+          "correct": "Il demande si tu viens.",
+          "why_zh_tw": "間接是非問句用 si。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u10-g02",
+      "title_fr": "Les pronoms relatifs composés",
+      "title_en": "Compound relative pronouns",
+      "title_zh_tw": "複合關係代名詞",
+      "explanation_zh_tw": "在介系詞後替代名詞，依先行詞性數配合。",
+      "rules": [
+        {
+          "pattern": "préposition + lequel, laquelle, lesquels, lesquelles",
+          "explanation_zh_tw": "在介系詞後替代名詞，依先行詞性數配合。"
+        },
+        {
+          "pattern": "à + lequel → auquel / auxquels / auxquelles ; à laquelle",
+          "explanation_zh_tw": "à 與部分形式縮合。"
+        },
+        {
+          "pattern": "de + lequel → duquel / desquels / desquelles ; de laquelle",
+          "explanation_zh_tw": "介系詞組如 près de、à côté de 使用縮合形式；單純動詞 de 補語常用 dont。"
+        },
+        {
+          "pattern": "préposition + qui (personne)",
+          "explanation_zh_tw": "對人的先行詞可用 avec qui 等。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Voici la chaise sur laquelle je suis assis.",
+          "en": "Here is the chair I am sitting on.",
+          "zh_tw": "這就是我坐的椅子。"
+        },
+        {
+          "fr": "Le musée auquel je pense est fermé.",
+          "en": "The museum I am thinking of is closed.",
+          "zh_tw": "我想到的博物館關閉了。"
+        },
+        {
+          "fr": "Le parc près duquel j’habite est grand.",
+          "en": "The park I live near is large.",
+          "zh_tw": "我家附近的公園很大。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "La chaise sur lequel…",
+          "correct": "La chaise sur laquelle…",
+          "why_zh_tw": "chaise 陰性，代名詞要配合。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u10-g03",
+      "title_fr": "Le conditionnel et l’information incertaine",
+      "title_en": "Conditional for uncertain information",
+      "title_zh_tw": "條件式與未證實消息",
+      "explanation_zh_tw": "當前或未來未核實的消息使用現在條件式；常見於新聞或轉述。",
+      "rules": [
+        {
+          "pattern": "conditionnel présent",
+          "explanation_zh_tw": "當前或未來未核實的消息使用現在條件式；常見於新聞或轉述。"
+        },
+        {
+          "pattern": "conditionnel passé = avoir/être au conditionnel présent + participe passé",
+          "explanation_zh_tw": "過去未核實消息用過去條件式；aurais, aurais, aurait, aurions, auriez, auraient / serais, serais, serait, serions, seriez, seraient。分詞規則與其他複合時態一致。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Le musée serait fermé demain.",
+          "en": "The museum is reportedly going to be closed tomorrow.",
+          "zh_tw": "據說博物館明天會關閉。"
+        },
+        {
+          "fr": "Le chanteur aurait eu un accident.",
+          "en": "The singer reportedly had an accident.",
+          "zh_tw": "據說歌手發生意外。"
+        },
+        {
+          "fr": "Elles seraient parties hier.",
+          "en": "They are said to have left yesterday.",
+          "zh_tw": "據說她們昨天已離開。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Il aurait parti.",
+          "correct": "Il serait parti.",
+          "why_zh_tw": "partir 的複合時態用 être。"
+        }
+      ]
+    }
+  ],
+  "readings": [
+    {
+      "id": "b1-u10-a",
+      "document_label": "A",
+      "title_fr": "Des activités sportives récompensées",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Running/Cycling/Swimming Heroes : trois applis pour cumuler des points et des cadeaux La start-up française Sport Heroes est à l’origine de trois applications : Running Heroes pour la course à pied, Cycling Heroes pour le vélo et Swimming Heroes pour la natation. Toutes trois permettent, en faisant un effort physique, de cumuler des points transformables en récompenses. Elles proposent également divers challenges : courir 20 km en une semaine, parcourir 30 km à vélo en une seule fois, nager trois fois trente minutes en une semaine... Ceux qui réussissent à les accomplir peuvent espérer être tirés au sort et gagner des bons de réduction, des équipements de sport, des goodies, des dossards pour participer à des événements, des voyages... ou encore l’équivalent de leur poids en fromages !",
+          "en": "Running/Cycling/Swimming Heroes: three apps to accumulate points and gifts. French start-up Sport Heroes created three apps: Running Heroes for running, Cycling Heroes for cycling and Swimming Heroes for swimming. All three let you accumulate points that can be exchanged for rewards by exercising. They also offer various challenges: run 20 kilometres in a week, cycle 30 kilometres in one go, swim three times for thirty minutes in a week, and so on. Those who complete them can hope to be drawn at random and win discount vouchers, sports equipment, promotional gifts, race bibs for events, trips or even their own weight in cheese!",
+          "zh_tw": "運動累積點數並參與挑戰，可抽獎獲得獎品；cumuler des points＝累積點數。"
+        },
+        {
+          "fr": "WeWard, celle qui va jusqu’à proposer du cash Cette jeune pousse1 tricolore récompense vos pas. Son PDG, Yves Benchimol, explique que cette application fonctionne quand nous marchons, nous courons, mais aussi lorsque nous faisons de la corde à sauter ou lorsque nous passons l’aspirateur dynamiquement. Les pas accumulés (qui doivent être validés quotidiennement sur l’application) alimentent2 une cagnotte transformable en cadeaux, en dons à des associations, en cartes de réduction ou en équivalent en euros. En moyenne, les utilisateurs cumulent cinq euros par mois en marchant. Une fois que la cagnotte atteint vingt euros, il est possible de faire un virement sur son compte bancaire.",
+          "en": "WeWard, the one that goes as far as offering cash. This young French start-up rewards your steps. Its CEO Yves Benchimol explains that the app works when we walk, run, jump rope or even vacuum energetically. Accumulated steps, which must be validated daily in the app, feed into a fund that can be converted into gifts, donations to associations, discount cards or the equivalent in euros. On average, users accumulate five euros per month by walking. Once the fund reaches twenty euros, a transfer to their bank account is possible.",
+          "zh_tw": "步數累積須每日確認，可兌換獎品、捐款、折扣等。 文中介紹當時的現金兌換門檻。"
+        },
+        {
+          "fr": "Km for Change : courir quand et où on veut pour des associations Florent Morel est un adepte de course à pied. Son idée : lancer une application pour permettre à chacun de courir n’importe quand, n’importe où et n’importe quelle distance, tout en levant des fonds pour une association. Le principe : les coureurs choisissent sur l’application le projet de l’association qui les intéresse. Chaque kilomètre qu’ils parcourent permet de reverser de l’argent à l’association (dix centimes par kilomètre) grâce au soutien d’une entreprise « mécène », qui s’engage à financer tout ou partie du projet.",
+          "en": "Km for Change: run whenever and wherever you want for charities. Florent Morel is a keen runner. His idea was to launch an app allowing everyone to run whenever, wherever and for whatever distance they want, while raising funds for a charity. The principle: runners select the charity project that interests them in the app. Each kilometre they cover enables money to be donated to the association (ten cents per kilometre) thanks to a corporate sponsor who agrees to fund all or part of the project.",
+          "zh_tw": "透過跑步為公益計畫募款，企業贊助里程。n’importe quand/où＝任何時間／地點。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread"
+    },
+    {
+      "id": "b1-u10-b",
+      "document_label": "B",
+      "title_fr": "Pourquoi faire du sport ?",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Tiphaine de Rocquigny : Claire Rabès et Michel Desbordes, bonjour !",
+          "en": "Tiphaine de Rocquigny : Hello, Claire Rabès and Michel Desbordes!",
+          "zh_tw": "Tiphaine de Rocquigny : 兩位來賓，你們好！",
+          "speaker": "Tiphaine de Rocquigny"
+        },
+        {
+          "fr": "Claire Rabès : Bonjour !",
+          "en": "Claire Rabès : Hello!",
+          "zh_tw": "Claire Rabès : 你好！",
+          "speaker": "Claire Rabès"
+        },
+        {
+          "fr": "Michel Desbordes : Bonjour !",
+          "en": "Michel Desbordes : Hello!",
+          "zh_tw": "Michel Desbordes : 你好！",
+          "speaker": "Michel Desbordes"
+        },
+        {
+          "fr": "Tiphaine de Rocquigny : Merci beaucoup d’être avec nous. (...) Alors si le nombre de personnes pratiquant une activité sportive ne cesse d’augmenter, c’est entre autres, parce que (...) le sport est de plus en plus utilisé comme un anti-stress. Claire Rabès ?",
+          "en": "Tiphaine de Rocquigny : Thank you very much for being with us. (...) If the number of people taking part in sports keeps increasing, it's partly because (...) sport is increasingly being used to relieve stress. Claire Rabès?",
+          "zh_tw": "Tiphaine de Rocquigny : 運動人口成長部分來自紓壓需求。",
+          "speaker": "Tiphaine de Rocquigny"
+        },
+        {
+          "fr": "Claire Rabès : Oui, tout à fait. C’est effectivement la première motivation des Françaises et des Français pour pratiquer le sport. C’est donc la détente, dans le top véritablement un des motivations des Français. La santé et la dépense physique arrivent en deuxième et troisième positions, tout à fait.",
+          "en": "Claire Rabès : Yes, absolutely. It's indeed the main motivation for French men and women to do sport. Relaxation really ranks first among French people's motivations. Health and physical exertion come second and third, absolutely.",
+          "zh_tw": "Claire Rabès : 受訪者指出法國人運動首要動機為放鬆，其次為健康和體力消耗。",
+          "speaker": "Claire Rabès"
+        },
+        {
+          "fr": "Tiphaine de Rocquigny : C’est 65 % de la population qui pratiquent au moins une fois par semaine une activité sportive ?",
+          "en": "Tiphaine de Rocquigny : Is it 65% of the population who take part in a sporting activity at least once a week?",
+          "zh_tw": "Tiphaine de Rocquigny : 是否有65%的人每週運動至少一次？",
+          "speaker": "Tiphaine de Rocquigny"
+        },
+        {
+          "fr": "Claire Rabès : Oui, alors les chiffres sont difficilement trouvables, forcément, mais ce qu’on arrive à dire effectivement c’est qu’un Français sur deux pratique une activité physique régulière, donc autour de 29-30 millions de Français aujourd’hui.",
+          "en": "Claire Rabès : Yes, well, the figures are necessarily hard to find, but what we can say is that one in two French people engages in regular physical activity, so around 29 to 30 million French people today.",
+          "zh_tw": "Claire Rabès : 受訪者提醒數字不易取得，並估計當時約半數法國人規律運動。",
+          "speaker": "Claire Rabès"
+        },
+        {
+          "fr": "Tiphaine de Rocquigny : Une hausse de la pratique, Michel Desbordes, qui est également liée au fait que, de plus en plus, on fait du sport de façon libre et autonome ?",
+          "en": "Tiphaine de Rocquigny : An increase in participation, Michel Desbordes, which is also linked to the fact that people increasingly exercise freely and independently?",
+          "zh_tw": "Tiphaine de Rocquigny : 運動增加是否也因為大家更自主、自由地運動？",
+          "speaker": "Tiphaine de Rocquigny"
+        },
+        {
+          "fr": "Michel Desbordes : Oui, tout à fait. C’est quelque chose que les sociologues du sport ont analysé depuis les années 1980. On parle parfois de pratiques sauvages, de pratiques dites libres. C’est-à-dire que le modèle du sport que l’on pratiquait dans le temps, le mardi, le mercredi je m’entraîne, et puis le samedi, ou le dimanche j’ai une compétition, dans un club, ce modèle a un peu vécu. Et c’est vrai que, avec en plus l’explosion du sport à distance, le sport via des applis, via YouTube, on a un modèle sportif qui a complètement été chamboulé depuis une trentaine d’années. (France Culture, 09/11/2021)",
+          "en": "Michel Desbordes : Yes, absolutely. This is something sports sociologists have been analyzing since the 1980s. We sometimes speak of informal practices, so-called free practices. That is, the old model of sport, where I train on Tuesday and Wednesday, then have a competition on Saturday or Sunday in a club, has somewhat had its day. And it's true that, with the boom in remote exercise, sports via apps and via YouTube, we have a sporting model that has been completely transformed over the last thirty years or so. (France Culture, 9 November 2021)",
+          "zh_tw": "Michel Desbordes : 傳統俱樂部固定訓練與比賽模式受到自主運動、App、YouTube 等方式改變。",
+          "speaker": "Michel Desbordes"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread"
+    },
+    {
+      "id": "b1-u10-c",
+      "document_label": "C",
+      "title_fr": "L’e-sport : une discipline olympique ?",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "L’e-sport fait de plus en plus parler de lui. Ce terme, qu’on peut traduire par « sport électronique », désigne la pratique compétitive des jeux vidéo et voit des joueurs affronter d’autres joueurs, seuls ou en équipe, sur des jeux très variés. Quand quelqu’un veut savoir pourquoi on appelle « sport » cette activité qui n’est pas physique, ses pratiquants répondent que c’est un sport cérébral, au même titre que les échecs, car il demande d’avoir de bons réflexes et des capacités d’analyse. Aussi, ses similitudes avec le sport « traditionnel » sont de plus en plus nombreuses. Même s’ils n’appartiennent pas à un club sportif, les joueurs professionnels font partie d’une équipe qui, comme un club, dispose d’une infrastructure réservée à la pratique de leur discipline. Certes, il ne s’agit pas d’un stade ou d’une piste de course, mais leur « gaming room » n’en demeure pas moins le lieu où ils s’entraînent tout aussi dur – jusqu’à près de dix heures par jour sur certains jeux – pour atteindre un niveau d’excellence qui leur permette de se mesurer aux meilleurs. Ensuite, comme de véritables athlètes, les e-sportifs sont aujourd’hui soutenus* par des sponsors, dont on peut lire les noms sur leurs maillots, et ils participent à de nombreuses rencontres sur différentes scènes, régionales, nationales, continentales et mondiales. Avec la reconnaissance toujours grandissante de la discipline, notamment grâce à YouTube et Twitch qui permettent de suivre en direct ou en différé toutes les compétitions et beaucoup d’entraînements, le comité olympique se demande s’il doit intégrer le sport électronique aux Jeux olympiques.",
+          "en": "E-sports are attracting more and more attention. The term, which can be translated as electronic sport, refers to competitive video gaming and involves players facing other players, alone or in teams, across a wide range of games. When someone wants to know why this non-physical activity is called a sport, its participants reply that it is a mental sport, on a par with chess, because it requires good reflexes and analytical skills. Moreover, its similarities to traditional sport are increasingly numerous. Even though they do not belong to a sports club, professional players are part of a team which, like a club, has infrastructure dedicated to practising their discipline. Admittedly, it is not a stadium or running track, but their gaming room is nonetheless the place where they train just as hard – up to nearly ten hours a day on certain games – to reach a level of excellence that allows them to compete with the best. Then, like real athletes, e-sports players are now supported by sponsors, whose names can be read on their jerseys, and they take part in many competitions on regional, national, continental and world stages. As the discipline gains increasing recognition, notably thanks to YouTube and Twitch, which make it possible to follow all competitions and many training sessions live or on demand, the Olympic committee is wondering whether it should include electronic sport in the Olympic Games.",
+          "zh_tw": "電子競技雖非典型體能運動，仍需要反應、分析及團隊訓練。 電競訓練、贊助與競賽制度逐漸與傳統運動相似；n’en demeure pas moins＝但仍然。文章描述當時討論，不代表現行奧運規定。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread"
+    },
+    {
+      "id": "b1-u10-d",
+      "document_label": "D",
+      "title_fr": "Des joueurs jeunes...",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Léa-Lisa Westerhoff : Avec nous en studio, Alice Rouja, bonjour !",
+          "en": "Léa-Lisa Westerhoff : With us in the studio, Alice Rouja. Hello!",
+          "zh_tw": "Léa-Lisa Westerhoff : 介紹來賓。",
+          "speaker": "Léa-Lisa Westerhoff"
+        },
+        {
+          "fr": "Alice Rouja : Bonjour !",
+          "en": "Alice Rouja : Hello!",
+          "zh_tw": "Alice Rouja : 你好！",
+          "speaker": "Alice Rouja"
+        },
+        {
+          "fr": "Léa-Lisa Westerhoff : Comme tous les jeudis, vous nous parlez des jeunesses européennes. Et cette semaine, dans votre Europe, Alice, vous vous penchez sur les geeks, ces accros aux jeux vidéo. Une partie d’entre eux, on l’a entendu, sont tellement passionnés qu’ils en font leur métier. Mais sont-ils nombreux ces jeunes joueurs et joueuses en Europe ?",
+          "en": "Léa-Lisa Westerhoff : As every Thursday, you tell us about young Europeans. This week, in your Europe segment, Alice, you're looking at geeks, these video-game addicts. Some of them, as we've heard, are so passionate that they make it their profession. But are there many of these young male and female players in Europe?",
+          "zh_tw": "Léa-Lisa Westerhoff : 節目探討歐洲年輕遊戲玩家及以遊戲為職業的人。",
+          "speaker": "Léa-Lisa Westerhoff"
+        },
+        {
+          "fr": "Alice Rouja : Eh bien oui, très nombreux. Selon une dernière étude, sur dix Européens âgés de 13 à 39 ans, neuf sont au moins des joueurs occasionnels. Et plus on est jeune, plus on pratique. En France, chez les 10-14 ans, il y a 98 % de joueurs. Alors moi, au milieu de tout ça, je suis un peu une OVNI avec mes carnets de Sudoku.",
+          "en": "Alice Rouja : Well, yes, very many. According to a recent study, out of ten Europeans aged 13 to 39, nine are at least occasional players. And the younger you are, the more you play. In France, among 10- to 14-year-olds, 98% are players. So in the middle of all this, I'm a bit of an oddity with my Sudoku notebooks.",
+          "zh_tw": "Alice Rouja : 報導引述研究說遊戲在年輕族群相當普及；主持人幽默自稱只玩數獨的異類。",
+          "speaker": "Alice Rouja"
+        },
+        {
+          "fr": "Léa-Lisa Westerhoff : On a l’image du geek devant une grande console, mais comment jouent les jeunes aujourd’hui ?",
+          "en": "Léa-Lisa Westerhoff : We have this image of a geek in front of a big console, but how do young people play today?",
+          "zh_tw": "Léa-Lisa Westerhoff : 年輕人如今用什麼方式玩遊戲？",
+          "speaker": "Léa-Lisa Westerhoff"
+        },
+        {
+          "fr": "Alice Rouja : Cette image du geek reste quand même très juste. Si le smartphone arrive en première place des interfaces sur lesquelles on joue, c’est parce qu’il séduit un public de joueurs plus large. Même les aficionados des consoles, majoritaires chez les 15-25 ans, avouent aussi prendre leur téléphone quand ils s’ennuient, à l’école ou dans les transports. Ils se réservent en revanche plus d’une heure d’amusement avec leur Xbox ou PlayStation. (...) Selon une étude française du Syndicat des éditeurs de logiciels et de loisirs, 61 % des joueurs et joueuses disent créer du lien social à travers leur pratique. Près d’un tiers racontent même s’être fait des amis et sentir appartenir à une communauté. Ils ont beau être seuls derrière leurs écrans, ils partagent une culture, des références informatiques mais aussi littéraires et populaires. Ils jouent en réseau, échangent pendant les parties et participent même à des événements virtuels. À ce propos, vous avez dû en entendre parler, une centaine de streamers français, c’est comme ça qu’on appelle les influenceurs des jeux vidéo, se réunissent chaque année depuis 2017 pour un événement caritatif : le Z Event. (RFI, 27/01/2022)",
+          "en": "Alice Rouja : That image of the geek is still quite accurate. If the smartphone ranks first among gaming interfaces, it's because it appeals to a wider audience of players. Even console enthusiasts, who are the majority among 15- to 25-year-olds, admit to picking up their phones when bored at school or on public transport. On the other hand, they set aside more than an hour of fun with their Xbox or PlayStation. (...) According to a French study by the Union of Leisure Software Publishers, 61% of gamers say they create social bonds through gaming. Almost a third even report making friends and feeling that they belong to a community. Although they may be alone behind their screens, they share a culture and computer-related, literary and popular references. They play online together, communicate during games and even participate in virtual events. Speaking of which, you've probably heard about it: around a hundred French streamers, as video game influencers are called, have gathered each year since 2017 for a charity event, the Z Event. (RFI, 27 January 2022)",
+          "zh_tw": "Alice Rouja : 手機遊戲涵蓋廣泛族群，主機遊戲則可長時間遊玩。網路遊戲也能建立社交連結、共同文化及社群歸屬，Z Event 是公益活動例子。",
+          "speaker": "Alice Rouja"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread"
+    },
+    {
+      "id": "b1-u10-e",
+      "document_label": "E",
+      "title_fr": "… et des joueurs moins jeunes !",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Avec la digitalisation des échanges et des pratiques du quotidien, les personnes âgées ne font pas exception : elles sont connectées et apprécient de jouer devant un écran. Elles aussi possèdent au moins un smartphone, une tablette ou un ordinateur et aiment profiter de leur temps libre pour jouer aux jeux vidéo. S’il y a un gain moral à effectuer une session de jeu vidéo, il y a aussi un bienfait physique. En jouant, la personne âgée peut, par exemple, développer ses facultés de mémoire courte ou de concentration. Ces dernières années, des jeux vidéo ont d’ailleurs été développés à destination de patients atteints de pathologies spécifiques. Ces jeux font partie de la catégorie des « serious games » ou « jeux sérieux » : ils dépassent le cadre du divertissement pour être utilisés afin d’améliorer l’état de santé des malades. Aide au développement des capacités mémorielles, amélioration de l’équilibre, baisse du stress... Les bénéfices constatés sont multiples. De même, dans certaines maisons de retraite ou établissements de santé, des consoles de jeu ont été installées. L’exercice fait alors partie intégrante des activités et participe à la sociabilité des pensionnaires. Cela peut aussi s’effectuer dans le cadre familial. Le jeu reste au cœur de l’échange, c’est simplement le support qui évolue avec la digitalisation. L’être humain a cette capacité à s’adapter à son environnement et les personnes âgées ont su faire évoluer leurs habitudes pour se tourner vers le jeu vidéo. Elles aussi apprécient ce type de loisir et elles aussi ont envie de faire partie du jeu. Surtout lorsqu’elles savent que ces utilisations ont des répercussions positives sur leur vie.",
+          "en": "With the digitalisation of everyday interactions and practices, older people are no exception: they are connected and enjoy playing in front of a screen. They too have at least a smartphone, tablet or computer and like to use their free time to play video games. If playing video games has psychological benefits, there are also physical benefits. While playing, older people can, for example, develop their short-term memory or concentration. In recent years, video games have in fact been developed for patients with specific medical conditions. These games belong to the category of “serious games”: they go beyond entertainment and are used to improve patients’ health. Support for memory development, improved balance, reduced stress… Many benefits have been observed. Similarly, game consoles have been installed in some retirement homes and healthcare facilities. Playing then becomes an integral part of activities and contributes to residents’ social interaction. It can also take place within families. Play remains at the heart of interaction; it is simply the medium that is changing with digitalisation. Human beings have this ability to adapt to their environment, and older people have managed to change their habits and turn to video games. They too enjoy this kind of leisure and want to be part of the game, especially when they know these uses have positive effects on their lives.",
+          "zh_tw": "高齡者也能使用電子遊戲娛樂、社交，部分專為健康用途設計的遊戲屬 serious games。這是教材文章的論述，並非個別醫療建議。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread"
+    },
+    {
+      "id": "b1-u10-f",
+      "document_label": "F",
+      "title_fr": "Une passion française",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Dans la famille des spécialités françaises, je demande les jeux de société. Non, cette spécialité-là ne se mange ni ne se déguste, mais elle est et reste bel et bien un classique indémodable des soirées en famille et entre amis bien de chez nous.",
+          "en": "In the family of French specialties, I choose board games. No, this particular specialty cannot be eaten or savoured, but it is and remains a timeless classic of our evenings with family and friends.",
+          "zh_tw": "作者以幽默方式把桌遊比喻為法國特色。"
+        },
+        {
+          "fr": "En France, on ne compte pas moins de 114 éditeurs de jeux de société et plus de 1 200 boutiques spécialisées. Il n’y a pas à dire, les Français.es aiment jouer en famille et entre amis. Avec plus de 1 000 nouveaux jeux publiés chaque année, la France est le cador européen du secteur, devant l’Allemagne. Le pays a de quoi compter sur des entreprises très dynamiques, à l’instar d’Asmodée, créé en 1995. L’éditeur du fameux jeu Jungle Speed s’est imposé comme un leader en France avec 24 % de parts de marché.",
+          "en": "France has no fewer than 114 board game publishers and more than 1,200 specialist shops. There is no denying it: French people like playing with family and friends. With more than 1,000 new games published each year, France is the European heavyweight in the sector, ahead of Germany. The country can rely on dynamic companies such as Asmodée, founded in 1995. The publisher of the famous game Jungle Speed established itself as a leader in France with a 24% market share.",
+          "zh_tw": "教材所列當時的桌遊產業數據與代表企業。"
+        },
+        {
+          "fr": "Loin de stagner, le marché du jeu de société évolue, comme l’explique la commissaire générale du Festival international des jeux, Cynthia Deschamps-Reberac : « Au détour des années 2010, tout s’est accéléré avec l’arrivée de nouveaux éditeurs, le monde du jeu est passé ces dernières années de l’ère artisanale à l’ère industrielle (...) »",
+          "en": "Far from stagnating, the board game market is evolving, as Cynthia Deschamps-Reberac, general commissioner of the International Games Festival, explains: “Around the 2010s, everything accelerated with the arrival of new publishers; in recent years, the world of games has moved from the craft era to the industrial era (…)”",
+          "zh_tw": "桌遊市場從手工製作轉向產業化。"
+        },
+        {
+          "fr": "Le secteur a su innover. Asmodée a ainsi lancé sa gamme de jeux Unlock, capable de transformer son salon en salle d’escape game grâce à une application mobile. Et une nouvelle cible à fort potentiel s’affiche dans le viseur des éditeurs de jeu qui sortent de nouvelles gammes pour les adultes, les « kidults » (contraction de kid et adult).",
+          "en": "The sector has managed to innovate. Asmodée thus launched its Unlock range, which can turn one’s living room into an escape room using a mobile app. And a new high-potential target has come into publishers’ sights as they launch new ranges for adults, the “kidults” (a combination of kid and adult).",
+          "zh_tw": "桌遊結合科技，並鎖定成人玩家市場。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "main_text_translated_not_fully_proofread",
+      "text_status": "reviewed_main_text_not_line_verified"
+    },
+    {
+      "id": "b1-u10-g",
+      "document_label": "G",
+      "title_fr": "On connaît la chanson",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Olivier Bordes : Et ce week-end, c’est Catalpa, alors du coup j’ai choisi un défi jeux de société musique avec Élise de « Cartes sur table » à Auxerre. Bonjour Élise !",
+          "en": "Olivier Bordes : And this weekend it's Catalpa, so I've chosen a music board-game challenge with Élise from Cartes sur table in Auxerre. Hello, Élise!",
+          "zh_tw": "Olivier Bordes : 週末音樂節期間，介紹音樂桌遊挑戰。",
+          "speaker": "Olivier Bordes"
+        },
+        {
+          "fr": "Élise : Bonjour !",
+          "en": "Élise : Hello!",
+          "zh_tw": "Élise : 你好！",
+          "speaker": "Élise"
+        },
+        {
+          "fr": "Olivier Bordes : Défi jeux de société musique, c’est possible ?",
+          "en": "Olivier Bordes : A music board-game challenge: is that possible?",
+          "zh_tw": "Olivier Bordes : 音樂桌遊挑戰可行嗎？",
+          "speaker": "Olivier Bordes"
+        },
+        {
+          "fr": "Élise : Alors oui tout à fait ! Le premier jeu qui nous est venu en tête à la boutique, c’est le jeu Shabadabada de Sylvie Brac, édité par Cocktail Games. C’est un jeu à jouer à tout plein donc typiquement c’est le jeu du repas de famille. Enfin voilà ! Et c’est un jeu où il va falloir chanter. Quel est le principe ? Eh ben c’est ultra méga simple. On va avoir des cartes avec des mots dessus : un mot en français, un mot en anglais. Soit on choisit de dire « on joue qu’avec le français » ou « qu’avec l’anglais ». Ou alors on laisse le choix au joueur comme ça, en fonction de ses connaissances musicales, eh ben on va choisir.",
+          "en": "Élise : Well, yes, absolutely! The first game that came to mind at the shop was Shabadabada by Sylvie Brac, published by Cocktail Games. It's a game for lots of players, so it's typically a family meal game. There you go! And it's a game where you'll have to sing. What's the principle? Well, it's incredibly simple. We'll have cards with words on them: one word in French, one word in English. Either we choose to say, “We're only playing in French” or “Only in English,” or we leave the choice to the player, so that, depending on their musical knowledge, they'll choose.",
+          "zh_tw": "Élise : 桌遊 Shabadabada 適合家庭多人遊玩，抽有法英單字的卡片，依音樂知識選擇語言並唱歌。",
+          "speaker": "Élise"
+        },
+        {
+          "fr": "Olivier Bordes : Déjà ça c’est bien, parce que s’il y en a qui sont plus chansons françaises, comme ça ils sont servis, et puis ceux qui sont plus chansons internationales...",
+          "en": "Olivier Bordes : That's already good because if some people are more into French songs, they're catered for, and then those who prefer international songs...",
+          "zh_tw": "Olivier Bordes : 喜歡法文歌曲或國際歌曲的人都能參與。",
+          "speaker": "Olivier Bordes"
+        },
+        {
+          "fr": "Élise : Et puis ça fait un petit côté intergénérationnel. Enfin comme je dis « repas de famille », c’est vraiment... enfin moi, je joue avec ma grand-mère, enfin voilà, c’est vraiment dans cet esprit-là.",
+          "en": "Élise : And it gives it a little intergenerational aspect. When I say a family meal, it's really... well, I play with my grandmother, so that's really the spirit of it.",
+          "zh_tw": "Élise : 可跨世代同樂，她甚至和祖母一起玩。",
+          "speaker": "Élise"
+        },
+        {
+          "fr": "Olivier Bordes : Oui je chante Dua Lipa avec Mamie.",
+          "en": "Olivier Bordes : Yes, I sing Dua Lipa with Grandma.",
+          "zh_tw": "Olivier Bordes : 對，我跟奶奶一起唱 Dua Lipa 的歌。",
+          "speaker": "Olivier Bordes"
+        },
+        {
+          "fr": "Élise : Euh... Alors du coup on fait deux équipes. (...) On va tirer une carte du coup avec un mot et il va falloir trouver des chansons dans lesquelles on trouve ce mot-là. Chaque équipe va faire des propositions jusqu’à ce qu’il y ait une équipe qui ne trouve plus rien. Et à ce moment-là elle donne le point à l’équipe adverse. C’est tout aussi simple que ça. Olivier, est-ce que ça te dit de faire un petit test avec moi ?",
+          "en": "Élise : Uh... So we make two teams. (...) We draw a card with a word, and we have to find songs that contain that word. Each team makes suggestions until one team can't find anything else. At that point they give the point to the opposing team. It's as simple as that. Olivier, would you like to do a little test with me?",
+          "zh_tw": "Élise : 分兩隊輪流唱出含指定單字的歌曲，無法繼續的一隊讓對方得分。",
+          "speaker": "Élise"
+        },
+        {
+          "fr": "Olivier Bordes : J’en étais sûr.",
+          "en": "Olivier Bordes : I knew it.",
+          "zh_tw": "Olivier Bordes : 我就知道。",
+          "speaker": "Olivier Bordes"
+        },
+        {
+          "fr": "Élise : Ah, c’était le risque que tu prenais.",
+          "en": "Élise : Ah, that's the risk you were taking.",
+          "zh_tw": "Élise : 這就是你要承擔的風險。",
+          "speaker": "Élise"
+        },
+        {
+          "fr": "Olivier Bordes : On va essayer de faire venir la pluie ce qui ne va pas plaire aux festivaliers de Catalpa. Allez, on tente !",
+          "en": "Olivier Bordes : We'll try to make it rain, which won't please the Catalpa festivalgoers. Come on, let's try!",
+          "zh_tw": "Olivier Bordes : 主持人開玩笑說自己唱歌會讓天下雨。",
+          "speaker": "Olivier Bordes"
+        },
+        {
+          "fr": "Élise : Alors, j’ai pris au hasard, pour que ce soit un peu facile « Prénom féminin ». Du coup aussi pour dire qu’il y a certaines cartes qui ne sont pas précises aussi. C’est des chansons avec un prénom féminin à l’intérieur. Alors je te laisse commencer.",
+          "en": "Élise : So I've randomly picked “Female first name,” to make it a little easy. This also shows that some cards aren't specific. These are songs with a woman's first name in them. So I'll let you start.",
+          "zh_tw": "Élise : 抽到「女性名字」主題，不限特定單字，請對方先唱。",
+          "speaker": "Élise"
+        },
+        {
+          "fr": "Olivier Bordes : Michelle ?",
+          "en": "Olivier Bordes : Michelle?",
+          "zh_tw": "Olivier Bordes : Michelle？",
+          "speaker": "Olivier Bordes"
+        },
+        {
+          "fr": "Élise : Vas-y, je t’écoute chanter !",
+          "en": "Élise : Go ahead, I'm listening to you sing!",
+          "zh_tw": "Élise : 唱吧，我聽著！",
+          "speaker": "Élise"
+        },
+        {
+          "fr": "Olivier Bordes : « Michelle, ma belle, sont des mots qui vont très bien ensemble, très bien ensemble... »",
+          "en": "Olivier Bordes : “Michelle, my beautiful one, are words that go very well together, very well together...”",
+          "zh_tw": "Olivier Bordes : 他唱出《Michelle》中含女性名字的法文歌詞；意思是「Michelle，我美麗的人兒，這些字詞非常相配。」",
+          "speaker": "Olivier Bordes"
+        },
+        {
+          "fr": "Élise : Mais c’est que tu chantes super bien ! Avec l’accent et tout.",
+          "en": "Élise : But you sing really well! With the accent and everything.",
+          "zh_tw": "Élise : 你唱得很好，連口音都很到位！",
+          "speaker": "Élise"
+        },
+        {
+          "fr": "Olivier Bordes : Oui oui, mais du coup là j’ai triché, parce que c’est une chanson anglaise mais avec les paroles en français.",
+          "en": "Olivier Bordes : Yes, yes, but I cheated there, because it's an English song with French lyrics.",
+          "zh_tw": "Olivier Bordes : 他開玩笑說自己作弊，因為是英文歌中的法文歌詞。",
+          "speaker": "Olivier Bordes"
+        },
+        {
+          "fr": "Élise : Oui, ça passe aussi ! Et puis l’autre équipe va essayer de trouver une autre chanson. Ça peut vraiment être dans tous les styles. Et ainsi de suite jusqu’à ce qu’une équipe ne trouve plus.",
+          "en": "Élise : Yes, that counts too! Then the other team will try to find another song. It can really be in any style. And so on until one team can't find any more.",
+          "zh_tw": "Élise : 這也算，對手再找其他歌，任何風格均可。",
+          "speaker": "Élise"
+        },
+        {
+          "fr": "Olivier Bordes : Trop bien. Du coup, je me venge quand même. Allez, je vous laisse choisir un prénom, vous aussi.",
+          "en": "Olivier Bordes : So good. Well, I'll get my revenge anyway. Come on, I'll let you choose a first name too.",
+          "zh_tw": "Olivier Bordes : 那我也讓你選一個名字來唱。",
+          "speaker": "Olivier Bordes"
+        },
+        {
+          "fr": "Élise : Allez, on va faire : « Oh Daniela ! Nananana... » Je (ne) connais pas toutes les paroles.",
+          "en": "Élise : Come on, let's do: “Oh Daniela! Nananana...” I don't know all the lyrics.",
+          "zh_tw": "Élise : 她選 Daniela，承認不記得所有歌詞。",
+          "speaker": "Élise"
+        },
+        {
+          "fr": "Olivier Bordes : Un partout. Un partout. C’est bien. C’est Shabadabada donc ?",
+          "en": "Olivier Bordes : One all. One all. Good. So it's Shabadabada?",
+          "zh_tw": "Olivier Bordes : 一比一。遊戲叫 Shabadabada？",
+          "speaker": "Olivier Bordes"
+        },
+        {
+          "fr": "Élise : Shabadabada tout à fait !",
+          "en": "Élise : Shabadabada, exactly!",
+          "zh_tw": "Élise : 沒錯！",
+          "speaker": "Élise"
+        },
+        {
+          "fr": "Olivier Bordes : Merci Élise !",
+          "en": "Olivier Bordes : Thank you, Élise!",
+          "zh_tw": "Olivier Bordes : 謝謝！",
+          "speaker": "Olivier Bordes"
+        },
+        {
+          "fr": "Élise : Merci à vous ! (France Bleu, 25/06/2022)",
+          "en": "Élise : Thank you! (France Bleu, 25 June 2022)",
+          "zh_tw": "Élise : 也謝謝你！",
+          "speaker": "Élise"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread"
+    },
+    {
+      "id": "b1-u10-h",
+      "document_label": "H",
+      "title_fr": "Poussiéreux, les musées ?",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Depuis quelques années, de plus en plus de musées ont recours aux nouvelles technologies pour attirer du public et séduire les plus jeunes.",
+          "en": "For several years, more and more museums have been using new technologies to attract the public and appeal to younger visitors.",
+          "zh_tw": "博物館以數位技術吸引觀眾；avoir recours à＝運用。"
+        },
+        {
+          "fr": "Le château de Chambord se visite maintenant avec un HistoPad, une tablette sur laquelle on peut découvrir le château à l’époque de François 1er. Au musée du Louvre, les audioguides ont été remplacés par des consoles de jeux qui contiennent de nombreuses images (dont certaines en 3D) et de nombreux audios. Enfin, depuis quelques mois, au Centre Pompidou, c’est un assistant virtuel avec lequel on peut discuter, qui nous accompagne pendant notre visite. Grâce à une technologie de reconnaissance visuelle, ce chatbox offre aussi des contenus textuels, audio ou vidéo en lien avec les œuvres qui nous intéressent. Il suffit de les photographier ! Les musées sont aussi de plus en plus nombreux à accueillir des expériences immersives et virtuelles temporaires. Le Muséum national d’histoire naturelle, par exemple, vient de proposer un voyage sensoriel inédit dans lequel des sons, des images et des odeurs plongeaient les visiteurs dans différents endroits du globe, de la savane africaine au Grand Nord, à la rencontre de différentes espèces animales. Le numérique au service de la culture et de la science.",
+          "en": "The Château de Chambord can now be visited with an HistoPad, a tablet on which you can discover the castle in the time of Francis I. At the Louvre Museum, audio guides have been replaced by game consoles containing many images (some in 3D) and audio recordings. Finally, for the past few months at the Pompidou Centre, a virtual assistant you can chat with accompanies visitors on their tour. Thanks to visual recognition technology, this chatbot also offers text, audio or video content related to the works that interest us. You only have to photograph them! More and more museums are also hosting temporary immersive and virtual experiences. The National Museum of Natural History, for example, has just offered a new sensory journey in which sounds, images and smells immersed visitors in different places around the world, from the African savanna to the Far North, encountering various animal species. Digital technology serving culture and science.",
+          "zh_tw": "以平板、掌上裝置及虛擬助理補充展覽解說。 沉浸式體驗讓觀眾透過聲音、影像與氣味探索自然。il suffit de＝只需要。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread"
+    },
+    {
+      "id": "b1-u10-i",
+      "document_label": "I",
+      "title_fr": "Entrons dans des œuvres !",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "La journaliste : Au cœur de Paris, une porte vers la Provence vient de s’ouvrir. Dans cette ancienne fonderie, transformée en centre d’art numérique, les murs s’habillent aux couleurs de Cézanne. L’artiste (...) a peint plus d’un millier d’œuvres. La moitié est réunie dans ce musée aux illusions : ses célèbres pommes, ses grandes baigneuses, ses joueurs de cartes. Ni commentaires, ni sous-titres pour une expérience purement sensorielle.",
+          "en": "La journaliste : In the heart of Paris, a door to Provence has just opened. In this former foundry, transformed into a digital art center, the walls are dressed in Cézanne's colors. The artist (...) painted more than a thousand works. Half of them are brought together in this museum of illusions: his famous apples, his large bathers and his card players. No commentary or subtitles for a purely sensory experience.",
+          "zh_tw": "La journaliste : 巴黎舊鑄造廠改成數位藝術中心，以沉浸式影像呈現塞尚作品，重視感官而非文字解說。",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "Gianfranco Iannuzzi : Une exposition immersive n’est pas faite pour apprendre avec le cerveau, avec l’intellect. C’est plutôt pour vivre une émotion, voilà, une expérience sensitive. Et je pense que ça, ça parle beaucoup, surtout aux jeunes.",
+          "en": "Gianfranco Iannuzzi : An immersive exhibition isn't made for learning with the brain or intellect. It's rather to experience an emotion, a sensory experience. And I think that speaks to people a great deal, especially young people.",
+          "zh_tw": "Gianfranco Iannuzzi : 沉浸式展覽以感官與情緒體驗為主，對年輕人尤其有吸引力。",
+          "speaker": "Gianfranco Iannuzzi"
+        },
+        {
+          "fr": "La journaliste : Au plafond, 140 vidéoprojecteurs presque invisibles diffusent ces images en très haute résolution. Il y a aussi 60 enceintes. Les visiteurs vagabondent à leur guise dans cette mer d’images. Certains caressent les parois, comme s’ils pouvaient toucher les toiles du maître, capturer l’éphémère.",
+          "en": "La journaliste : On the ceiling, 140 almost invisible video projectors broadcast these images in very high resolution. There are also 60 speakers. Visitors wander as they please through this sea of images. Some stroke the walls as if they could touch the master's canvases, capture the fleeting moment.",
+          "zh_tw": "La journaliste : 高解析投影與音響形成影像海洋，訪客自由移動，甚至想觸摸影像中的畫作。",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "Visiteuse 1 : C’est épidermique, une réaction totalement épidermique. C’est très émouvant, et puis on a envie de toucher, c’est un spectacle vivant. Et tout de suite, on a envie de toucher la matière, de ressentir la matière. Et cette synchronisation, la musique, avec les couleurs, c’est juste magique !",
+          "en": "Visiteuse 1 : It's visceral, a completely visceral reaction. It's very moving, and then you want to touch it; it's a living spectacle. Immediately, you want to touch the material, feel the material. And that synchronization, the music with the colors, is just magical!",
+          "zh_tw": "Visiteuse 1 : 觀眾感到本能的情緒反應，音樂與色彩同步帶來觸覺想像。",
+          "speaker": "Visiteuse 1"
+        },
+        {
+          "fr": "Visiteuse 2 : On est complètement dans l’action en fait, dans le tableau.",
+          "en": "Visiteuse 2 : We're completely in the action, actually, inside the painting.",
+          "zh_tw": "Visiteuse 2 : 感覺完全置身畫中。",
+          "speaker": "Visiteuse 2"
+        },
+        {
+          "fr": "Visiteuse 3 : Moi je trouve qu’il est doué, et que, ben, c’est très joli !",
+          "en": "Visiteuse 3 : I think he's talented, and, well, it's very pretty!",
+          "zh_tw": "Visiteuse 3 : 我覺得他很有才華，作品很美！",
+          "speaker": "Visiteuse 3"
+        },
+        {
+          "fr": "La journaliste : Gratuit pour les moins de cinq ans, ce voyage au pays de Cézanne s’achève en apothéose avec la montagne Sainte- Victoire. Ce bloc de calcaire situé près d’Aix-en-Provence fascinait le peintre. Il l’a représenté pas moins de 87 fois. Seul l’art virtuel pouvait réunir tous ces tableaux. (France Culture, 19/02/2022)",
+          "en": "La journaliste : Free for children under five, this journey through Cézanne's world ends in a grand finale with Mont Sainte-Victoire. This limestone mass near Aix-en-Provence fascinated the painter. He represented it no fewer than 87 times. Only virtual art could bring all those paintings together. (France Culture, 19 February 2022)",
+          "zh_tw": "La journaliste : 展覽以塞尚多次描繪的聖維克多山作結，數位藝術使多幅作品得以齊聚。",
+          "speaker": "La journaliste"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread"
+    },
+    {
+      "id": "b1-u10-j",
+      "document_label": "J",
+      "title_fr": "Un bal immersif",
+      "type": "video_transcript",
+      "segments": [
+        {
+          "fr": "Le présentateur : Ils en ressortent bluffés, les spectateurs du Bal de Paris. C’est un spectacle immersif et interactif de la chorégraphe espagnole Blanca Li. L’œuvre, elle, est jouée à Genève, au cinéma Plaza, après avoir été primée au Festival international de Venise. Mathieu Lombard et Marie-Émilie Catier se sont plongés dans l’expérience.",
+          "en": "Le présentateur : Spectators of Le Bal de Paris come out amazed. It's an immersive and interactive show by Spanish choreographer Blanca Li. The work is being performed in Geneva at the Plaza cinema, after winning an award at the Venice International Film Festival. Mathieu Lombard and Marie-Émilie Catier immersed themselves in the experience.",
+          "zh_tw": "Le présentateur : Blanca Li 的互動沉浸式舞蹈作品獲威尼斯影展肯定，於日內瓦演出。",
+          "speaker": "Le présentateur"
+        },
+        {
+          "fr": "La journaliste : C’est un spectacle de danse inhabituel qui nécessite de s’équiper d’un ordinateur sur le dos, de capteurs le long du corps et d’un casque de réalité virtuelle pour une immersion sensorielle totale.",
+          "en": "La journaliste : It's an unusual dance show requiring a computer on your back, sensors along your body and a virtual reality headset for total sensory immersion.",
+          "zh_tw": "La journaliste : 觀眾配戴電腦、感測器與VR頭盔獲得感官沉浸。",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "Voix dans le spectacle : Mesdames et Messieurs, votre attention s’il vous plaît.",
+          "en": "Voix dans le spectacle : Ladies and gentlemen, your attention, please.",
+          "zh_tw": "Voix dans le spectacle : 女士先生，請注意。",
+          "speaker": "Voix dans le spectacle"
+        },
+        {
+          "fr": "La journaliste : L’histoire peut alors débuter. Il était une fois un bal, des invités et une histoire d’amour contrariée emmenée par des danseurs professionnels.",
+          "en": "La journaliste : The story can then begin. Once upon a time there was a ball, guests and a thwarted love story led by professional dancers.",
+          "zh_tw": "La journaliste : 故事開始：舞會、賓客與受到阻礙的愛情。",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "Un danseur : On les guide un petit peu, à travers, parce que voilà souvent, pour des spectateurs, des fois certaines personnes sont un peu impressionnées. Pour les premiers qui arrivent pour la première fois dans une expérience de réalité virtuelle, je pense qu’on est un petit peu hésitant. On n’ose pas trop. Donc nous vraiment on les accompagne. On les emmène avec nous pour les inviter à explorer tout l’espace.",
+          "en": "Un danseur : We guide them a little through it, because sometimes spectators are a little intimidated. For those arriving for the first time in a virtual reality experience, I think there's some hesitation. They don't quite dare. So we really accompany them, take them with us and invite them to explore the whole space.",
+          "zh_tw": "Un danseur : 專業舞者陪伴初次體驗VR的觀眾，讓他們敢於探索空間。",
+          "speaker": "Un danseur"
+        },
+        {
+          "fr": "Voix dans le spectacle : Ah, tu sais où on se croirait ? Au lac de Côme.",
+          "en": "Voix dans le spectacle : Oh, do you know where you'd think we were? At Lake Como.",
+          "zh_tw": "Voix dans le spectacle : 你知道這感覺像在哪裡嗎？科莫湖。",
+          "speaker": "Voix dans le spectacle"
+        },
+        {
+          "fr": "La journaliste : Avec son Bal de Paris, la chorégraphe espagnole Blanca Li tenait absolument à amener le public danser sur scène ici, au cinéma Plaza de Genève.",
+          "en": "La journaliste : With her Bal de Paris, Spanish choreographer Blanca Li absolutely wanted to bring the audience onstage to dance here at the Plaza cinema in Geneva.",
+          "zh_tw": "La journaliste : 編舞家希望觀眾不只觀看，更能登台跳舞。",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "Blanca Li : Le fait qu’on n’est pas complètement nous-mêmes, ça donne beaucoup de liberté, donc on se lance, on n’a pas peur, on ne se sent pas observés. On peut faire ce qu’on veut, c’est ça qui est génial. Et chacun, voilà il y a des gens qui dansent, et des gens qui dansent pas, chacun peut vraiment suivre l’histoire à sa manière et on est complètement libres.",
+          "en": "Blanca Li : The fact that we're not completely ourselves gives us a lot of freedom, so we get started, we're not afraid, we don't feel watched. We can do whatever we want, that's what's great. And everyone, well, some people dance and others don't; everyone can really follow the story in their own way, and we're completely free.",
+          "zh_tw": "Blanca Li : 虛擬身分使人降低被注視的壓力，可自由選擇是否跳舞及如何體驗故事。",
+          "speaker": "Blanca Li"
+        },
+        {
+          "fr": "La journaliste : Un scénario en trois actes qui se déploie dans des univers extraordinaires. 35 minutes d’une expérience onirique, décomplexée et convaincante.",
+          "en": "La journaliste : A three-act scenario unfolding in extraordinary worlds. Thirty-five minutes of a dreamlike, uninhibited and convincing experience.",
+          "zh_tw": "La journaliste : 三幕、35分鐘的夢幻沉浸體驗。",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "Une spectatrice : C’était incroyable, extraordinaire.",
+          "en": "Une spectatrice : It was incredible, extraordinary.",
+          "zh_tw": "Une spectatrice : 太不可思議了。",
+          "speaker": "Une spectatrice"
+        },
+        {
+          "fr": "La journaliste : Vous avez vu quoi ?",
+          "en": "La journaliste : What did you see?",
+          "zh_tw": "La journaliste : 你看見了什麼？",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "Une spectatrice : Ouh... alors un monde merveilleux.",
+          "en": "Une spectatrice : Ooh... a wonderful world.",
+          "zh_tw": "Une spectatrice : 一個美妙世界。",
+          "speaker": "Une spectatrice"
+        },
+        {
+          "fr": "Un spectateur : C’est ludique, c’est très amusant. C’est clair que ça pose la question de ce qu’on peut faire avec des images comme celles-là. C’est presque addictif.",
+          "en": "Un spectateur : It's playful, very entertaining. It clearly raises the question of what you can do with images like those. It's almost addictive.",
+          "zh_tw": "Un spectateur : 有趣、令人著迷，也引發對數位影像可能性的思考。",
+          "speaker": "Un spectateur"
+        },
+        {
+          "fr": "La journaliste : Un voyage virtuel qui a été récemment récompensé au Festival international du film de Venise. RTS, 04/05/2022",
+          "en": "La journaliste : A virtual journey that recently received an award at the Venice International Film Festival. (RTS, 4 May 2022)",
+          "zh_tw": "La journaliste : 這趟虛擬旅程曾獲威尼斯影展獎項。",
+          "speaker": "La journaliste"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread"
+    },
+    {
+      "id": "b1-u10-k",
+      "document_label": "K",
+      "title_fr": "Plongée dans le métavers",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Plongée au cœur du métavers avec le Dr Aga du magazine Elle. Direction le centre de Paris, où le CEO (PDG, en bon français) des salles de jeux MindOut m’accueille. Romain Lesaffre fait partie des gens qui pensent qu’acheter un casque de réalité virtuelle sera bientôt aussi banal qu’acheter une console de jeux. (...) Il m’équipe du casque et de manettes pour interagir dans « l’autre » monde. Il y a un petit coup à prendre pour réussir à attraper des objets et les déplacer, mais ce n’est pas fait pour les génies, puisque j’y arrive pas trop mal. Pour le premier univers, Romain m’envoie au sommet d’une montagne (...) où je batifole* dans la nature immense en poussant des cris de joie. Alors qu’en vrai je me déplace sur trois mètres carrés. (...) Ensuite, on passe à l’un des usages déjà très courants dans les métavers : la salle de réunion à distance. Des collègues virtuels m’accueillent en bougeant leurs mains comme la reine d’Angleterre (ça change de ma cheffe « in real life » qui m’accueille en regardant sa montre). Par rapport à un meeting sur Zoom, je me sens vraiment sur place. Nous explorons ensuite les métavers dont on parle le plus en ce moment, « The Sandbox » et « Decentraland », dans lesquels de grandes marques (mode, voitures, labels de musique...) auraient déjà acheté des parcelles virtuelles. Je suis déçue par deux choses : 1. Les allées sont quasi désertes. (...) Et 2. Sans cryptomonnaie, on ne peut absolument rien faire. On n’est pas dans un monde enchanteur, mais dans un gigantesque mall. Alors oui, bien sûr, nous n’en sommes qu’au début. (...) Mais, quand même, je m’attendais à rêver davantage.",
+          "en": "A dive into the heart of the metaverse with Dr Aga from Elle magazine. Heading to central Paris, where the CEO (PDG in proper French) of MindOut gaming venues welcomes me. Romain Lesaffre is among those who believe buying a virtual reality headset will soon be as commonplace as buying a games console. (…) He equips me with a headset and controllers to interact in the “other” world. There is a little knack to learn in order to grab and move objects, but you do not have to be a genius, since I manage quite well. In the first world Romain sends me to the top of a mountain (…) where I frolic in vast nature, shouting for joy, whereas in reality I am moving around three square metres. (…) Next, we move to one of the already common uses of metaverses: the remote meeting room. Virtual colleagues welcome me by waving their hands like the Queen of England (a change from my real-life boss who welcomes me while looking at her watch). Compared with a Zoom meeting, I really feel present. We then explore the most talked-about metaverses of the moment, The Sandbox and Decentraland, where major brands (fashion, cars, music labels and so on) have reportedly already bought virtual plots. I am disappointed by two things: first, the aisles are almost deserted. (…) Second, without cryptocurrency you can do absolutely nothing. We are not in an enchanting world but in a gigantic shopping mall. Of course, we are only at the beginning. (…) But still, I expected to be more inspired to dream.",
+          "zh_tw": "記者親身體驗虛擬實境裝置；un coup à prendre＝需要掌握的小技巧。 記者體驗虛擬自然、遠距會議和商業平台，但對人少及消費限制失望。auraient acheté＝未確認的消息。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread"
+    },
+    {
+      "id": "b1-u10-l",
+      "document_label": "L",
+      "title_fr": "Un métavers spectaculaire",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "La journaliste : Julien Baldacchino, à 6 h 50, dans Net Plus Ultra ce matin, on reparle de ce monde virtuel qui agite le Web, les métavers.",
+          "en": "La journaliste : Julien Baldacchino, at 6:50 on Net Plus Ultra this morning, we're talking again about this virtual world that's stirring up the web: metaverses.",
+          "zh_tw": "La journaliste : 介紹引發網路討論的元宇宙。",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "Julien Baldacchino : Mardi, l’entreprise française VRROOM avec deux R et deux O a annoncé le lancement, d’ici la fin de l’année, de ce qu’il appelle un YouTube du métavers, une plateforme grâce à laquelle l’internaute, représenté par un avatar, pourra se connecter à des expériences immersives dans la culture ou dans le sport. Et l’entreprise a un ambassadeur de choix, Jean- Michel Jarre, qui a déjà fait trois concerts sous cette forme. Il m’a expliqué que pour lui, le métavers, c’est avant tout un gage de liberté créative.",
+          "en": "Julien Baldacchino : On Tuesday, French company VRROOM, with two Rs and two Os, announced that by the end of the year it would launch what it calls a YouTube of the metaverse, a platform through which Internet users, represented by an avatar, can connect to immersive cultural or sporting experiences. And the company has a choice ambassador, Jean-Michel Jarre, who has already done three concerts in this format. He explained to me that for him the metaverse is above all a guarantee of creative freedom.",
+          "zh_tw": "Julien Baldacchino : VRROOM 當時宣布將建立元宇宙影音平台；音樂家 Jean-Michel Jarre 看重虛擬空間的創作自由。",
+          "speaker": "Julien Baldacchino"
+        },
+        {
+          "fr": "Jean-Michel Jarre : Les différents concerts, les différents projets que j’ai pu élaborer et concevoir dans le monde virtuel ces dernières années, en fait je les ai conçus un peu comme je peux concevoir une scénographie dans le monde réel. Sauf que, ce qui est intéressant, c’est qu’il (n’)y a pas de limites. Ce qui m’a moi décontenancé au départ, c’est que le public, en fait, peut bouger, peut changer de plan. Ça change la manière dont on conçoit un concert, dont on conçoit même sa propre musique.",
+          "en": "Jean-Michel Jarre : The various concerts and projects I've been able to develop and design in the virtual world in recent years, I actually designed somewhat like I would design a stage setting in the real world. Except what's interesting is that there are no limits. What initially unsettled me was that the audience can actually move and change their viewpoint. That changes how you design a concert, even how you conceive your own music.",
+          "zh_tw": "Jean-Michel Jarre : 虛擬觀眾可自由移動、切換視角，使舞台甚至音樂創作方式改變。",
+          "speaker": "Jean-Michel Jarre"
+        },
+        {
+          "fr": "Julien Baldacchino : Et en plus de diffuser ce genre d’expériences, la plateforme que veut lancer VRROOM, mettra à disposition des artistes, une boîte à outils simple à utiliser pour que chacun et chacune puisse créer son propre petit métavers.",
+          "en": "Julien Baldacchino : And in addition to broadcasting experiences of this kind, the platform VRROOM wants to launch will provide artists with an easy-to-use toolbox so that each person can create their own little metaverse.",
+          "zh_tw": "Julien Baldacchino : 平台也計畫提供簡易工具，讓藝術家自行建立虛擬世界。",
+          "speaker": "Julien Baldacchino"
+        },
+        {
+          "fr": "La journaliste : Et ça vise quel public ?",
+          "en": "La journaliste : And what audience is it targeting?",
+          "zh_tw": "La journaliste : 目標觀眾是誰？",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "Julien Baldacchino : Eh bien le plus large possible car à terme on devrait pouvoir y accéder sur n’importe quel ordinateur ou smartphone, exactement comme on joue à un jeu vidéo. Mais pour le fondateur de l’entreprise, Louis Cacciuttolo, en plus de la technique, il y a un autre enjeu, celui de rendre ces expériences virtuelles aussi émouvantes qu’un vrai spectacle.",
+          "en": "Julien Baldacchino : Well, the broadest possible audience, because eventually we should be able to access it on any computer or smartphone, exactly as we play a video game. But for the company's founder, Louis Cacciuttolo, in addition to the technology there is another challenge: making these virtual experiences as moving as a real show.",
+          "zh_tw": "Julien Baldacchino : 希望讓任何電腦或手機都可使用；核心挑戰不只是技術，而是能否帶來真實感動。",
+          "speaker": "Julien Baldacchino"
+        },
+        {
+          "fr": "Louis Cacciuttolo : Arriver à trouver à partager l’émotion qu’on peut avoir, dans un festival, lors d’un concert physique etc. en sociabilisant, c’est quelque chose que la technologie peut maintenant permettre grâce à l’immersion. En réalité virtuelle sociale, à plusieurs, dans un concert, on a l’impression... on parle à un avatar qui peut ressembler à une carotte ou à un navet, mais à force de parler avec, à force de vivre le même moment ensemble, une émotion se forme. C’est quand même assez extraordinaire. (France Inter, 03/06/2022)",
+          "en": "Louis Cacciuttolo : Managing to find and share the emotion you can have at a festival or a physical concert and so on, through socializing, is something technology can now enable thanks to immersion. In social virtual reality, with several people at a concert, you get the impression... you're talking to an avatar that might look like a carrot or a turnip, but by talking with it and experiencing the same moment together, an emotion takes shape. It's really quite extraordinary. (France Inter, 3 June 2022)",
+          "zh_tw": "Louis Cacciuttolo : 即使虛擬化身外貌奇特，共同經歷與社交互動仍能產生情感連結。",
+          "speaker": "Louis Cacciuttolo"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "b1-u10-v001",
+      "category": "Le sport, le jeu et l’innovation",
+      "fr": "le jeu de société",
+      "en": "board game",
+      "zh_tw": "桌遊",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u10-v002",
+      "category": "Le sport, le jeu et l’innovation",
+      "fr": "l’éditeur",
+      "en": "publisher",
+      "zh_tw": "出版商",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u10-v003",
+      "category": "Le sport, le jeu et l’innovation",
+      "fr": "l’e-sport",
+      "en": "esports",
+      "zh_tw": "電子競技",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u10-v004",
+      "category": "Le sport, le jeu et l’innovation",
+      "fr": "la pratique sportive",
+      "en": "sporting activity",
+      "zh_tw": "運動實踐",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u10-v005",
+      "category": "Le sport, le jeu et l’innovation",
+      "fr": "indémodable",
+      "en": "timeless",
+      "zh_tw": "永不退流行的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "b1-u10-v006",
+      "category": "Le sport, le jeu et l’innovation",
+      "fr": "la gamme",
+      "en": "range",
+      "zh_tw": "系列產品",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u10-v007",
+      "category": "Le sport, le jeu et l’innovation",
+      "fr": "le secteur",
+      "en": "sector",
+      "zh_tw": "產業",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u10-v008",
+      "category": "Le sport, le jeu et l’innovation",
+      "fr": "la part de marché",
+      "en": "market share",
+      "zh_tw": "市占率",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u10-v009",
+      "category": "Le sport, le jeu et l’innovation",
+      "fr": "immersif(-ive)",
+      "en": "immersive",
+      "zh_tw": "沉浸式的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "b1-u10-v010",
+      "category": "Le sport, le jeu et l’innovation",
+      "fr": "le métavers",
+      "en": "metaverse",
+      "zh_tw": "元宇宙",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u10-v011",
+      "category": "Le sport, le jeu et l’innovation",
+      "fr": "l’exposition",
+      "en": "exhibition",
+      "zh_tw": "展覽",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u10-v012",
+      "category": "Le sport, le jeu et l’innovation",
+      "fr": "stagner",
+      "en": "to stagnate",
+      "zh_tw": "停滯",
+      "part_of_speech": "verb",
+      "gender": null
+    }
+  ],
+  "expressions": [
+    {
+      "id": "b1-u10-e001",
+      "fr": "bel et bien",
+      "en": "indeed, definitely",
+      "zh_tw": "確實",
+      "example": {
+        "fr": "Il a bel et bien terminé.",
+        "en": "He has indeed finished.",
+        "zh_tw": "他確實完成了。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u10-e002",
+      "fr": "à l’instar de",
+      "en": "like, following the example of",
+      "zh_tw": "如同",
+      "example": {
+        "fr": "À l’instar de ses amis, elle joue souvent.",
+        "en": "Like her friends, she often plays.",
+        "zh_tw": "她和朋友一樣經常玩。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u10-e003",
+      "fr": "s’imposer comme",
+      "en": "to establish oneself as",
+      "zh_tw": "成為公認的",
+      "example": {
+        "fr": "La marque s’impose comme un leader.",
+        "en": "The brand is establishing itself as a leader.",
+        "zh_tw": "這個品牌逐漸成為領導者。"
+      },
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "communication": [
+    {
+      "id": "b1-u10-c01",
+      "function_fr": "Donner une explication, des précisions",
+      "function_zh_tw": "解釋並提供細節",
+      "patterns": [
+        {
+          "fr": "Plus précisément, le jeu utilise une application.",
+          "en": "More precisely, the game uses an app.",
+          "zh_tw": "更精確地說，這個遊戲使用 App。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u10-c02",
+      "function_fr": "Demander une confirmation et confirmer",
+      "function_zh_tw": "確認資訊",
+      "patterns": [
+        {
+          "fr": "C’est bien ça ? Oui, exactement.",
+          "en": "Is that right? Yes, exactly.",
+          "zh_tw": "是這樣嗎？對，沒錯。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u10-c03",
+      "function_fr": "Décrire un fait de société",
+      "function_zh_tw": "描述社會現象",
+      "patterns": [
+        {
+          "fr": "De plus en plus de personnes jouent en ligne.",
+          "en": "More and more people play online.",
+          "zh_tw": "越來越多人在線上玩遊戲。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u10-c04",
+      "function_fr": "Décrire et caractériser des choses",
+      "function_zh_tw": "描述事物",
+      "patterns": [
+        {
+          "fr": "C’est un jeu auquel on peut jouer en famille.",
+          "en": "It is a game you can play with your family.",
+          "zh_tw": "這是可以和家人一起玩的遊戲。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u10-c05",
+      "function_fr": "Mettre en valeur des arguments",
+      "function_zh_tw": "強化論點",
+      "patterns": [
+        {
+          "fr": "Il faut aussi souligner son accessibilité.",
+          "en": "Its accessibility should also be emphasized.",
+          "zh_tw": "也應強調其易取得性。"
+        }
+      ]
+    }
+  ]
+}

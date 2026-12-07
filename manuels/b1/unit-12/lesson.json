@@ -1,0 +1,2579 @@
+{
+  "schema_version": "1.0.0",
+  "unit_id": "12",
+  "title_fr": "Être citoyen(ne)",
+  "level": "B1",
+  "learning_objectives": [
+    "表達推測",
+    "組織行動",
+    "支持並捍衛立場",
+    "介紹社會專案"
+  ],
+  "grammar": [
+    {
+      "id": "b1-u12-g01",
+      "title_fr": "Exprimer le futur",
+      "title_en": "Expressing the future",
+      "title_zh_tw": "未來表達",
+      "explanation_zh_tw": "futur proche 表達近期或已規劃的行動。",
+      "rules": [
+        {
+          "pattern": "aller au présent + infinitif",
+          "explanation_zh_tw": "futur proche 表達近期或已規劃的行動。"
+        },
+        {
+          "pattern": "présent + indicateur de temps",
+          "explanation_zh_tw": "明確時間或已確定的計畫可用現在式。"
+        },
+        {
+          "pattern": "radical du futur + ai, as, a, ons, ez, ont",
+          "explanation_zh_tw": "-re 動詞去 e；常見不規則：être ser-, avoir aur-, aller ir-, venir viendr-, voir verr-, pouvoir pourr-, devoir devr-, vouloir voudr-, savoir saur-, faire fer-, tenir tiendr-, recevoir recevr-, falloir faudr-, pleuvoir pleuvr-。"
+        },
+        {
+          "pattern": "-yer / -eler / -eter",
+          "explanation_zh_tw": "essuyer → essuierai；geler → gèlerai；jeter → jetterai。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Je vais appeler demain.",
+          "en": "I am going to call tomorrow.",
+          "zh_tw": "我打算明天打電話。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "vais"
+            },
+            {
+              "kind": "form",
+              "text": "appeler"
+            }
+          ]
+        },
+        {
+          "fr": "Je pars lundi.",
+          "en": "I am leaving on Monday.",
+          "zh_tw": "我週一出發。",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "pars"
+            },
+            {
+              "kind": "structure",
+              "text": "lundi"
+            }
+          ]
+        },
+        {
+          "fr": "Nous pourrons vous aider.",
+          "en": "We will be able to help you.",
+          "zh_tw": "我們將能幫助你。",
+          "highlights": [
+            {
+              "kind": "form",
+              "text": "pourrons"
+            }
+          ]
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Je prendrerai.",
+          "correct": "Je prendrai.",
+          "why_zh_tw": "-re 去掉最後 e，再加詞尾。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u12-g02",
+      "title_fr": "Les indicateurs de temps (3)",
+      "title_en": "Time expressions (3)",
+      "title_zh_tw": "時間指標（三）：未來時間",
+      "explanation_zh_tw": "時間副詞直接指未來。",
+      "rules": [
+        {
+          "pattern": "demain, après-demain, bientôt, plus tard",
+          "explanation_zh_tw": "時間副詞直接指未來。"
+        },
+        {
+          "pattern": "dans, d’ici, dès, à partir de, après + nom/date",
+          "explanation_zh_tw": "dans 表距今多久；d’ici 表到某期限前；dès / à partir de 表起點。"
+        },
+        {
+          "pattern": "dès que, aussitôt que, une fois que, après que + indicatif",
+          "explanation_zh_tw": "一旦……，使用直陳式，未來參考點常用 futur simple 或 futur antérieur。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Je commence dès demain.",
+          "en": "I start as early as tomorrow.",
+          "zh_tw": "我明天就開始。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "dès demain"
+            }
+          ]
+        },
+        {
+          "fr": "D’ici vendredi, je finirai.",
+          "en": "I will finish by Friday.",
+          "zh_tw": "我週五前會完成。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "D’ici vendredi"
+            }
+          ]
+        },
+        {
+          "fr": "Une fois que tu auras fini, nous partirons.",
+          "en": "Once you have finished, we will leave.",
+          "zh_tw": "你完成後我們就出發。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "Une fois que"
+            },
+            {
+              "kind": "structure",
+              "text": "auras"
+            },
+            {
+              "kind": "form",
+              "text": "fini"
+            }
+          ]
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Dès que tu sois prêt…",
+          "correct": "Dès que tu seras prêt…",
+          "why_zh_tw": "dès que 接 indicatif。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u12-g03",
+      "title_fr": "La double pronominalisation",
+      "title_en": "Double object pronouns",
+      "title_zh_tw": "雙受詞代名詞",
+      "explanation_zh_tw": "陳述句代名詞依順序置於其所依附動詞之前；第三人稱 COD 在 lui/leur 前。",
+      "rules": [
+        {
+          "pattern": "me/te/se/nous/vous → le/la/les → lui/leur → y → en",
+          "explanation_zh_tw": "陳述句代名詞依順序置於其所依附動詞之前；第三人稱 COD 在 lui/leur 前。"
+        },
+        {
+          "pattern": "pronom + auxiliaire / pronom + infinitif",
+          "explanation_zh_tw": "複合時態放助動詞前；近未來等結構放相關不定詞前。"
+        },
+        {
+          "pattern": "impératif affirmatif : verbe-le/la/les-moi/toi/lui/nous/vous/leur-y-en",
+          "explanation_zh_tw": "肯定命令式放動詞後並以連字號連接；否定命令式回復動詞前順序。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Je donne le livre à Paul. → Je le lui donne.",
+          "en": "I give the book to Paul. → I give it to him.",
+          "zh_tw": "我把書給 Paul。→ 我把它給他。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "le"
+            },
+            {
+              "kind": "structure",
+              "text": "lui"
+            }
+          ]
+        },
+        {
+          "fr": "Il va me l’envoyer.",
+          "en": "He is going to send it to me.",
+          "zh_tw": "他會把它寄給我。",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "me"
+            },
+            {
+              "kind": "structure",
+              "text": "l’"
+            }
+          ]
+        },
+        {
+          "fr": "Donne-le-moi ! / Ne me le donne pas !",
+          "en": "Give it to me! / Do not give it to me!",
+          "zh_tw": "給我！／不要給我！",
+          "highlights": [
+            {
+              "kind": "structure",
+              "text": "-le"
+            },
+            {
+              "kind": "structure",
+              "text": "-moi"
+            },
+            {
+              "kind": "structure",
+              "text": "Ne"
+            },
+            {
+              "kind": "structure",
+              "text": "me"
+            },
+            {
+              "kind": "structure",
+              "text": "le"
+            },
+            {
+              "kind": "structure",
+              "text": "pas"
+            }
+          ]
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Je lui le donne.",
+          "correct": "Je le lui donne.",
+          "why_zh_tw": "第三人稱 COD 在 COI lui 前。"
+        }
+      ]
+    }
+  ],
+  "readings": [
+    {
+      "id": "b1-u12-a",
+      "document_label": "A",
+      "title_fr": "Différents mais ensemble",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Une société inclusive s’adapte aux spécificités et aux besoins de chaque personne afin de lui donner toutes les chances de réussite dans la vie. Permettre à chacun(e) d’être qui il/ elle est, participer pleinement à la société... Comment trouver sa place dans une société inclusive ? Pensez à la vie de la plupart des gens qui vivent au Canada. La vie commence en famille, en grandissant à la maison, en étant aimé et désiré, en allant à l’école ; en ayant des amis et de la famille qui vous soutiennent et qui soutiennent vos rêves ; en développant un sentiment positif de soi-même au fil du temps ; en ayant des rêves ; en faisant du sport, possiblement en faisant même de la musique, de la danse ou des arts ; en allant au cégep* et à l’université ; en voyageant ; en tombant amoureux ; en trouvant un emploi ; en trouvant l’âme sœur ; en ayant un chez- soi ; en invitant des amis à dîner ; en s’occupant de ses parents ; en vieillissant et en continuant à contribuer à chaque étape de la vie. Tout au long de votre vie, la société s’attend à ce que vous vous épanouissiez, que vous établissiez des relations, que vous vous adaptiez, que vous contribuiez et que vous soyez inclus dans la plénitude de la vie sociale et économique, aux côtés de votre famille, de vos amis et de vos collègues. Inclusion Canada joue un rôle de premier plan pour aider les Canadiennes et Canadiens à créer un Canada inclusif en favorisant le renforcement des familles, en défendant des droits et en participant à la transformation des communautés en un monde ouvert à chacun d’entre nous. Nous croyons que tous les membres de l’espèce humaine sont des personnes à part entière. Notre essence humaine ne peut pas être réduite à des mots, des étiquettes, des catégories, des définitions ou des modèles génétiques. Chaque personne est unique. Personne ne peut être remplacé ou copié.",
+          "en": "An inclusive society adapts to the specific characteristics and needs of every person to give them every chance of succeeding in life. Allowing everyone to be who they are and to participate fully in society… How can one find one's place in an inclusive society? Think about the lives of most people living in Canada. Life begins in a family, growing up at home, being loved and wanted, going to school; having friends and family who support you and your dreams; developing a positive sense of yourself over time; having dreams; playing sports, possibly even making music, doing dance or art; going to CEGEP and university; travelling; falling in love; finding a job; finding a soulmate; having a place of your own; inviting friends over for dinner; looking after your parents; growing older and continuing to contribute at every stage of life. Throughout your life society expects you to flourish, build relationships, adapt, contribute and be included in the fullness of social and economic life alongside your family, friends and colleagues. Inclusion Canada plays a leading role in helping Canadians create an inclusive Canada by promoting the strengthening of families, defending rights and participating in the transformation of communities into a world open to each of us. We believe all members of the human species are persons in their own right. Our human essence cannot be reduced to words, labels, categories, definitions or genetic models. Every person is unique. No one can be replaced or copied.",
+          "zh_tw": "包容性社會適應每個人的特性及需求，讓所有人都有參與生活的機會。 文章列舉生命各階段的參與方式，並使用連續 gérondif 表達過程。 倡議個體的獨特性與尊嚴，不應被標籤或分類所限制。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread",
+      "pairs": [
+        [
+          "Une société inclusive s’adapte aux spécificités et aux besoins de chaque personne afin de lui donner toutes les chances de réussite dans la vie. Permettre à chacun(e) d’être qui il/ elle est, participer pleinement à la société... Comment trouver sa place dans une société inclusive ? Pensez à la vie de la plupart des gens qui vivent au Canada. La vie commence en famille, en grandissant à la maison, en étant aimé et désiré, en allant à l’école ; en ayant des amis et de la famille qui vous soutiennent et qui soutiennent vos rêves ; en développant un sentiment positif de soi-même au fil du temps ; en ayant des rêves ; en faisant du sport, possiblement en faisant même de la musique, de la danse ou des arts ; en allant au cégep* et à l’université ; en voyageant ; en tombant amoureux ; en trouvant un emploi ; en trouvant l’âme sœur ; en ayant un chez- soi ; en invitant des amis à dîner ; en s’occupant de ses parents ; en vieillissant et en continuant à contribuer à chaque étape de la vie. Tout au long de votre vie, la société s’attend à ce que vous vous épanouissiez, que vous établissiez des relations, que vous vous adaptiez, que vous contribuiez et que vous soyez inclus dans la plénitude de la vie sociale et économique, aux côtés de votre famille, de vos amis et de vos collègues. Inclusion Canada joue un rôle de premier plan pour aider les Canadiennes et Canadiens à créer un Canada inclusif en favorisant le renforcement des familles, en défendant des droits et en participant à la transformation des communautés en un monde ouvert à chacun d’entre nous. Nous croyons que tous les membres de l’espèce humaine sont des personnes à part entière. Notre essence humaine ne peut pas être réduite à des mots, des étiquettes, des catégories, des définitions ou des modèles génétiques. Chaque personne est unique. Personne ne peut être remplacé ou copié.",
+          "An inclusive society adapts to the specific characteristics and needs of every person to give them every chance of succeeding in life. Allowing everyone to be who they are and to participate fully in society… How can one find one's place in an inclusive society? Think about the lives of most people living in Canada. Life begins in a family, growing up at home, being loved and wanted, going to school; having friends and family who support you and your dreams; developing a positive sense of yourself over time; having dreams; playing sports, possibly even making music, doing dance or art; going to CEGEP and university; travelling; falling in love; finding a job; finding a soulmate; having a place of your own; inviting friends over for dinner; looking after your parents; growing older and continuing to contribute at every stage of life. Throughout your life society expects you to flourish, build relationships, adapt, contribute and be included in the fullness of social and economic life alongside your family, friends and colleagues. Inclusion Canada plays a leading role in helping Canadians create an inclusive Canada by promoting the strengthening of families, defending rights and participating in the transformation of communities into a world open to each of us. We believe all members of the human species are persons in their own right. Our human essence cannot be reduced to words, labels, categories, definitions or genetic models. Every person is unique. No one can be replaced or copied."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Une société inclusive s’adapte aux spécificités et aux besoins de chaque personne afin de lui donner toutes les chances de réussite dans la vie. ",
+            "An inclusive society adapts to the specific characteristics and needs of every person to give them every chance of succeeding in life. "
+          ],
+          [
+            "Permettre à chacun(e) d’être qui il/ elle est, participer pleinement à la société... ",
+            "Allowing everyone to be who they are and to participate fully in society… "
+          ],
+          [
+            "Comment trouver sa place dans une société inclusive ? ",
+            "How can one find one's place in an inclusive society? "
+          ],
+          [
+            "Pensez à la vie de la plupart des gens qui vivent au Canada. ",
+            "Think about the lives of most people living in Canada. "
+          ],
+          [
+            "La vie commence en famille, en grandissant à la maison, en étant aimé et désiré, en allant à l’école ; ",
+            "Life begins in a family, growing up at home, being loved and wanted, going to school; "
+          ],
+          [
+            "en ayant des amis et de la famille qui vous soutiennent et qui soutiennent vos rêves ; ",
+            "having friends and family who support you and your dreams; "
+          ],
+          [
+            "en développant un sentiment positif de soi-même au fil du temps ; ",
+            "developing a positive sense of yourself over time; "
+          ],
+          [
+            "en ayant des rêves ; ",
+            "having dreams; "
+          ],
+          [
+            "en faisant du sport, possiblement en faisant même de la musique, de la danse ou des arts ; ",
+            "playing sports, possibly even making music, doing dance or art; "
+          ],
+          [
+            "en allant au cégep* et à l’université ; ",
+            "going to CEGEP and university; "
+          ],
+          [
+            "en voyageant ; ",
+            "travelling; "
+          ],
+          [
+            "en tombant amoureux ; ",
+            "falling in love; "
+          ],
+          [
+            "en trouvant un emploi ; ",
+            "finding a job; "
+          ],
+          [
+            "en trouvant l’âme sœur ; ",
+            "finding a soulmate; "
+          ],
+          [
+            "en ayant un chez- soi ; ",
+            "having a place of your own; "
+          ],
+          [
+            "en invitant des amis à dîner ; ",
+            "inviting friends over for dinner; "
+          ],
+          [
+            "en s’occupant de ses parents ; ",
+            "looking after your parents; "
+          ],
+          [
+            "en vieillissant et en continuant à contribuer à chaque étape de la vie. ",
+            "growing older and continuing to contribute at every stage of life. "
+          ],
+          [
+            "Tout au long de votre vie, la société s’attend à ce que vous vous épanouissiez, que vous établissiez des relations, que vous vous adaptiez, que vous contribuiez et que vous soyez inclus dans la plénitude de la vie sociale et économique, aux côtés de votre famille, de vos amis et de vos collègues. ",
+            "Throughout your life society expects you to flourish, build relationships, adapt, contribute and be included in the fullness of social and economic life alongside your family, friends and colleagues. "
+          ],
+          [
+            "Inclusion Canada joue un rôle de premier plan pour aider les Canadiennes et Canadiens à créer un Canada inclusif en favorisant le renforcement des familles, en défendant des droits et en participant à la transformation des communautés en un monde ouvert à chacun d’entre nous. ",
+            "Inclusion Canada plays a leading role in helping Canadians create an inclusive Canada by promoting the strengthening of families, defending rights and participating in the transformation of communities into a world open to each of us. "
+          ],
+          [
+            "Nous croyons que tous les membres de l’espèce humaine sont des personnes à part entière. ",
+            "We believe all members of the human species are persons in their own right. "
+          ],
+          [
+            "Notre essence humaine ne peut pas être réduite à des mots, des étiquettes, des catégories, des définitions ou des modèles génétiques. ",
+            "Our human essence cannot be reduced to words, labels, categories, definitions or genetic models. "
+          ],
+          [
+            "Chaque personne est unique. ",
+            "Every person is unique. "
+          ],
+          [
+            "Personne ne peut être remplacé ou copié.",
+            "No one can be replaced or copied."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u12-b",
+      "document_label": "B",
+      "title_fr": "Chacun(e) sa place",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "La société inclusive est celle qui va mettre à l’intérieur de ses frontières, de ses valeurs, de ses normes, tous ceux et celles qui en font partie de droit.",
+          "en": "An inclusive society is one that brings within its boundaries, its values and its norms everyone who rightfully belongs to it.",
+          "zh_tw": "包容性社會將有權參與的所有人納入。"
+        },
+        {
+          "fr": "Exclusion",
+          "en": "Exclusion",
+          "zh_tw": "圖示：部分人被排除在群體之外。"
+        },
+        {
+          "fr": "Ségrégation",
+          "en": "Segregation",
+          "zh_tw": "圖示：不同群體被分隔在不同圈內。"
+        },
+        {
+          "fr": "Intégration",
+          "en": "Integration",
+          "zh_tw": "圖示：小群體被放入大群體內，但仍有分隔。"
+        },
+        {
+          "fr": "Inclusion",
+          "en": "Inclusion",
+          "zh_tw": "圖示：所有人共同在同一群體內，無額外隔離。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "visual_text_translated",
+      "text_status": "chart_labels_and_text_transcribed",
+      "pairs": [
+        [
+          "La société inclusive est celle qui va mettre à l’intérieur de ses frontières, de ses valeurs, de ses normes, tous ceux et celles qui en font partie de droit.",
+          "An inclusive society is one that brings within its boundaries, its values and its norms everyone who rightfully belongs to it."
+        ],
+        [
+          "Exclusion",
+          "Exclusion"
+        ],
+        [
+          "Ségrégation",
+          "Segregation"
+        ],
+        [
+          "Intégration",
+          "Integration"
+        ],
+        [
+          "Inclusion",
+          "Inclusion"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "La société inclusive est celle qui va mettre à l’intérieur de ses frontières, de ses valeurs, de ses normes, tous ceux et celles qui en font partie de droit.",
+            "An inclusive society is one that brings within its boundaries, its values and its norms everyone who rightfully belongs to it."
+          ]
+        ],
+        [
+          [
+            "Exclusion",
+            "Exclusion"
+          ]
+        ],
+        [
+          [
+            "Ségrégation",
+            "Segregation"
+          ]
+        ],
+        [
+          [
+            "Intégration",
+            "Integration"
+          ]
+        ],
+        [
+          [
+            "Inclusion",
+            "Inclusion"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u12-c",
+      "document_label": "C",
+      "title_fr": "Le Monopoly des inégalités",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Voix off : Se déplacer en fauteuil roulant, se faire arrêter par la police à cause de la couleur de sa peau. Pendant deux heures, les collégiens vont être confrontés à certaines injustices. Constance Monnier de l’Observatoire des inégalités présente les règles de ce Monopoly revisité.",
+          "en": "Voix off : Getting around in a wheelchair, being stopped by police because of your skin color. For two hours, middle-school students will be confronted with certain injustices. Constance Monnier from the Observatory of Inequalities presents the rules of this redesigned Monopoly game.",
+          "zh_tw": "Voix off : 以改編版大富翁讓國中生體驗身心障礙及種族等不平等處境。",
+          "speaker": "Voix off"
+        },
+        {
+          "fr": "Constance Monnier : Vous allez jouer avec un personnage. Je vais vous distribuer vos personnages. Votre prénom, votre sexe, votre âge, la catégorie de votre personnage, son salaire, son patrimoine...",
+          "en": "Constance Monnier : You're going to play as a character. I'm going to hand out your characters: your first name, sex, age, your character's category, salary, wealth...",
+          "zh_tw": "Constance Monnier : 每位玩家抽取不同姓名、性別、年齡、階層、薪資與資產的角色。",
+          "speaker": "Constance Monnier"
+        },
+        {
+          "fr": "Voix off : Et ce n’est pas toujours facile pour ces adolescents de changer d’identité. Sophie Grilla, professeure d’histoire- géographie.",
+          "en": "Voix off : And it isn't always easy for these teenagers to change identity. Here's Sophie Grilla, a history and geography teacher.",
+          "zh_tw": "Voix off : 扮演不同身分對青少年而言並不容易。",
+          "speaker": "Voix off"
+        },
+        {
+          "fr": "Sophie Grilla : Ils incarnent eux-mêmes un personnage qui est souvent éloigné d’eux en fait. S’ils sont garçon, ils campent un personnage de fille ou alors pour les classes sociales c’est un petit peu plus compliqué, mais certains campent un personnage avec du handicap par exemple, ce qui est pas forcément leur cas dans la vie.",
+          "en": "Sophie Grilla : They themselves embody a character who is often quite different from them, actually. If they're boys, they play a female character, or, as for social classes, it's a bit more complicated, but some play a character with a disability, for example, which isn't necessarily their case in real life.",
+          "zh_tw": "Sophie Grilla : 學生透過扮演不同性別、社會階層或身障角色理解陌生處境。",
+          "speaker": "Sophie Grilla"
+        },
+        {
+          "fr": "Adolescent(e) 1 : « Si vous êtes une femme, passez le prochain tour pour le consacrer aux tâches ménagères. Si vous êtes un homme, rejouez ».",
+          "en": "Adolescent(e) 1 : “If you're a woman, skip your next turn to devote it to household chores. If you're a man, play again.”",
+          "zh_tw": "Adolescent(e) 1 : 遊戲規則模擬女性因家務而失去機會。",
+          "speaker": "Adolescent(e) 1"
+        },
+        {
+          "fr": "Adolescent(e) 2 : Une femme ! Il doit faire les tâches ménagères.",
+          "en": "Adolescent(e) 2 : A woman! He has to do the housework.",
+          "zh_tw": "Adolescent(e) 2 : 抽到女性角色，必須做家務。",
+          "speaker": "Adolescent(e) 2"
+        },
+        {
+          "fr": "Voix off : Tâches ménagères, travail et maternité. Alexandre a tiré une carte où il se retrouve dans la catégorie A, la plus favorisée en matière de salaire et de patrimoine et il s’appelle Louise.",
+          "en": "Voix off : Household chores, work and motherhood. Alexandre has drawn a card placing him in category A, the most advantaged in terms of salary and wealth, and his name is Louise.",
+          "zh_tw": "Voix off : Alexandre 扮演最高收入與資產階層的女性 Louise，仍面臨性別差異。",
+          "speaker": "Voix off"
+        },
+        {
+          "fr": "Alexandre : Comme je suis une femme, les autres catégories A hommes, et bah ils gagnent plus de salaire que moi quand même. Bah les femmes sont désavantagées.",
+          "en": "Alexandre : Because I'm a woman, the other category A men still earn a higher salary than I do. Well, women are at a disadvantage.",
+          "zh_tw": "Alexandre : 同屬優勢階層，男性仍領取較高薪水，女性受到不利待遇。",
+          "speaker": "Alexandre"
+        },
+        {
+          "fr": "Sophie Grilla : On leur montre que les inégalités de salaires entre les femmes et les hommes, c’est une inégalité mais par contre si à poste égal, vous êtes une femme et vous êtes moins payée qu’un homme au sein de la même entreprise, ça c’est un cas de discrimination.",
+          "en": "Sophie Grilla : We show them that the pay gap between women and men is an inequality. However, if you're a woman and you're paid less than a man for the same position in the same company, that's a case of discrimination.",
+          "zh_tw": "Sophie Grilla : 區分整體薪資不平等與同一公司相同職位因性別而受到的薪資歧視。",
+          "speaker": "Sophie Grilla"
+        },
+        {
+          "fr": "Adolescent(e) 3 : « Vous allez avoir un enfant. Si vous êtes une femme, vous prenez un congé maternité. Vous touchez seulement la moitié de votre salaire. » Quand je repasserai sur la case départ, et ben je toucherai la moitié de mon salaire parce que je suis enceinte. J’aurai un enfant.",
+          "en": "Adolescent(e) 3 : “You're going to have a child. If you're a woman, you take maternity leave. You receive only half your salary.” When I pass the starting square again, well, I'll receive half my salary because I'm pregnant. I'm going to have a child.",
+          "zh_tw": "Adolescent(e) 3 : 遊戲以懷孕與產假規則模擬收入不平等；這是遊戲設定，不是現行產假薪資規則。",
+          "speaker": "Adolescent(e) 3"
+        },
+        {
+          "fr": "Constance Monnier : Quand on continue, on arrive sur la case...",
+          "en": "Constance Monnier : When we keep going, we reach the square...",
+          "zh_tw": "Constance Monnier : 繼續遊戲會抵達另一個格子……",
+          "speaker": "Constance Monnier"
+        },
+        {
+          "fr": "Voix off : Sur cette case, c’est la question des contrôles au faciès qui est mise en avant. Constance Monnier.",
+          "en": "Voix off : On this square, the issue of identity checks based on appearance is highlighted. Constance Monnier.",
+          "zh_tw": "Voix off : 這格模擬依外貌進行的歧視性警察盤查。",
+          "speaker": "Voix off"
+        },
+        {
+          "fr": "Constance Monnier : ... petits traits avec écrit vos papiers. Quand certains personnages vont passer par cette case, ils vont devoir s’arrêter pour un contrôle de police. À votre avis, qui c’est ?",
+          "en": "Constance Monnier : ...little lines with the words “your papers.” When certain characters land on this square, they'll have to stop for a police check. Who do you think they are?",
+          "zh_tw": "Constance Monnier : 某些身分的角色到達此格須接受身分檢查；請學生猜測哪些人。",
+          "speaker": "Constance Monnier"
+        },
+        {
+          "fr": "Adolescent(e) 4 : C’est les Noirs et les Arabes !",
+          "en": "Adolescent(e) 4 : It's Black people and Arabs!",
+          "zh_tw": "Adolescent(e) 4 : 學生回答：黑人與阿拉伯人。",
+          "speaker": "Adolescent(e) 4"
+        },
+        {
+          "fr": "Constance Monnier : Ça vous fait rire, mais c’est vrai. C’est important, le Défenseur des droits. C’est une institution de la République. Et ils ont fait aussi une étude pour voir les relations entre la population et la police, et ils se sont rendu compte qu’on avait cinq fois plus de risques d’être contrôlé fréquemment par la police quand on était un jeune homme perçu comme Noir ou Arabe par rapport au reste de la population.",
+          "en": "Constance Monnier : It makes you laugh, but it's true. The Defender of Rights is important. It's an institution of the Republic. They also carried out a study to examine relations between the population and the police, and found that young men perceived as Black or Arab were five times more likely to be frequently stopped by police than the rest of the population.",
+          "zh_tw": "Constance Monnier : 受訪者引述法國權利保護機構的研究，指出被視為黑人或阿拉伯人的年輕男性遭頻繁盤查的機率較高。",
+          "speaker": "Constance Monnier"
+        },
+        {
+          "fr": "Voix off : Le jeu se termine dans la bonne humeur. Après la partie de Monopoly sur les inégalités, les élèves ont tout le temps pour exprimer leur ressenti. (RFI, 06/03/2022)",
+          "en": "Voix off : The game ends in good spirits. After playing Monopoly about inequalities, the students have plenty of time to express how they feel. (RFI, 6 March 2022)",
+          "zh_tw": "Voix off : 遊戲結束後讓學生充分表達感受、討論不平等。",
+          "speaker": "Voix off"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread",
+      "pairs": [
+        [
+          "Voix off : Se déplacer en fauteuil roulant, se faire arrêter par la police à cause de la couleur de sa peau. Pendant deux heures, les collégiens vont être confrontés à certaines injustices. Constance Monnier de l’Observatoire des inégalités présente les règles de ce Monopoly revisité.",
+          "Voix off : Getting around in a wheelchair, being stopped by police because of your skin color. For two hours, middle-school students will be confronted with certain injustices. Constance Monnier from the Observatory of Inequalities presents the rules of this redesigned Monopoly game."
+        ],
+        [
+          "Constance Monnier : Vous allez jouer avec un personnage. Je vais vous distribuer vos personnages. Votre prénom, votre sexe, votre âge, la catégorie de votre personnage, son salaire, son patrimoine...",
+          "Constance Monnier : You're going to play as a character. I'm going to hand out your characters: your first name, sex, age, your character's category, salary, wealth..."
+        ],
+        [
+          "Voix off : Et ce n’est pas toujours facile pour ces adolescents de changer d’identité. Sophie Grilla, professeure d’histoire- géographie.",
+          "Voix off : And it isn't always easy for these teenagers to change identity. Here's Sophie Grilla, a history and geography teacher."
+        ],
+        [
+          "Sophie Grilla : Ils incarnent eux-mêmes un personnage qui est souvent éloigné d’eux en fait. S’ils sont garçon, ils campent un personnage de fille ou alors pour les classes sociales c’est un petit peu plus compliqué, mais certains campent un personnage avec du handicap par exemple, ce qui est pas forcément leur cas dans la vie.",
+          "Sophie Grilla : They themselves embody a character who is often quite different from them, actually. If they're boys, they play a female character, or, as for social classes, it's a bit more complicated, but some play a character with a disability, for example, which isn't necessarily their case in real life."
+        ],
+        [
+          "Adolescent(e) 1 : « Si vous êtes une femme, passez le prochain tour pour le consacrer aux tâches ménagères. Si vous êtes un homme, rejouez ».",
+          "Adolescent(e) 1 : “If you're a woman, skip your next turn to devote it to household chores. If you're a man, play again.”"
+        ],
+        [
+          "Adolescent(e) 2 : Une femme ! Il doit faire les tâches ménagères.",
+          "Adolescent(e) 2 : A woman! He has to do the housework."
+        ],
+        [
+          "Voix off : Tâches ménagères, travail et maternité. Alexandre a tiré une carte où il se retrouve dans la catégorie A, la plus favorisée en matière de salaire et de patrimoine et il s’appelle Louise.",
+          "Voix off : Household chores, work and motherhood. Alexandre has drawn a card placing him in category A, the most advantaged in terms of salary and wealth, and his name is Louise."
+        ],
+        [
+          "Alexandre : Comme je suis une femme, les autres catégories A hommes, et bah ils gagnent plus de salaire que moi quand même. Bah les femmes sont désavantagées.",
+          "Alexandre : Because I'm a woman, the other category A men still earn a higher salary than I do. Well, women are at a disadvantage."
+        ],
+        [
+          "Sophie Grilla : On leur montre que les inégalités de salaires entre les femmes et les hommes, c’est une inégalité mais par contre si à poste égal, vous êtes une femme et vous êtes moins payée qu’un homme au sein de la même entreprise, ça c’est un cas de discrimination.",
+          "Sophie Grilla : We show them that the pay gap between women and men is an inequality. However, if you're a woman and you're paid less than a man for the same position in the same company, that's a case of discrimination."
+        ],
+        [
+          "Adolescent(e) 3 : « Vous allez avoir un enfant. Si vous êtes une femme, vous prenez un congé maternité. Vous touchez seulement la moitié de votre salaire. » Quand je repasserai sur la case départ, et ben je toucherai la moitié de mon salaire parce que je suis enceinte. J’aurai un enfant.",
+          "Adolescent(e) 3 : “You're going to have a child. If you're a woman, you take maternity leave. You receive only half your salary.” When I pass the starting square again, well, I'll receive half my salary because I'm pregnant. I'm going to have a child."
+        ],
+        [
+          "Constance Monnier : Quand on continue, on arrive sur la case...",
+          "Constance Monnier : When we keep going, we reach the square..."
+        ],
+        [
+          "Voix off : Sur cette case, c’est la question des contrôles au faciès qui est mise en avant. Constance Monnier.",
+          "Voix off : On this square, the issue of identity checks based on appearance is highlighted. Constance Monnier."
+        ],
+        [
+          "Constance Monnier : ... petits traits avec écrit vos papiers. Quand certains personnages vont passer par cette case, ils vont devoir s’arrêter pour un contrôle de police. À votre avis, qui c’est ?",
+          "Constance Monnier : ...little lines with the words “your papers.” When certain characters land on this square, they'll have to stop for a police check. Who do you think they are?"
+        ],
+        [
+          "Adolescent(e) 4 : C’est les Noirs et les Arabes !",
+          "Adolescent(e) 4 : It's Black people and Arabs!"
+        ],
+        [
+          "Constance Monnier : Ça vous fait rire, mais c’est vrai. C’est important, le Défenseur des droits. C’est une institution de la République. Et ils ont fait aussi une étude pour voir les relations entre la population et la police, et ils se sont rendu compte qu’on avait cinq fois plus de risques d’être contrôlé fréquemment par la police quand on était un jeune homme perçu comme Noir ou Arabe par rapport au reste de la population.",
+          "Constance Monnier : It makes you laugh, but it's true. The Defender of Rights is important. It's an institution of the Republic. They also carried out a study to examine relations between the population and the police, and found that young men perceived as Black or Arab were five times more likely to be frequently stopped by police than the rest of the population."
+        ],
+        [
+          "Voix off : Le jeu se termine dans la bonne humeur. Après la partie de Monopoly sur les inégalités, les élèves ont tout le temps pour exprimer leur ressenti. (RFI, 06/03/2022)",
+          "Voix off : The game ends in good spirits. After playing Monopoly about inequalities, the students have plenty of time to express how they feel. (RFI, 6 March 2022)"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Voix off : Se déplacer en fauteuil roulant, se faire arrêter par la police à cause de la couleur de sa peau. ",
+            "Voix off : Getting around in a wheelchair, being stopped by police because of your skin color. "
+          ],
+          [
+            "Pendant deux heures, les collégiens vont être confrontés à certaines injustices. ",
+            "For two hours, middle-school students will be confronted with certain injustices. "
+          ],
+          [
+            "Constance Monnier de l’Observatoire des inégalités présente les règles de ce Monopoly revisité.",
+            "Constance Monnier from the Observatory of Inequalities presents the rules of this redesigned Monopoly game."
+          ]
+        ],
+        [
+          [
+            "Constance Monnier : Vous allez jouer avec un personnage. ",
+            "Constance Monnier : You're going to play as a character. "
+          ],
+          [
+            "Je vais vous distribuer vos personnages. ",
+            "I'm going to hand out your characters: "
+          ],
+          [
+            "Votre prénom, votre sexe, votre âge, la catégorie de votre personnage, son salaire, son patrimoine...",
+            "your first name, sex, age, your character's category, salary, wealth..."
+          ]
+        ],
+        [
+          [
+            "Voix off : Et ce n’est pas toujours facile pour ces adolescents de changer d’identité. ",
+            "Voix off : And it isn't always easy for these teenagers to change identity. "
+          ],
+          [
+            "Sophie Grilla, professeure d’histoire- géographie.",
+            "Here's Sophie Grilla, a history and geography teacher."
+          ]
+        ],
+        [
+          [
+            "Sophie Grilla : Ils incarnent eux-mêmes un personnage qui est souvent éloigné d’eux en fait. ",
+            "Sophie Grilla : They themselves embody a character who is often quite different from them, actually. "
+          ],
+          [
+            "S’ils sont garçon, ils campent un personnage de fille ou alors pour les classes sociales c’est un petit peu plus compliqué, mais certains campent un personnage avec du handicap par exemple, ce qui est pas forcément leur cas dans la vie.",
+            "If they're boys, they play a female character, or, as for social classes, it's a bit more complicated, but some play a character with a disability, for example, which isn't necessarily their case in real life."
+          ]
+        ],
+        [
+          [
+            "Adolescent(e) 1 : « Si vous êtes une femme, passez le prochain tour pour le consacrer aux tâches ménagères. ",
+            "Adolescent(e) 1 : “If you're a woman, skip your next turn to devote it to household chores. "
+          ],
+          [
+            "Si vous êtes un homme, rejouez ».",
+            "If you're a man, play again.”"
+          ]
+        ],
+        [
+          [
+            "Adolescent(e) 2 : Une femme ! ",
+            "Adolescent(e) 2 : A woman! "
+          ],
+          [
+            "Il doit faire les tâches ménagères.",
+            "He has to do the housework."
+          ]
+        ],
+        [
+          [
+            "Voix off : Tâches ménagères, travail et maternité. ",
+            "Voix off : Household chores, work and motherhood. "
+          ],
+          [
+            "Alexandre a tiré une carte où il se retrouve dans la catégorie A, la plus favorisée en matière de salaire et de patrimoine et il s’appelle Louise.",
+            "Alexandre has drawn a card placing him in category A, the most advantaged in terms of salary and wealth, and his name is Louise."
+          ]
+        ],
+        [
+          [
+            "Alexandre : Comme je suis une femme, les autres catégories A hommes, et bah ils gagnent plus de salaire que moi quand même. ",
+            "Alexandre : Because I'm a woman, the other category A men still earn a higher salary than I do. "
+          ],
+          [
+            "Bah les femmes sont désavantagées.",
+            "Well, women are at a disadvantage."
+          ]
+        ],
+        [
+          [
+            "Sophie Grilla : On leur montre que les inégalités de salaires entre les femmes et les hommes, c’est une inégalité ",
+            "Sophie Grilla : We show them that the pay gap between women and men is an inequality. "
+          ],
+          [
+            "mais par contre si à poste égal, vous êtes une femme et vous êtes moins payée qu’un homme au sein de la même entreprise, ça c’est un cas de discrimination.",
+            "However, if you're a woman and you're paid less than a man for the same position in the same company, that's a case of discrimination."
+          ]
+        ],
+        [
+          [
+            "Adolescent(e) 3 : « Vous allez avoir un enfant. ",
+            "Adolescent(e) 3 : “You're going to have a child. "
+          ],
+          [
+            "Si vous êtes une femme, vous prenez un congé maternité. ",
+            "If you're a woman, you take maternity leave. "
+          ],
+          [
+            "Vous touchez seulement la moitié de votre salaire. » ",
+            "You receive only half your salary.” "
+          ],
+          [
+            "Quand je repasserai sur la case départ, et ben je toucherai la moitié de mon salaire parce que je suis enceinte. ",
+            "When I pass the starting square again, well, I'll receive half my salary because I'm pregnant. "
+          ],
+          [
+            "J’aurai un enfant.",
+            "I'm going to have a child."
+          ]
+        ],
+        [
+          [
+            "Constance Monnier : Quand on continue, on arrive sur la case...",
+            "Constance Monnier : When we keep going, we reach the square..."
+          ]
+        ],
+        [
+          [
+            "Voix off : Sur cette case, c’est la question des contrôles au faciès qui est mise en avant. ",
+            "Voix off : On this square, the issue of identity checks based on appearance is highlighted. "
+          ],
+          [
+            "Constance Monnier.",
+            "Constance Monnier."
+          ]
+        ],
+        [
+          [
+            "Constance Monnier : ... petits traits avec écrit vos papiers. ",
+            "Constance Monnier : ...little lines with the words “your papers.” "
+          ],
+          [
+            "Quand certains personnages vont passer par cette case, ils vont devoir s’arrêter pour un contrôle de police. ",
+            "When certain characters land on this square, they'll have to stop for a police check. "
+          ],
+          [
+            "À votre avis, qui c’est ?",
+            "Who do you think they are?"
+          ]
+        ],
+        [
+          [
+            "Adolescent(e) 4 : C’est les Noirs et les Arabes !",
+            "Adolescent(e) 4 : It's Black people and Arabs!"
+          ]
+        ],
+        [
+          [
+            "Constance Monnier : Ça vous fait rire, mais c’est vrai. ",
+            "Constance Monnier : It makes you laugh, but it's true. "
+          ],
+          [
+            "C’est important, le Défenseur des droits. ",
+            "The Defender of Rights is important. "
+          ],
+          [
+            "C’est une institution de la République. ",
+            "It's an institution of the Republic. "
+          ],
+          [
+            "Et ils ont fait aussi une étude pour voir les relations entre la population et la police, et ils se sont rendu compte qu’on avait cinq fois plus de risques d’être contrôlé fréquemment par la police quand on était un jeune homme perçu comme Noir ou Arabe par rapport au reste de la population.",
+            "They also carried out a study to examine relations between the population and the police, and found that young men perceived as Black or Arab were five times more likely to be frequently stopped by police than the rest of the population."
+          ]
+        ],
+        [
+          [
+            "Voix off : Le jeu se termine dans la bonne humeur. ",
+            "Voix off : The game ends in good spirits. "
+          ],
+          [
+            "Après la partie de Monopoly sur les inégalités, les élèves ont tout le temps pour exprimer leur ressenti. (RFI, 06/03/2022)",
+            "After playing Monopoly about inequalities, the students have plenty of time to express how they feel. (RFI, 6 March 2022)"
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Voix off",
+          "Constance Monnier",
+          "Sophie Grilla",
+          "Adolescent(e) 1",
+          "Adolescent(e) 2",
+          "Alexandre",
+          "Adolescent(e) 3",
+          "Adolescent(e) 4"
+        ],
+        "en": [
+          "Voix off",
+          "Constance Monnier",
+          "Sophie Grilla",
+          "Adolescent(e) 1",
+          "Adolescent(e) 2",
+          "Alexandre",
+          "Adolescent(e) 3",
+          "Adolescent(e) 4"
+        ]
+      }
+    },
+    {
+      "id": "b1-u12-d",
+      "document_label": "D",
+      "title_fr": "L’Effet Louise",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Caroline Boudet, l’autrice, est la mère de Paul et de Louise. La petite fille a quatre ans et est porteuse de trisomie 21. Dans son livre, Caroline parle de son quotidien, de ses émotions, de ses difficultés. Elle s’inquiète pour l’avenir de sa fille trisomique mais aussi pour celui de Paul, le frère aîné de Louise pour qui ce n’est pas facile non plus. Je ne suis pas sûre qu’il trouvera toute sa vie que ce soit si bien d’avoir une sœur différente. Pour le moment, il semble ne pas y voir de problème, c’est une des données de sa normalité. Je suis fière de lui, souvent. Mais parfois je crains pour Paul. Un jour, il sera blessé par une remarque, une moquerie. Certes, « les temps ont changé », mais c’est inévitable, il va s’en prendre une. Ça me crève le cœur de penser que mon grand-petit garçon va souffrir à cause de l’ignorance, de la bêtise ou de la méchanceté des autres. En sortira-t-il plus fort, amer* ou affaibli au contraire ? Sera-t-il par moments furieux contre elle, cette petite sœur un poil trop « petite », un poil trop aimante, un poil trop collante, quand le temps de l’adolescence arrivera par exemple ? Ou bien sera-t-il comme ces « frères de » avec qui j’ai pu échanger et qui me disent, dans la grande majorité, qu’avoir dans leur fratrie une personne différente des autres a fait d’eux quelqu’un de meilleur ?",
+          "en": "The author Caroline Boudet is the mother of Paul and Louise. The little girl is four years old and has Down syndrome. In her book, Caroline talks about her daily life, emotions and difficulties. She worries about the future of her daughter with Down syndrome but also about Paul, Louise’s older brother, for whom things are not easy either. I am not sure he will think all his life that it is so good to have a different sister. For now, he seems to see no problem with it; it is part of his normality. I am often proud of him. But sometimes I worry about Paul. One day he will be hurt by a remark or mockery. Admittedly, times have changed, but it is inevitable: he is going to get one. It breaks my heart to think that my big-little boy will suffer because of other people’s ignorance, stupidity or nastiness. Will he come out stronger, bitter, or weakened instead? Will he sometimes be furious with her, this little sister who is a bit too little, a bit too loving, a bit too clingy, when adolescence comes, for example? Or will he be like those brothers I have been able to talk to, most of whom tell me that having a person who is different from others among their siblings has made them a better person?",
+          "zh_tw": "母親擔憂大兒子未來可能因妹妹的不同而受到嘲笑；un poil trop＝稍微太……。 母親也希望這段兄妹關係讓兒子成為更好的人。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread",
+      "pairs": [
+        [
+          "Caroline Boudet, l’autrice, est la mère de Paul et de Louise. La petite fille a quatre ans et est porteuse de trisomie 21. Dans son livre, Caroline parle de son quotidien, de ses émotions, de ses difficultés. Elle s’inquiète pour l’avenir de sa fille trisomique mais aussi pour celui de Paul, le frère aîné de Louise pour qui ce n’est pas facile non plus. Je ne suis pas sûre qu’il trouvera toute sa vie que ce soit si bien d’avoir une sœur différente. Pour le moment, il semble ne pas y voir de problème, c’est une des données de sa normalité. Je suis fière de lui, souvent. Mais parfois je crains pour Paul. Un jour, il sera blessé par une remarque, une moquerie. Certes, « les temps ont changé », mais c’est inévitable, il va s’en prendre une. Ça me crève le cœur de penser que mon grand-petit garçon va souffrir à cause de l’ignorance, de la bêtise ou de la méchanceté des autres. En sortira-t-il plus fort, amer* ou affaibli au contraire ? Sera-t-il par moments furieux contre elle, cette petite sœur un poil trop « petite », un poil trop aimante, un poil trop collante, quand le temps de l’adolescence arrivera par exemple ? Ou bien sera-t-il comme ces « frères de » avec qui j’ai pu échanger et qui me disent, dans la grande majorité, qu’avoir dans leur fratrie une personne différente des autres a fait d’eux quelqu’un de meilleur ?",
+          "The author Caroline Boudet is the mother of Paul and Louise. The little girl is four years old and has Down syndrome. In her book, Caroline talks about her daily life, emotions and difficulties. She worries about the future of her daughter with Down syndrome but also about Paul, Louise’s older brother, for whom things are not easy either. I am not sure he will think all his life that it is so good to have a different sister. For now, he seems to see no problem with it; it is part of his normality. I am often proud of him. But sometimes I worry about Paul. One day he will be hurt by a remark or mockery. Admittedly, times have changed, but it is inevitable: he is going to get one. It breaks my heart to think that my big-little boy will suffer because of other people’s ignorance, stupidity or nastiness. Will he come out stronger, bitter, or weakened instead? Will he sometimes be furious with her, this little sister who is a bit too little, a bit too loving, a bit too clingy, when adolescence comes, for example? Or will he be like those brothers I have been able to talk to, most of whom tell me that having a person who is different from others among their siblings has made them a better person?"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Caroline Boudet, l’autrice, est la mère de Paul et de Louise. ",
+            "The author Caroline Boudet is the mother of Paul and Louise. "
+          ],
+          [
+            "La petite fille a quatre ans et est porteuse de trisomie 21. ",
+            "The little girl is four years old and has Down syndrome. "
+          ],
+          [
+            "Dans son livre, Caroline parle de son quotidien, de ses émotions, de ses difficultés. ",
+            "In her book, Caroline talks about her daily life, emotions and difficulties. "
+          ],
+          [
+            "Elle s’inquiète pour l’avenir de sa fille trisomique mais aussi pour celui de Paul, le frère aîné de Louise pour qui ce n’est pas facile non plus. ",
+            "She worries about the future of her daughter with Down syndrome but also about Paul, Louise’s older brother, for whom things are not easy either. "
+          ],
+          [
+            "Je ne suis pas sûre qu’il trouvera toute sa vie que ce soit si bien d’avoir une sœur différente. ",
+            "I am not sure he will think all his life that it is so good to have a different sister. "
+          ],
+          [
+            "Pour le moment, il semble ne pas y voir de problème, ",
+            "For now, he seems to see no problem with it; "
+          ],
+          [
+            "c’est une des données de sa normalité. ",
+            "it is part of his normality. "
+          ],
+          [
+            "Je suis fière de lui, souvent. ",
+            "I am often proud of him. "
+          ],
+          [
+            "Mais parfois je crains pour Paul. ",
+            "But sometimes I worry about Paul. "
+          ],
+          [
+            "Un jour, il sera blessé par une remarque, une moquerie. ",
+            "One day he will be hurt by a remark or mockery. "
+          ],
+          [
+            "Certes, « les temps ont changé », mais c’est inévitable, il va s’en prendre une. ",
+            "Admittedly, times have changed, but it is inevitable: he is going to get one. "
+          ],
+          [
+            "Ça me crève le cœur de penser que mon grand-petit garçon va souffrir à cause de l’ignorance, de la bêtise ou de la méchanceté des autres. ",
+            "It breaks my heart to think that my big-little boy will suffer because of other people’s ignorance, stupidity or nastiness. "
+          ],
+          [
+            "En sortira-t-il plus fort, amer* ou affaibli au contraire ? ",
+            "Will he come out stronger, bitter, or weakened instead? "
+          ],
+          [
+            "Sera-t-il par moments furieux contre elle, cette petite sœur un poil trop « petite », un poil trop aimante, un poil trop collante, quand le temps de l’adolescence arrivera par exemple ? ",
+            "Will he sometimes be furious with her, this little sister who is a bit too little, a bit too loving, a bit too clingy, when adolescence comes, for example? "
+          ],
+          [
+            "Ou bien sera-t-il comme ces « frères de » avec qui j’ai pu échanger et qui me disent, dans la grande majorité, qu’avoir dans leur fratrie une personne différente des autres a fait d’eux quelqu’un de meilleur ?",
+            "Or will he be like those brothers I have been able to talk to, most of whom tell me that having a person who is different from others among their siblings has made them a better person?"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "b1-u12-e",
+      "document_label": "E",
+      "title_fr": "La ville des murmures",
+      "type": "video_transcript",
+      "segments": [
+        {
+          "fr": "Pierre-Louis Levacher : Je m’appelle Pierre-Louis, il y a 30 ans de cela, j’ai posé mon pied sur la planète des sourds et sur cette planète, j’ai rencontré Martin Cros, qui est le co-directeur de l’école de théâtre universelle à Toulouse, l’ETU. Treize élèves sourds y ont fait leur rentrée. Tous les cours sont donnés en langue des signes car cette langue est l’un des piliers de l’identité sourde. Du fait de la surdité de Martin, petit, tout lui semblait interdit. Mais l’impossible d’hier est devenu le possible d’aujourd’hui. Depuis, il est comédien et a créé son école avec son ami Alexandre.",
+          "en": "Pierre-Louis Levacher : My name is Pierre-Louis. Thirty years ago, I set foot on the planet of Deaf people, and on that planet I met Martin Cros, co-director of the Universal Theatre School in Toulouse, the ETU. Thirteen Deaf students have started their school year there. All classes are taught in sign language, because this language is one of the pillars of Deaf identity. Because of Martin's deafness, when he was little, everything seemed forbidden to him. But yesterday's impossible has become today's possible. Since then, he has become an actor and founded his school with his friend Alexandre.",
+          "zh_tw": "Pierre-Louis Levacher : 介紹圖盧茲手語劇場學校，所有課程以手語教授。Martin 克服童年限制成為演員並創校，強調手語是聾人認同的重要支柱。",
+          "speaker": "Pierre-Louis Levacher"
+        },
+        {
+          "fr": "La petite fille : Oh ! une balle rebondissante. Pas trop quand même. Des tout petits grains de rien du tout.",
+          "en": "La petite fille : Oh! A bouncy ball. Not too much, though. Tiny little grains of practically nothing.",
+          "zh_tw": "La petite fille : 小女孩描述彈跳球與極小的顆粒。",
+          "speaker": "La petite fille"
+        },
+        {
+          "fr": "Pierre-Louis Levacher : Dans un monde d’entendants, tout peut paraître bruyant. Et quand on a trois enfants entendants, on pourrait imaginer le pire. Ben non ! Avec sa femme Caroline, qui est aussi entendante, a été décidé que la langue officielle de leur royaume serait la langue des signes. Et depuis tout est parfait dans le meilleur des mondes, même jusque dans la cuisine !",
+          "en": "Pierre-Louis Levacher : In a world of hearing people, everything can seem noisy. And when you have three hearing children, you might imagine the worst. Well, no! With his wife Caroline, who is also hearing, it was decided that the official language of their kingdom would be sign language. And since then everything has been perfect in the best of all possible worlds, even in the kitchen!",
+          "zh_tw": "Pierre-Louis Levacher : Martin 與聽人太太育有三名聽人孩子，全家決定以手語為主要語言，連廚房日常互動也使用手語。",
+          "speaker": "Pierre-Louis Levacher"
+        },
+        {
+          "fr": "Martin Cros : (Pour, pour)",
+          "en": "Martin Cros : (For, for.)",
+          "zh_tw": "Martin Cros : （為了、為了。手語對應詞。）",
+          "speaker": "Martin Cros"
+        },
+        {
+          "fr": "La petite fille : (Journée)",
+          "en": "La petite fille : (Day.)",
+          "zh_tw": "La petite fille : （一天／白天。）",
+          "speaker": "La petite fille"
+        },
+        {
+          "fr": "Martin Cros : (Journée)",
+          "en": "Martin Cros : (Day.)",
+          "zh_tw": "Martin Cros : （一天。）",
+          "speaker": "Martin Cros"
+        },
+        {
+          "fr": "La petite fille : (Une journée)",
+          "en": "La petite fille : (A day.)",
+          "zh_tw": "La petite fille : （一天。）",
+          "speaker": "La petite fille"
+        },
+        {
+          "fr": "Martin Cros : (Oui)",
+          "en": "Martin Cros : (Yes.)",
+          "zh_tw": "Martin Cros : （對。）",
+          "speaker": "Martin Cros"
+        },
+        {
+          "fr": "La petite fille : (Un journal)",
+          "en": "La petite fille : (A newspaper.)",
+          "zh_tw": "La petite fille : （一份報紙。）",
+          "speaker": "La petite fille"
+        },
+        {
+          "fr": "Martin Cros : (Journal comme ça)",
+          "en": "Martin Cros : (Newspaper, like this.)",
+          "zh_tw": "Martin Cros : （報紙，像這樣比。）",
+          "speaker": "Martin Cros"
+        },
+        {
+          "fr": "La petite fille : (Journal. Rouge. Pouvoir ou sinon super pouvoir.)",
+          "en": "La petite fille : (Newspaper. Red. Power, or else superpower.)",
+          "zh_tw": "La petite fille : （報紙、紅色、力量，或超能力。）",
+          "speaker": "La petite fille"
+        },
+        {
+          "fr": "Martin Cros : (Alors oui, tu as « le pouvoir » et « je peux », c’est pas le même sens.) Ego Productions, 2022",
+          "en": "Martin Cros : (So yes, you have “power” and “I can”; they don't mean the same thing.) (Ego Productions, 2022)",
+          "zh_tw": "Martin Cros : （le pouvoir 是力量／權力，je peux 是我可以，意思不同。）",
+          "speaker": "Martin Cros"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread",
+      "pairs": [
+        [
+          "Pierre-Louis Levacher : Je m’appelle Pierre-Louis, il y a 30 ans de cela, j’ai posé mon pied sur la planète des sourds et sur cette planète, j’ai rencontré Martin Cros, qui est le co-directeur de l’école de théâtre universelle à Toulouse, l’ETU. Treize élèves sourds y ont fait leur rentrée. Tous les cours sont donnés en langue des signes car cette langue est l’un des piliers de l’identité sourde. Du fait de la surdité de Martin, petit, tout lui semblait interdit. Mais l’impossible d’hier est devenu le possible d’aujourd’hui. Depuis, il est comédien et a créé son école avec son ami Alexandre.",
+          "Pierre-Louis Levacher : My name is Pierre-Louis. Thirty years ago, I set foot on the planet of Deaf people, and on that planet I met Martin Cros, co-director of the Universal Theatre School in Toulouse, the ETU. Thirteen Deaf students have started their school year there. All classes are taught in sign language, because this language is one of the pillars of Deaf identity. Because of Martin's deafness, when he was little, everything seemed forbidden to him. But yesterday's impossible has become today's possible. Since then, he has become an actor and founded his school with his friend Alexandre."
+        ],
+        [
+          "La petite fille : Oh ! une balle rebondissante. Pas trop quand même. Des tout petits grains de rien du tout.",
+          "La petite fille : Oh! A bouncy ball. Not too much, though. Tiny little grains of practically nothing."
+        ],
+        [
+          "Pierre-Louis Levacher : Dans un monde d’entendants, tout peut paraître bruyant. Et quand on a trois enfants entendants, on pourrait imaginer le pire. Ben non ! Avec sa femme Caroline, qui est aussi entendante, a été décidé que la langue officielle de leur royaume serait la langue des signes. Et depuis tout est parfait dans le meilleur des mondes, même jusque dans la cuisine !",
+          "Pierre-Louis Levacher : In a world of hearing people, everything can seem noisy. And when you have three hearing children, you might imagine the worst. Well, no! With his wife Caroline, who is also hearing, it was decided that the official language of their kingdom would be sign language. And since then everything has been perfect in the best of all possible worlds, even in the kitchen!"
+        ],
+        [
+          "Martin Cros : (Pour, pour)",
+          "Martin Cros : (For, for.)"
+        ],
+        [
+          "La petite fille : (Journée)",
+          "La petite fille : (Day.)"
+        ],
+        [
+          "Martin Cros : (Journée)",
+          "Martin Cros : (Day.)"
+        ],
+        [
+          "La petite fille : (Une journée)",
+          "La petite fille : (A day.)"
+        ],
+        [
+          "Martin Cros : (Oui)",
+          "Martin Cros : (Yes.)"
+        ],
+        [
+          "La petite fille : (Un journal)",
+          "La petite fille : (A newspaper.)"
+        ],
+        [
+          "Martin Cros : (Journal comme ça)",
+          "Martin Cros : (Newspaper, like this.)"
+        ],
+        [
+          "La petite fille : (Journal. Rouge. Pouvoir ou sinon super pouvoir.)",
+          "La petite fille : (Newspaper. Red. Power, or else superpower.)"
+        ],
+        [
+          "Martin Cros : (Alors oui, tu as « le pouvoir » et « je peux », c’est pas le même sens.) Ego Productions, 2022",
+          "Martin Cros : (So yes, you have “power” and “I can”; they don't mean the same thing.) (Ego Productions, 2022)"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Pierre-Louis Levacher : Je m’appelle Pierre-Louis, ",
+            "Pierre-Louis Levacher : My name is Pierre-Louis. "
+          ],
+          [
+            "il y a 30 ans de cela, j’ai posé mon pied sur la planète des sourds et sur cette planète, j’ai rencontré Martin Cros, qui est le co-directeur de l’école de théâtre universelle à Toulouse, l’ETU. ",
+            "Thirty years ago, I set foot on the planet of Deaf people, and on that planet I met Martin Cros, co-director of the Universal Theatre School in Toulouse, the ETU. "
+          ],
+          [
+            "Treize élèves sourds y ont fait leur rentrée. ",
+            "Thirteen Deaf students have started their school year there. "
+          ],
+          [
+            "Tous les cours sont donnés en langue des signes car cette langue est l’un des piliers de l’identité sourde. ",
+            "All classes are taught in sign language, because this language is one of the pillars of Deaf identity. "
+          ],
+          [
+            "Du fait de la surdité de Martin, petit, tout lui semblait interdit. ",
+            "Because of Martin's deafness, when he was little, everything seemed forbidden to him. "
+          ],
+          [
+            "Mais l’impossible d’hier est devenu le possible d’aujourd’hui. ",
+            "But yesterday's impossible has become today's possible. "
+          ],
+          [
+            "Depuis, il est comédien et a créé son école avec son ami Alexandre.",
+            "Since then, he has become an actor and founded his school with his friend Alexandre."
+          ]
+        ],
+        [
+          [
+            "La petite fille : Oh ! ",
+            "La petite fille : Oh! "
+          ],
+          [
+            "une balle rebondissante. ",
+            "A bouncy ball. "
+          ],
+          [
+            "Pas trop quand même. ",
+            "Not too much, though. "
+          ],
+          [
+            "Des tout petits grains de rien du tout.",
+            "Tiny little grains of practically nothing."
+          ]
+        ],
+        [
+          [
+            "Pierre-Louis Levacher : Dans un monde d’entendants, tout peut paraître bruyant. ",
+            "Pierre-Louis Levacher : In a world of hearing people, everything can seem noisy. "
+          ],
+          [
+            "Et quand on a trois enfants entendants, on pourrait imaginer le pire. ",
+            "And when you have three hearing children, you might imagine the worst. "
+          ],
+          [
+            "Ben non ! ",
+            "Well, no! "
+          ],
+          [
+            "Avec sa femme Caroline, qui est aussi entendante, a été décidé que la langue officielle de leur royaume serait la langue des signes. ",
+            "With his wife Caroline, who is also hearing, it was decided that the official language of their kingdom would be sign language. "
+          ],
+          [
+            "Et depuis tout est parfait dans le meilleur des mondes, même jusque dans la cuisine !",
+            "And since then everything has been perfect in the best of all possible worlds, even in the kitchen!"
+          ]
+        ],
+        [
+          [
+            "Martin Cros : (Pour, pour)",
+            "Martin Cros : (For, for.)"
+          ]
+        ],
+        [
+          [
+            "La petite fille : (Journée)",
+            "La petite fille : (Day.)"
+          ]
+        ],
+        [
+          [
+            "Martin Cros : (Journée)",
+            "Martin Cros : (Day.)"
+          ]
+        ],
+        [
+          [
+            "La petite fille : (Une journée)",
+            "La petite fille : (A day.)"
+          ]
+        ],
+        [
+          [
+            "Martin Cros : (Oui)",
+            "Martin Cros : (Yes.)"
+          ]
+        ],
+        [
+          [
+            "La petite fille : (Un journal)",
+            "La petite fille : (A newspaper.)"
+          ]
+        ],
+        [
+          [
+            "Martin Cros : (Journal comme ça)",
+            "Martin Cros : (Newspaper, like this.)"
+          ]
+        ],
+        [
+          [
+            "La petite fille : (Journal. Rouge. Pouvoir ou sinon super pouvoir.)",
+            "La petite fille : (Newspaper. Red. Power, or else superpower.)"
+          ]
+        ],
+        [
+          [
+            "Martin Cros : (Alors oui, tu as « le pouvoir » et « je peux », c’est pas le même sens.) Ego Productions, 2022",
+            "Martin Cros : (So yes, you have “power” and “I can”; they don't mean the same thing.) (Ego Productions, 2022)"
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Pierre-Louis Levacher",
+          "La petite fille",
+          "Martin Cros"
+        ],
+        "en": [
+          "Pierre-Louis Levacher",
+          "La petite fille",
+          "Martin Cros"
+        ]
+      }
+    },
+    {
+      "id": "b1-u12-f",
+      "document_label": "F",
+      "title_fr": "Une championne paralympique",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Née avec un handicap au pied et à la cheville, elle n’a aucune limite. Marie Patouillet, médaillée paralympique en cyclisme, a toujours été guidée par son amour du sport, son courage et sa détermination. Entretien.",
+          "en": "Born with a disability affecting her foot and ankle, she has no limits. Marie Patouillet, a Paralympic cycling medallist, has always been guided by her love of sport, courage and determination. Interview.",
+          "zh_tw": "介紹身障自行車選手。"
+        },
+        {
+          "fr": "Claire Bonnot : Tu es aujourd’hui une championne cycliste. Or, tu es née avec une malformation. Pourtant, dès ton plus jeune âge, tu pratiques tous les sports ou presque... course à pied, natation, ski, surf, hand... C’était le sport à tout prix ?",
+          "en": "Claire Bonnot : Today you are a cycling champion. Yet you were born with a malformation. Despite that, from a very young age you took part in almost every sport: running, swimming, skiing, surfing, handball… Was it sport at all costs?",
+          "zh_tw": "Claire Bonnot : 記者提問。",
+          "speaker": "Claire Bonnot"
+        },
+        {
+          "fr": "Marie Patouillet : Sachant qu’un jour, je serais limitée, j’avais envie de découvrir tous les sports possibles et qui m’attiraient.",
+          "en": "Marie Patouillet : Knowing that one day I would be limited, I wanted to discover every possible sport that appealed to me.",
+          "zh_tw": "Marie Patouillet : 她預期未來可能受限，所以想盡可能探索運動。",
+          "speaker": "Marie Patouillet"
+        },
+        {
+          "fr": "Claire Bonnot : Comment t’es-tu engagée à fond dans le haut niveau ?",
+          "en": "Claire Bonnot : How did you commit fully to high-level sport?",
+          "zh_tw": "Claire Bonnot : 記者提問。",
+          "speaker": "Claire Bonnot"
+        },
+        {
+          "fr": "Marie Patouillet : J’ai d’abord pratiqué le vélo au sein d’un club dans le 92 pendant un an, mais je n’avais pas trouvé là le bon endroit pour progresser. C’est grâce à une rencontre fortuite que l’on m’a proposé de venir à l’US Créteil. On m’a repérée. Au début, je ne réalisais pas trop, je ne me sentais presque pas légitime. Il m’a fallu plusieurs mois pour me dire que j’étais à ma place.",
+          "en": "Marie Patouillet : I first cycled in a club in the Hauts-de-Seine department for a year, but it was not the right place for me to improve. Thanks to a chance encounter, I was invited to join US Créteil. I was spotted. At first, I did not quite realize it and hardly felt that I belonged. It took me several months to tell myself that I was in the right place.",
+          "zh_tw": "Marie Patouillet : 偶然的機會讓她加入更合適的俱樂部，逐漸建立自信。",
+          "speaker": "Marie Patouillet"
+        },
+        {
+          "fr": "Claire Bonnot : Pour toi, s’imposer quand on est une femme, est essentiel ?",
+          "en": "Claire Bonnot : Do you think asserting yourself as a woman is essential?",
+          "zh_tw": "Claire Bonnot : 記者提問。",
+          "speaker": "Claire Bonnot"
+        },
+        {
+          "fr": "Marie Patouillet : En tant que femme, il faut prendre sa place, oser la prendre. C’est aujourd’hui, avec le recul, que je me rends compte que j’ai essuyé pas mal de remarques sexistes, comme le fait que le cyclisme n’était pas un sport de filles. Ça ne peut plus durer. D’autant que ces remarques sont souvent faites sur le ton de l’humour... Sans être dans l’agressivité ou sans forcément faire de procès, je crois qu’il faut quand même oser dire qu’elles sont inacceptables.",
+          "en": "Marie Patouillet : As a woman, you have to claim your place and dare to claim it. Today, with hindsight, I realize that I have faced quite a few sexist remarks, such as the idea that cycling was not a sport for girls. This cannot go on. All the more so because such remarks are often made in a joking tone… Without being aggressive or necessarily taking legal action, I believe we still need to dare to say they are unacceptable.",
+          "zh_tw": "Marie Patouillet : 女性運動員應勇於爭取自己的位置，指出以玩笑包裝的性別歧視。",
+          "speaker": "Marie Patouillet"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "main_text_translated_not_fully_proofread",
+      "text_status": "reviewed_main_text_not_line_verified",
+      "pairs": [
+        [
+          "Née avec un handicap au pied et à la cheville, elle n’a aucune limite. Marie Patouillet, médaillée paralympique en cyclisme, a toujours été guidée par son amour du sport, son courage et sa détermination. Entretien.",
+          "Born with a disability affecting her foot and ankle, she has no limits. Marie Patouillet, a Paralympic cycling medallist, has always been guided by her love of sport, courage and determination. Interview."
+        ],
+        [
+          "Claire Bonnot : Tu es aujourd’hui une championne cycliste. Or, tu es née avec une malformation. Pourtant, dès ton plus jeune âge, tu pratiques tous les sports ou presque... course à pied, natation, ski, surf, hand... C’était le sport à tout prix ?",
+          "Claire Bonnot : Today you are a cycling champion. Yet you were born with a malformation. Despite that, from a very young age you took part in almost every sport: running, swimming, skiing, surfing, handball… Was it sport at all costs?"
+        ],
+        [
+          "Marie Patouillet : Sachant qu’un jour, je serais limitée, j’avais envie de découvrir tous les sports possibles et qui m’attiraient.",
+          "Marie Patouillet : Knowing that one day I would be limited, I wanted to discover every possible sport that appealed to me."
+        ],
+        [
+          "Claire Bonnot : Comment t’es-tu engagée à fond dans le haut niveau ?",
+          "Claire Bonnot : How did you commit fully to high-level sport?"
+        ],
+        [
+          "Marie Patouillet : J’ai d’abord pratiqué le vélo au sein d’un club dans le 92 pendant un an, mais je n’avais pas trouvé là le bon endroit pour progresser. C’est grâce à une rencontre fortuite que l’on m’a proposé de venir à l’US Créteil. On m’a repérée. Au début, je ne réalisais pas trop, je ne me sentais presque pas légitime. Il m’a fallu plusieurs mois pour me dire que j’étais à ma place.",
+          "Marie Patouillet : I first cycled in a club in the Hauts-de-Seine department for a year, but it was not the right place for me to improve. Thanks to a chance encounter, I was invited to join US Créteil. I was spotted. At first, I did not quite realize it and hardly felt that I belonged. It took me several months to tell myself that I was in the right place."
+        ],
+        [
+          "Claire Bonnot : Pour toi, s’imposer quand on est une femme, est essentiel ?",
+          "Claire Bonnot : Do you think asserting yourself as a woman is essential?"
+        ],
+        [
+          "Marie Patouillet : En tant que femme, il faut prendre sa place, oser la prendre. C’est aujourd’hui, avec le recul, que je me rends compte que j’ai essuyé pas mal de remarques sexistes, comme le fait que le cyclisme n’était pas un sport de filles. Ça ne peut plus durer. D’autant que ces remarques sont souvent faites sur le ton de l’humour... Sans être dans l’agressivité ou sans forcément faire de procès, je crois qu’il faut quand même oser dire qu’elles sont inacceptables.",
+          "Marie Patouillet : As a woman, you have to claim your place and dare to claim it. Today, with hindsight, I realize that I have faced quite a few sexist remarks, such as the idea that cycling was not a sport for girls. This cannot go on. All the more so because such remarks are often made in a joking tone… Without being aggressive or necessarily taking legal action, I believe we still need to dare to say they are unacceptable."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Née avec un handicap au pied et à la cheville, elle n’a aucune limite. ",
+            "Born with a disability affecting her foot and ankle, she has no limits. "
+          ],
+          [
+            "Marie Patouillet, médaillée paralympique en cyclisme, a toujours été guidée par son amour du sport, son courage et sa détermination. ",
+            "Marie Patouillet, a Paralympic cycling medallist, has always been guided by her love of sport, courage and determination. "
+          ],
+          [
+            "Entretien.",
+            "Interview."
+          ]
+        ],
+        [
+          [
+            "Claire Bonnot : Tu es aujourd’hui une championne cycliste. ",
+            "Claire Bonnot : Today you are a cycling champion. "
+          ],
+          [
+            "Or, tu es née avec une malformation. ",
+            "Yet you were born with a malformation. "
+          ],
+          [
+            "Pourtant, dès ton plus jeune âge, tu pratiques tous les sports ou presque... course à pied, natation, ski, surf, hand... ",
+            "Despite that, from a very young age you took part in almost every sport: running, swimming, skiing, surfing, handball… "
+          ],
+          [
+            "C’était le sport à tout prix ?",
+            "Was it sport at all costs?"
+          ]
+        ],
+        [
+          [
+            "Marie Patouillet : Sachant qu’un jour, je serais limitée, j’avais envie de découvrir tous les sports possibles et qui m’attiraient.",
+            "Marie Patouillet : Knowing that one day I would be limited, I wanted to discover every possible sport that appealed to me."
+          ]
+        ],
+        [
+          [
+            "Claire Bonnot : Comment t’es-tu engagée à fond dans le haut niveau ?",
+            "Claire Bonnot : How did you commit fully to high-level sport?"
+          ]
+        ],
+        [
+          [
+            "Marie Patouillet : J’ai d’abord pratiqué le vélo au sein d’un club dans le 92 pendant un an, mais je n’avais pas trouvé là le bon endroit pour progresser. ",
+            "Marie Patouillet : I first cycled in a club in the Hauts-de-Seine department for a year, but it was not the right place for me to improve. "
+          ],
+          [
+            "C’est grâce à une rencontre fortuite que l’on m’a proposé de venir à l’US Créteil. ",
+            "Thanks to a chance encounter, I was invited to join US Créteil. "
+          ],
+          [
+            "On m’a repérée. ",
+            "I was spotted. "
+          ],
+          [
+            "Au début, je ne réalisais pas trop, je ne me sentais presque pas légitime. ",
+            "At first, I did not quite realize it and hardly felt that I belonged. "
+          ],
+          [
+            "Il m’a fallu plusieurs mois pour me dire que j’étais à ma place.",
+            "It took me several months to tell myself that I was in the right place."
+          ]
+        ],
+        [
+          [
+            "Claire Bonnot : Pour toi, s’imposer quand on est une femme, est essentiel ?",
+            "Claire Bonnot : Do you think asserting yourself as a woman is essential?"
+          ]
+        ],
+        [
+          [
+            "Marie Patouillet : En tant que femme, il faut prendre sa place, oser la prendre. ",
+            "Marie Patouillet : As a woman, you have to claim your place and dare to claim it. "
+          ],
+          [
+            "C’est aujourd’hui, avec le recul, que je me rends compte que j’ai essuyé pas mal de remarques sexistes, comme le fait que le cyclisme n’était pas un sport de filles. ",
+            "Today, with hindsight, I realize that I have faced quite a few sexist remarks, such as the idea that cycling was not a sport for girls. "
+          ],
+          [
+            "Ça ne peut plus durer. ",
+            "This cannot go on. "
+          ],
+          [
+            "D’autant que ces remarques sont souvent faites sur le ton de l’humour... ",
+            "All the more so because such remarks are often made in a joking tone… "
+          ],
+          [
+            "Sans être dans l’agressivité ou sans forcément faire de procès, je crois qu’il faut quand même oser dire qu’elles sont inacceptables.",
+            "Without being aggressive or necessarily taking legal action, I believe we still need to dare to say they are unacceptable."
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Claire Bonnot",
+          "Marie Patouillet"
+        ],
+        "en": [
+          "Claire Bonnot",
+          "Marie Patouillet"
+        ]
+      }
+    },
+    {
+      "id": "b1-u12-g",
+      "document_label": "G",
+      "title_fr": "Ces femmes qui ont fait évoluer la société",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Je veux le droit de vote. Hubertine Auclert – éditrice – (1848–1914).",
+          "en": "I want the right to vote. Hubertine Auclert – editor – (1848–1914).",
+          "zh_tw": "漫畫介紹女性權利倡議者。"
+        },
+        {
+          "fr": "Dès 1791, Olympe de Gouges, avec sa « Déclaration des droits de la femme et de la citoyenne », réclamait l’autorisation du droit de vote aux femmes…",
+          "en": "As early as 1791, Olympe de Gouges, with her Declaration of the Rights of Woman and of the Female Citizen, demanded that women be granted the right to vote…",
+          "zh_tw": "第一格：女性權利宣言。"
+        },
+        {
+          "fr": "Olympe de Gouges : La femme a le droit de monter à l’échafaud, elle doit également avoir celui de monter à la tribune.",
+          "en": "Olympe de Gouges : Woman has the right to mount the scaffold; she must equally have the right to mount the rostrum.",
+          "zh_tw": "Olympe de Gouges : 女性承受刑責，也應享有政治發言權。",
+          "speaker": "Olympe de Gouges"
+        },
+        {
+          "fr": "Mais en 1804, le Code civil de Napoléon considérait encore les femmes comme mineures irresponsables, juridiquement, sous la tutelle de leur père puis leur mari.",
+          "en": "But in 1804, Napoleon’s Civil Code still regarded women as legally irresponsible minors under the guardianship of their father and then their husband.",
+          "zh_tw": "第二格：女性在當時法律下受父親與丈夫監護。"
+        },
+        {
+          "fr": "Napoléon : La femme est la propriété de l’homme comme l’arbre à fruits est celle du jardinier.",
+          "en": "Napoléon : Woman is the property of man just as a fruit tree is the property of the gardener.",
+          "zh_tw": "Napoléon : 漫畫中以比喻表達父權觀念。",
+          "speaker": "Napoléon"
+        },
+        {
+          "fr": "Sans le consentement de leurs hommes, les épouses ne pouvaient ni travailler, ni faire d’examens, ni avoir un compte en banque.",
+          "en": "Without their men’s consent, wives could neither work, take examinations, nor have a bank account.",
+          "zh_tw": "第三格：以 ne…ni…ni… 表達多重限制。"
+        },
+        {
+          "fr": "Mari : C’est moi qui décide.",
+          "en": "Mari : I am the one who decides.",
+          "zh_tw": "Mari : 由我決定。",
+          "speaker": "Mari"
+        },
+        {
+          "fr": "Orpheline en 1866, Hubertine Auclert est placée par son frère dans un couvent dont l’éducation religieuse stricte la pousse à se révolter et à s’en faire exclure.",
+          "en": "Orphaned in 1866, Hubertine Auclert was placed by her brother in a convent, whose strict religious education pushed her to rebel and get herself expelled.",
+          "zh_tw": "第四格：嚴格宗教教育引起她的反抗。"
+        },
+        {
+          "fr": "Religieuse : Mariez-vous et apprenez à obéir !",
+          "en": "Religieuse : Get married and learn to obey!",
+          "zh_tw": "Religieuse : 結婚並學會服從。",
+          "speaker": "Religieuse"
+        },
+        {
+          "fr": "Hubertine : Plutôt le célibat que l’esclavage !",
+          "en": "Hubertine : Better single life than slavery!",
+          "zh_tw": "Hubertine : 寧願單身，也不要成為奴隸。",
+          "speaker": "Hubertine"
+        },
+        {
+          "fr": "En 1876, libre financièrement grâce à son héritage familial, elle devient la première militante à se déclarer « féministe » et fonde « La Société le droit des femmes ».",
+          "en": "In 1876, financially independent thanks to her family inheritance, she became the first activist to declare herself a feminist and founded the Society for Women’s Rights.",
+          "zh_tw": "第五格：獲得經濟自主後成立女性權利組織。"
+        },
+        {
+          "fr": "Hubertine : Il ne doit pas plus y avoir de maître dans la maison que de maître dans l’État !",
+          "en": "Hubertine : There should be no more a master in the home than a master in the State!",
+          "zh_tw": "Hubertine : 家庭與國家都不應有支配者。",
+          "speaker": "Hubertine"
+        },
+        {
+          "fr": "Puis elle lance le journal « La Citoyenne », placarde des affiches et interpelle la Chambre des Députés pour obtenir l’égalité et l’éligibilité des femmes.",
+          "en": "Then she launches the newspaper La Citoyenne, puts up posters and challenges the Chamber of Deputies to obtain equality and women’s eligibility for elected office.",
+          "zh_tw": "第六格：透過報紙、海報與政治倡議爭取權利。"
+        },
+        {
+          "fr": "Hubertine : L’opinion des femmes doit être entendue et respectée comme celle des hommes.",
+          "en": "Hubertine : Women’s opinions must be heard and respected like those of men.",
+          "zh_tw": "Hubertine : 女性意見應得到與男性相同的尊重。",
+          "speaker": "Hubertine"
+        },
+        {
+          "fr": "En 1910, profitant d’une faille juridique, Hubertine se présente – avec Marguerite Durand et Madeleine Pelletier – aux élections législatives alors qu’elles n’ont toujours pas le droit de vote !",
+          "en": "In 1910, taking advantage of a legal loophole, Hubertine stands for legislative elections with Marguerite Durand and Madeleine Pelletier, even though they still do not have the right to vote!",
+          "zh_tw": "第七格：利用法律漏洞參選。"
+        },
+        {
+          "fr": "Hubertine : Le droit politique est le clou de notre émancipation !",
+          "en": "Hubertine : Political rights are the key point of our emancipation!",
+          "zh_tw": "Hubertine : 政治權利是女性解放的關鍵。",
+          "speaker": "Hubertine"
+        },
+        {
+          "fr": "Malgré le refus gouvernemental d’entériner leurs candidatures, le mouvement féministe est en marche en France et, à l’instar des suffragettes en Angleterre, il conduira aux droits politiques des femmes.",
+          "en": "Despite the government’s refusal to endorse their candidacies, the feminist movement is under way in France and, like the suffragettes in England, it will lead to women’s political rights.",
+          "zh_tw": "第八格：運動持續推進女性政治權利。"
+        },
+        {
+          "fr": "1944 : vote des femmes. 1965 : femmes gèrent leurs biens propres.",
+          "en": "1944: women’s suffrage. 1965: women manage their own property.",
+          "zh_tw": "漫畫結尾列出兩個歷史節點。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "visual_text_translated",
+      "text_status": "manually_reconstructed_from_source",
+      "pairs": [
+        [
+          "Je veux le droit de vote. Hubertine Auclert – éditrice – (1848–1914).",
+          "I want the right to vote. Hubertine Auclert – editor – (1848–1914)."
+        ],
+        [
+          "Dès 1791, Olympe de Gouges, avec sa « Déclaration des droits de la femme et de la citoyenne », réclamait l’autorisation du droit de vote aux femmes…",
+          "As early as 1791, Olympe de Gouges, with her Declaration of the Rights of Woman and of the Female Citizen, demanded that women be granted the right to vote…"
+        ],
+        [
+          "Olympe de Gouges : La femme a le droit de monter à l’échafaud, elle doit également avoir celui de monter à la tribune.",
+          "Olympe de Gouges : Woman has the right to mount the scaffold; she must equally have the right to mount the rostrum."
+        ],
+        [
+          "Mais en 1804, le Code civil de Napoléon considérait encore les femmes comme mineures irresponsables, juridiquement, sous la tutelle de leur père puis leur mari.",
+          "But in 1804, Napoleon’s Civil Code still regarded women as legally irresponsible minors under the guardianship of their father and then their husband."
+        ],
+        [
+          "Napoléon : La femme est la propriété de l’homme comme l’arbre à fruits est celle du jardinier.",
+          "Napoléon : Woman is the property of man just as a fruit tree is the property of the gardener."
+        ],
+        [
+          "Sans le consentement de leurs hommes, les épouses ne pouvaient ni travailler, ni faire d’examens, ni avoir un compte en banque.",
+          "Without their men’s consent, wives could neither work, take examinations, nor have a bank account."
+        ],
+        [
+          "Mari : C’est moi qui décide.",
+          "Mari : I am the one who decides."
+        ],
+        [
+          "Orpheline en 1866, Hubertine Auclert est placée par son frère dans un couvent dont l’éducation religieuse stricte la pousse à se révolter et à s’en faire exclure.",
+          "Orphaned in 1866, Hubertine Auclert was placed by her brother in a convent, whose strict religious education pushed her to rebel and get herself expelled."
+        ],
+        [
+          "Religieuse : Mariez-vous et apprenez à obéir !",
+          "Religieuse : Get married and learn to obey!"
+        ],
+        [
+          "Hubertine : Plutôt le célibat que l’esclavage !",
+          "Hubertine : Better single life than slavery!"
+        ],
+        [
+          "En 1876, libre financièrement grâce à son héritage familial, elle devient la première militante à se déclarer « féministe » et fonde « La Société le droit des femmes ».",
+          "In 1876, financially independent thanks to her family inheritance, she became the first activist to declare herself a feminist and founded the Society for Women’s Rights."
+        ],
+        [
+          "Hubertine : Il ne doit pas plus y avoir de maître dans la maison que de maître dans l’État !",
+          "Hubertine : There should be no more a master in the home than a master in the State!"
+        ],
+        [
+          "Puis elle lance le journal « La Citoyenne », placarde des affiches et interpelle la Chambre des Députés pour obtenir l’égalité et l’éligibilité des femmes.",
+          "Then she launches the newspaper La Citoyenne, puts up posters and challenges the Chamber of Deputies to obtain equality and women’s eligibility for elected office."
+        ],
+        [
+          "Hubertine : L’opinion des femmes doit être entendue et respectée comme celle des hommes.",
+          "Hubertine : Women’s opinions must be heard and respected like those of men."
+        ],
+        [
+          "En 1910, profitant d’une faille juridique, Hubertine se présente – avec Marguerite Durand et Madeleine Pelletier – aux élections législatives alors qu’elles n’ont toujours pas le droit de vote !",
+          "In 1910, taking advantage of a legal loophole, Hubertine stands for legislative elections with Marguerite Durand and Madeleine Pelletier, even though they still do not have the right to vote!"
+        ],
+        [
+          "Hubertine : Le droit politique est le clou de notre émancipation !",
+          "Hubertine : Political rights are the key point of our emancipation!"
+        ],
+        [
+          "Malgré le refus gouvernemental d’entériner leurs candidatures, le mouvement féministe est en marche en France et, à l’instar des suffragettes en Angleterre, il conduira aux droits politiques des femmes.",
+          "Despite the government’s refusal to endorse their candidacies, the feminist movement is under way in France and, like the suffragettes in England, it will lead to women’s political rights."
+        ],
+        [
+          "1944 : vote des femmes. 1965 : femmes gèrent leurs biens propres.",
+          "1944: women’s suffrage. 1965: women manage their own property."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Je veux le droit de vote. ",
+            "I want the right to vote. "
+          ],
+          [
+            "Hubertine Auclert – éditrice – (1848–1914).",
+            "Hubertine Auclert – editor – (1848–1914)."
+          ]
+        ],
+        [
+          [
+            "Dès 1791, Olympe de Gouges, avec sa « Déclaration des droits de la femme et de la citoyenne », réclamait l’autorisation du droit de vote aux femmes…",
+            "As early as 1791, Olympe de Gouges, with her Declaration of the Rights of Woman and of the Female Citizen, demanded that women be granted the right to vote…"
+          ]
+        ],
+        [
+          [
+            "Olympe de Gouges : La femme a le droit de monter à l’échafaud, ",
+            "Olympe de Gouges : Woman has the right to mount the scaffold; "
+          ],
+          [
+            "elle doit également avoir celui de monter à la tribune.",
+            "she must equally have the right to mount the rostrum."
+          ]
+        ],
+        [
+          [
+            "Mais en 1804, le Code civil de Napoléon considérait encore les femmes comme mineures irresponsables, juridiquement, sous la tutelle de leur père puis leur mari.",
+            "But in 1804, Napoleon’s Civil Code still regarded women as legally irresponsible minors under the guardianship of their father and then their husband."
+          ]
+        ],
+        [
+          [
+            "Napoléon : La femme est la propriété de l’homme comme l’arbre à fruits est celle du jardinier.",
+            "Napoléon : Woman is the property of man just as a fruit tree is the property of the gardener."
+          ]
+        ],
+        [
+          [
+            "Sans le consentement de leurs hommes, les épouses ne pouvaient ni travailler, ni faire d’examens, ni avoir un compte en banque.",
+            "Without their men’s consent, wives could neither work, take examinations, nor have a bank account."
+          ]
+        ],
+        [
+          [
+            "Mari : C’est moi qui décide.",
+            "Mari : I am the one who decides."
+          ]
+        ],
+        [
+          [
+            "Orpheline en 1866, Hubertine Auclert est placée par son frère dans un couvent dont l’éducation religieuse stricte la pousse à se révolter et à s’en faire exclure.",
+            "Orphaned in 1866, Hubertine Auclert was placed by her brother in a convent, whose strict religious education pushed her to rebel and get herself expelled."
+          ]
+        ],
+        [
+          [
+            "Religieuse : Mariez-vous et apprenez à obéir !",
+            "Religieuse : Get married and learn to obey!"
+          ]
+        ],
+        [
+          [
+            "Hubertine : Plutôt le célibat que l’esclavage !",
+            "Hubertine : Better single life than slavery!"
+          ]
+        ],
+        [
+          [
+            "En 1876, libre financièrement grâce à son héritage familial, elle devient la première militante à se déclarer « féministe » et fonde « La Société le droit des femmes ».",
+            "In 1876, financially independent thanks to her family inheritance, she became the first activist to declare herself a feminist and founded the Society for Women’s Rights."
+          ]
+        ],
+        [
+          [
+            "Hubertine : Il ne doit pas plus y avoir de maître dans la maison que de maître dans l’État !",
+            "Hubertine : There should be no more a master in the home than a master in the State!"
+          ]
+        ],
+        [
+          [
+            "Puis elle lance le journal « La Citoyenne », placarde des affiches et interpelle la Chambre des Députés pour obtenir l’égalité et l’éligibilité des femmes.",
+            "Then she launches the newspaper La Citoyenne, puts up posters and challenges the Chamber of Deputies to obtain equality and women’s eligibility for elected office."
+          ]
+        ],
+        [
+          [
+            "Hubertine : L’opinion des femmes doit être entendue et respectée comme celle des hommes.",
+            "Hubertine : Women’s opinions must be heard and respected like those of men."
+          ]
+        ],
+        [
+          [
+            "En 1910, profitant d’une faille juridique, Hubertine se présente – avec Marguerite Durand et Madeleine Pelletier – aux élections législatives alors qu’elles n’ont toujours pas le droit de vote !",
+            "In 1910, taking advantage of a legal loophole, Hubertine stands for legislative elections with Marguerite Durand and Madeleine Pelletier, even though they still do not have the right to vote!"
+          ]
+        ],
+        [
+          [
+            "Hubertine : Le droit politique est le clou de notre émancipation !",
+            "Hubertine : Political rights are the key point of our emancipation!"
+          ]
+        ],
+        [
+          [
+            "Malgré le refus gouvernemental d’entériner leurs candidatures, le mouvement féministe est en marche en France et, à l’instar des suffragettes en Angleterre, il conduira aux droits politiques des femmes.",
+            "Despite the government’s refusal to endorse their candidacies, the feminist movement is under way in France and, like the suffragettes in England, it will lead to women’s political rights."
+          ]
+        ],
+        [
+          [
+            "1944 : vote des femmes. ",
+            "1944: women’s suffrage. "
+          ],
+          [
+            "1965 : femmes gèrent leurs biens propres.",
+            "1965: women manage their own property."
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Olympe de Gouges",
+          "Napoléon",
+          "Mari",
+          "Religieuse",
+          "Hubertine"
+        ],
+        "en": [
+          "Olympe de Gouges",
+          "Napoléon",
+          "Mari",
+          "Religieuse",
+          "Hubertine"
+        ]
+      }
+    },
+    {
+      "id": "b1-u12-h",
+      "document_label": "H",
+      "title_fr": "Portrait d’engagés",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "L’association Paris d’Exil aide des personnes exilées en France à accéder à leurs droits. Elle apporte un soutien matériel et juridique à toute personne migrante en situation de précarité.",
+          "en": "The Paris d’Exil association helps people exiled in France access their rights. It provides material and legal support to any migrant experiencing hardship.",
+          "zh_tw": "協助處境不穩定的移民取得權利及物資法律援助。"
+        },
+        {
+          "fr": "« S’engager dans des associations, ça demande parfois beaucoup de temps, là c’est à la carte : quand on a le temps et la disponibilité, quand on a envie. »",
+          "en": "“Getting involved in associations sometimes takes a lot of time; here it is flexible, whenever we have time and availability, whenever we feel like it.”",
+          "zh_tw": "志工時間可彈性安排。"
+        },
+        {
+          "fr": "Journaliste : Quel est ton engagement ?",
+          "en": "Journaliste : What does your involvement consist of?",
+          "zh_tw": "Journaliste : 詢問志工工作內容。",
+          "speaker": "Journaliste"
+        },
+        {
+          "fr": "Famille d’accueil : Nous hébergeons des jeunes qui n’ont pas de foyer, des mineurs isolé(e)s qui attendent d’être pris(e)s en charge par l’ASE (Aide Sociale à l’Enfance). Ça peut être des séjours courts de quelques jours ou plus longs de plusieurs mois.",
+          "en": "Famille d’accueil : We accommodate young people who have no home, unaccompanied minors waiting to be taken into the care of child welfare services (ASE). These can be short stays of a few days or longer ones of several months.",
+          "zh_tw": "Famille d’accueil : 暫時安置尚未獲兒童福利機構照顧的未成年人。",
+          "speaker": "Famille d’accueil"
+        },
+        {
+          "fr": "Journaliste : Qu’est-ce que ça t’apporte ?",
+          "en": "Journaliste : What does it bring you?",
+          "zh_tw": "Journaliste : 詢問寄宿家庭的收穫。",
+          "speaker": "Journaliste"
+        },
+        {
+          "fr": "Famille d’accueil : Ce sont des expériences riches humainement et puis ça a aussi une valeur éducative : c’était important pour nous de pouvoir accueillir avec nos enfants, d’ouvrir le cocon à d’autres personnes. Suite à un appel lancé sur une liste de parents d’élèves, on s’est dit que c’était dommage d’avoir une chambre de disponible et puis d’avoir des jeunes isolé(e)s sans solution pour dormir. Aujourd’hui ça fait quatre ou cinq ans qu’on est hébergeurs pour Paris d’Exil. L’association favorise les séjours de deux ou trois semaines pour qu’il n’y ait pas un attachement trop fort, l’idée par la suite c’est qu’ils/elles soient pris(es) en charge par l’ASE. Cela dit, il y a des familles qui ont adopté ou hébergé un(e) jeune très longtemps. Au-delà de l’hébergement, on peut aussi les aider à comprendre les codes du pays. On a demandé plusieurs fois à nos enfants s’ils étaient d’accord. Forcément on parle avec les jeunes de leur parcours, de leur histoire, ça peut être un peu dur des fois. Plus tard, lorsque ces jeunes s’intégreront dans la société, ils/elles se souviendront que des gens les ont aidé(e)s, ils/elles auront vu des visages accueillants de la France. C’est sûr qu’on pourrait faire beaucoup plus, mais en attendant, il vaut mieux faire un peu que pas du tout.",
+          "en": "Famille d’accueil : These are very enriching human experiences, and they also have educational value: it was important for us to welcome others together with our children and open our family cocoon to other people. Following an appeal on a parents’ mailing list, we thought it was a shame to have an available room while isolated young people had nowhere to sleep. We have now been hosts for Paris d’Exil for four or five years. The association favours stays of two or three weeks so that attachment is not too strong, the idea being that they are subsequently taken into ASE care. That said, some families have adopted a young person or hosted one for a very long time. Beyond accommodation we can help them understand the country’s social codes. We asked our children several times whether they agreed. Naturally, we talk to the young people about their journeys and stories, which can be difficult sometimes. Later, when they integrate into society, they will remember that people helped them; they will have seen welcoming faces of France. Of course we could do much more, but in the meantime, doing a little is better than doing nothing.",
+          "zh_tw": "Famille d’accueil : 寄宿讓家庭與孩子學習接納他人，並協助年輕移民適應。pour que＋虛擬式；futur antérieur 描述未來某時已完成的經驗。",
+          "speaker": "Famille d’accueil"
+        },
+        {
+          "fr": "Vous voulez accueillir un(e) jeune chez vous dès cet été ? Vous êtes disponible à partir du 15 juin ? Présentez votre candidature d’ici la fin du mois de mars : décrivez votre foyer, votre quotidien et vos motivations.",
+          "en": "Would you like to welcome a young person into your home this summer? Are you available from 15 June? Submit your application by the end of March: describe your household, daily life and motivations.",
+          "zh_tw": "招募寄宿家庭的申請資訊，日期為教材內容。"
+        },
+        {
+          "fr": "Une famille d’accueil : Pascale, Gabriel et Bernard, portrait réalisé par l’association Astérya.",
+          "en": "A host family: Pascale, Gabriel and Bernard, a profile produced by the Astérya association.",
+          "zh_tw": "寄宿家庭成員。"
+        },
+        {
+          "fr": "Astérya met en relation des personnes qui souhaitent s’engager avec diverses associations, notamment Paris d’Exil.",
+          "en": "Astérya connects people wishing to get involved with various associations, including Paris d’Exil.",
+          "zh_tw": "協助有意參與公益的人找到合適組織。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "main_text_translated",
+      "text_status": "speaker_labels_added_from_interview_context",
+      "pairs": [
+        [
+          "L’association Paris d’Exil aide des personnes exilées en France à accéder à leurs droits. Elle apporte un soutien matériel et juridique à toute personne migrante en situation de précarité.",
+          "The Paris d’Exil association helps people exiled in France access their rights. It provides material and legal support to any migrant experiencing hardship."
+        ],
+        [
+          "« S’engager dans des associations, ça demande parfois beaucoup de temps, là c’est à la carte : quand on a le temps et la disponibilité, quand on a envie. »",
+          "“Getting involved in associations sometimes takes a lot of time; here it is flexible, whenever we have time and availability, whenever we feel like it.”"
+        ],
+        [
+          "Journaliste : Quel est ton engagement ?",
+          "Journaliste : What does your involvement consist of?"
+        ],
+        [
+          "Famille d’accueil : Nous hébergeons des jeunes qui n’ont pas de foyer, des mineurs isolé(e)s qui attendent d’être pris(e)s en charge par l’ASE (Aide Sociale à l’Enfance). Ça peut être des séjours courts de quelques jours ou plus longs de plusieurs mois.",
+          "Famille d’accueil : We accommodate young people who have no home, unaccompanied minors waiting to be taken into the care of child welfare services (ASE). These can be short stays of a few days or longer ones of several months."
+        ],
+        [
+          "Journaliste : Qu’est-ce que ça t’apporte ?",
+          "Journaliste : What does it bring you?"
+        ],
+        [
+          "Famille d’accueil : Ce sont des expériences riches humainement et puis ça a aussi une valeur éducative : c’était important pour nous de pouvoir accueillir avec nos enfants, d’ouvrir le cocon à d’autres personnes. Suite à un appel lancé sur une liste de parents d’élèves, on s’est dit que c’était dommage d’avoir une chambre de disponible et puis d’avoir des jeunes isolé(e)s sans solution pour dormir. Aujourd’hui ça fait quatre ou cinq ans qu’on est hébergeurs pour Paris d’Exil. L’association favorise les séjours de deux ou trois semaines pour qu’il n’y ait pas un attachement trop fort, l’idée par la suite c’est qu’ils/elles soient pris(es) en charge par l’ASE. Cela dit, il y a des familles qui ont adopté ou hébergé un(e) jeune très longtemps. Au-delà de l’hébergement, on peut aussi les aider à comprendre les codes du pays. On a demandé plusieurs fois à nos enfants s’ils étaient d’accord. Forcément on parle avec les jeunes de leur parcours, de leur histoire, ça peut être un peu dur des fois. Plus tard, lorsque ces jeunes s’intégreront dans la société, ils/elles se souviendront que des gens les ont aidé(e)s, ils/elles auront vu des visages accueillants de la France. C’est sûr qu’on pourrait faire beaucoup plus, mais en attendant, il vaut mieux faire un peu que pas du tout.",
+          "Famille d’accueil : These are very enriching human experiences, and they also have educational value: it was important for us to welcome others together with our children and open our family cocoon to other people. Following an appeal on a parents’ mailing list, we thought it was a shame to have an available room while isolated young people had nowhere to sleep. We have now been hosts for Paris d’Exil for four or five years. The association favours stays of two or three weeks so that attachment is not too strong, the idea being that they are subsequently taken into ASE care. That said, some families have adopted a young person or hosted one for a very long time. Beyond accommodation we can help them understand the country’s social codes. We asked our children several times whether they agreed. Naturally, we talk to the young people about their journeys and stories, which can be difficult sometimes. Later, when they integrate into society, they will remember that people helped them; they will have seen welcoming faces of France. Of course we could do much more, but in the meantime, doing a little is better than doing nothing."
+        ],
+        [
+          "Vous voulez accueillir un(e) jeune chez vous dès cet été ? Vous êtes disponible à partir du 15 juin ? Présentez votre candidature d’ici la fin du mois de mars : décrivez votre foyer, votre quotidien et vos motivations.",
+          "Would you like to welcome a young person into your home this summer? Are you available from 15 June? Submit your application by the end of March: describe your household, daily life and motivations."
+        ],
+        [
+          "Une famille d’accueil : Pascale, Gabriel et Bernard, portrait réalisé par l’association Astérya.",
+          "A host family: Pascale, Gabriel and Bernard, a profile produced by the Astérya association."
+        ],
+        [
+          "Astérya met en relation des personnes qui souhaitent s’engager avec diverses associations, notamment Paris d’Exil.",
+          "Astérya connects people wishing to get involved with various associations, including Paris d’Exil."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "L’association Paris d’Exil aide des personnes exilées en France à accéder à leurs droits. ",
+            "The Paris d’Exil association helps people exiled in France access their rights. "
+          ],
+          [
+            "Elle apporte un soutien matériel et juridique à toute personne migrante en situation de précarité.",
+            "It provides material and legal support to any migrant experiencing hardship."
+          ]
+        ],
+        [
+          [
+            "« S’engager dans des associations, ça demande parfois beaucoup de temps, ",
+            "“Getting involved in associations sometimes takes a lot of time; "
+          ],
+          [
+            "là c’est à la carte : quand on a le temps et la disponibilité, quand on a envie. »",
+            "here it is flexible, whenever we have time and availability, whenever we feel like it.”"
+          ]
+        ],
+        [
+          [
+            "Journaliste : Quel est ton engagement ?",
+            "Journaliste : What does your involvement consist of?"
+          ]
+        ],
+        [
+          [
+            "Famille d’accueil : Nous hébergeons des jeunes qui n’ont pas de foyer, des mineurs isolé(e)s qui attendent d’être pris(e)s en charge par l’ASE (Aide Sociale à l’Enfance). ",
+            "Famille d’accueil : We accommodate young people who have no home, unaccompanied minors waiting to be taken into the care of child welfare services (ASE). "
+          ],
+          [
+            "Ça peut être des séjours courts de quelques jours ou plus longs de plusieurs mois.",
+            "These can be short stays of a few days or longer ones of several months."
+          ]
+        ],
+        [
+          [
+            "Journaliste : Qu’est-ce que ça t’apporte ?",
+            "Journaliste : What does it bring you?"
+          ]
+        ],
+        [
+          [
+            "Famille d’accueil : Ce sont des expériences riches humainement et puis ça a aussi une valeur éducative : c’était important pour nous de pouvoir accueillir avec nos enfants, d’ouvrir le cocon à d’autres personnes. ",
+            "Famille d’accueil : These are very enriching human experiences, and they also have educational value: it was important for us to welcome others together with our children and open our family cocoon to other people. "
+          ],
+          [
+            "Suite à un appel lancé sur une liste de parents d’élèves, on s’est dit que c’était dommage d’avoir une chambre de disponible et puis d’avoir des jeunes isolé(e)s sans solution pour dormir. ",
+            "Following an appeal on a parents’ mailing list, we thought it was a shame to have an available room while isolated young people had nowhere to sleep. "
+          ],
+          [
+            "Aujourd’hui ça fait quatre ou cinq ans qu’on est hébergeurs pour Paris d’Exil. ",
+            "We have now been hosts for Paris d’Exil for four or five years. "
+          ],
+          [
+            "L’association favorise les séjours de deux ou trois semaines pour qu’il n’y ait pas un attachement trop fort, l’idée par la suite c’est qu’ils/elles soient pris(es) en charge par l’ASE. ",
+            "The association favours stays of two or three weeks so that attachment is not too strong, the idea being that they are subsequently taken into ASE care. "
+          ],
+          [
+            "Cela dit, il y a des familles qui ont adopté ou hébergé un(e) jeune très longtemps. ",
+            "That said, some families have adopted a young person or hosted one for a very long time. "
+          ],
+          [
+            "Au-delà de l’hébergement, on peut aussi les aider à comprendre les codes du pays. ",
+            "Beyond accommodation we can help them understand the country’s social codes. "
+          ],
+          [
+            "On a demandé plusieurs fois à nos enfants s’ils étaient d’accord. ",
+            "We asked our children several times whether they agreed. "
+          ],
+          [
+            "Forcément on parle avec les jeunes de leur parcours, de leur histoire, ça peut être un peu dur des fois. ",
+            "Naturally, we talk to the young people about their journeys and stories, which can be difficult sometimes. "
+          ],
+          [
+            "Plus tard, lorsque ces jeunes s’intégreront dans la société, ils/elles se souviendront que des gens les ont aidé(e)s, ",
+            "Later, when they integrate into society, they will remember that people helped them; "
+          ],
+          [
+            "ils/elles auront vu des visages accueillants de la France. ",
+            "they will have seen welcoming faces of France. "
+          ],
+          [
+            "C’est sûr qu’on pourrait faire beaucoup plus, mais en attendant, il vaut mieux faire un peu que pas du tout.",
+            "Of course we could do much more, but in the meantime, doing a little is better than doing nothing."
+          ]
+        ],
+        [
+          [
+            "Vous voulez accueillir un(e) jeune chez vous dès cet été ? ",
+            "Would you like to welcome a young person into your home this summer? "
+          ],
+          [
+            "Vous êtes disponible à partir du 15 juin ? ",
+            "Are you available from 15 June? "
+          ],
+          [
+            "Présentez votre candidature d’ici la fin du mois de mars : décrivez votre foyer, votre quotidien et vos motivations.",
+            "Submit your application by the end of March: describe your household, daily life and motivations."
+          ]
+        ],
+        [
+          [
+            "Une famille d’accueil : Pascale, Gabriel et Bernard, portrait réalisé par l’association Astérya.",
+            "A host family: Pascale, Gabriel and Bernard, a profile produced by the Astérya association."
+          ]
+        ],
+        [
+          [
+            "Astérya met en relation des personnes qui souhaitent s’engager avec diverses associations, notamment Paris d’Exil.",
+            "Astérya connects people wishing to get involved with various associations, including Paris d’Exil."
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Journaliste",
+          "Famille d’accueil"
+        ],
+        "en": [
+          "Journaliste",
+          "Famille d’accueil"
+        ]
+      }
+    },
+    {
+      "id": "b1-u12-i",
+      "document_label": "I",
+      "title_fr": "Une bénévole témoigne",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Sandrine : Et Anna ? tu fais quoi ? Et vous, vous regardez quoi ?",
+          "en": "Sandrine : And Anna? What are you doing? And what are you all looking at?",
+          "zh_tw": "Sandrine : Anna，你在做什麼？你們在看什麼？",
+          "speaker": "Sandrine"
+        },
+        {
+          "fr": "Voix off : Pour cette série de portraits, nous avons choisi des bénévoles d’origines, d’âges et de profils différents. Leurs engagements sont des mots simples : bienveillance, altérité, solidarité et l’attention aux autres. Voici Sandrine.",
+          "en": "Voix off : For this series of portraits, we chose volunteers of different origins, ages and backgrounds. Their commitments can be expressed in simple words: kindness, openness to others, solidarity and care for other people. This is Sandrine.",
+          "zh_tw": "Voix off : 人物系列介紹不同背景的志工，強調善意、接納差異、團結及關懷。",
+          "speaker": "Voix off"
+        },
+        {
+          "fr": "Sandrine : Je viens du Cameroun et je suis arrivée en France il y a quinze ans exactement. Donc je suis arrivée en mars 2005. Sachant qu’au Cameroun, je venais de passer mon baccalauréat et j’étais en première année à l’université. Parce que pour mes parents, j’allais étudier, avoir une situation meilleure pour pouvoir aider ma famille derrière. C’est-à-dire qu’on arrive, on découvre la réalité d’un sans-papiers, c’est-à-dire qu’on n’a pas de document, on ne peut pas travailler, on ne peut rien faire. Une fois que je suis arrivée, j’ai compris que ça allait pas se passer comme prévu, ça allait être plus difficile que ça, donc ça a été très compliqué. (...) C’est là que j’ai découvert le bénévolat, voilà la grâce, la bonté. Enfin tout ce qui est avantageux, tout ce qui est positif dans le fait de donner, de partager. C’est très important, c’est pour ça qu’aujourd’hui, dans ce que je fais, je veux vraiment pouvoir être là pour des personnes qui sont dans le besoin. Quelles que soient les situations de la vie qu’on a traversées, aussi compliquées qu’elles puissent être, on peut s’en sortir. Il faut les prendre ces jeunes, de la matière brute, il faut déjà pouvoir les aborder, leur parler, les aider à comprendre, les coacher, les motiver. Définir avec eux un projet professionnel et les accompagner vers l’emploi. Quand j’ai des mères de famille par exemple à retourner peut-être à l’école et à retrouver un emploi derrière, ce n’est pas qu’elles que j’aide. J’aide elle, j’aide ses enfants parce qu’elle va répercuter. J’aide ses enfants et l’entourage qui verra ce qu’elle est devenue et qui essaieront de faire comme elle. J’aide toute une génération, j’aide tout. J’aide cette personne mais tout ce qui va autour. Et ça, c’est magnifique. (France Bénévolat Paris / Île de France, 12/01/2021)",
+          "en": "Sandrine : I come from Cameroon and arrived in France exactly fifteen years ago. So I arrived in March 2005. In Cameroon, I'd just passed my baccalaureate and was in my first year at university. Because for my parents, I was going to study and obtain a better situation so I could help my family afterward. That is, you arrive and discover the reality of being undocumented: you have no documents, you can't work, you can't do anything. Once I arrived, I understood that things weren't going to happen as planned, that it was going to be more difficult than that, so it was very complicated. (...) That's when I discovered volunteering, grace, kindness. Well, everything beneficial, everything positive about giving and sharing. It's very important, which is why today, in what I do, I really want to be there for people in need. Whatever situations we've gone through in life, however complicated they may have been, we can get through them. We have to take these young people, this raw material, and first be able to approach them, talk to them, help them understand, coach them and motivate them. Define a professional project with them and support them toward employment. When I help mothers, for example, perhaps to go back to school and then find a job, it's not just them I'm helping. I'm helping her, I'm helping her children because she'll pass it on. I'm helping her children and those around her who will see what she has become and try to do as she did. I'm helping a whole generation, I'm helping everything. I help that person, but also everything around them. And that's wonderful. (France Bénévolat Paris / Île-de-France, 12 January 2021)",
+          "zh_tw": "Sandrine : Sandrine 從喀麥隆赴法後面臨無證身分與就業困難，在志工服務中體會給予和分享的價值。如今她陪伴青年規劃職涯、協助母親重返學校與就業，認為幫助一人能進一步影響家庭、周遭人及下一代。",
+          "speaker": "Sandrine"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread",
+      "pairs": [
+        [
+          "Sandrine : Et Anna ? tu fais quoi ? Et vous, vous regardez quoi ?",
+          "Sandrine : And Anna? What are you doing? And what are you all looking at?"
+        ],
+        [
+          "Voix off : Pour cette série de portraits, nous avons choisi des bénévoles d’origines, d’âges et de profils différents. Leurs engagements sont des mots simples : bienveillance, altérité, solidarité et l’attention aux autres. Voici Sandrine.",
+          "Voix off : For this series of portraits, we chose volunteers of different origins, ages and backgrounds. Their commitments can be expressed in simple words: kindness, openness to others, solidarity and care for other people. This is Sandrine."
+        ],
+        [
+          "Sandrine : Je viens du Cameroun et je suis arrivée en France il y a quinze ans exactement. Donc je suis arrivée en mars 2005. Sachant qu’au Cameroun, je venais de passer mon baccalauréat et j’étais en première année à l’université. Parce que pour mes parents, j’allais étudier, avoir une situation meilleure pour pouvoir aider ma famille derrière. C’est-à-dire qu’on arrive, on découvre la réalité d’un sans-papiers, c’est-à-dire qu’on n’a pas de document, on ne peut pas travailler, on ne peut rien faire. Une fois que je suis arrivée, j’ai compris que ça allait pas se passer comme prévu, ça allait être plus difficile que ça, donc ça a été très compliqué. (...) C’est là que j’ai découvert le bénévolat, voilà la grâce, la bonté. Enfin tout ce qui est avantageux, tout ce qui est positif dans le fait de donner, de partager. C’est très important, c’est pour ça qu’aujourd’hui, dans ce que je fais, je veux vraiment pouvoir être là pour des personnes qui sont dans le besoin. Quelles que soient les situations de la vie qu’on a traversées, aussi compliquées qu’elles puissent être, on peut s’en sortir. Il faut les prendre ces jeunes, de la matière brute, il faut déjà pouvoir les aborder, leur parler, les aider à comprendre, les coacher, les motiver. Définir avec eux un projet professionnel et les accompagner vers l’emploi. Quand j’ai des mères de famille par exemple à retourner peut-être à l’école et à retrouver un emploi derrière, ce n’est pas qu’elles que j’aide. J’aide elle, j’aide ses enfants parce qu’elle va répercuter. J’aide ses enfants et l’entourage qui verra ce qu’elle est devenue et qui essaieront de faire comme elle. J’aide toute une génération, j’aide tout. J’aide cette personne mais tout ce qui va autour. Et ça, c’est magnifique. (France Bénévolat Paris / Île de France, 12/01/2021)",
+          "Sandrine : I come from Cameroon and arrived in France exactly fifteen years ago. So I arrived in March 2005. In Cameroon, I'd just passed my baccalaureate and was in my first year at university. Because for my parents, I was going to study and obtain a better situation so I could help my family afterward. That is, you arrive and discover the reality of being undocumented: you have no documents, you can't work, you can't do anything. Once I arrived, I understood that things weren't going to happen as planned, that it was going to be more difficult than that, so it was very complicated. (...) That's when I discovered volunteering, grace, kindness. Well, everything beneficial, everything positive about giving and sharing. It's very important, which is why today, in what I do, I really want to be there for people in need. Whatever situations we've gone through in life, however complicated they may have been, we can get through them. We have to take these young people, this raw material, and first be able to approach them, talk to them, help them understand, coach them and motivate them. Define a professional project with them and support them toward employment. When I help mothers, for example, perhaps to go back to school and then find a job, it's not just them I'm helping. I'm helping her, I'm helping her children because she'll pass it on. I'm helping her children and those around her who will see what she has become and try to do as she did. I'm helping a whole generation, I'm helping everything. I help that person, but also everything around them. And that's wonderful. (France Bénévolat Paris / Île-de-France, 12 January 2021)"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Sandrine : Et Anna ? ",
+            "Sandrine : And Anna? "
+          ],
+          [
+            "tu fais quoi ? ",
+            "What are you doing? "
+          ],
+          [
+            "Et vous, vous regardez quoi ?",
+            "And what are you all looking at?"
+          ]
+        ],
+        [
+          [
+            "Voix off : Pour cette série de portraits, nous avons choisi des bénévoles d’origines, d’âges et de profils différents. ",
+            "Voix off : For this series of portraits, we chose volunteers of different origins, ages and backgrounds. "
+          ],
+          [
+            "Leurs engagements sont des mots simples : bienveillance, altérité, solidarité et l’attention aux autres. ",
+            "Their commitments can be expressed in simple words: kindness, openness to others, solidarity and care for other people. "
+          ],
+          [
+            "Voici Sandrine.",
+            "This is Sandrine."
+          ]
+        ],
+        [
+          [
+            "Sandrine : Je viens du Cameroun et je suis arrivée en France il y a quinze ans exactement. ",
+            "Sandrine : I come from Cameroon and arrived in France exactly fifteen years ago. "
+          ],
+          [
+            "Donc je suis arrivée en mars 2005. ",
+            "So I arrived in March 2005. "
+          ],
+          [
+            "Sachant qu’au Cameroun, je venais de passer mon baccalauréat et j’étais en première année à l’université. ",
+            "In Cameroon, I'd just passed my baccalaureate and was in my first year at university. "
+          ],
+          [
+            "Parce que pour mes parents, j’allais étudier, avoir une situation meilleure pour pouvoir aider ma famille derrière. ",
+            "Because for my parents, I was going to study and obtain a better situation so I could help my family afterward. "
+          ],
+          [
+            "C’est-à-dire qu’on arrive, on découvre la réalité d’un sans-papiers, c’est-à-dire qu’on n’a pas de document, on ne peut pas travailler, on ne peut rien faire. ",
+            "That is, you arrive and discover the reality of being undocumented: you have no documents, you can't work, you can't do anything. "
+          ],
+          [
+            "Une fois que je suis arrivée, j’ai compris que ça allait pas se passer comme prévu, ça allait être plus difficile que ça, donc ça a été très compliqué. (...) C’est là que j’ai découvert le bénévolat, voilà la grâce, la bonté. ",
+            "Once I arrived, I understood that things weren't going to happen as planned, that it was going to be more difficult than that, so it was very complicated. (...) That's when I discovered volunteering, grace, kindness. "
+          ],
+          [
+            "Enfin tout ce qui est avantageux, tout ce qui est positif dans le fait de donner, de partager. ",
+            "Well, everything beneficial, everything positive about giving and sharing. "
+          ],
+          [
+            "C’est très important, c’est pour ça qu’aujourd’hui, dans ce que je fais, je veux vraiment pouvoir être là pour des personnes qui sont dans le besoin. ",
+            "It's very important, which is why today, in what I do, I really want to be there for people in need. "
+          ],
+          [
+            "Quelles que soient les situations de la vie qu’on a traversées, aussi compliquées qu’elles puissent être, on peut s’en sortir. ",
+            "Whatever situations we've gone through in life, however complicated they may have been, we can get through them. "
+          ],
+          [
+            "Il faut les prendre ces jeunes, de la matière brute, il faut déjà pouvoir les aborder, leur parler, les aider à comprendre, les coacher, les motiver. ",
+            "We have to take these young people, this raw material, and first be able to approach them, talk to them, help them understand, coach them and motivate them. "
+          ],
+          [
+            "Définir avec eux un projet professionnel et les accompagner vers l’emploi. ",
+            "Define a professional project with them and support them toward employment. "
+          ],
+          [
+            "Quand j’ai des mères de famille par exemple à retourner peut-être à l’école et à retrouver un emploi derrière, ce n’est pas qu’elles que j’aide. ",
+            "When I help mothers, for example, perhaps to go back to school and then find a job, it's not just them I'm helping. "
+          ],
+          [
+            "J’aide elle, j’aide ses enfants parce qu’elle va répercuter. ",
+            "I'm helping her, I'm helping her children because she'll pass it on. "
+          ],
+          [
+            "J’aide ses enfants et l’entourage qui verra ce qu’elle est devenue et qui essaieront de faire comme elle. ",
+            "I'm helping her children and those around her who will see what she has become and try to do as she did. "
+          ],
+          [
+            "J’aide toute une génération, j’aide tout. ",
+            "I'm helping a whole generation, I'm helping everything. "
+          ],
+          [
+            "J’aide cette personne mais tout ce qui va autour. ",
+            "I help that person, but also everything around them. "
+          ],
+          [
+            "Et ça, c’est magnifique. (France Bénévolat Paris / Île de France, 12/01/2021)",
+            "And that's wonderful. (France Bénévolat Paris / Île-de-France, 12 January 2021)"
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Sandrine",
+          "Voix off"
+        ],
+        "en": [
+          "Sandrine",
+          "Voix off"
+        ]
+      }
+    },
+    {
+      "id": "b1-u12-j",
+      "document_label": "J",
+      "title_fr": "Voter ou ne pas voter",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Présentatrice 1 : Samir a 33 ans. Il est né au Maroc et il habite Aubervilliers en Seine-Saint-Denis depuis ses dix ans. (...)",
+          "en": "Présentatrice 1 : Samir is 33. He was born in Morocco and has lived in Aubervilliers in Seine-Saint-Denis since he was ten. (...)",
+          "zh_tw": "Présentatrice 1 : Samir 出生於摩洛哥，十歲起住在法國 Aubervilliers。",
+          "speaker": "Présentatrice 1"
+        },
+        {
+          "fr": "Présentatrice 2 : Et maintenant, Samir enseigne à des collégiens en section SEGPA. La SEGPA c’est une classe où on accueille des jeunes en grandes difficultés scolaires. Quand on a rencontré Samir, c’était un samedi matin de début d’hiver à Aubervilliers, on s’est tout de suite rendu compte que son truc c’était la transmission du savoir.",
+          "en": "Présentatrice 2 : And now Samir teaches middle-school students in a SEGPA section. SEGPA is a class that welcomes young people with major academic difficulties. When we met Samir, it was a Saturday morning at the start of winter in Aubervilliers, and we immediately realized his thing was passing on knowledge.",
+          "zh_tw": "Présentatrice 2 : 他在 SEGPA 特殊適應教育班教導有學習困難的學生，重視傳授知識。",
+          "speaker": "Présentatrice 2"
+        },
+        {
+          "fr": "Présentatrice 1 : Pour quelqu’un comme vous qui est [êtes] un peu un exemple pour certains jeunes, enfin vous êtes prof, enfin vous êtes enseignant donc il y a beaucoup de jeunes qui doivent vous admirer ou même vous prendre comme modèle. En gros, vous essayez de leur apprendre à être citoyen, et la politique du coup. Est-ce que vous avez pas l’impression de trahir un peu ce que vous leur apprenez en étant abstentionniste ?",
+          "en": "Présentatrice 1 : For someone like you who's something of an example to certain young people, well, you're a teacher, so there must be many young people who admire you or even take you as a role model. Basically, you're trying to teach them to be citizens, and politics as a result. Don't you feel you're somewhat betraying what you teach them by abstaining from voting?",
+          "zh_tw": "Présentatrice 1 : 主持人質問：身為公民教育的榜樣，自己選擇不投票是否與教導的價值矛盾？",
+          "speaker": "Présentatrice 1"
+        },
+        {
+          "fr": "Samir : C’est vrai que c’est un peu compliqué. C’est vrai que c’est un peu compliqué. (...) Ce que j’essaie de transmettre à mes élèves, et ce que j’essaie de faire, c’est que, être citoyen n’est pas seulement aller voter. Être citoyen, pour ma part c’est, comme elle le définissait d’ailleurs, je le disais, Ségolène Royal à l’époque, elle le disait quand elle était ministre de l’Éducation nationale, c’est le vivre-ensemble. Voilà donc être citoyen c’est la capacité d’une personne à vivre ensemble. Moi je trouve que je suis capable de vivre avec les autres. Je vis avec les autres, je m’implique au niveau associatif donc j’essaie d’améliorer les choses à mon niveau. (...) Donc j’essaie d’avoir un réel travail de pédagogie à ce niveau-là. Mon objectif ce n’est pas qu’ils n’aillent pas voter, c’est pas ce que je dis à mes élèves. C’est d’aller voter. Il faut que ça fasse sens pour eux, il faut qu’ils comprennent pourquoi ils doivent aller voter. Et pour comprendre pourquoi il faut aller voter, il faut connaître un petit peu les tenants et les aboutissants. Ça veut dire qu’il faut savoir quel projet est défendu par telle ou telle personne et dans quels projets, vous, vous allez vous situer. C’est compliqué pour des élèves, c’est très compliqué. (Parti pris)",
+          "en": "Samir : It's true that it's a little complicated. It's true that it's a little complicated. (...) What I try to convey to my students, and what I try to do, is that being a citizen isn't only about going to vote. Being a citizen, for me, is, as Ségolène Royal defined it at the time, as she said when she was Minister of National Education, living together. So being a citizen is a person's ability to live with others. I think I'm capable of living with other people. I live with others, I get involved in associations, so I try to improve things at my own level. (...) So I try to do genuine educational work on that point. My goal isn't for them not to go and vote; that's not what I tell my students. It's to go and vote. It has to make sense to them; they have to understand why they should go and vote. And to understand why you should vote, you have to know a little about the ins and outs. That means knowing what project is advocated by one person or another, and which projects you yourself identify with. It's complicated for students; it's very complicated. (Parti pris)",
+          "zh_tw": "Samir : Samir 認為公民身分不只投票，也包括與他人共處、參與社團及改善社會。他鼓勵學生投票，但強調應理解各種政治方案並形成自己的判斷，使投票具有意義。",
+          "speaker": "Samir"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread",
+      "pairs": [
+        [
+          "Présentatrice 1 : Samir a 33 ans. Il est né au Maroc et il habite Aubervilliers en Seine-Saint-Denis depuis ses dix ans. (...)",
+          "Présentatrice 1 : Samir is 33. He was born in Morocco and has lived in Aubervilliers in Seine-Saint-Denis since he was ten. (...)"
+        ],
+        [
+          "Présentatrice 2 : Et maintenant, Samir enseigne à des collégiens en section SEGPA. La SEGPA c’est une classe où on accueille des jeunes en grandes difficultés scolaires. Quand on a rencontré Samir, c’était un samedi matin de début d’hiver à Aubervilliers, on s’est tout de suite rendu compte que son truc c’était la transmission du savoir.",
+          "Présentatrice 2 : And now Samir teaches middle-school students in a SEGPA section. SEGPA is a class that welcomes young people with major academic difficulties. When we met Samir, it was a Saturday morning at the start of winter in Aubervilliers, and we immediately realized his thing was passing on knowledge."
+        ],
+        [
+          "Présentatrice 1 : Pour quelqu’un comme vous qui est [êtes] un peu un exemple pour certains jeunes, enfin vous êtes prof, enfin vous êtes enseignant donc il y a beaucoup de jeunes qui doivent vous admirer ou même vous prendre comme modèle. En gros, vous essayez de leur apprendre à être citoyen, et la politique du coup. Est-ce que vous avez pas l’impression de trahir un peu ce que vous leur apprenez en étant abstentionniste ?",
+          "Présentatrice 1 : For someone like you who's something of an example to certain young people, well, you're a teacher, so there must be many young people who admire you or even take you as a role model. Basically, you're trying to teach them to be citizens, and politics as a result. Don't you feel you're somewhat betraying what you teach them by abstaining from voting?"
+        ],
+        [
+          "Samir : C’est vrai que c’est un peu compliqué. C’est vrai que c’est un peu compliqué. (...) Ce que j’essaie de transmettre à mes élèves, et ce que j’essaie de faire, c’est que, être citoyen n’est pas seulement aller voter. Être citoyen, pour ma part c’est, comme elle le définissait d’ailleurs, je le disais, Ségolène Royal à l’époque, elle le disait quand elle était ministre de l’Éducation nationale, c’est le vivre-ensemble. Voilà donc être citoyen c’est la capacité d’une personne à vivre ensemble. Moi je trouve que je suis capable de vivre avec les autres. Je vis avec les autres, je m’implique au niveau associatif donc j’essaie d’améliorer les choses à mon niveau. (...) Donc j’essaie d’avoir un réel travail de pédagogie à ce niveau-là. Mon objectif ce n’est pas qu’ils n’aillent pas voter, c’est pas ce que je dis à mes élèves. C’est d’aller voter. Il faut que ça fasse sens pour eux, il faut qu’ils comprennent pourquoi ils doivent aller voter. Et pour comprendre pourquoi il faut aller voter, il faut connaître un petit peu les tenants et les aboutissants. Ça veut dire qu’il faut savoir quel projet est défendu par telle ou telle personne et dans quels projets, vous, vous allez vous situer. C’est compliqué pour des élèves, c’est très compliqué. (Parti pris)",
+          "Samir : It's true that it's a little complicated. It's true that it's a little complicated. (...) What I try to convey to my students, and what I try to do, is that being a citizen isn't only about going to vote. Being a citizen, for me, is, as Ségolène Royal defined it at the time, as she said when she was Minister of National Education, living together. So being a citizen is a person's ability to live with others. I think I'm capable of living with other people. I live with others, I get involved in associations, so I try to improve things at my own level. (...) So I try to do genuine educational work on that point. My goal isn't for them not to go and vote; that's not what I tell my students. It's to go and vote. It has to make sense to them; they have to understand why they should go and vote. And to understand why you should vote, you have to know a little about the ins and outs. That means knowing what project is advocated by one person or another, and which projects you yourself identify with. It's complicated for students; it's very complicated. (Parti pris)"
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Présentatrice 1 : Samir a 33 ans. ",
+            "Présentatrice 1 : Samir is 33. "
+          ],
+          [
+            "Il est né au Maroc et il habite Aubervilliers en Seine-Saint-Denis depuis ses dix ans. (...)",
+            "He was born in Morocco and has lived in Aubervilliers in Seine-Saint-Denis since he was ten. (...)"
+          ]
+        ],
+        [
+          [
+            "Présentatrice 2 : Et maintenant, Samir enseigne à des collégiens en section SEGPA. ",
+            "Présentatrice 2 : And now Samir teaches middle-school students in a SEGPA section. "
+          ],
+          [
+            "La SEGPA c’est une classe où on accueille des jeunes en grandes difficultés scolaires. ",
+            "SEGPA is a class that welcomes young people with major academic difficulties. "
+          ],
+          [
+            "Quand on a rencontré Samir, c’était un samedi matin de début d’hiver à Aubervilliers, on s’est tout de suite rendu compte que son truc c’était la transmission du savoir.",
+            "When we met Samir, it was a Saturday morning at the start of winter in Aubervilliers, and we immediately realized his thing was passing on knowledge."
+          ]
+        ],
+        [
+          [
+            "Présentatrice 1 : Pour quelqu’un comme vous qui est [êtes] un peu un exemple pour certains jeunes, enfin vous êtes prof, enfin vous êtes enseignant donc il y a beaucoup de jeunes qui doivent vous admirer ou même vous prendre comme modèle. ",
+            "Présentatrice 1 : For someone like you who's something of an example to certain young people, well, you're a teacher, so there must be many young people who admire you or even take you as a role model. "
+          ],
+          [
+            "En gros, vous essayez de leur apprendre à être citoyen, et la politique du coup. ",
+            "Basically, you're trying to teach them to be citizens, and politics as a result. "
+          ],
+          [
+            "Est-ce que vous avez pas l’impression de trahir un peu ce que vous leur apprenez en étant abstentionniste ?",
+            "Don't you feel you're somewhat betraying what you teach them by abstaining from voting?"
+          ]
+        ],
+        [
+          [
+            "Samir : C’est vrai que c’est un peu compliqué. ",
+            "Samir : It's true that it's a little complicated. "
+          ],
+          [
+            "C’est vrai que c’est un peu compliqué. (...) Ce que j’essaie de transmettre à mes élèves, et ce que j’essaie de faire, c’est que, être citoyen n’est pas seulement aller voter. ",
+            "It's true that it's a little complicated. (...) What I try to convey to my students, and what I try to do, is that being a citizen isn't only about going to vote. "
+          ],
+          [
+            "Être citoyen, pour ma part c’est, comme elle le définissait d’ailleurs, je le disais, Ségolène Royal à l’époque, elle le disait quand elle était ministre de l’Éducation nationale, c’est le vivre-ensemble. ",
+            "Being a citizen, for me, is, as Ségolène Royal defined it at the time, as she said when she was Minister of National Education, living together. "
+          ],
+          [
+            "Voilà donc être citoyen c’est la capacité d’une personne à vivre ensemble. ",
+            "So being a citizen is a person's ability to live with others. "
+          ],
+          [
+            "Moi je trouve que je suis capable de vivre avec les autres. ",
+            "I think I'm capable of living with other people. "
+          ],
+          [
+            "Je vis avec les autres, je m’implique au niveau associatif donc j’essaie d’améliorer les choses à mon niveau. (...) Donc j’essaie d’avoir un réel travail de pédagogie à ce niveau-là. ",
+            "I live with others, I get involved in associations, so I try to improve things at my own level. (...) So I try to do genuine educational work on that point. "
+          ],
+          [
+            "Mon objectif ce n’est pas qu’ils n’aillent pas voter, ",
+            "My goal isn't for them not to go and vote; "
+          ],
+          [
+            "c’est pas ce que je dis à mes élèves. ",
+            "that's not what I tell my students. "
+          ],
+          [
+            "C’est d’aller voter. ",
+            "It's to go and vote. "
+          ],
+          [
+            "Il faut que ça fasse sens pour eux, ",
+            "It has to make sense to them; "
+          ],
+          [
+            "il faut qu’ils comprennent pourquoi ils doivent aller voter. ",
+            "they have to understand why they should go and vote. "
+          ],
+          [
+            "Et pour comprendre pourquoi il faut aller voter, il faut connaître un petit peu les tenants et les aboutissants. ",
+            "And to understand why you should vote, you have to know a little about the ins and outs. "
+          ],
+          [
+            "Ça veut dire qu’il faut savoir quel projet est défendu par telle ou telle personne et dans quels projets, vous, vous allez vous situer. ",
+            "That means knowing what project is advocated by one person or another, and which projects you yourself identify with. "
+          ],
+          [
+            "C’est compliqué pour des élèves, ",
+            "It's complicated for students; "
+          ],
+          [
+            "c’est très compliqué. (Parti pris)",
+            "it's very complicated. (Parti pris)"
+          ]
+        ]
+      ],
+      "dialogue_speakers": {
+        "fr": [
+          "Présentatrice 1",
+          "Présentatrice 2",
+          "Samir"
+        ],
+        "en": [
+          "Présentatrice 1",
+          "Présentatrice 2",
+          "Samir"
+        ]
+      }
+    },
+    {
+      "id": "b1-u12-k",
+      "document_label": "K",
+      "title_fr": "Offrir son vote",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Un étranger qui travaille en France n’a pas le droit de vote et vous ne faites pas usage du vôtre. Vous le lui donneriez le temps d’une élection ? Alter-votants propose aux abstentionnistes de donner leur vote à des étrangers. Cette plateforme, lancée en 2017, permet la mise en relation de ressortissants étrangers qui n’ont pas le droit de vote et de Français souhaitant le leur donner. La plateforme Alter-votants rapporte sur son site le témoignage d’Adèle : « Une personne réfugiée (...) apporte beaucoup à son pays d’accueil, il est logique qu’elle participe à sa gouvernance. Au-delà d’un acte militant, c’est un acte démocratique et solidaire que j’ai le sentiment d’accomplir en donnant mon vote. » 5,2 millions d’étrangers sans le droit de vote Le collectif se bat donc pour donner le droit de vote aux ressortissants étrangers qui seraient 5,2 millions sur le sol français dont 70 % d’entre eux qui seraient présents depuis plus de dix ans. Hamze fait partie de ces ressortissants étrangers qui n’ont pas le droit de vote et qui se sont inscrits. « Je ne veux pas réduire la démocratie au droit de voter, mais symboliquement le vote est toujours essentiel. Je souffre d’être privé du droit de vote dans le pays où je vis. » Un formulaire en ligne Le processus est simple : il faut remplir un formulaire en ligne notamment en se présentant et en expliquant ses motivations. Ensuite, l’équipe vous rappelle pour faire connaissance et s’assurer du sérieux de votre démarche. Puis, le collectif vous choisit un binôme et se charge de vous le faire rencontrer en vous mettant en relation par mail. www.carenews.com",
+          "en": "A foreigner who works in France has no right to vote and you do not use yours. Would you give it to them for the duration of an election? Alter-votants offers abstainers the opportunity to give their vote to foreigners. This platform, launched in 2017, connects foreign nationals who have no right to vote with French people wishing to give them theirs. On its site, Alter-votants reports Adèle’s testimony: “A refugee (…) brings a lot to their host country; it is logical that they should participate in its governance. Beyond an activist act, I feel that by giving my vote I am carrying out a democratic and solidarity-based act.” 5.2 million foreigners without the right to vote. The collective therefore campaigns to give voting rights to foreign nationals, who are said to number 5.2 million on French soil, 70% of whom are said to have been present for more than ten years. Hamze is one of those foreign nationals without the right to vote who registered. “I do not want to reduce democracy to the right to vote, but symbolically voting is always essential. I suffer from being deprived of the right to vote in the country where I live.” An online form. The process is simple: fill in an online form, notably by introducing yourself and explaining your motivations. The team then calls you back to get to know you and make sure your approach is serious. The collective then chooses a partner for you and arranges for you to meet by putting you in contact by email. Carenews.",
+          "zh_tw": "教材介紹倡議讓無投票權者表達政治意見的團體；seraient 表未確認的估計。此為文章內容，非現行投票程序或法律建議。 報導透過個人證詞探討政治參與與公民身分的關係。être privé de＝被剝奪。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread",
+      "pairs": [
+        [
+          "Un étranger qui travaille en France n’a pas le droit de vote et vous ne faites pas usage du vôtre. Vous le lui donneriez le temps d’une élection ? Alter-votants propose aux abstentionnistes de donner leur vote à des étrangers. Cette plateforme, lancée en 2017, permet la mise en relation de ressortissants étrangers qui n’ont pas le droit de vote et de Français souhaitant le leur donner. La plateforme Alter-votants rapporte sur son site le témoignage d’Adèle : « Une personne réfugiée (...) apporte beaucoup à son pays d’accueil, il est logique qu’elle participe à sa gouvernance. Au-delà d’un acte militant, c’est un acte démocratique et solidaire que j’ai le sentiment d’accomplir en donnant mon vote. » 5,2 millions d’étrangers sans le droit de vote Le collectif se bat donc pour donner le droit de vote aux ressortissants étrangers qui seraient 5,2 millions sur le sol français dont 70 % d’entre eux qui seraient présents depuis plus de dix ans. Hamze fait partie de ces ressortissants étrangers qui n’ont pas le droit de vote et qui se sont inscrits. « Je ne veux pas réduire la démocratie au droit de voter, mais symboliquement le vote est toujours essentiel. Je souffre d’être privé du droit de vote dans le pays où je vis. » Un formulaire en ligne Le processus est simple : il faut remplir un formulaire en ligne notamment en se présentant et en expliquant ses motivations. Ensuite, l’équipe vous rappelle pour faire connaissance et s’assurer du sérieux de votre démarche. Puis, le collectif vous choisit un binôme et se charge de vous le faire rencontrer en vous mettant en relation par mail. www.carenews.com",
+          "A foreigner who works in France has no right to vote and you do not use yours. Would you give it to them for the duration of an election? Alter-votants offers abstainers the opportunity to give their vote to foreigners. This platform, launched in 2017, connects foreign nationals who have no right to vote with French people wishing to give them theirs. On its site, Alter-votants reports Adèle’s testimony: “A refugee (…) brings a lot to their host country; it is logical that they should participate in its governance. Beyond an activist act, I feel that by giving my vote I am carrying out a democratic and solidarity-based act.” 5.2 million foreigners without the right to vote. The collective therefore campaigns to give voting rights to foreign nationals, who are said to number 5.2 million on French soil, 70% of whom are said to have been present for more than ten years. Hamze is one of those foreign nationals without the right to vote who registered. “I do not want to reduce democracy to the right to vote, but symbolically voting is always essential. I suffer from being deprived of the right to vote in the country where I live.” An online form. The process is simple: fill in an online form, notably by introducing yourself and explaining your motivations. The team then calls you back to get to know you and make sure your approach is serious. The collective then chooses a partner for you and arranges for you to meet by putting you in contact by email. Carenews."
+        ]
+      ],
+      "focus_pairs": [
+        [
+          [
+            "Un étranger qui travaille en France n’a pas le droit de vote et vous ne faites pas usage du vôtre. ",
+            "A foreigner who works in France has no right to vote and you do not use yours. "
+          ],
+          [
+            "Vous le lui donneriez le temps d’une élection ? ",
+            "Would you give it to them for the duration of an election? "
+          ],
+          [
+            "Alter-votants propose aux abstentionnistes de donner leur vote à des étrangers. ",
+            "Alter-votants offers abstainers the opportunity to give their vote to foreigners. "
+          ],
+          [
+            "Cette plateforme, lancée en 2017, permet la mise en relation de ressortissants étrangers qui n’ont pas le droit de vote et de Français souhaitant le leur donner. ",
+            "This platform, launched in 2017, connects foreign nationals who have no right to vote with French people wishing to give them theirs. "
+          ],
+          [
+            "La plateforme Alter-votants rapporte sur son site le témoignage d’Adèle : « Une personne réfugiée (...) apporte beaucoup à son pays d’accueil, ",
+            "On its site, Alter-votants reports Adèle’s testimony: “A refugee (…) brings a lot to their host country; "
+          ],
+          [
+            "il est logique qu’elle participe à sa gouvernance. ",
+            "it is logical that they should participate in its governance. "
+          ],
+          [
+            "Au-delà d’un acte militant, c’est un acte démocratique et solidaire que j’ai le sentiment d’accomplir en donnant mon vote. » ",
+            "Beyond an activist act, I feel that by giving my vote I am carrying out a democratic and solidarity-based act.” "
+          ],
+          [
+            "5,2 millions d’étrangers sans le droit de vote ",
+            "5.2 million foreigners without the right to vote. "
+          ],
+          [
+            "Le collectif se bat donc pour donner le droit de vote aux ressortissants étrangers qui seraient 5,2 millions sur le sol français dont 70 % d’entre eux qui seraient présents depuis plus de dix ans. ",
+            "The collective therefore campaigns to give voting rights to foreign nationals, who are said to number 5.2 million on French soil, 70% of whom are said to have been present for more than ten years. "
+          ],
+          [
+            "Hamze fait partie de ces ressortissants étrangers qui n’ont pas le droit de vote et qui se sont inscrits. ",
+            "Hamze is one of those foreign nationals without the right to vote who registered. "
+          ],
+          [
+            "« Je ne veux pas réduire la démocratie au droit de voter, mais symboliquement le vote est toujours essentiel. ",
+            "“I do not want to reduce democracy to the right to vote, but symbolically voting is always essential. "
+          ],
+          [
+            "Je souffre d’être privé du droit de vote dans le pays où je vis. » ",
+            "I suffer from being deprived of the right to vote in the country where I live.” "
+          ],
+          [
+            "Un formulaire en ligne ",
+            "An online form. "
+          ],
+          [
+            "Le processus est simple : il faut remplir un formulaire en ligne notamment en se présentant et en expliquant ses motivations. ",
+            "The process is simple: fill in an online form, notably by introducing yourself and explaining your motivations. "
+          ],
+          [
+            "Ensuite, l’équipe vous rappelle pour faire connaissance et s’assurer du sérieux de votre démarche. ",
+            "The team then calls you back to get to know you and make sure your approach is serious. "
+          ],
+          [
+            "Puis, le collectif vous choisit un binôme et se charge de vous le faire rencontrer en vous mettant en relation par mail. ",
+            "The collective then chooses a partner for you and arranges for you to meet by putting you in contact by email. "
+          ],
+          [
+            "www.carenews.com",
+            "Carenews."
+          ]
+        ]
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "b1-u12-v001",
+      "category": "L’inclusion et la citoyenneté",
+      "fr": "l’inclusion",
+      "en": "inclusion",
+      "zh_tw": "共融",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u12-v002",
+      "category": "L’inclusion et la citoyenneté",
+      "fr": "la citoyenneté",
+      "en": "citizenship",
+      "zh_tw": "公民身分",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u12-v003",
+      "category": "L’inclusion et la citoyenneté",
+      "fr": "le handicap",
+      "en": "disability",
+      "zh_tw": "身心障礙",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u12-v004",
+      "category": "L’inclusion et la citoyenneté",
+      "fr": "l’égalité",
+      "en": "equality",
+      "zh_tw": "平等",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u12-v005",
+      "category": "L’inclusion et la citoyenneté",
+      "fr": "la discrimination",
+      "en": "discrimination",
+      "zh_tw": "歧視",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u12-v006",
+      "category": "L’inclusion et la citoyenneté",
+      "fr": "la langue des signes",
+      "en": "sign language",
+      "zh_tw": "手語",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u12-v007",
+      "category": "L’inclusion et la citoyenneté",
+      "fr": "le handisport",
+      "en": "disability sport",
+      "zh_tw": "身障運動",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u12-v008",
+      "category": "L’inclusion et la citoyenneté",
+      "fr": "la détermination",
+      "en": "determination",
+      "zh_tw": "決心",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u12-v009",
+      "category": "L’inclusion et la citoyenneté",
+      "fr": "l’abstention",
+      "en": "abstention",
+      "zh_tw": "棄權",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u12-v010",
+      "category": "L’inclusion et la citoyenneté",
+      "fr": "le droit de vote",
+      "en": "right to vote",
+      "zh_tw": "投票權",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u12-v011",
+      "category": "L’inclusion et la citoyenneté",
+      "fr": "le/la bénévole",
+      "en": "volunteer",
+      "zh_tw": "志工",
+      "part_of_speech": "noun",
+      "gender": "m/f"
+    },
+    {
+      "id": "b1-u12-v012",
+      "category": "L’inclusion et la citoyenneté",
+      "fr": "la famille d’accueil",
+      "en": "host or foster family",
+      "zh_tw": "接待或寄養家庭",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u12-v013",
+      "category": "L’inclusion et la citoyenneté",
+      "fr": "le recul",
+      "en": "hindsight, perspective",
+      "zh_tw": "回顧、客觀看待",
+      "part_of_speech": "noun",
+      "gender": "m"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "b1-u12-e001",
+      "fr": "prendre sa place",
+      "en": "to claim one’s place",
+      "zh_tw": "爭取自己的位置",
+      "example": {
+        "fr": "Elle ose prendre sa place.",
+        "en": "She dares to claim her place.",
+        "zh_tw": "她勇於爭取自己的位置。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u12-e002",
+      "fr": "avec le recul",
+      "en": "in hindsight",
+      "zh_tw": "事後回顧",
+      "example": {
+        "fr": "Avec le recul, je comprends mieux.",
+        "en": "In hindsight, I understand better.",
+        "zh_tw": "事後回顧，我更理解了。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u12-e003",
+      "fr": "se rendre compte de",
+      "en": "to realize",
+      "zh_tw": "意識到",
+      "example": {
+        "fr": "Elle se rend compte de son erreur.",
+        "en": "She realizes her mistake.",
+        "zh_tw": "她意識到自己的錯誤。"
+      },
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "communication": [
+    {
+      "id": "b1-u12-c01",
+      "function_fr": "Exprimer une supposition",
+      "function_zh_tw": "表達推測",
+      "patterns": [
+        {
+          "fr": "Il se peut que ce projet fonctionne.",
+          "en": "This project might work.",
+          "zh_tw": "這個專案可能會成功。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u12-c02",
+      "function_fr": "Organiser une action",
+      "function_zh_tw": "組織行動",
+      "patterns": [
+        {
+          "fr": "Nous allons répartir les tâches.",
+          "en": "We are going to divide up the tasks.",
+          "zh_tw": "我們要分配工作。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u12-c03",
+      "function_fr": "Soutenir une prise de position et la défendre",
+      "function_zh_tw": "支持並捍衛立場",
+      "patterns": [
+        {
+          "fr": "Je défends cette idée parce qu’elle favorise l’égalité.",
+          "en": "I defend this idea because it promotes equality.",
+          "zh_tw": "我支持這個想法，因為它促進平等。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u12-c04",
+      "function_fr": "Présenter un projet social",
+      "function_zh_tw": "介紹社會專案",
+      "patterns": [
+        {
+          "fr": "Notre projet a pour but de lutter contre l’exclusion.",
+          "en": "Our project aims to combat exclusion.",
+          "zh_tw": "我們的專案旨在對抗排斥。"
+        }
+      ]
+    }
+  ]
+}

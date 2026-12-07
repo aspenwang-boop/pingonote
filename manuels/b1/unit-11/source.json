@@ -1,0 +1,1101 @@
+{
+  "schema_version": "1.0.0",
+  "unit_id": "11",
+  "title_fr": "(Se) mettre en scène",
+  "level": "B1",
+  "learning_objectives": [
+    "按時間順序敘事",
+    "詢問該怎麼做",
+    "提出建議",
+    "提醒及警惕",
+    "談論活動"
+  ],
+  "grammar": [
+    {
+      "id": "b1-u11-g01",
+      "title_fr": "Les indicateurs de temps (2)",
+      "title_en": "Time expressions (2)",
+      "title_zh_tw": "時間指標（二）：敘事時間",
+      "explanation_zh_tw": "現在為基準使用 dernière；另一過去時刻為基準使用 précédente 或 d’avant。",
+      "rules": [
+        {
+          "pattern": "la semaine dernière / la semaine précédente, d’avant",
+          "explanation_zh_tw": "現在為基準使用 dernière；另一過去時刻為基準使用 précédente 或 d’avant。"
+        },
+        {
+          "pattern": "aujourd’hui / ce jour-là ; prochain / suivant",
+          "explanation_zh_tw": "分辨現在與敘事時間；avant/après 可指某參考點的先後。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Ce jour-là, elle a publié sa première vidéo.",
+          "en": "That day, she posted her first video.",
+          "zh_tw": "那一天她發布了第一支影片。"
+        },
+        {
+          "fr": "Deux mois après, elle a changé de travail.",
+          "en": "Two months later, she changed jobs.",
+          "zh_tw": "兩個月後她換了工作。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "En 2018, il est parti. La semaine prochaine, il a commencé son travail.",
+          "correct": "En 2018, il est parti. La semaine suivante, il a commencé son travail.",
+          "why_zh_tw": "敘事中的下一週用 suivante。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u11-g02",
+      "title_fr": "Le comparatif : particularités",
+      "title_en": "Comparative: special forms",
+      "title_zh_tw": "比較級進階",
+      "explanation_zh_tw": "形容詞或副詞比較；名詞用 plus/autant/moins de，動詞後 plus/autant/moins。",
+      "rules": [
+        {
+          "pattern": "plus/aussi/moins + adjectif ou adverbe + que",
+          "explanation_zh_tw": "形容詞或副詞比較；名詞用 plus/autant/moins de，動詞後 plus/autant/moins。"
+        },
+        {
+          "pattern": "un peu / beaucoup + plus ou moins",
+          "explanation_zh_tw": "調整程度；bon → meilleur，bien → mieux。"
+        },
+        {
+          "pattern": "de plus en plus / de moins en moins",
+          "explanation_zh_tw": "逐漸增加或減少；名詞前加 de。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Elle est beaucoup plus à l’aise qu’avant.",
+          "en": "She is much more comfortable than before.",
+          "zh_tw": "她比以前自在許多。"
+        },
+        {
+          "fr": "Je travaille autant que toi.",
+          "en": "I work as much as you do.",
+          "zh_tw": "我和你工作量一樣多。"
+        },
+        {
+          "fr": "Il y a de moins en moins de temps.",
+          "en": "There is less and less time.",
+          "zh_tw": "時間越來越少。"
+        },
+        {
+          "fr": "Je parle beaucoup mieux français.",
+          "en": "I speak French much better.",
+          "zh_tw": "我法文說得好多了。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Je suis plus bien qu’avant.",
+          "correct": "Je me sens mieux qu’avant.",
+          "why_zh_tw": "bien 的比較級是 mieux。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u11-g03",
+      "title_fr": "Le discours rapporté au passé",
+      "title_en": "Reported speech in the past",
+      "title_zh_tw": "過去式間接引語",
+      "explanation_zh_tw": "引述動詞在過去式時，常依敘事基準調整從句時態。",
+      "rules": [
+        {
+          "pattern": "présent → imparfait ; passé composé → plus-que-parfait ; futur → conditionnel présent",
+          "explanation_zh_tw": "引述動詞在過去式時，常依敘事基準調整從句時態。"
+        },
+        {
+          "pattern": "imparfait → imparfait ; conditionnel → conditionnel ; impératif → de + infinitif",
+          "explanation_zh_tw": "同時調整人稱、所有詞和時間指標。若事實仍有效，實際語境也可能保留原時態。"
+        },
+        {
+          "pattern": "question fermée → si ; question ouverte → interrogatif ; qu’est-ce que → ce que",
+          "explanation_zh_tw": "間接疑問不保留原問句語序。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Elle a dit : « Je suis fatiguée. » → Elle a dit qu’elle était fatiguée.",
+          "en": "She said she was tired.",
+          "zh_tw": "她說她很累。"
+        },
+        {
+          "fr": "Il a dit qu’il avait fini.",
+          "en": "He said he had finished.",
+          "zh_tw": "他說他已完成。"
+        },
+        {
+          "fr": "Elle a dit qu’elle viendrait le lendemain.",
+          "en": "She said she would come the following day.",
+          "zh_tw": "她說她隔天會來。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Il m’a demandé où est-ce que j’habitais.",
+          "correct": "Il m’a demandé où j’habitais.",
+          "why_zh_tw": "間接問句省略 est-ce que。"
+        }
+      ]
+    }
+  ],
+  "readings": [
+    {
+      "id": "b1-u11-a",
+      "document_label": "A",
+      "title_fr": "Plus je scrolle, plus je complexe…",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Esther aimait se comparer aux profils sur TikTok. Aujourd’hui, elle a compris que certains profils mettent leur vie en scène. Elle témoigne. Dès que je rentrais du collège, j’ouvrais TikTok et je scrollais encore et encore sur des profils de filles, jeunes et belles. Elles dansaient, chantaient ou montraient leur vie de rêve. Pendant qu’elles faisaient des choses formidables, qu’elles s’exposaient dans des lieux extraordinaires, j’étais seule dans ma chambre avec le reflet de mon visage sur l’écran du téléphone. Le même sentiment revenait toujours : moi et mon corps imparfait, avec toutes ces imperfections que je voulais camoufler. Je voulais tellement avoir un filtre magique pour masquer tout ça. Le lendemain, comme tous les matins avant de partir à l’école, je vérifiais mon look dans le miroir et je repensais aux vidéos de la veille, celles de deux jours avant ou même celles de deux semaines avant, tous ces profils à l’apparence et à la vie parfaites. Et moi alors ? Avec ma vie trop banale et mes complexes ? J’avais tellement l’impression d’être inutile ! Je gardais ça en tête toute la journée jusqu’à la fin de l’école. Pourtant, dès que je pouvais retrouver ma chambre, j’ouvrais l’application sans attendre ! Plusieurs fois, j’ai essayé d’arrêter... mais j’y retournais toujours, d’une façon ou d’une autre, un ou deux jours après. Depuis septembre, je suis lycéenne. Alors que le mois d’avant, je traînais encore beaucoup sur l’application, tout a changé. J’ai un nouveau rythme, de nouvelles activités pour m’accomplir. J’ai surtout de nouveaux amis avec qui je passe beaucoup de temps. Avec eux, pas besoin de tricher, je me sens moi-même. Peut-être que c’est le bon moment de lâcher cette application ? La semaine dernière, je l’ai consultée seulement une fois. La semaine d’avant, j’y allais encore assez souvent. J’ai le sentiment que certaines personnes cachent leurs problèmes, les aspects ordinaires de leur vie et qu’elles préfèrent dénaturer leur personnalité pour attirer les regards. Peut-être sont-elles prisonnières des apparences ? Moi, à présent, j’ai envie de vivre ma vie pleinement et de façon décomplexée, loin de cette application et de mes anciennes idées noires.",
+          "en": "Esther used to compare herself to TikTok profiles. Today she understands that some profiles stage their lives. She tells her story. As soon as I got home from middle school, I opened TikTok and scrolled over and over through profiles of young, beautiful girls. They danced, sang or showed their dream lives. While they did amazing things and displayed themselves in extraordinary places, I was alone in my bedroom with the reflection of my face on my phone screen. The same feeling always returned: me and my imperfect body, with all the flaws I wanted to conceal. I so wanted a magic filter to hide all that. The next day, like every morning before school, I checked my look in the mirror and thought back to the videos from the day before, two days earlier or even two weeks earlier, all those profiles with perfect appearances and lives. And what about me, with my overly ordinary life and insecurities? I felt so useless! I kept thinking about it all day until school finished. Yet as soon as I could return to my bedroom, I opened the app immediately! Several times I tried to stop, but one way or another I always went back to it a day or two later. Since September, I have been in high school. Whereas the month before I was still spending a lot of time on the app, everything has changed. I have a new routine, new activities to fulfil myself. Above all, I have new friends with whom I spend a lot of time. With them there is no need to pretend; I feel like myself. Perhaps it is the right time to let go of this app? Last week I checked it only once. The week before I was still going there fairly often. I feel some people hide their problems and ordinary aspects of their lives and prefer to distort their personalities to attract attention. Perhaps they are prisoners of appearances? As for me, now I want to live my life fully and without insecurities, far from that app and my former dark thoughts.",
+          "zh_tw": "作者因社群比較產生外貌焦慮與自我否定，雖試圖停止仍反覆使用。dès que＝一……就……。 新的生活與朋友讓作者重新接納自己。la semaine d’avant＝前一週；de façon décomplexée＝不再受自卑束縛。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread"
+    },
+    {
+      "id": "b1-u11-b",
+      "document_label": "B",
+      "title_fr": "Se mettre en scène, c’est s’engager !",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Raphaëlle Constant : Alors justement, comment tout a commencé Laetitia ?",
+          "en": "Raphaëlle Constant : So how exactly did it all begin, Laetitia?",
+          "zh_tw": "Raphaëlle Constant : 這一切是如何開始的？",
+          "speaker": "Raphaëlle Constant"
+        },
+        {
+          "fr": "Laetitia Ky : Tout a commencé il y a environ cinq-six ans. Je suis tombée sur un album photos de femmes africaines, dans l’époque précoloniale. Des anciennes photos en noir et blanc avec des femmes, avec des coiffures mais impressionnantes. Moi, il faut dire aussi que depuis que je suis toute petite, je suis très habile des mains. Je fais pas mal de choses. Je tresse tout le monde autour de moi, ma maman, mes sœurs, tout ça. Ça m’a tout de suite donné envie d’expérimenter, en fait. Cela ne faisait pas hyper longtemps que moi-même, j’étais revenue à mes cheveux naturels parce que depuis que j’étais toute petite, le défrisage c’était quelque chose de normal. Quand j’ai eu 16-17 ans, je suis revenue au naturel. Quelques années après, je suis tombée sur cet album dont je parle. Donc, j’étais dans une phase où moi-même j’essayais vraiment de me réconcilier avec mes origines, avec l’esthétique africain(e). Donc, je portais les tresses que je porte en ce moment.",
+          "en": "Laetitia Ky : It all began about five or six years ago. I came across a photo album of African women from the precolonial era. Old black-and-white photographs of women with really impressive hairstyles. I should also say that since I was very little, I've been very good with my hands. I do quite a lot of things. I braid the hair of everyone around me, my mother, my sisters and so on. It immediately made me want to experiment. It hadn't been very long since I myself had returned to my natural hair, because from the time I was little, chemically straightening hair had been something normal. When I was sixteen or seventeen, I went back to natural hair. A few years later, I came across the album I'm talking about. So I was at a stage where I was really trying to reconcile myself with my origins and African aesthetics. So I was wearing the braids I'm wearing now.",
+          "zh_tw": "Laetitia Ky : Laetitia 從殖民前非洲女性髮型的黑白照片得到靈感；自小擅長編髮，青少年時恢復自然捲髮，逐漸與自身非洲美學及文化根源和解。",
+          "speaker": "Laetitia Ky"
+        },
+        {
+          "fr": "Raphaëlle Constant : Là, vous avez des tresses qui sont très longues qui descendent jusqu’au bas du dos mais assez épaisses.",
+          "en": "Raphaëlle Constant : Right now you have very long braids that reach down to your lower back, but they're quite thick.",
+          "zh_tw": "Raphaëlle Constant : 你現在的辮子很長、很粗，延伸到下背。",
+          "speaker": "Raphaëlle Constant"
+        },
+        {
+          "fr": "Laetitia Ky : Exactement ! Et dès que j’ai fermé l’album, je me suis dit, je vais tester quelque chose. Je postais parce que je trouvais l’image belle.",
+          "en": "Laetitia Ky : Exactly! And as soon as I closed the album, I said to myself, I'm going to try something. I posted it because I thought the image was beautiful.",
+          "zh_tw": "Laetitia Ky : 她看完相簿就嘗試髮型創作，因為覺得影像美麗而發布。",
+          "speaker": "Laetitia Ky"
+        },
+        {
+          "fr": "Raphaëlle Constant : C’était juste un élan artistique à la base ?",
+          "en": "Raphaëlle Constant : Was it simply an artistic impulse at first?",
+          "zh_tw": "Raphaëlle Constant : 起初只是藝術創作衝動嗎？",
+          "speaker": "Raphaëlle Constant"
+        },
+        {
+          "fr": "Laetitia Ky : C’est ça ! Mais, au fur et à mesure que je faisais ça, j’ai commencé à recevoir des messages de femmes, me disant que ce que je poste cela les inspire énormément, que ça les aide dans leur estime personnelle, ça les aide à s’accepter en tant que femmes noires.",
+          "en": "Laetitia Ky : That's right! But as I kept doing it, I started receiving messages from women telling me that what I post inspires them enormously, helps their self-esteem and helps them accept themselves as Black women.",
+          "zh_tw": "Laetitia Ky : 女性觀眾回饋她的作品提升自尊，並幫助她們接納黑人女性身分。",
+          "speaker": "Laetitia Ky"
+        },
+        {
+          "fr": "Raphaëlle Constant : Mais en quoi justement ?",
+          "en": "Raphaëlle Constant : But in what way, exactly?",
+          "zh_tw": "Raphaëlle Constant : 具體是如何幫助她們？",
+          "speaker": "Raphaëlle Constant"
+        },
+        {
+          "fr": "Laetitia Ky : Justement parce que j’utilisais un cheveu qui dans l’imaginaire collectif, n’est pas beau. Parce que je veux dire, le cheveu crépu, c’est le moins beau, le moins professionnel, c’est celui qu’il faut lisser, c’est celui qui est trop rebelle, c’est celui qu’il faut cacher, c’est celui... voilà. Donc, l’utiliser pour en faire de l’art, c’est quelque part le célébrer, c’est quelque part le magnifier. Et quand une autre femme voit ça, elle se dit, bah en fait, si elle elle ne le cache pas et elle l’utilise pour créer quelque chose de beau, c’est que peut-être il n’y a pas lieu de le cacher. J’ai commencé à associer mon activisme à mon art. (RFI, 08/03/2022)",
+          "en": "Laetitia Ky : Precisely because I was using a type of hair that, in the collective imagination, is not beautiful. Because, I mean, tightly coiled hair is considered the least beautiful, the least professional, the hair that has to be straightened, that is too rebellious, that has to be hidden, that... well. So using it to make art is in a way celebrating it, in a way glorifying it. And when another woman sees that, she tells herself, well, if she doesn't hide it and uses it to create something beautiful, maybe there is no reason to hide it. I started connecting my activism with my art. (RFI, 8 March 2022)",
+          "zh_tw": "Laetitia Ky : 社會刻板印象常貶低自然緊捲髮，藝術創作則能頌揚其美感，使其他女性不再覺得需要隱藏，於是她將藝術與倡議結合。",
+          "speaker": "Laetitia Ky"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread"
+    },
+    {
+      "id": "b1-u11-c",
+      "document_label": "C",
+      "title_fr": "Qui suis-je sur les réseaux sociaux ?",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Smilia : Mais pourquoi est-ce que t’as besoin de poster une photo sur les réseaux ?",
+          "en": "Smilia : But why do you need to post a picture on social media?",
+          "zh_tw": "Smilia : 為什麼需要在社群發布照片？",
+          "speaker": "Smilia"
+        },
+        {
+          "fr": "Naïm : Ça peut être un plaisir personnel.",
+          "en": "Naïm : It can be a personal pleasure.",
+          "zh_tw": "Naïm : 可能只是個人樂趣。",
+          "speaker": "Naïm"
+        },
+        {
+          "fr": "Smilia : Mais pourquoi ? Pour être plus vu ? Pour être plus aimé de la population ?",
+          "en": "Smilia : But why? To be seen more? To be liked more by people?",
+          "zh_tw": "Smilia : 為了更多曝光或得到更多喜愛嗎？",
+          "speaker": "Smilia"
+        },
+        {
+          "fr": "Naïm : Bah si tu as envie...",
+          "en": "Naïm : Well, if you feel like it...",
+          "zh_tw": "Naïm : 如果你想這麼做……",
+          "speaker": "Naïm"
+        },
+        {
+          "fr": "Smilia : Si toi tu t’aimes personnellement, t’as pas besoin de l’approbation des autres pour vivre !",
+          "en": "Smilia : If you personally love yourself, you don't need other people's approval to live!",
+          "zh_tw": "Smilia : 如果你愛自己，就不需要他人的認可才能生活。",
+          "speaker": "Smilia"
+        },
+        {
+          "fr": "Naïm : C’est pas forcément l’approbation... je ne sais pas...",
+          "en": "Naïm : It's not necessarily approval... I don't know...",
+          "zh_tw": "Naïm : 不一定是要得到認可……",
+          "speaker": "Naïm"
+        },
+        {
+          "fr": "Smilia : Ou d’être validé ?",
+          "en": "Smilia : Or to be validated?",
+          "zh_tw": "Smilia : 或者想被肯定？",
+          "speaker": "Smilia"
+        },
+        {
+          "fr": "Naïm : Ça peut être un lien avec le fait de s’aimer soi.",
+          "en": "Naïm : It can be connected to loving yourself.",
+          "zh_tw": "Naïm : 也可能與自愛有關。",
+          "speaker": "Naïm"
+        },
+        {
+          "fr": "Emma : Les story Snap privées où tu mets vraiment que les gens proches etc. et tu vas te montrer toi, tu vas montrer ta vie, tu vas t’en foutre !",
+          "en": "Emma : Private Snap stories, where you really only add people close to you and so on, and you show yourself, show your life, and you don't care!",
+          "zh_tw": "Emma : Snap 私人限動只給親近的人看，可以自在分享生活、不在意別人看法。",
+          "speaker": "Emma"
+        },
+        {
+          "fr": "Smilia : Mais pourquoi est-ce que t’as besoin de montrer ta vie, en fait ?",
+          "en": "Smilia : But why do you need to show your life, actually?",
+          "zh_tw": "Smilia : 為何需要分享生活呢？",
+          "speaker": "Smilia"
+        },
+        {
+          "fr": "Emma : Je sais pas, comme ça !",
+          "en": "Emma : I don't know, just because!",
+          "zh_tw": "Emma : 不知道，就只是想分享！",
+          "speaker": "Emma"
+        },
+        {
+          "fr": "L’intervenant : Il faut s’assumer, en fait !",
+          "en": "L’intervenant : You have to own who you are, actually!",
+          "zh_tw": "L’intervenant : 其實要勇於做自己。",
+          "speaker": "L’intervenant"
+        },
+        {
+          "fr": "Maël : On n’est pas forcément nous-mêmes, en fait, sur les réseaux.",
+          "en": "Maël : We're not necessarily ourselves on social media, actually.",
+          "zh_tw": "Maël : 社群上的我們不一定是真實自己。",
+          "speaker": "Maël"
+        },
+        {
+          "fr": "Emma : Mais aussi, le risque c’est de confondre la personne qu’on est sur les réseaux avec notre vrai nous, en fait.",
+          "en": "Emma : But the risk is also confusing the person we are on social media with our real self, actually.",
+          "zh_tw": "Emma : 風險是將網路形象與真實自我混淆。",
+          "speaker": "Emma"
+        },
+        {
+          "fr": "Camille Tassel : Pourquoi est-ce que vous likez, vous instagramez ? Est-ce qu’il y a une différence entre ce que vous partagez sur votre moi virtuel et par rapport à votre moi réel, dans la vie de tous les jours ?",
+          "en": "Camille Tassel : Why do you like posts and use Instagram? Is there a difference between what you share about your virtual self and your real self in everyday life?",
+          "zh_tw": "Camille Tassel : 為何按讚或使用 Instagram？虛擬自我與日常真實自我是否不同？",
+          "speaker": "Camille Tassel"
+        },
+        {
+          "fr": "Smilia : Les personnes vont plus utiliser les réseaux pour essayer de se rassurer, de se faire « valider » on va dire, par la société, en fait. Après...",
+          "en": "Smilia : People tend to use social media more to reassure themselves, to get “validated,” let's say, by society. Then...",
+          "zh_tw": "Smilia : 人們可能藉由社群取得社會認可、讓自己安心。",
+          "speaker": "Smilia"
+        },
+        {
+          "fr": "Maël : Ça peut parasiter !",
+          "en": "Maël : It can interfere!",
+          "zh_tw": "Maël : 這可能造成干擾！",
+          "speaker": "Maël"
+        },
+        {
+          "fr": "Smilia : Ouais, ça peut être...",
+          "en": "Smilia : Yeah, it can be...",
+          "zh_tw": "Smilia : 對，可能是……",
+          "speaker": "Smilia"
+        },
+        {
+          "fr": "Maël : Si on a 100 likes sur une photo et qu’on n’en a pas le même nombre sur une autre, on va toujours vouloir être dans l’excès.",
+          "en": "Maël : If we get a hundred likes on one photo and don't get the same number on another, we'll always want to go to extremes.",
+          "zh_tw": "Maël : 一張照片有百個讚、另一張沒有，就可能不斷追求更多。",
+          "speaker": "Maël"
+        },
+        {
+          "fr": "Smilia : Ouais.",
+          "en": "Smilia : Yeah.",
+          "zh_tw": "Smilia : 對。",
+          "speaker": "Smilia"
+        },
+        {
+          "fr": "Maël : Toujours en vouloir plus.",
+          "en": "Maël : Always want more.",
+          "zh_tw": "Maël : 永遠想要更多。",
+          "speaker": "Maël"
+        },
+        {
+          "fr": "Emma : On va se demander pourquoi on n’a pas eu autant de likes.",
+          "en": "Emma : We'll wonder why we didn't get as many likes.",
+          "zh_tw": "Emma : 會開始質疑為什麼讚變少。",
+          "speaker": "Emma"
+        },
+        {
+          "fr": "Smilia : Je n’ai pas été assez bien là.",
+          "en": "Smilia : I wasn't good enough there.",
+          "zh_tw": "Smilia : 是不是我不夠好？",
+          "speaker": "Smilia"
+        },
+        {
+          "fr": "Emma : Est-ce que je suis moins bien qu’avant ? (...)",
+          "en": "Emma : Am I not as good as I used to be? (...)",
+          "zh_tw": "Emma : 我是不是比以前差了？",
+          "speaker": "Emma"
+        },
+        {
+          "fr": "Smilia : On cherche justement l’approbation des autres.",
+          "en": "Smilia : We're precisely looking for other people's approval.",
+          "zh_tw": "Smilia : 我們追求的正是他人認可。",
+          "speaker": "Smilia"
+        },
+        {
+          "fr": "Emma : Oui, mais quand tu l’as l’approbation, après c’est là où la plupart des gens, leur estime, elle monte. Puisque comme ils vont voir qu’ils ont beaucoup de likes etc., les autres vont les approuver, en fait. Bah, ils vont se sentir mieux et ils vont prendre confiance en eux. Même si dans plusieurs commentaires positifs, on va retenir que le négatif, ça c’est vrai. Mais ça va toujours donner une petite confiance. Tu te dis : « Il y a des gens qui m’aiment, qui me trouvent belle, qui me trouvent etc. ». Et ça peut être bien aussi !",
+          "en": "Emma : Yes, but once you get that approval, that's where most people's self-esteem goes up. Because when they see they have lots of likes and so on, others are actually approving of them. They'll feel better and gain self-confidence. Even if, among several positive comments, we'll only remember the negative one, that's true. But it will still give you a little confidence. You tell yourself, “There are people who love me, think I'm pretty, think I'm...” And that can be good too!",
+          "zh_tw": "Emma : 按讚和正評可能提升自尊及自信；儘管人容易記住負評，正向肯定仍可能有幫助。",
+          "speaker": "Emma"
+        },
+        {
+          "fr": "Smilia : Oui, mais je pense que c’est un cercle vicieux, au final parce que si par exemple demain tu te mets au max, genre tu te mets au top et que, je ne sais pas, le lendemain tu ne vas pas faire autant d’efforts pour te préparer, les gens... les gens, ils vont dire « Ah mais elle était moins belle... ». Donc forcément, tu ne vas pas être toi-même, en fait !",
+          "en": "Smilia : Yes, but I think it's ultimately a vicious circle. Because if, for example, tomorrow you go all out, like you look your absolute best, and then, I don't know, the next day you don't put as much effort into getting ready, people... people will say, “Oh, but she looked less pretty.” So necessarily you're not going to be yourself, actually!",
+          "zh_tw": "Smilia : 追求好評可能成為惡性循環，迫使人每天維持理想外貌而無法做自己。",
+          "speaker": "Smilia"
+        },
+        {
+          "fr": "Naïm : Mais ça dépend de comme tu réagis au regard des autres. (...)",
+          "en": "Naïm : But it depends on how you react to other people's opinions. (...)",
+          "zh_tw": "Naïm : 也取決於你怎麼看待別人的眼光。",
+          "speaker": "Naïm"
+        },
+        {
+          "fr": "Camille Tassel : En fait, quand tu postes justement sur les réseaux sociaux, t’as plutôt le sentiment de poster ton moi réel ? Ou au contraire, tu vois, un moi idéal ? Un peu, genre...",
+          "en": "Camille Tassel : Actually, when you post on social media, do you feel you're posting your real self? Or rather, you see, an ideal self? A bit like...",
+          "zh_tw": "Camille Tassel : 發文展現的是真實自我還是理想自我？",
+          "speaker": "Camille Tassel"
+        },
+        {
+          "fr": "Maël : Bah, on a envie ! On a envie de poster un moi idéal !",
+          "en": "Maël : Well, we want to! We want to post an ideal self!",
+          "zh_tw": "Maël : 我們想發布理想中的自己。",
+          "speaker": "Maël"
+        },
+        {
+          "fr": "Camille Tassel : Pourquoi ?",
+          "en": "Camille Tassel : Why?",
+          "zh_tw": "Camille Tassel : 為什麼？",
+          "speaker": "Camille Tassel"
+        },
+        {
+          "fr": "Maël : Pour essayer de se montrer au mieux et d’être parfait aux yeux de tout le monde. Et du coup, là on joue un rôle.",
+          "en": "Maël : To try to show ourselves in the best possible light and be perfect in everyone's eyes. And so we're playing a role.",
+          "zh_tw": "Maël : 為在他人眼中展現最佳形象，我們扮演某種角色。",
+          "speaker": "Maël"
+        },
+        {
+          "fr": "Camille Tassel : Et c’est peut-être justement un moi idéal que t’es pas encore mais que t’aimerais peut-être devenir.",
+          "en": "Camille Tassel : And perhaps it's precisely an ideal self that you aren't yet but that you might like to become.",
+          "zh_tw": "Camille Tassel : 也可能是你尚未成為、卻想成為的理想自我。",
+          "speaker": "Camille Tassel"
+        },
+        {
+          "fr": "Maël : C’est possible.",
+          "en": "Maël : That's possible.",
+          "zh_tw": "Maël : 有可能。",
+          "speaker": "Maël"
+        },
+        {
+          "fr": "Camille Tassel : Ça me fait penser à Nietzsche, qui reprenait cette phrase de l’identité, que je trouve sublime. Il dit, grâce à Pindare, en fait « Deviens qui tu es ! ». Ce qui veut dire, que grâce à l’idéal que tu postes sur les réseaux sociaux, peut-être que ça peut te permettre de devenir qui tu es déjà. (France Info, 07/06/2021)",
+          "en": "Camille Tassel : That reminds me of Nietzsche, who took up this phrase about identity that I find sublime. Drawing on Pindar, he actually says, “Become who you are!” Which means that through the ideal you post on social media, perhaps it can enable you to become who you already are. (France Info, 7 June 2021)",
+          "zh_tw": "Camille Tassel : 主持人引用尼采借自品達的「成為你自己」，提出網路理想形象也可能促進真實自我的實現。",
+          "speaker": "Camille Tassel"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread"
+    },
+    {
+      "id": "b1-u11-d",
+      "document_label": "D",
+      "title_fr": "Un portrait haut en couleur",
+      "type": "video_transcript",
+      "segments": [
+        {
+          "fr": "Bonjour, je m’appelle Sacha Floch Poliakoff et je suis venue vous parler de mon travail. Bienvenue dans cet atelier improvisé qui ressemble beaucoup à ma maison. Il y a cette table à tréteaux, avec ses pots à crayons et à pinceaux. Ces piles de livres qui pour moi sont comme un château fort qui veille sur moi, qui me protège. Et voilà, et je vous ai fait un pêle-mêle de toutes les choses que j’ai pu faire, ces deux dernières années. Donc, il y a un jeu de cartes auquel je tiens beaucoup. Et ça raconte un petit peu... ce sont mes origines, ce sont beaucoup de symboles qui se répètent. Je travaille surtout à la main, j’ai besoin d’utiliser du papier et de jouer avec les couleurs, parfois, les couleurs deviennent presque que des tâches. (...) Et le projet de cette année, ça a été de faire l’aide à la visite et affiche du musée d’Art moderne de Fontevraud qui va bientôt ouvrir. Donc voilà, c’est une sélection d’œuvres du musée et toujours des choses très colorées qui contrastent avec justement ce trait en noir et blanc un peu plus brut, un peu plus dur. Donc, il y a toute cette partie « illustration » qui est essentielle à mes yeux et qui est toute une partie de ma vie et c’est toujours des belles aventures qui viennent par la suite enrichir mon travail de peinture, qui lui est beaucoup moins discipliné. Il y a des choses inattendues, des coïncidences qui peuvent se révéler assez émouvantes. Et voilà pour que vous puissiez comprendre un petit peu mieux, je vous ai apporté un triptyque. Alors voilà le fameux triptyque. (...) Le point de départ, c’est de retravailler l’image comme je pourrais le faire sous forme de collage. Donc, j’accumule des images de toutes sortes. Je les retravaille, je les combine pour créer une scène que je rêve de voir. Donc pour ce cavalier, c’est cette même façon de faire, une accumulation de plusieurs images. Et ce genre de tableau, c’est souvent un prétexte pour raconter des histoires et pour rappeler de manière plus ou moins subtile mes origines. (...) Donc le dernier tableau, c’est cette toile abstraite, ces taches de couleurs. Malgré le contraste entre l’abstrait et le figuratif, c’est justement par l’harmonie des couleurs et la composition que je fais en sorte que cet ensemble de toiles devienne un tout. Et ce tableau- là précisément, je me suis rendu compte qu’il s’agissait d’un autoportrait. (...) Je pense que derrière toute œuvre de toute sorte, que l’on dit esthétique ou jolie, généralement il y a une gravité derrière et c’est quelque chose qui m’importe et qui fait partie de moi. Merci infiniment de m’avoir écoutée et j’espère à bientôt. Canal Plus, 03/03/2021",
+          "en": "Hello, my name is Sacha Floch Poliakoff, and I've come to tell you about my work. Welcome to this improvised studio, which looks a lot like my home. There's this trestle table with its pots of pencils and brushes. These piles of books that for me are like a fortress watching over me and protecting me. And I've made you a collection of all the things I've been able to do over the last two years. So there's a pack of cards that's very dear to me. It tells a little story... it's about my origins, about many recurring symbols. I mainly work by hand; I need to use paper and play with colors. Sometimes the colors become almost just patches. (...) And this year's project was to make the visitor guide and poster for the Museum of Modern Art in Fontevraud, which will soon open. So it's a selection of works from the museum, always very colorful things contrasting with a slightly rawer, harsher black-and-white line. So there's this whole illustration side, which is essential in my eyes and a whole part of my life, and it's always beautiful adventures that subsequently enrich my painting, which is much less disciplined. There are unexpected things, coincidences that can turn out to be quite moving. And so that you can understand a little better, I've brought a triptych. Here is the famous triptych. (...) The starting point is to rework the image as I might do in the form of a collage. So I accumulate all kinds of images. I rework them, combine them to create a scene I dream of seeing. For this horseman, it's the same approach, an accumulation of several images. And this type of painting is often an excuse to tell stories and to recall my origins in a more or less subtle way. (...) So the last painting is this abstract canvas, these patches of color. Despite the contrast between abstract and figurative art, it's precisely through the harmony of colors and composition that I make this group of canvases become a whole. And with this painting in particular, I realized it was a self-portrait. (...) I think that behind any kind of work that we call aesthetic or pretty, generally there's a seriousness behind it, and it's something that matters to me and is part of me. Thank you so much for listening, and I hope to see you soon. (Canal Plus, 3 March 2021)",
+          "zh_tw": "藝術家介紹工作室、手工插畫、與美術館合作及繪畫創作。她將不同圖像拼貼重組、透過色彩統一具象與抽象作品，探索文化根源與自我肖像，並認為美麗作品背後往往也有深刻沉重的意義。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread"
+    },
+    {
+      "id": "b1-u11-e",
+      "document_label": "E",
+      "title_fr": "Le pouvoir de « faire rire »",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Humoriste, acteur et producteur, Jamel Debbouze, né en France de parents marocains, est devenu, depuis les années 1990, le plus connu des stand-upeurs français et un visage attachant du cinéma. Grâce au Jamel Comedy Club, à Paris, il a ouvert la scène à des jeunes de banlieue et fait émerger une nouvelle génération d’humoristes.",
+          "en": "Comedian, actor and producer Jamel Debbouze, born in France to Moroccan parents, has become since the 1990s the best-known French stand-up comedian and a popular face in cinema. Through the Jamel Comedy Club in Paris he opened the stage to young people from the suburbs and helped a new generation of comedians emerge.",
+          "zh_tw": "介紹喜劇演員與其扶植年輕演員的工作。"
+        },
+        {
+          "fr": "Journaliste : D’où vient cette tchatche, qui vous a permis d’être fait pour l’impro ?",
+          "en": "Journaliste : Where does this gift of the gab, which made you suited to improvisation, come from?",
+          "zh_tw": "Journaliste : 詢問善於口語表達的來源。",
+          "speaker": "Journaliste"
+        },
+        {
+          "fr": "Jamel Debbouze : De mon grand-père, commerçant à Barbès. Là-bas, normalement, c’était impossible de faire des bénéfices avec une épicerie. Malgré tout, il a ouvert une deuxième épicerie ! Pourquoi ça a marché ? Parce qu’il faisait rire et avait un mot pour tout le monde. Faire rire les gens, c’est le meilleur moyen de communication. Quelqu’un de drôle, tu as envie de rester avec lui et tu n’as plus le même jugement sur lui. Dans son commerce, mon grand-père était en spectacle permanent. C’est le premier comédien que j’ai connu.",
+          "en": "Jamel Debbouze : From my grandfather, a shopkeeper in Barbès. Normally it was impossible to make a profit with a grocery shop there. Nevertheless, he opened a second one! Why did it work? Because he made people laugh and had a word for everyone. Making people laugh is the best means of communication. You want to stay with someone funny, and you no longer judge them the same way. In his shop my grandfather was constantly performing. He was the first comedian I knew.",
+          "zh_tw": "Jamel Debbouze : 祖父以幽默與人建立連結，成為他的榜樣。",
+          "speaker": "Jamel Debbouze"
+        },
+        {
+          "fr": "Journaliste : Depuis sa création, le Jamel Comedy Club a été un tremplin pour plusieurs artistes...",
+          "en": "Journaliste : Since its creation, the Jamel Comedy Club has been a springboard for several artists…",
+          "zh_tw": "Journaliste : 詢問喜劇俱樂部的影響。",
+          "speaker": "Journaliste"
+        },
+        {
+          "fr": "Jamel Debbouze : Cela a été une caisse de résonance pour des jeunes qui n’avaient jamais eu l’occasion de s’exprimer jusqu’alors. Comme pour le hip-hop, le stand-up est un mouvement qui a émergé d’en bas et s’est propagé. Désormais, on voit des artistes issus de tous les milieux sociaux dans le stand-up. C’est une manière de s’exprimer librement et de manière désordonnée, sans être jugé. C’est ta différence qui est applaudie sur scène.",
+          "en": "Jamel Debbouze : It served as a sounding board for young people who had never previously had the opportunity to express themselves. Like hip-hop, stand-up is a movement that emerged from the grassroots and spread. Now we see artists from all social backgrounds in stand-up. It is a way of expressing yourself freely and messily, without being judged. On stage it is your difference that is applauded.",
+          "zh_tw": "Jamel Debbouze : 喜劇舞台讓不同背景者自由表達，差異反而受到肯定。",
+          "speaker": "Jamel Debbouze"
+        },
+        {
+          "fr": "Journaliste : Vous ne cessez, depuis plusieurs années, de défendre l’improvisation théâtrale et de réclamer qu’elle soit développée dans les établissements scolaires. Pourquoi ?",
+          "en": "Journaliste : For several years you have continually defended theatrical improvisation and called for it to be developed in schools. Why?",
+          "zh_tw": "Journaliste : 為何主張在學校推廣即興劇？",
+          "speaker": "Journaliste"
+        },
+        {
+          "fr": "Jamel Debbouze : Si on donnait à nos gamins de banlieue ces deux outils que m’a donnés l’impro – s’exprimer et être dans l’écoute active – on les tirerait d’affaire. Je dis aux responsables politiques : prenez la mesure de ce qu’est l’impro. C’est un outil à mettre à la disposition de nos enfants pour qu’ils se sentent mieux à l’intérieur d’eux-mêmes.",
+          "en": "Jamel Debbouze : If we gave our kids from the suburbs the two tools improvisation gave me – expressing oneself and listening actively – we would help them out of difficulty. I tell politicians: appreciate the importance of improvisation. It is a tool we should make available to our children so that they feel better within themselves.",
+          "zh_tw": "Jamel Debbouze : 即興劇能培養表達與積極傾聽，進而增強自我認同。",
+          "speaker": "Jamel Debbouze"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "main_text_translated",
+      "text_status": "speaker_labels_added_from_interview_context"
+    },
+    {
+      "id": "b1-u11-f",
+      "document_label": "F",
+      "title_fr": "Mission : confiance en soi",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Marie-Ève Danis : C’est parti ! Tu es hypnotisée, tu es hypnotisée... Tu ne vois que ma main. Tu suis ma main.",
+          "en": "Marie-Ève Danis : Here we go! You're hypnotized, you're hypnotized... You can only see my hand. You follow my hand.",
+          "zh_tw": "Marie-Ève Danis : 即興練習開始：你被催眠了，只能看著並跟隨我的手。",
+          "speaker": "Marie-Ève Danis"
+        },
+        {
+          "fr": "La journaliste : Ils sont onze hommes et femmes à la recherche d’un emploi, depuis quelques mois ou plusieurs années.",
+          "en": "La journaliste : They are eleven men and women who have been looking for work for a few months or several years.",
+          "zh_tw": "La journaliste : 十一位求職者已找工作數月到數年。",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "Marie-Ève Danis : Oh ! Super ! C’est bien !",
+          "en": "Marie-Ève Danis : Oh! Great! That's good!",
+          "zh_tw": "Marie-Ève Danis : 很好，太棒了！",
+          "speaker": "Marie-Ève Danis"
+        },
+        {
+          "fr": "La journaliste : Tous se sont inscrits à une formation créée par le Festival des arts burlesques, en partenariat avec Pôle Emploi. Au programme cette semaine, de l’impro avec une comédienne de la LISA, la ligue d’improvisation stéphanoise.",
+          "en": "La journaliste : They all enrolled in a training course created by the Festival des arts burlesques in partnership with Pôle Emploi. On this week's program, improvisation with an actress from LISA, the Saint-Étienne improvisation league.",
+          "zh_tw": "La journaliste : 藝術節與就業機構合辦課程，本週由即興劇演員帶領練習。",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "Marie-Ève Danis : Franchement à plusieurs reprises, vous étiez tous très beaux ! C’est vachement beau ! L’objectif c’est d’avoir plus confiance en soi, d’être fier de son image et de réussir à se vendre entre guillemets parce qu’on est quand même dans le cadre de Pôle Emploi. Du coup, à la fin, c’est trouver, réussir à avoir des entretiens et se comporter aussi correctement et être à l’aise quoi.",
+          "en": "Marie-Ève Danis : Honestly, on several occasions, you were all very beautiful! It's really beautiful! The goal is to have more self-confidence, be proud of your image and succeed in selling yourself, in quotation marks, because we're still within the framework of Pôle Emploi. So in the end it's about finding work, getting interviews, behaving appropriately and being comfortable, you know.",
+          "zh_tw": "Marie-Ève Danis : 目標是建立自信、接納形象，並能在求職面試中適當且自在地展現自己。",
+          "speaker": "Marie-Ève Danis"
+        },
+        {
+          "fr": "La journaliste : Durant un mois, les stagiaires ont participé à différents ateliers pour découvrir le théâtre, le design, la photo ou encore le cinéma avec la réalisation de courts métrages. Cette semaine, place à l’improvisation donc ! Avec une originalité, des employeurs se sont glissés parmi eux.",
+          "en": "La journaliste : For a month, the trainees took part in different workshops to discover theatre, design, photography and cinema by making short films. This week, it's time for improvisation! With an unusual twist: employers have slipped in among them.",
+          "zh_tw": "La journaliste : 學員參與一個月的藝術工作坊，這週即興課也讓雇主加入。",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "Farid Bouabdellah : Je pense qu’il faut aussi casser l’image de l’un et de l’autre en fait. Parce qu’on a tous des images du demandeur d’emploi, des images du chef d’entreprise. Et comme j’essaie de le dire depuis des années, c’est des hommes et des femmes avant tout !",
+          "en": "Farid Bouabdellah : I think we also have to break down the images we have of one another, actually. Because we all have images of job seekers and company directors. And as I've been trying to say for years, they're first and foremost men and women!",
+          "zh_tw": "Farid Bouabdellah : 打破求職者與企業主的刻板印象，雙方首先都是人。",
+          "speaker": "Farid Bouabdellah"
+        },
+        {
+          "fr": "La journaliste : Cette opération est une première et les résultats sont déjà concluants !",
+          "en": "La journaliste : This operation is a first, and the results are already convincing!",
+          "zh_tw": "La journaliste : 首次舉辦便已有令人信服的成果。",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "Marie Jarles : Comme je suis une personne timide, eh bien je me suis dit (que) je voulais sortir de ma timidité et essayer de nouvelles choses.",
+          "en": "Marie Jarles : Since I'm a shy person, I told myself I wanted to overcome my shyness and try new things.",
+          "zh_tw": "Marie Jarles : 她想克服害羞並嘗試新事物。",
+          "speaker": "Marie Jarles"
+        },
+        {
+          "fr": "La journaliste : Et ça marche ?",
+          "en": "La journaliste : And is it working?",
+          "zh_tw": "La journaliste : 有效果嗎？",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "Marie Jarles : Oui !",
+          "en": "Marie Jarles : Yes!",
+          "zh_tw": "Marie Jarles : 有！",
+          "speaker": "Marie Jarles"
+        },
+        {
+          "fr": "Soilha Ahmed : Je crois que je me suis améliorée à parler avec des gens que je (ne) connais pas. Parce que je n’osais pas poser des questions à des gens. Je restais réservée, sur moi. (...)",
+          "en": "Soilha Ahmed : I think I've improved at talking to people I don't know. Because I didn't dare ask people questions. I stayed reserved, kept to myself. (...)",
+          "zh_tw": "Soilha Ahmed : 她更敢與陌生人交談、提問，不再過度拘謹。",
+          "speaker": "Soilha Ahmed"
+        },
+        {
+          "fr": "La journaliste : Les résultats de leurs travaux seront restitués le 21 février au Théâtre de la Grille Verte à Saint-Étienne. En attendant, chacun a déjà gagné l’essentiel : la confiance et l’estime de soi. (France 3 Loire, février 2020)",
+          "en": "La journaliste : The results of their work will be presented on February 21 at the Théâtre de la Grille Verte in Saint-Étienne. In the meantime, everyone has already gained the essential thing: self-confidence and self-esteem. (France 3 Loire, February 2020)",
+          "zh_tw": "La journaliste : 成果將公開呈現，而學員已獲得重要的自信與自尊。",
+          "speaker": "La journaliste"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread"
+    },
+    {
+      "id": "b1-u11-g",
+      "document_label": "G",
+      "title_fr": "Une popularité bien réelle",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Léna Mahfouf, mieux connue sous le pseudonyme Léna Situations, connaît un succès retentissant avec son livre Toujours plus, + = + au point de1 dépasser les romanciers français Marc Levy et Guillaume Musso, habitués des best- sellers. La star française des réseaux sociaux arrive en tête des ventes de livres avec son guide pour les jeunes de sa génération. L’influenceuse décrit son ouvrage comme étant un « guide de développement personnel, spécial jeunes pour dire non à la déprime, la morosité et la spirale du négatif. » La jeune femme est suivie par des millions de jeunes sur YouTube, Instagram et TikTok. Elle fait partie des influenceuses françaises les plus suivies. Sur ses réseaux, Léna Situations tient un « vlog », sorte de journal de bord quotidien en vidéo, où elle raconte sa vie. Elle partage ses bons plans mode, beauté, voyage. Le ton est naturel, les vidéos sont courtes, le montage est simple mais efficace. Très vite, ses vidéos séduisent les jeunes et la jeune femme fait un carton plein ! La youtubeuse publie aussi régulièrement du contenu engagé : Léna Situations se positionne par exemple contre le harcèlement scolaire mais aussi contre les discriminations en tout genre. La jeune femme a en effet souffert de harcèlement scolaire au collège, sa belle chevelure bouclée était le sujet de nombreuses moqueries. Depuis lors, la jeune femme est passée au-dessus de son complexe et est devenue une véritable adepte du développement personnel. Elle a décidé de s’accepter telle qu’elle est et son message est d’encourager les plus jeunes à faire de même.",
+          "en": "Léna Mahfouf, better known by the pseudonym Léna Situations, has enjoyed tremendous success with her book Toujours plus, + = +, to the point of overtaking French novelists Marc Levy and Guillaume Musso, who are accustomed to bestsellers. The French social media star tops book sales with her guide for young people of her generation. The influencer describes her book as a personal development guide especially for young people to say no to low mood, gloom and the negative spiral. Millions of young people follow her on YouTube, Instagram and TikTok. She is one of the most-followed French influencers. On her social media, Léna Situations keeps a vlog, a kind of daily video diary in which she tells the story of her life. She shares her fashion, beauty and travel tips. The tone is natural, the videos are short, the editing is simple but effective. Her videos quickly appeal to young people and she is a huge hit. The YouTuber also regularly publishes socially engaged content: for example, she takes a stand against bullying in schools and all kinds of discrimination. She herself suffered bullying in middle school, when her beautiful curly hair was the subject of much mockery. Since then she has overcome her insecurity and become a true advocate of personal development. She decided to accept herself as she is and her message is to encourage younger people to do the same.",
+          "zh_tw": "網紅透過日常影音分享生活與自我成長，並出版面向年輕族群的書。 以自身遭霸凌的經驗倡議接納自己及反歧視。faire un carton＝大獲成功。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread"
+    },
+    {
+      "id": "b1-u11-h",
+      "document_label": "H",
+      "title_fr": "Des livres peuvent-ils changer notre vie ?",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Ali Rebeihi : Bonjour à tous, soyez les bienvenus. Et pour cet été, je vous propose de feuilleter quelques bons livres bienfaisants en psychologie, psychanalyse et développement personnel, des ouvrages qui deviendront peut-être des boussoles pour mieux vous comprendre, des GPS existentiels qui permettent de se retrouver dans l’océan sans phare ni balise qui caractérise bien souvent notre époque. Des livres qui deviendront peut-être des amis fidèles en cas de gros temps dans votre vie. (...) Mes complices, cet après-midi, Marie-Laure Zonszain et Christophe André. Bienvenue dans « Grand bien vous fasse ! La vie quotidienne mode d’emploi ».",
+          "en": "Ali Rebeihi : Hello everyone, welcome. And this summer, I suggest leafing through some good, beneficial books on psychology, psychoanalysis and personal development, works that might become compasses to help you understand yourself better, existential GPS devices that help you find your way in the ocean without lighthouse or marker that so often characterizes our times. Books that might become faithful friends in stormy weather in your life. (...) My companions this afternoon, Marie-Laure Zonszain and Christophe André. Welcome to Grand bien vous fasse! La vie quotidienne mode d'emploi.",
+          "zh_tw": "Ali Rebeihi : 節目推薦心理學、精神分析及個人成長書籍，比喻為生命迷航時的指南針與風雨中的朋友。",
+          "speaker": "Ali Rebeihi"
+        },
+        {
+          "fr": "Jingle : France Inter, Ali Rebeihi, « Grand bien vous fasse ! » (...)",
+          "en": "Jingle : France Inter, Ali Rebeihi, Grand bien vous fasse! (...)",
+          "zh_tw": "Jingle : 節目台呼。",
+          "speaker": "Jingle"
+        },
+        {
+          "fr": "Ali Rebeihi : Christophe André, quelle est votre ambition secrète quand vous publiez un livre de psychologie grand public ?",
+          "en": "Ali Rebeihi : Christophe André, what is your secret ambition when you publish a psychology book for the general public?",
+          "zh_tw": "Ali Rebeihi : 出版大眾心理學著作時，你內心的目標是什麼？",
+          "speaker": "Ali Rebeihi"
+        },
+        {
+          "fr": "Christophe André : Bah, c’est d’aider les lectrices et les lecteurs évidemment, c’est d’apporter une aide à des personnes qui sont souvent isolées, qui sont dans l’embarras par rapport à leurs difficultés, qui ont l’impression qu’elles ne concernent qu’elles, qui souvent découvrent dans les livres que ça concerne en fait les humains en général. C’est de rassurer, c’est de montrer la voie des efforts possibles à entreprendre quand on se sentira prêt. (...)",
+          "en": "Christophe André : Well, it's obviously to help readers, to bring help to people who are often isolated, who are at a loss about their difficulties, who feel those difficulties only concern them, and who often discover in books that they actually concern human beings in general. It's to reassure them, to show them the way toward possible efforts to undertake when they feel ready. (...)",
+          "zh_tw": "Christophe André : 讓孤立或困惑的讀者知道困難並非只有自己遇到，給予安心感及可行努力方向。",
+          "speaker": "Christophe André"
+        },
+        {
+          "fr": "Pascale Senk : Moi, je dirais que pour tout livre, ce qui importe, c’est l’auteur. C’est-à-dire, il faut qu’il y ait un auteur. Un bon livre de psychologie, un bon livre de développement personnel, c’est un livre dans lequel vous sentez qu’il y a une pensée...",
+          "en": "Pascale Senk : I'd say that for any book, what matters is the author. That is, there needs to be an author. A good psychology book, a good personal development book, is a book where you feel there's a way of thinking...",
+          "zh_tw": "Pascale Senk : 重要的是作者具有獨特思想，而非只有制式建議。",
+          "speaker": "Pascale Senk"
+        },
+        {
+          "fr": "Jean-François Marmion : Eh oui !",
+          "en": "Jean-François Marmion : Indeed!",
+          "zh_tw": "Jean-François Marmion : 確實！",
+          "speaker": "Jean-François Marmion"
+        },
+        {
+          "fr": "Pascale Senk : ... unique.",
+          "en": "Pascale Senk : ...that's unique.",
+          "zh_tw": "Pascale Senk : ……獨特的。",
+          "speaker": "Pascale Senk"
+        },
+        {
+          "fr": "Jean-François Marmion : Une voix !",
+          "en": "Jean-François Marmion : A voice!",
+          "zh_tw": "Jean-François Marmion : 一個獨特的聲音！",
+          "speaker": "Jean-François Marmion"
+        },
+        {
+          "fr": "Pascale Senk : Une manière de la transmettre. Et c’est pour ça que je dis souvent aux gens qui s’intéressent au développement personnel : allez vers les bouquins fondateurs ! (...)",
+          "en": "Pascale Senk : A way of conveying it. And that's why I often tell people interested in personal development: go to the foundational books! (...)",
+          "zh_tw": "Pascale Senk : 作者有傳達思想的方式，建議閱讀奠基性的經典著作。",
+          "speaker": "Pascale Senk"
+        },
+        {
+          "fr": "Ali Rebeihi : Question de Marie-Laure Zonszain, de Femme Actuelle à nos invités, Pascale Senk, Christilla Pellé-Douël et Jean- François Marmion.",
+          "en": "Ali Rebeihi : A question from Marie-Laure Zonszain of Femme Actuelle to our guests Pascale Senk, Christilla Pellé-Douël and Jean-François Marmion.",
+          "zh_tw": "Ali Rebeihi : 主持人引介下一個提問。",
+          "speaker": "Ali Rebeihi"
+        },
+        {
+          "fr": "Marie-Laure Zonszain : Oui, je me suis amusée avant de venir à taper sur un célèbre site de vente à distance qui commence par un « A » : « livre de développement personnel ». Eh bien, 50 000 réponses, mes chers amis ! Eh bien comment je me débrouille avec tout ça ? Sans parler des rayonnages dans les magasins. Vous disiez Pascale qu’il fallait commencer par des auteurs fondateurs. Christophe, vous étiez un petit peu plus souple, en disant « après tout tant que ça fait du bien, allez-y » ! Je fais quoi moi là- dessus ?",
+          "en": "Marie-Laure Zonszain : Yes, before coming I amused myself by typing “personal development book” into a well-known online retailer whose name begins with an A. Well, fifty thousand results, my dear friends! How do I manage with all of that? Not to mention the shelves in stores. Pascale, you said we should start with foundational authors. Christophe, you were a little more flexible, saying, “After all, as long as it does you good, go ahead!” What should I do about that?",
+          "zh_tw": "Marie-Laure Zonszain : 搜尋個人成長書得到五萬筆結果，面對海量書籍，該依經典作者還是實用效果挑選？",
+          "speaker": "Marie-Laure Zonszain"
+        },
+        {
+          "fr": "Pascale Senk : Eh bien moi, je partirais...",
+          "en": "Pascale Senk : Well, I would start with...",
+          "zh_tw": "Pascale Senk : 我會從……開始。",
+          "speaker": "Pascale Senk"
+        },
+        {
+          "fr": "Ali Rebeihi : Pascale Senk.",
+          "en": "Ali Rebeihi : Pascale Senk.",
+          "zh_tw": "Ali Rebeihi : 請 Pascale Senk 回答。",
+          "speaker": "Ali Rebeihi"
+        },
+        {
+          "fr": "Pascale Senk : Autant être pragmatique, ne soyons pas hypocrites, on va partir de sa problématique. C’est-à-dire, vous avez des problèmes au boulot, eh bien vous choisissez un livre qui traite de s’épanouir au travail. Vous avez un problème de couple, vous choisissez des livres autour du couple. Il faut partir de sa demande. Et puis, c’est souvent une porte d’entrée et après on se rend compte, si le bouquin est bon, qu’il vous propose une transformation globale. (France Inter, 23/07/2021)",
+          "en": "Pascale Senk : Let's be pragmatic, let's not be hypocritical: we'll start with our particular problem. In other words, if you have problems at work, choose a book about thriving at work. If you have a relationship problem, choose books about relationships. You have to start from what you're looking for. And then it's often a gateway, and afterward you realize, if the book is good, that it offers you a broader transformation. (France Inter, 23 July 2021)",
+          "zh_tw": "Pascale Senk : 務實地從自身需求出發選書，例如工作或感情問題；好書可能進一步引發整體轉變。",
+          "speaker": "Pascale Senk"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread"
+    },
+    {
+      "id": "b1-u11-i",
+      "document_label": "I",
+      "title_fr": "Le Parfum du bonheur",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Pauline a rompu avec son mari. Toujours amoureuse, elle reste en contact avec lui. Tous les deux échangent des souvenirs sur les moments importants de leur relation. 20 septembre 2012 Je suis arrivé juste à temps. Tu étais allongée sur la table d’examen quand je t’ai rejointe dans la pièce. Tu m’as lancé un regard noir. Je t’ai dit que je n’avais pas vu l’heure à cause du boulot. Le radiologue m’a demandé de m’asseoir et il a appliqué le gel sur ton ventre. Il a fait glisser l’appareil et le spectacle a commencé. (...) Tu as pris ma main, je sentais ton cœur battre dans tes doigts. Ton regard n’était plus noir. On avait déjà vécu ça, mais, cette fois, il y avait un truc en plus : on savait. On savait quel ouragan d’amour allait nous engloutir, quelle joie intense on allait ressentir en la voyant pour la première fois, on savait qu’on aurait le cœur gonflé en la regardant dormir, des fous rires à chacune de ses grimaces, on savait ce sentiment d’avoir une raison de vivre. Le radiologue a éteint l’écran et nous a dit qu’elle ne devrait plus tarder à arriver. Il nous a demandé si on avait choisi son prénom. On avait choisi son doudou* (...) qu’on avait acheté en triple, ses bodys, les couleurs de sa chambre, son lit, son savon, ses chaussons, ses robes, son mobile, et son prénom. J’ai répondu qu’elle s’appelait Ambre.",
+          "en": "Pauline has separated from her husband. Still in love, she stays in contact with him. The two exchange memories of important moments in their relationship. 20 September 2012. I arrived just in time. You were lying on the examination table when I joined you in the room. You gave me a dark look. I told you I had lost track of time because of work. The radiologist asked me to sit down and applied gel to your belly. He slid the device and the show began. (…) You took my hand; I could feel your heart beating in your fingers. Your look was no longer dark. We had already experienced this, but this time there was something more: we knew. We knew what hurricane of love would overwhelm us, what intense joy we would feel seeing her for the first time, we knew our hearts would swell watching her sleep, that we would burst out laughing at each of her funny faces; we knew that feeling of having a reason to live. The radiologist turned off the screen and told us she should be arriving very soon. He asked whether we had chosen her name. We had chosen her comfort toy (…) which we had bought in triplicate, her bodysuits, the colours of her room, her bed, her soap, her slippers, her dresses, her mobile and her name. I replied that her name was Ambre.",
+          "zh_tw": "男方回憶兩人產檢時的情景，文中運用過去敘事與未來的過去式（allait＋不定詞）。 回憶即將出生的女兒；間接引語中 avait choisi 表示在詢問前已決定。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread"
+    },
+    {
+      "id": "b1-u11-j",
+      "document_label": "J",
+      "title_fr": "Le secret ? Savoir être à l’écoute !",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Noam : Salut Owen, tu as l’air d’avoir le sourire, ça fait plaisir !",
+          "en": "Noam : Hi Owen, you look like you've got a smile on your face. It's nice to see!",
+          "zh_tw": "Noam : 嗨，看起來你心情不錯，真好！",
+          "speaker": "Noam"
+        },
+        {
+          "fr": "Owen : Merci ! Je reviens d’une conférence animée par un psychologue que je lis beaucoup en ce moment. C’était passionnant !",
+          "en": "Owen : Thanks! I've just come back from a talk given by a psychologist I've been reading a lot lately. It was fascinating!",
+          "zh_tw": "Owen : 剛聽完近期常閱讀的心理學家講座，很精彩。",
+          "speaker": "Owen"
+        },
+        {
+          "fr": "Noam : Ah oui, tu m’avais expliqué que ces lectures t’apportaient beaucoup. Tu avais encore des choses à apprendre ?",
+          "en": "Noam : Oh yes, you'd explained to me that those readings were giving you a lot. Did you still have things to learn?",
+          "zh_tw": "Noam : 你之前說那些書對你很有幫助，還有新東西可以學嗎？",
+          "speaker": "Noam"
+        },
+        {
+          "fr": "Owen : Oui, bien sûr ! Pendant la conférence, il nous a rappelé qu’il fallait vraiment être à l’écoute de soi et des autres.",
+          "en": "Owen : Yes, of course! During the talk, he reminded us that we really had to listen to ourselves and others.",
+          "zh_tw": "Owen : 講座提醒我們要傾聽自己與他人。",
+          "speaker": "Owen"
+        },
+        {
+          "fr": "Noam : Je suis bien d’accord avec ce conseil ! Par contre, ça me paraît être surtout du bon sens, non ? A-t-on besoin d’aller à une conférence pour ça ?",
+          "en": "Noam : I definitely agree with that advice! On the other hand, that seems mostly common sense to me, doesn't it? Do we need to go to a talk for that?",
+          "zh_tw": "Noam : 認同建議，但覺得這只是常識，何須參加講座？",
+          "speaker": "Noam"
+        },
+        {
+          "fr": "Owen : On peut tout à fait comprendre cela grâce à ses réflexions personnelles. Mais parfois, c’est préférable de l’entendre. Et puis, ce genre d’événements, ce sont aussi des opportunités d’échanges et de rencontres.",
+          "en": "Owen : You can certainly understand it through personal reflection. But sometimes it's preferable to hear it. And these kinds of events are also opportunities for exchanges and meeting people.",
+          "zh_tw": "Owen : 可以自己思考，但親耳聽見有時更有效，也能交流認識新朋友。",
+          "speaker": "Owen"
+        },
+        {
+          "fr": "Noam : Mais de quoi peux-tu bien parler avec des inconnus ?",
+          "en": "Noam : But what on earth can you talk about with strangers?",
+          "zh_tw": "Noam : 跟陌生人有什麼好聊的？",
+          "speaker": "Noam"
+        },
+        {
+          "fr": "Owen : Le plus souvent on échange des banalités... mais on peut aussi faire de belles rencontres. Par exemple, cette personne qui voulait savoir comment j’avais découvert cet auteur et ce que je préférais dans ces conférences. Eh bien, elle m’a promis qu’on continuerait bientôt notre discussion autour d’un café. Tu vois, c’est top !",
+          "en": "Owen : Most of the time we exchange small talk... but we can also meet wonderful people. For example, there was this person who wanted to know how I'd discovered this author and what I liked most about his talks. Well, she promised we'd soon continue our discussion over coffee. You see, it's great!",
+          "zh_tw": "Owen : 有時只是閒聊，也可能透過共同興趣認識新朋友、相約喝咖啡繼續聊。",
+          "speaker": "Owen"
+        },
+        {
+          "fr": "Noam : Je comprends mieux ton enthousiasme !",
+          "en": "Noam : I understand your enthusiasm better now!",
+          "zh_tw": "Noam : 現在更能理解你為何這麼興奮了。",
+          "speaker": "Noam"
+        },
+        {
+          "fr": "Owen : Et toi Noam, comment vas-tu en ce moment ? Raconte !",
+          "en": "Owen : And you, Noam, how are you doing at the moment? Tell me!",
+          "zh_tw": "Owen : 你最近如何？說說看！",
+          "speaker": "Owen"
+        },
+        {
+          "fr": "Noam : Comme tu sais, j’ai eu des jours meilleurs... En t’écoutant, je me demande si je ne devrais pas aller à une conférence à mon tour ?",
+          "en": "Noam : As you know, I've had better days... Listening to you, I wonder whether I should go to a talk myself?",
+          "zh_tw": "Noam : 近來狀況不太好，聽你說後想自己也去聽講座。",
+          "speaker": "Noam"
+        },
+        {
+          "fr": "Owen : Tu ne devrais peut-être pas commencer par ça. D’expérience, tu devrais plutôt prendre du temps pour toi, puis faire quelques lectures pour trouver un auteur qui te convient bien. Surtout, ne te précipite pas ! On dîne ensemble pour en discuter ?",
+          "en": "Owen : Maybe you shouldn't start with that. From experience, you should instead take time for yourself, then do some reading to find an author who suits you. Above all, don't rush! Shall we have dinner together to talk about it?",
+          "zh_tw": "Owen : 建議先給自己時間，透過閱讀找合適作者，不要急著行動；可以一起吃飯聊聊。",
+          "speaker": "Owen"
+        },
+        {
+          "fr": "Noam : Avec plaisir ! Et tu aurais des livres à me recommander ?",
+          "en": "Noam : I'd love to! And would you have any books to recommend to me?",
+          "zh_tw": "Noam : 很樂意！有推薦書籍嗎？",
+          "speaker": "Noam"
+        },
+        {
+          "fr": "Owen : Bien sûr ! Et après, si vraiment ça te fait du bien et que tu veux en savoir plus, j’ai entendu dire qu’une nouvelle conférence aurait lieu dans trois mois. Pourquoi pas y aller tous les deux ?",
+          "en": "Owen : Of course! And afterward, if it really does you good and you want to learn more, I've heard that another talk will take place in three months. Why don't we go together?",
+          "zh_tw": "Owen : 如果閱讀有幫助且想了解更多，三個月後可一起參加新講座。",
+          "speaker": "Owen"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread"
+    },
+    {
+      "id": "b1-u11-k",
+      "document_label": "K",
+      "title_fr": "Le journal autrement !",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Live Magazine est né sur la scène d’un théâtre, un soir de printemps, à Paris. L’idée était de tenter une petite expérience éphémère « 99 % vraie », une bande d’amis journalistes qui racontent avec beaucoup de trac ce qu’ils ne pouvaient pas raconter ailleurs, créant ainsi un journal d’un soir. Et ça a marché ! Bruxelles, Genève, Milan, Londres, Amsterdam... Salles magnifiques, public conquis, guichets fermés.",
+          "en": "Live Magazine was born on a theatre stage one spring evening in Paris. The idea was to try a small, fleeting experiment that was “99% true”: a group of journalist friends, with great stage fright, telling stories they could not tell elsewhere, thus creating a newspaper for one evening. And it worked! Brussels, Geneva, Milan, London, Amsterdam… Magnificent venues, audiences won over, sold-out performances.",
+          "zh_tw": "Live Magazine 將新聞搬上舞台，成為只存在一晚的現場新聞。"
+        },
+        {
+          "fr": "Au lieu de tourner les pages, on assiste à un spectacle ! Live Magazine est un journal vivant pendant lequel des journalistes, des photographes, des dessinateurs, des réalisateurs se succèdent sur une scène pour raconter – en mots, en sons, en images – une histoire chacun. Des récits intimes et planétaires, fondamentaux pour ceux qui les racontent, inoubliables pour ceux qui les écoutent, 100 % éphémère, 99 % vrai.",
+          "en": "Instead of turning pages, we attend a show! Live Magazine is a living newspaper in which journalists, photographers, illustrators and directors take turns onstage to each tell a story through words, sounds and images. Intimate and global stories, essential to those who tell them and unforgettable to those who hear them, 100% fleeting and 99% true.",
+          "zh_tw": "用文字、聲音和影像現場講故事。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "main_text_translated_not_fully_proofread",
+      "text_status": "reviewed_main_text_not_line_verified"
+    },
+    {
+      "id": "b1-u11-l",
+      "document_label": "L",
+      "title_fr": "Des gamers au grand cœur",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Mouloud : Mathilde nous rejoint sur le plateau de l’émission pour nous parler d’un événement caritatif d’un genre nouveau. On peut même dire qu’il s’agit d’un événement caritatif 2.0 !",
+          "en": "Mouloud : Mathilde is joining us on the set to tell us about a new kind of charity event. We could even call it a charity event 2.0!",
+          "zh_tw": "Mouloud : 介紹新型態的網路公益活動。",
+          "speaker": "Mouloud"
+        },
+        {
+          "fr": "Mathilde : En effet Mouloud ! Ce soir, j’aimerais vous parler d’un événement annuel qui s’appelle Z Event, avec un « Z » ! C’est en quelque sorte un marathon français de jeux vidéo, organisé dans le but de récolter de l’argent pour des grandes causes. C’est un événement méconnu du grand public et pourtant depuis cinq ans, il bat des records de dons. La dernière édition s’est déroulée ce week-end. Tout a commencé vendredi soir avant de prendre fin dimanche soir avec un montant record de dix millions d’euros recueillis pour l’ONG Action contre la faim. En principe, pour rassembler une telle somme, il faut des mois de travail et d’efforts ! Imaginez une cinquantaine de joueurs de jeux vidéo réunis tous ensemble dans l’idée de jouer non-stop pendant cinquante heures. Parmi les joueurs présents, on retrouve des stars incontournables du gaming telles que Zerator ou Joueur du Grenier. En plus d’être suivis pour leurs talents de joueurs, ils sont appréciés pour leur façon particulière de se filmer en train de jouer à des jeux vidéo. Chacun commente ce qu’il est en train de faire, avec sa personnalité, son propre sens de l’humour. Il y a bien sûr les joueurs excellents qui montrent une maîtrise technique impressionnante. Il y a aussi ceux qu’on appelle affectueusement les « mauvais joueurs », c’est-à-dire les joueurs qui s’énervent dès qu’ils perdent un peu. Et tous ces joueurs stars n’ont rien à envier aux stars de télé. Ils sont suivis sur Twitch par des communautés de fans qui comptent parfois des centaines de milliers de personnes. Et dimanche soir, c’était près de 700 000 personnes qui étaient connectées simultanément pour les regarder ! 700 000 spectateurs, c’est non seulement un record pour un programme diffusé sur Twitch mais cela dépasse même l’audience de beaucoup d’émissions de télé. Vous vous demandez peut-être comment une telle initiative a réussi à récolter dix millions d’euros en seulement un week- end ? D’après les experts, les membres de la communauté gaming ont déjà cette habitude de faire des dons. Quand on suit régulièrement un joueur sur Twitch, on essaie de le soutenir financièrement pour l’inciter à jouer plus longtemps ou débuter un autre jeu plus difficile. Et puis, lors du Z Event, les joueurs engagés avaient promis de réaliser des défis insolites devant leurs spectateurs pour les motiver à faire davantage de dons. Et tout le monde s’est prêté au jeu ! Cette réussite du Z Event démontre la capacité du monde du jeu vidéo à mobiliser sa communauté autour d’une grande cause. Cela confirme aussi que les réseaux sociaux peuvent avoir de bons côtés quand ils sont utilisés intelligemment. (Arte, 11/2021)",
+          "en": "Mathilde : Indeed, Mouloud! Tonight I'd like to tell you about an annual event called Z Event, with a Z! It's a sort of French video game marathon organized to raise money for major causes. It's an event little known to the general public, and yet for five years it has been breaking donation records. The latest edition took place this weekend. It all started on Friday evening and ended on Sunday evening with a record ten million euros raised for the NGO Action Against Hunger. Normally, gathering such a sum takes months of work and effort! Imagine about fifty video game players gathered together to play nonstop for fifty hours. Among the players present are major gaming stars such as Zerator and Joueur du Grenier. In addition to being followed for their gaming talents, they're appreciated for their particular way of filming themselves playing video games. Each comments on what they're doing with their own personality and sense of humor. There are of course excellent players who demonstrate impressive technical mastery. There are also those affectionately called “bad losers,” meaning players who get annoyed as soon as they lose a little. And all these star players have nothing to envy of television stars. They're followed on Twitch by fan communities that sometimes number hundreds of thousands of people. And on Sunday evening nearly 700,000 people were connected simultaneously to watch them! Seven hundred thousand viewers is not only a record for a show broadcast on Twitch, but even exceeds the audience of many television programs. Perhaps you're wondering how such an initiative managed to raise ten million euros in just one weekend? According to experts, members of the gaming community are already in the habit of donating. When you regularly follow a player on Twitch, you try to support them financially to encourage them to play longer or start another more difficult game. And during Z Event, the participating players had promised to perform unusual challenges in front of their viewers to motivate them to donate more. And everyone joined in! This success of Z Event demonstrates the ability of the video game world to mobilize its community around a major cause. It also confirms that social media can have good sides when used intelligently. (Arte, November 2021)",
+          "zh_tw": "Mathilde : Z Event 是法國電玩公益馬拉松，報導當年在週末為反飢餓組織募得一千萬歐元。實況主以技術、幽默和互動吸引粉絲，透過捐款習慣及挑戰激勵社群，顯示網路社群的公益動員能力。",
+          "speaker": "Mathilde"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "b1-u11-v001",
+      "category": "Se mettre en scène et se réaliser",
+      "fr": "le regard des autres",
+      "en": "other people’s judgment",
+      "zh_tw": "他人的眼光",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u11-v002",
+      "category": "Se mettre en scène et se réaliser",
+      "fr": "l’image de soi",
+      "en": "self-image",
+      "zh_tw": "自我形象",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u11-v003",
+      "category": "Se mettre en scène et se réaliser",
+      "fr": "le réseau social",
+      "en": "social network",
+      "zh_tw": "社群媒體",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u11-v004",
+      "category": "Se mettre en scène et se réaliser",
+      "fr": "l’influenceur, l’influenceuse",
+      "en": "influencer",
+      "zh_tw": "網紅",
+      "part_of_speech": "noun",
+      "gender": "m/f"
+    },
+    {
+      "id": "b1-u11-v005",
+      "category": "Se mettre en scène et se réaliser",
+      "fr": "l’improvisation",
+      "en": "improvisation",
+      "zh_tw": "即興表演",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u11-v006",
+      "category": "Se mettre en scène et se réaliser",
+      "fr": "s’épanouir",
+      "en": "to thrive",
+      "zh_tw": "發展自我",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "b1-u11-v007",
+      "category": "Se mettre en scène et se réaliser",
+      "fr": "le développement personnel",
+      "en": "personal development",
+      "zh_tw": "個人成長",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u11-v008",
+      "category": "Se mettre en scène et se réaliser",
+      "fr": "le trac",
+      "en": "stage fright",
+      "zh_tw": "怯場",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u11-v009",
+      "category": "Se mettre en scène et se réaliser",
+      "fr": "éphémère",
+      "en": "fleeting",
+      "zh_tw": "短暫的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "b1-u11-v010",
+      "category": "Se mettre en scène et se réaliser",
+      "fr": "le récit",
+      "en": "narrative",
+      "zh_tw": "故事敘述",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u11-v011",
+      "category": "Se mettre en scène et se réaliser",
+      "fr": "le guichet",
+      "en": "ticket office",
+      "zh_tw": "售票處",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u11-v012",
+      "category": "Se mettre en scène et se réaliser",
+      "fr": "le don",
+      "en": "donation",
+      "zh_tw": "捐款",
+      "part_of_speech": "noun",
+      "gender": "m"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "b1-u11-e001",
+      "fr": "au lieu de",
+      "en": "instead of",
+      "zh_tw": "而不是",
+      "example": {
+        "fr": "Au lieu de regarder son téléphone, il lit.",
+        "en": "Instead of looking at his phone, he reads.",
+        "zh_tw": "他不看手機，而是閱讀。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u11-e002",
+      "fr": "avoir le trac",
+      "en": "to have stage fright",
+      "zh_tw": "怯場",
+      "example": {
+        "fr": "J’ai le trac avant de parler.",
+        "en": "I get stage fright before speaking.",
+        "zh_tw": "我發言前會緊張。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u11-e003",
+      "fr": "à guichets fermés",
+      "en": "sold out",
+      "zh_tw": "售罄、滿座",
+      "example": {
+        "fr": "Le spectacle se joue à guichets fermés.",
+        "en": "The show is sold out.",
+        "zh_tw": "表演門票售罄。"
+      },
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "communication": [
+    {
+      "id": "b1-u11-c01",
+      "function_fr": "Faire la chronologie d’un événement passé",
+      "function_zh_tw": "按時間順序敘事",
+      "patterns": [
+        {
+          "fr": "Deux jours plus tard, elle a changé d’avis.",
+          "en": "Two days later, she changed her mind.",
+          "zh_tw": "兩天後，她改變主意。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u11-c02",
+      "function_fr": "Demander ce qu’il faut faire",
+      "function_zh_tw": "詢問該怎麼做",
+      "patterns": [
+        {
+          "fr": "Qu’est-ce que je devrais faire ?",
+          "en": "What should I do?",
+          "zh_tw": "我應該怎麼做？"
+        }
+      ]
+    },
+    {
+      "id": "b1-u11-c03",
+      "function_fr": "Faire des recommandations",
+      "function_zh_tw": "提出建議",
+      "patterns": [
+        {
+          "fr": "Je te recommande de voir ce spectacle.",
+          "en": "I recommend seeing this show.",
+          "zh_tw": "我推薦你看這場表演。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u11-c04",
+      "function_fr": "Mettre en garde et se méfier",
+      "function_zh_tw": "提醒及警惕",
+      "patterns": [
+        {
+          "fr": "Méfie-toi des fausses promesses.",
+          "en": "Beware of false promises.",
+          "zh_tw": "小心虛假的承諾。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u11-c05",
+      "function_fr": "Parler d’un spectacle, d’un événement",
+      "function_zh_tw": "談論活動",
+      "patterns": [
+        {
+          "fr": "Le public a beaucoup apprécié le spectacle.",
+          "en": "The audience really enjoyed the show.",
+          "zh_tw": "觀眾非常喜歡這場表演。"
+        }
+      ]
+    }
+  ]
+}

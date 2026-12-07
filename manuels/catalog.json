@@ -4,6 +4,11 @@
       "id": "a2",
       "title": "Édito A2",
       "level": "A2"
+    },
+    {
+      "id": "b1",
+      "title": "Édito B1",
+      "level": "B1"
     }
   ],
   "reading_palette": {

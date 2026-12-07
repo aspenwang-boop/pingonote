@@ -1,0 +1,1147 @@
+{
+  "schema_version": "1.0.0",
+  "unit_id": "02",
+  "title_fr": "Vivre ensemble sur la Terre",
+  "level": "B1",
+  "learning_objectives": [
+    "表達不同意",
+    "表達必要及義務",
+    "表達滿意與不滿",
+    "提供與請求協助"
+  ],
+  "grammar": [
+    {
+      "id": "b1-u02-g01",
+      "title_fr": "L’interrogation",
+      "title_en": "Questions and registers",
+      "title_zh_tw": "疑問句與語域",
+      "explanation_zh_tw": "口語常維持陳述語序，以升調提問；疑問詞可放句尾。",
+      "rules": [
+        {
+          "pattern": "sujet + verbe + ?",
+          "explanation_zh_tw": "口語常維持陳述語序，以升調提問；疑問詞可放句尾。"
+        },
+        {
+          "pattern": "mot interrogatif + est-ce que + sujet + verbe",
+          "explanation_zh_tw": "中性、常用，母音前 est-ce qu’。"
+        },
+        {
+          "pattern": "mot interrogatif + verbe-pronom sujet",
+          "explanation_zh_tw": "正式倒裝，名詞主詞要用代名詞重複；va-t-il 等需要連接音 t。"
+        },
+        {
+          "pattern": "Inversion : nom + verbe-pronom ; -t- euphonique",
+          "explanation_zh_tw": "正式問句若主詞是名詞，保留名詞並在動詞後以代名詞重複。動詞與 il/elle/on 之間必要時插入 -t-。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Tu viens quand ?",
+          "en": "When are you coming?",
+          "zh_tw": "你什麼時候來？"
+        },
+        {
+          "fr": "Quand est-ce que tu viens ?",
+          "en": "When are you coming?",
+          "zh_tw": "你什麼時候來？"
+        },
+        {
+          "fr": "Quand viendra-t-il ?",
+          "en": "When will he come?",
+          "zh_tw": "他何時來？"
+        },
+        {
+          "fr": "Pourquoi ces règles sont-elles utiles ?",
+          "en": "Why are these rules useful?",
+          "zh_tw": "為什麼這些規則有用？"
+        },
+        {
+          "fr": "Quand Léa viendra-t-elle ?",
+          "en": "When will Léa come?",
+          "zh_tw": "Léa 什麼時候會來？"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Quand va-il arriver ?",
+          "correct": "Quand va-t-il arriver ?",
+          "why_zh_tw": "母音結尾動詞接 il 時加 -t-。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u02-g02",
+      "title_fr": "Exprimer la nécessité et l’obligation",
+      "title_en": "Necessity and obligation",
+      "title_zh_tw": "必要性與義務",
+      "explanation_zh_tw": "一般性義務不指定主詞時使用不定詞。",
+      "rules": [
+        {
+          "pattern": "il faut + infinitif / il est nécessaire de + infinitif",
+          "explanation_zh_tw": "一般性義務不指定主詞時使用不定詞。"
+        },
+        {
+          "pattern": "il faut que / il est important que + subjonctif",
+          "explanation_zh_tw": "指定誰做某事時使用虛擬式；il faudrait que 可讓語氣較委婉。"
+        },
+        {
+          "pattern": "subjonctif : ils au présent → radical + e, es, e, ent ; nous/vous comme imparfait",
+          "explanation_zh_tw": "常見不規則：être sois, sois, soit, soyons, soyez, soient；avoir aie, aies, ait, ayons, ayez, aient；faire fasse、pouvoir puisse、aller aille。"
+        },
+        {
+          "pattern": "Il faut / Il est nécessaire de + infinitif ; que + subjonctif",
+          "explanation_zh_tw": "一般性義務使用不定詞；指定另一個主詞則使用 que 加虛擬式。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Il faut respecter les autres.",
+          "en": "We must respect others.",
+          "zh_tw": "必須尊重他人。"
+        },
+        {
+          "fr": "Il faut que tu sois à l’heure.",
+          "en": "You need to be on time.",
+          "zh_tw": "你必須準時。"
+        },
+        {
+          "fr": "Il faudrait que nous fassions un effort.",
+          "en": "We should make an effort.",
+          "zh_tw": "我們應該努力。"
+        },
+        {
+          "fr": "Il est nécessaire que vous soyez à l’heure.",
+          "en": "You need to be on time.",
+          "zh_tw": "你們必須準時。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Il faut que tu es poli.",
+          "correct": "Il faut que tu sois poli.",
+          "why_zh_tw": "que 後使用 subjonctif。"
+        }
+      ],
+      "conjugation_tables": [
+        {
+          "tense": "subjonctif présent",
+          "pronouns": [
+            "je",
+            "tu",
+            "il/elle/on",
+            "nous",
+            "vous",
+            "ils/elles"
+          ],
+          "verbs": {
+            "être": [
+              "sois",
+              "sois",
+              "soit",
+              "soyons",
+              "soyez",
+              "soient"
+            ],
+            "avoir": [
+              "aie",
+              "aies",
+              "ait",
+              "ayons",
+              "ayez",
+              "aient"
+            ],
+            "aller": [
+              "aille",
+              "ailles",
+              "aille",
+              "allions",
+              "alliez",
+              "aillent"
+            ],
+            "faire": [
+              "fasse",
+              "fasses",
+              "fasse",
+              "fassions",
+              "fassiez",
+              "fassent"
+            ],
+            "pouvoir": [
+              "puisse",
+              "puisses",
+              "puisse",
+              "puissions",
+              "puissiez",
+              "puissent"
+            ],
+            "vouloir": [
+              "veuille",
+              "veuilles",
+              "veuille",
+              "voulions",
+              "vouliez",
+              "veuillent"
+            ],
+            "savoir": [
+              "sache",
+              "saches",
+              "sache",
+              "sachions",
+              "sachiez",
+              "sachent"
+            ],
+            "comprendre": [
+              "comprenne",
+              "comprennes",
+              "comprenne",
+              "comprenions",
+              "compreniez",
+              "comprennent"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-u02-g03",
+      "title_fr": "Exprimer ses sentiments",
+      "title_en": "Expressing feelings",
+      "title_zh_tw": "表達感受",
+      "explanation_zh_tw": "同一主詞的動作或一般情況用不定詞。",
+      "rules": [
+        {
+          "pattern": "expression de sentiment + de + infinitif",
+          "explanation_zh_tw": "同一主詞的動作或一般情況用不定詞。"
+        },
+        {
+          "pattern": "expression de sentiment + que + subjonctif",
+          "explanation_zh_tw": "對另一主詞的動作表示喜悅、失望、厭煩等時用虛擬式；即使事情已發生也可用 subjonctif passé。"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Je suis ravi de te voir.",
+          "en": "I am delighted to see you.",
+          "zh_tw": "我很高興見到你。"
+        },
+        {
+          "fr": "Je suis ravie que tu sois là.",
+          "en": "I am delighted that you are here.",
+          "zh_tw": "我很高興你在這裡。"
+        },
+        {
+          "fr": "Ça m’énerve qu’il soit toujours en retard.",
+          "en": "It annoys me that he is always late.",
+          "zh_tw": "他總遲到讓我很煩。"
+        },
+        {
+          "fr": "J’en ai assez d’attendre.",
+          "en": "I am fed up with waiting.",
+          "zh_tw": "我等得受夠了。"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "incorrect": "Je suis contente que tu viens.",
+          "correct": "Je suis contente que tu viennes.",
+          "why_zh_tw": "感受後的 que 要接虛擬式。"
+        }
+      ]
+    }
+  ],
+  "readings": [
+    {
+      "id": "b1-u02-a",
+      "document_label": "A",
+      "title_fr": "Connaissez-vous les bonnes manières numériques ?",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Dans le monde « réel », il existe des règles de conduite : dans le bus, vous cédez votre place aux personnes âgées, vous commencez une lettre par « Cher Monsieur... ». Mais qu’en est-il sur Internet ? Que peut-on faire ou non dans les e-mails, les SMS et sur les médias sociaux ? À quelle vitesse doit-on répondre à un courriel ? Peut-on annuler un rendez-vous par SMS ? Les bonnes manières s’appliquent également aux médias sociaux et à la communication en ligne. Voici donc une petite leçon de savoir-vivre digital.",
+          "en": "In the real world, there are rules of conduct: on the bus, you give up your seat to older people, and you begin a letter with “Dear Sir…”. But what about the Internet? What can or cannot be done in emails, text messages and on social media? How quickly should you respond to an email? Can you cancel an appointment by text? Good manners apply to social media and online communication as well. Here is a little lesson in digital etiquette.",
+          "zh_tw": "現實世界的禮貌規則同樣適用網路。qu’en est-il de…＝……的情況如何？"
+        },
+        {
+          "fr": "Ne pas taguer sans demander Ne taguez pas une personne dans vos publications sur les médias sociaux sans son autorisation. Et si vous voulez diffuser vos photos de vacances auprès de vos « amis », demandez-vous si les personnes ne souhaitent pas être plus discrètes... N’inondez pas vos amis d’une avalanche de photos, de rapports de voyage et de reportages de vacances. Quelques-uns suffisent.",
+          "en": "Do not tag without asking. Do not tag someone in your social media posts without their permission. If you want to share your holiday photos with your “friends”, consider whether the people involved might prefer to remain more private. Do not flood your friends with an avalanche of photos, travel accounts and holiday reports. A few are enough.",
+          "zh_tw": "標註他人前先取得同意；inonder de＝大量灌入。"
+        },
+        {
+          "fr": "Maximum une par jour À quelle fréquence publiez-vous sur les médias sociaux ? La règle de base est d’une publication par jour, maximum. Sur Instagram, vous pouvez regrouper plusieurs photos dans une même publication. Sinon, utilisez la fonction « Story » d’Instagram : il s’agit de publications qui peuvent être visionnées pendant vingt-quatre heures avant de disparaître. Vos « followers » peuvent choisir de les regarder... ou pas !",
+          "en": "A maximum of one per day. How often do you post on social media? The basic rule is a maximum of one post per day. On Instagram, you can group several photos in a single post. Alternatively, use Instagram’s Story feature: these are posts that can be viewed for twenty-four hours before disappearing. Your followers can choose to watch them or not!",
+          "zh_tw": "每日發文最多一次；可用限時動態分享。"
+        },
+        {
+          "fr": "Ne pas « divulgâcher » L’époque où tout le monde regardait la même émission de télévision en même temps est révolue. Vous pouvez exprimer votre avis sur un film ou une série sur les médias sociaux, mais ne « spoilez » pas le dénouement, ni qui meurt ou qui est coupable !",
+          "en": "Do not give away spoilers. The days when everyone watched the same television programme at the same time are over. You can express your opinion of a film or series on social media, but do not spoil the ending, or reveal who dies or who is guilty!",
+          "zh_tw": "divulgâcher＝劇透（魁北克用語）。 原本同時收看電視的時代已經過去。 不要透露結局、死者或兇手。"
+        },
+        {
+          "fr": "Pour les réactions brèves Les SMS conviennent aux informations courtes : pour avertir d’un retard, mais pas pour annuler un rendez-vous. Pour cela, il faut le faire de manière plus personnelle et par téléphone. Un SMS peut tout au plus être utilisé pour une première réaction, et vous rappellerez ensuite.",
+          "en": "For brief responses. Text messages are suitable for short pieces of information, such as warning someone that you are late, but not for cancelling an appointment. For that, you should do it more personally, by telephone. At most, a text can be used as an initial response, after which you call back.",
+          "zh_tw": "簡訊適合簡短通知，取消約會最好打電話。tout au plus＝最多。"
+        },
+        {
+          "fr": "Pas de hâte La règle selon laquelle un e-mail doit recevoir une réponse dans les 24 heures est obsolète. Le courrier électronique est là aujourd’hui pour les affaires non urgentes, pouvant attendre un jour sans problème. Si vous attendez une réponse rapide, envoyez un SMS. La rédaction, Le Vif, 21 janvier 2021",
+          "en": "No rush. The rule that an email must receive a response within 24 hours is outdated. Email is now for non-urgent matters that can easily wait a day. If you expect a quick reply, send a text message. Editorial team, Le Vif, 21 January 2021.",
+          "zh_tw": "不緊急的事情使用 email，需要快速回應則用簡訊。obsolète＝過時。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread"
+    },
+    {
+      "id": "b1-u02-b",
+      "document_label": "B",
+      "title_fr": "Des messages professionnels polis",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Manuel : Moi, dans les sphères de business, je t’assure que...",
+          "en": "Manuel : In business circles, I can assure you that...",
+          "zh_tw": "Manuel : 在商業圈裡，我向你保證……",
+          "speaker": "Manuel"
+        },
+        {
+          "fr": "Romain : Tu ne mets pas de smileys ?",
+          "en": "Romain : You don't use smileys?",
+          "zh_tw": "Romain : 你不用表情符號嗎？",
+          "speaker": "Romain"
+        },
+        {
+          "fr": "Manuel : Il n’y a pas de smiley dans mes e-mails.",
+          "en": "Manuel : There are no smileys in my emails.",
+          "zh_tw": "Manuel : 我的電子郵件沒有表情符號。",
+          "speaker": "Manuel"
+        },
+        {
+          "fr": "Romain : Ah ouais ?",
+          "en": "Romain : Oh, really?",
+          "zh_tw": "Romain : 真的喔？",
+          "speaker": "Romain"
+        },
+        {
+          "fr": "Manuel : C’est assez rare.",
+          "en": "Manuel : It's quite rare.",
+          "zh_tw": "Manuel : 我很少用。",
+          "speaker": "Manuel"
+        },
+        {
+          "fr": "Romain : Et personne ne te le reproche ?",
+          "en": "Romain : And nobody criticizes you for that?",
+          "zh_tw": "Romain : 沒有人因此抱怨你嗎？",
+          "speaker": "Romain"
+        },
+        {
+          "fr": "Léo : Manuel, tu pourrais mettre un peu plus d’émojis flamme...",
+          "en": "Léo : Manuel, you could use a few more fire emojis...",
+          "zh_tw": "Léo : 可以多用一些火焰表情符號。",
+          "speaker": "Léo"
+        },
+        {
+          "fr": "Manuel : Pour autant, je déteste l’impolitesse.",
+          "en": "Manuel : Even so, I hate rudeness.",
+          "zh_tw": "Manuel : 即使如此，我很討厭不禮貌。",
+          "speaker": "Manuel"
+        },
+        {
+          "fr": "Léo : Ouais, bien sûr !",
+          "en": "Léo : Yeah, of course!",
+          "zh_tw": "Léo : 當然！",
+          "speaker": "Léo"
+        },
+        {
+          "fr": "Manuel : Parce que la politesse basique, c’est aussi la façon dont on vit ensemble.",
+          "en": "Manuel : Because basic politeness is also about how we live together.",
+          "zh_tw": "Manuel : 基本禮貌關乎如何與人共處。",
+          "speaker": "Manuel"
+        },
+        {
+          "fr": "Léo : Hum hum.",
+          "en": "Léo : Mm-hmm.",
+          "zh_tw": "Léo : 嗯嗯。",
+          "speaker": "Léo"
+        },
+        {
+          "fr": "Manuel : Donc, envoyer un e-mail en début de journée ou un SMS en début de journée, en disant « T’as pensé à m’envoyer ça ? » avant de dire bonjour... Oui, ça me pose un problème.",
+          "en": "Manuel : So sending an email or text first thing in the morning, saying “Did you remember to send me that?” before saying hello... Yes, I have a problem with that.",
+          "zh_tw": "Manuel : 一早傳訊息催東西卻不先打招呼，讓我很介意。",
+          "speaker": "Manuel"
+        },
+        {
+          "fr": "Léo : Ah oui, Manuel déteste qu’on ne lui dise pas bonjour, c’est vrai.",
+          "en": "Léo : Oh yes, Manuel hates it when people don't say hello to him, that's true.",
+          "zh_tw": "Léo : Manuel 確實討厭別人不打招呼。",
+          "speaker": "Léo"
+        },
+        {
+          "fr": "Manuel : Exactement ! Par contre, je ne vais pas te dire bonjour à chaque e-mail ou plusieurs fois dans la même journée... ou etc.",
+          "en": "Manuel : Exactly! On the other hand, I'm not going to say hello in every email or several times on the same day... and so on.",
+          "zh_tw": "Manuel : 不過也不需要每封郵件或同一天重複打招呼。",
+          "speaker": "Manuel"
+        },
+        {
+          "fr": "Léo : Ouais !",
+          "en": "Léo : Yeah!",
+          "zh_tw": "Léo : 對！",
+          "speaker": "Léo"
+        },
+        {
+          "fr": "Manuel : Une fois que la conversation est lancée, c’est parti. Mais la politesse, c’est le canevas, l’interaction les uns avec les autres qui fait qu’on peut arriver à discuter. (...) C’est la première marque de respect qui fait qu’on va rentrer en interaction. Et tu montres qu’on va le faire correctement et poliment. Après on peut se dire à l’intérieur de cela, des choses désagréables, partager des points de vue ou au contraire diverger, etc. mais à partir du moment où tout ça est fait dans un cadre poli. Mais je déteste les gens qui te parlent... et alors il y a un autre cas, c’est ceux qui te parlent avec familiarité, alors que tu ne les connais pas. (...) La familiarité alors qu’on ne se connaît pas, tu vois, les « hello frérot » etc. tout ça.",
+          "en": "Manuel : Once the conversation is under way, that's it. But politeness is the framework, the interaction between us that enables us to have a conversation. (...) It is the first sign of respect that allows us to engage with one another. And you show that we're going to do it properly and politely. After that, within that framework, we can say unpleasant things to one another, share viewpoints or disagree, and so on, as long as all of it takes place in a polite setting. But I hate people who talk to you... and there's another case: people who speak to you as if they know you, when you don't know them. (...) That overfamiliarity when you don't know each other, you know, the “hello bro” and all that.",
+          "zh_tw": "Manuel : 禮貌是溝通的基本框架，即使意見不同也能互相尊重。另一個問題是不熟的人卻過度親暱，例如稱呼對方兄弟。",
+          "speaker": "Manuel"
+        },
+        {
+          "fr": "Léo : Oh ça m’est arrivé ! Une marque...",
+          "en": "Léo : Oh, that happened to me! A brand...",
+          "zh_tw": "Léo : 我遇過！有個品牌……",
+          "speaker": "Léo"
+        },
+        {
+          "fr": "Manuel : Quel enfer !",
+          "en": "Manuel : What a nightmare!",
+          "zh_tw": "Manuel : 太可怕了！",
+          "speaker": "Manuel"
+        },
+        {
+          "fr": "Léo : ... la dernière fois...",
+          "en": "Léo : ... the other day...",
+          "zh_tw": "Léo : ……上次……",
+          "speaker": "Léo"
+        },
+        {
+          "fr": "Manuel : Vas-y, raconte !",
+          "en": "Manuel : Go on, tell us!",
+          "zh_tw": "Manuel : 快說！",
+          "speaker": "Manuel"
+        },
+        {
+          "fr": "Léo : ... qui m’envoie un DM Insta, je ne connais pas cette personne... je ne connais pas, je n’ai jamais bossé avec cette marque... qui m’envoie « Salut frérot ! ». Quoi ?! (...)",
+          "en": "Léo : ... sent me an Instagram DM. I don't know that person... I don't know them, I've never worked with that brand... and they send me “Hey bro!” What?! (...)",
+          "zh_tw": "Léo : 陌生品牌私訊我，直接稱呼我兄弟，讓我很傻眼。",
+          "speaker": "Léo"
+        },
+        {
+          "fr": "Manuel : Je pense surtout que ce sont des gens qui ne font pas attention à la puissance des mots.",
+          "en": "Manuel : I mainly think these are people who don't pay attention to the power of words.",
+          "zh_tw": "Manuel : 這些人沒有注意到文字的力量。",
+          "speaker": "Manuel"
+        },
+        {
+          "fr": "Romain : Oui, ça c’est oui !",
+          "en": "Romain : Yes, absolutely!",
+          "zh_tw": "Romain : 沒錯！",
+          "speaker": "Romain"
+        },
+        {
+          "fr": "Manuel : C’est que à force de tous s’appeler « frérot », qu’est-ce que ça veut dire ? Quelle importance tu donnes à ce mot ? (TechOut)",
+          "en": "Manuel : If we keep calling everyone “bro,” what does it mean? How much importance do you attach to that word? (TechOut)",
+          "zh_tw": "Manuel : 如果人人都叫兄弟，這個詞還有什麼意義？",
+          "speaker": "Manuel"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread"
+    },
+    {
+      "id": "b1-u02-c",
+      "document_label": "C",
+      "title_fr": "Les valeurs citoyennes dès l’enfance",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Générique : On est plus le fils de son époque... que le fils de son père. Parents, enfants, d’ici et d’ailleurs.",
+          "en": "Générique : We are more the children of our time... than the children of our fathers. Parents, children, from here and elsewhere.",
+          "zh_tw": "Générique : 節目開場：時代對人的影響甚至大於父輩。",
+          "speaker": "Générique"
+        },
+        {
+          "fr": "Emmanuelle Bastide : Parents, enfants, d’ici et d’ailleurs. C’est la chronique du psychologue Ibrahima Giroux à Dakar. Bonjour Ibrahima.",
+          "en": "Emmanuelle Bastide : Parents, children, from here and elsewhere. It's time for the column by psychologist Ibrahima Giroux in Dakar. Hello, Ibrahima.",
+          "zh_tw": "Emmanuelle Bastide : 介紹達卡的心理學家專欄。",
+          "speaker": "Emmanuelle Bastide"
+        },
+        {
+          "fr": "Ibrahima Giroux : Bonjour Emmanuelle.",
+          "en": "Ibrahima Giroux : Hello, Emmanuelle.",
+          "zh_tw": "Ibrahima Giroux : 你好，Emmanuelle。",
+          "speaker": "Ibrahima Giroux"
+        },
+        {
+          "fr": "Emmanuelle Bastide : Aujourd’hui, vous répondez à une question centrale pour, je dirais, la relève des générations : comment construire une conscience citoyenne chez nos enfants ?",
+          "en": "Emmanuelle Bastide : Today you're answering a question central, I would say, to the next generation: how can we develop civic awareness in our children?",
+          "zh_tw": "Emmanuelle Bastide : 如何培養下一代的公民意識？",
+          "speaker": "Emmanuelle Bastide"
+        },
+        {
+          "fr": "Ibrahima Giroux : Disons Emmanuelle, ça peut paraître très abstrait ce concept. Cela nécessite de l’adapter dans un format très très pratique quand il s’agit de l’enseigner à nos enfants. Il faut d’abord tout de suite qu’on précise qu’il n’y a pas deux consciences citoyennes, comme s’il y en aurait une pour les adultes et une pour les enfants. C’est une seule et même conscience citoyenne qui, chez les enfants, se manifeste peut-être même dans un format beaucoup plus pragmatique, beaucoup plus concret et beaucoup moins philosophique.",
+          "en": "Ibrahima Giroux : Well, Emmanuelle, this concept may seem very abstract. It needs to be adapted into a very practical format when it comes to teaching our children. First we must make clear that there aren't two kinds of civic awareness, as if there were one for adults and another for children. There is only one and the same civic awareness, which perhaps manifests itself in children in a much more pragmatic, concrete and much less philosophical form.",
+          "zh_tw": "Ibrahima Giroux : 公民意識不是成人與兒童兩套標準；教導兒童時應更具體、實用。",
+          "speaker": "Ibrahima Giroux"
+        },
+        {
+          "fr": "Emmanuelle Bastide : Oui ça peut sembler logique. Donc, les enfants seraient davantage dans l’action finalement, Ibrahima ?",
+          "en": "Emmanuelle Bastide : Yes, that seems logical. So ultimately children would be more focused on action, Ibrahima?",
+          "zh_tw": "Emmanuelle Bastide : 所以兒童更重視實際行動？",
+          "speaker": "Emmanuelle Bastide"
+        },
+        {
+          "fr": "Ibrahima Giroux : Tout à fait, disons qu’en plus des théories, on a besoin d’être dans les actes très concrets pour éduquer les enfants aux valeurs citoyennes. Tout d’abord, une des premières conditions, Emmanuelle, c’est que les actes de l’éducateur ne contredisent pas les valeurs citoyennes qu’il va enseigner. Donc, c’est vraiment la base. Par exemple, il ne faut pas enseigner le respect des personnes âgées et refuser de leur donner une place dans le bus ou dans le train. Ou je peux citer un autre exemple : il ne faut pas enseigner le respect de la nature, la protection de l’environnement et faire partie des gens qui jettent des déchets plastiques sur la place publique. C’est un autre exemple. Il faut également éviter d’enseigner le respect du savoir-vivre ensemble d’une part, et se montrer indifférent au voisin, bafouer leurs droits au calme et à un environnement sain et sauf. Donc c’est les conditions de base pour qu’un parent puisse éduquer son enfant aux valeurs citoyennes. (...)",
+          "en": "Ibrahima Giroux : Exactly. In addition to theory, we need very concrete actions to teach children civic values. First, one of the conditions is that educators' actions must not contradict the civic values they teach. That's really the foundation. For instance, you mustn't teach respect for the elderly and refuse to give them a seat on the bus or train. Another example: you mustn't teach respect for nature and environmental protection while being among those who throw plastic waste in public places. You must also avoid teaching respect for living together on the one hand while being indifferent to your neighbors and violating their rights to peace and a safe, healthy environment on the other. These are the basic conditions for parents to teach their children civic values. (...)",
+          "zh_tw": "Ibrahima Giroux : 身教重於言教：尊重長者、保護環境、尊重鄰居的權利，都要親自做到。",
+          "speaker": "Ibrahima Giroux"
+        },
+        {
+          "fr": "Emmanuelle Bastide : Les parents sont donc les bâtisseurs de la conscience citoyenne chez leurs enfants ?",
+          "en": "Emmanuelle Bastide : So parents are the builders of their children's civic awareness?",
+          "zh_tw": "Emmanuelle Bastide : 父母是兒童公民意識的建立者？",
+          "speaker": "Emmanuelle Bastide"
+        },
+        {
+          "fr": "Ibrahima Giroux : Exactement Emmanuelle, c’est vraiment toute la qualité de la relation parents-enfants qui sert de fondation à la conscience des droits et des devoirs citoyens chez les enfants à travers différents âges. (RFI, 08/02/2022)",
+          "en": "Ibrahima Giroux : Exactly, Emmanuelle. The overall quality of the parent-child relationship serves as the foundation for awareness of civic rights and duties among children of different ages. (RFI, 8 February 2022)",
+          "zh_tw": "Ibrahima Giroux : 親子關係的品質是不同年齡兒童認識公民權利義務的基礎。",
+          "speaker": "Ibrahima Giroux"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread"
+    },
+    {
+      "id": "b1-u02-d",
+      "document_label": "D",
+      "title_fr": "Faire partie du vivant !",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "L’écologie pourrait faire son apparition dans les manuels scolaires, c’est le projet de l’association Water Family qui souhaite en faire une matière principale. Professeur et conseiller scientifique pour Water Family, Gilles Bœuf explique pourquoi il est important que les enfants s’imprègnent* d’écologie de la maternelle jusque dans leurs études supérieures. Que signifie intégrer l’écologie au cursus scolaire ? On apprend aux enfants à lire et à compter, puis ils apprennent l’histoire, la géographie, la physique, la chimie et la biologie. Il s’agirait donc de dire à nos enfants dès leur plus jeune âge qu’ils font partie du vivant. C’est le rôle du scientifique de dire que l’écologie doit être une discipline fondamentale au même titre qu’apprendre à lire et à compter. ",
+          "en": "Ecology could appear in school textbooks: this is the project of the Water Family association, which wants to make it a core subject. Gilles Bœuf, a professor and scientific adviser to Water Family, explains why it is important for children to absorb ecological knowledge from nursery school through higher education. What does integrating ecology into the school curriculum mean? Children are taught to read and count, then learn history, geography, physics, chemistry and biology. The idea is to tell our children from an early age that they are part of the living world. It is the scientist’s role to say that ecology should be a fundamental discipline on a par with learning to read and count.",
+          "zh_tw": "Water Family 希望將生態學列為核心科目；au même titre que＝與……同等重要。"
+        },
+        {
+          "fr": "Pourquoi détruit-on notre environnement ? Parce que nous avons oublié que nous en faisions partie. On partage les deux tiers de notre ADN avec les bananes, la vigne ou encore des microalgues. L’humain est une construction écologique, il est important qu’il le comprenne dès son plus jeune âge. Est-ce vraiment possible de sensibiliser les jeunes enfants à l’écologie ? Il faut que l’enseignement des sciences de la vie sorte des salles de classe. Il faudrait que les enfants puissent faire leurs propres observations dans les espaces naturels. Les élèves doivent, par exemple, explorer des falaises pour trouver des fossiles et se rendre compte qu’il y avait la mer là où ils vivent aujourd’hui. Il faut que nous leur donnions la chance de réfléchir à tout cela. Il faut accepter que nous sommes nous-mêmes vivants.",
+          "en": "Why do we destroy our environment? Because we have forgotten that we are part of it. We share two thirds of our DNA with bananas, vines and even microalgae. Humans are an ecological construction, and it is important that they understand this from an early age. Is it really possible to raise young children’s awareness of ecology? Life science teaching must move outside the classroom. Children should be able to make their own observations in natural spaces. For example, pupils should explore cliffs to find fossils and realise that the sea once covered the place where they live today. We must give them the opportunity to reflect on all this. We have to accept that we ourselves are living beings.",
+          "zh_tw": "破壞環境源於忘記自己也是自然的一部分；en faisions partie 中 en 代替 de notre environnement。 讓孩童到自然環境親自觀察與思考。Il faut que＋虛擬式。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread"
+    },
+    {
+      "id": "b1-u02-e",
+      "document_label": "E",
+      "title_fr": "Est-ce de la politesse ?",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Générique : Le féminisme expliqué à mon beauf !",
+          "en": "Générique : Feminism explained to my sexist brother-in-law!",
+          "zh_tw": "Générique : 節目名稱以 beauf（粗俗、守舊的人）指涉刻板印象。",
+          "speaker": "Générique"
+        },
+        {
+          "fr": "Le beauf : Qu’est-ce que les féministes reprochent à la galanterie ? C’est de la politesse quand même ! (...)",
+          "en": "Le beauf : What do feminists have against chivalry? It's politeness, after all! (...)",
+          "zh_tw": "Le beauf : 女性主義者為何反對紳士禮儀？那不就是禮貌嗎？",
+          "speaker": "Le beauf"
+        },
+        {
+          "fr": "Aline Baudry-Scherer : La galanterie, c’est le fait d’être particulièrement aimable et prévenant, mais... juste avec les femmes et seulement quand on est un homme. Alors, c’est vrai qu’on peut se demander pourquoi, nous qui nous plaignons d’être si mal considérées à longueur de pamphlets féministes, nous jetons la pierre à ceux qui ont la délicatesse de bien nous traiter... enfin ! De porter nos valises, nous tenir la porte, nous offrir un resto. Alors, attention, on apprécie l’intention autant que les actes, hein ! Porter une valise jusqu’au troisième étage sans ascenseur, c’est lourd et fatigant. Alors merci beaucoup, surtout si t’es plus costaud que moi. Pourtant, je suis prête à le faire moi-même si ça peut faire avancer la cause. Bah en fait, c’est parce que remettre en cause la galanterie, c’est remettre en question le système patriarcal dans son ensemble. Et en quoi ça ferait avancer les choses ? Eh bien tout simplement parce qu’il s’agit de maintenir les femmes dans une position d’infériorité. (...) Entourer les femmes d’attentions, c’est les rendre dépendantes, redevables et propager l’idée chez les femmes comme chez les hommes, qu’elles ne peuvent pas faire grand-chose toutes seules. C’est façonner les garçons et les filles, dans des codes de conduite qui les obligent ou les empêchent. (...) Perpétuer la galanterie, c’est une fausse bonne idée ! On peut apprendre la politesse et le respect de l’autre. On doit les apprendre ! Évidemment ! (...)",
+          "en": "Aline Baudry-Scherer : Chivalry means being particularly kind and considerate, but... only toward women and only when you're a man. It's true that one might wonder why we, who complain about being treated so poorly in feminist pamphlet after feminist pamphlet, criticize those who have the courtesy to treat us well... I mean, to carry our suitcases, hold the door for us, or buy us a meal. Mind you, we appreciate the intention as much as the actions! Carrying a suitcase to the third floor without an elevator is heavy and tiring. So thank you very much, especially if you're stronger than I am. Still, I'm willing to do it myself if it can advance the cause. In fact, questioning chivalry means questioning the patriarchal system as a whole. And how would that help? Simply because it is about keeping women in an inferior position. (...) Showering women with attention makes them dependent and indebted and spreads the idea among women and men alike that women cannot do much on their own. It shapes boys and girls according to codes of conduct that either oblige or prevent them from doing things. (...) Perpetuating chivalry is a seemingly good but actually bad idea! We can learn politeness and respect for others. We must learn them! Obviously! (...)",
+          "zh_tw": "Aline Baudry-Scherer : 作者認為善意值得感謝，但只針對女性的照顧可能延續父權依賴與性別角色；應學習普遍適用的禮貌及尊重。",
+          "speaker": "Aline Baudry-Scherer"
+        },
+        {
+          "fr": "Voix d’enfant : C’était le féminisme expliqué à mon beauf, un podcast d’Aline Baudry-Scherer. (Aline Baudry-Scherer, 04/08/2021)",
+          "en": "Voix d’enfant : That was Feminism Explained to My Beauf, a podcast by Aline Baudry-Scherer. (4 August 2021)",
+          "zh_tw": "Voix d’enfant : 節目結尾及出處。",
+          "speaker": "Voix d’enfant"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread"
+    },
+    {
+      "id": "b1-u02-f",
+      "document_label": "F",
+      "title_fr": "Des princes pas si charmants !",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Le sexisme bienveillant, ça consiste à voir et traiter les femmes comme des petites choses fragiles à protéger.",
+          "en": "Benevolent sexism consists in seeing and treating women as fragile little things to be protected.",
+          "zh_tw": "善意性別歧視將女性視為脆弱且需要保護。"
+        },
+        {
+          "fr": "Son expression la plus commune, particulièrement répandue en France, vous la connaissez bien : c’est la galanterie.",
+          "en": "You are familiar with its most common expression, particularly widespread in France: chivalry.",
+          "zh_tw": "最常見的表現就是殷勤禮讓。"
+        },
+        {
+          "fr": "Homme : Allez-y, mademoiselle.",
+          "en": "Homme : After you, miss.",
+          "zh_tw": "Homme : 請先走，小姐。",
+          "speaker": "Homme"
+        },
+        {
+          "fr": "Narration : Parce que la femme ne sait pas ouvrir une porte…",
+          "en": "Narration : Because a woman does not know how to open a door…",
+          "zh_tw": "Narration : 諷刺女性被當成無法自己開門。",
+          "speaker": "Narration"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "visual_text_translated",
+      "text_status": "manually_reconstructed_from_source"
+    },
+    {
+      "id": "b1-u02-g",
+      "document_label": "G",
+      "title_fr": "Bavarder au supermarché",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Caissière 1 : Ça permet aux gens d’être moins pressés. S’ils ont envie de prendre leur temps de faire leurs courses et de prendre le temps de parler avec [lui], ils passent à cette caisse et du coup, comme ça, voilà...",
+          "en": "Caissière 1 : It allows people to be less rushed. If they want to take their time shopping and chatting with [him], they go through this checkout, and there you go...",
+          "zh_tw": "Caissière 1 : 慢速聊天結帳櫃檯讓顧客不必急著離開。",
+          "speaker": "Caissière 1"
+        },
+        {
+          "fr": "La journaliste : Cette invitation à prendre son temps étonne encore. Il n’est plus question d’un passage en caisse mais de souffler ou bavarder avant de reprendre sa route.",
+          "en": "La journaliste : This invitation to take one's time still surprises people. It is no longer just a matter of checking out, but of taking a breather or chatting before continuing on one's way.",
+          "zh_tw": "La journaliste : 結帳也可以是喘息與聊天的機會。",
+          "speaker": "La journaliste"
+        },
+        {
+          "fr": "Cliente 1 : Parfois, c’est vrai quand je vois quelqu’un derrière moi qui s’impatiente, parce que par moments, on cherche sa carte, etc. Le fait que, bon, on est devant une caisse où on peut prendre un peu son temps, puisque c’est un peu ça finalement, oui, c’est pas mal.",
+          "en": "Cliente 1 : Sometimes, it's true, I see someone behind me getting impatient because at times we're looking for our card and so on. Being at a checkout where we can take a little time, since that's essentially the idea, yes, that's not bad.",
+          "zh_tw": "Cliente 1 : 找卡時不怕後面的人不耐煩。",
+          "speaker": "Cliente 1"
+        },
+        {
+          "fr": "Client 1 : Quand on se retrouve dans une blabla(bla) caisse, où on sait pertinemment le concept. On sait qu’on peut être amené à prendre un peu plus de temps dans cette caisse, après un client. Donc voilà, on accepte le temps perdu dans la caisse. (...)",
+          "en": "Client 1 : When we find ourselves at a chatty checkout, we know perfectly well what the concept is. We know we might have to spend a little more time at this checkout after another customer. So we accept the time lost at the checkout. (...)",
+          "zh_tw": "Client 1 : 知道櫃檯的理念，就願意接受等待。",
+          "speaker": "Client 1"
+        },
+        {
+          "fr": "Client 2 : Tout le monde est pressé maintenant, de nos jours. Du coup, on n’a plus le temps de dire « bonjour », « au revoir ». On passe, on paie, on s’en va. C’est triste, alors que ça ouais, c’est une bonne idée, c’est intéressant.",
+          "en": "Client 2 : Everyone is in a hurry nowadays. So we no longer have time to say hello or goodbye. We go through, pay and leave. It's sad, whereas this, yes, it's a good idea, it's interesting.",
+          "zh_tw": "Client 2 : 現代人忙到沒時間寒暄，因此聊天櫃檯值得肯定。",
+          "speaker": "Client 2"
+        },
+        {
+          "fr": "Le journaliste : C’est sur volontariat que les hôtesses de caisse viennent sur ce poste de travail qui met l’accent sur le lien.",
+          "en": "Le journaliste : Checkout staff volunteer to work at this station, which emphasizes social connection.",
+          "zh_tw": "Le journaliste : 收銀員自願在重視人際連結的櫃檯工作。",
+          "speaker": "Le journaliste"
+        },
+        {
+          "fr": "Caissière 2 : C’est vrai que ça les intrigue donc ils nous posent des questions, comment ça fonctionne. Ils nous disent aussi si ça leur plaît ou pas. Ensuite, ils aiment bien rigoler aussi du magasin, des collègues. C’est assez jovial. C’est assez intéressant, oui !",
+          "en": "Caissière 2 : It's true they're curious, so they ask us questions about how it works. They also tell us whether they like it or not. Then they like joking about the store and colleagues, too. It's quite cheerful. Quite interesting, yes!",
+          "zh_tw": "Caissière 2 : 顧客好奇制度並與員工開玩笑，氣氛愉快。",
+          "speaker": "Caissière 2"
+        },
+        {
+          "fr": "Cliente 3 : Donc, je viendrai vous revoir !",
+          "en": "Cliente 3 : So I'll come back to see you!",
+          "zh_tw": "Cliente 3 : 我會再來找你！",
+          "speaker": "Cliente 3"
+        },
+        {
+          "fr": "Caissière 3 : Bah c’est gentil !",
+          "en": "Caissière 3 : Well, that's kind of you!",
+          "zh_tw": "Caissière 3 : 你真好！",
+          "speaker": "Caissière 3"
+        },
+        {
+          "fr": "Le responsable du magasin : Les équipes apprécient de travailler dans cette ambiance de sérénité, au niveau de cette caisse-là où on prend le temps d’échanger, d’écouter nos clients, d’entendre aussi un petit peu ce qu’il peut se passer en dehors de leur circuit d’achat mais aussi dans leur vie privée. Et ça, c’est vraiment la fidélisation client qui est complètement valorisée.",
+          "en": "Le responsable du magasin : The teams enjoy working in this peaceful atmosphere at this checkout, where we take the time to exchange a few words, listen to our customers, and hear a little about what may be going on outside their shopping trip, in their private lives as well. And that really adds tremendous value to customer loyalty.",
+          "zh_tw": "Le responsable du magasin : 員工能了解顧客生活，這也有助建立顧客忠誠度。",
+          "speaker": "Le responsable du magasin"
+        },
+        {
+          "fr": "La journaliste : Le concept de caisse conviviale fait mouche dans les hypermarchés de toute la France. Il est né en Hollande. D’autres idées comme les heures silencieuses – sans annonces dans le magasin, avec une lumière plus douce – plaisent aussi beaucoup aux clients. (France 3 Normandie, 25/02/2022)",
+          "en": "La journaliste : The friendly checkout concept is a hit in hypermarkets across France. It originated in the Netherlands. Other ideas, such as quiet hours with no announcements and softer lighting, are also very popular with customers. (France 3 Normandie, 25 February 2022)",
+          "zh_tw": "La journaliste : 荷蘭起源的聊天櫃檯在法國受歡迎，安靜時段同樣受到肯定。",
+          "speaker": "La journaliste"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread"
+    },
+    {
+      "id": "b1-u02-h",
+      "document_label": "H",
+      "title_fr": "Les blablabla caisses, pour ou contre ?",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Fanny : Dans le magasin près chez moi, il y a une blablabla caisse pour les clients qui le souhaitent. Je ne sais pas trop quoi en penser... Et vous ?",
+          "en": "Fanny : In the shop near my home, there is a chatty checkout for customers who want it. I’m not quite sure what to think. What about you?",
+          "zh_tw": "Fanny : 不知道該怎麼看待聊天結帳櫃台。",
+          "speaker": "Fanny"
+        },
+        {
+          "fr": "Assma : J’aime bien ce service. Mais c’est dommage de devoir « recréer » des liens qui existaient quand on faisait nos courses dans nos commerces de quartier.",
+          "en": "Assma : I like this service. But it is a shame that we have to recreate ties that used to exist when we shopped in our neighbourhood stores.",
+          "zh_tw": "Assma : 惋惜過去社區商店原本具有的人際連結。",
+          "speaker": "Assma"
+        },
+        {
+          "fr": "Jérôme : Ça fait du bien de retrouver un peu de lien social. C’est une superbe initiative, surtout pour les personnes isolées !",
+          "en": "Jérôme : It feels good to regain a little social connection. It is a wonderful initiative, especially for isolated people!",
+          "zh_tw": "Jérôme : 對孤立者而言是很棒的創新。",
+          "speaker": "Jérôme"
+        },
+        {
+          "fr": "Laurent : Personnellement, j’en ai assez d’attendre derrière des personnes trop bavardes. Alors je ne suis pas contre si les bavards arrêtent d’utiliser les caisses rapides.",
+          "en": "Laurent : Personally, I am fed up with waiting behind excessively talkative people. So I am not against it if the talkative ones stop using the express checkouts.",
+          "zh_tw": "Laurent : 受夠等愛聊天的顧客；不反對分流。",
+          "speaker": "Laurent"
+        },
+        {
+          "fr": "Thomas : Quand je vois une blablabla caisse ouverte dans un magasin, je suis ravi.",
+          "en": "Thomas : When I see a chatty checkout open in a shop, I am delighted.",
+          "zh_tw": "Thomas : 看見聊天櫃台開放會很開心。",
+          "speaker": "Thomas"
+        },
+        {
+          "fr": "Anthony : Je n’en peux plus de cette société trop déshumanisée. Je trouve ça triste qu’on ait besoin de ça pour retrouver un peu de lien.",
+          "en": "Anthony : I cannot stand this excessively dehumanised society any longer. I find it sad that we need this to regain a little connection.",
+          "zh_tw": "Anthony : 感嘆社會缺少人情味。Je trouve ça triste que＋虛擬式。",
+          "speaker": "Anthony"
+        },
+        {
+          "fr": "Sylvie : Ça m’énerve qu’on doive en arriver là pour pouvoir papoter un peu avec les caissiers.",
+          "en": "Sylvie : It annoys me that we have to go this far just to chat a little with cashiers.",
+          "zh_tw": "Sylvie : 對需要刻意設置聊天櫃台感到生氣。",
+          "speaker": "Sylvie"
+        },
+        {
+          "fr": "Joëlle : Chouette initiative ! Mais c’est vrai que cela en dit long sur notre façon de vivre très individualiste. On ne parle plus du tout à nos voisins, on a tous le nez collé à nos écrans...",
+          "en": "Joëlle : Nice initiative! But it is true that it says a lot about our highly individualistic way of life. We no longer talk to our neighbours at all; we all have our noses glued to our screens.",
+          "zh_tw": "Joëlle : 這反映個人主義及沉迷螢幕的現象。",
+          "speaker": "Joëlle"
+        },
+        {
+          "fr": "Stéphane : Il y a des personnes qui viennent faire les courses surtout pour papoter. Je trouve ça bien qu’elles aient la possibilité d’échanger quelques nouvelles avec le personnel.",
+          "en": "Stéphane : Some people go shopping mainly to chat. I think it is good that they have the opportunity to exchange a little news with staff.",
+          "zh_tw": "Stéphane : 給以聊天為目的的顧客交流機會。",
+          "speaker": "Stéphane"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "extracted_text_translated",
+      "text_status": "main_text_extraction_not_fully_proofread"
+    },
+    {
+      "id": "b1-u02-i",
+      "document_label": "I",
+      "title_fr": "L’Heure Civique, un moment d’entraide",
+      "type": "audio_transcript",
+      "segments": [
+        {
+          "fr": "Julian Bugier : (...) Il existe également, vous allez nous en parler Valérie, une plateforme qui permet d’aider les autres, même quand on n’a que très peu de temps à donner.",
+          "en": "Julian Bugier : (...) There is also, as you're going to tell us, Valérie, a platform that allows people to help others even when they have very little time to spare.",
+          "zh_tw": "Julian Bugier : 介紹讓忙碌的人也能幫助他人的平台。",
+          "speaker": "Julian Bugier"
+        },
+        {
+          "fr": "Valerie Heurtel : Oui, ça s’appelle l’Heure Civique. Alors, on a tous envie d’aider mais forcément Julian, on est tous très occupés. Eh bien cette plateforme, justement, elle vous propose de donner une heure par mois. On s’inscrit. On accepte d’être appelé pour des petites missions autour de chez soi. Ça peut être : aider quelqu’un pour des démarches administratives, accompagner votre vieille voisine chez le médecin... Une heure, franchement Julian, on peut tous le faire une heure, hein ? C’est pas grand- chose. Jamila Mimouni et Julien Delage nous expliquent comment ça marche. (...)",
+          "en": "Valerie Heurtel : Yes, it's called Civic Hour. We all want to help, but of course, Julian, we're all very busy. This platform offers you the chance to give one hour per month. You sign up and agree to be called on for small tasks near your home. That could mean helping someone with paperwork, accompanying your elderly neighbor to the doctor... One hour, honestly, Julian, we can all manage an hour, can't we? It's not much. Jamila Mimouni and Julien Delage explain how it works. (...)",
+          "zh_tw": "Valerie Heurtel : 每月捐出一小時，協助鄰居辦行政手續或看醫生等。",
+          "speaker": "Valerie Heurtel"
+        },
+        {
+          "fr": "Atanase Périfan : Mon idée pour la France c’est l’Heure Civique. Chaque habitant donne une heure par mois pour une action d’entraide, de citoyenneté ou de solidarité, dans son voisinage.",
+          "en": "Atanase Périfan : My idea for France is Civic Hour. Each resident gives one hour a month for mutual aid, civic engagement or solidarity in their neighborhood.",
+          "zh_tw": "Atanase Périfan : 居民每月在社區提供一小時互助服務。",
+          "speaker": "Atanase Périfan"
+        },
+        {
+          "fr": "Jamila Mimouni : Julien Tarrade habite Surgères en Charente- Maritime depuis un an. Il est l’un des tous premiers à avoir répondu présent, pour donner une heure de son temps.",
+          "en": "Jamila Mimouni : Julien Tarrade has been living in Surgères in Charente-Maritime for a year. He was among the very first to step forward to give an hour of his time.",
+          "zh_tw": "Jamila Mimouni : Julien 是首批志工之一。",
+          "speaker": "Jamila Mimouni"
+        },
+        {
+          "fr": "Julien Tarrade : Bonjour Claudette. Je t’ai ramené une petite surprise.",
+          "en": "Julien Tarrade : Hello, Claudette. I've brought you a little surprise.",
+          "zh_tw": "Julien Tarrade : 你好，我帶了個小驚喜給你。",
+          "speaker": "Julien Tarrade"
+        },
+        {
+          "fr": "Claudette Roucher : Oh, c’est pas vrai ! C’est toi le roi ?",
+          "en": "Claudette Roucher : Oh, no way! Are you the king?",
+          "zh_tw": "Claudette Roucher : 天啊！你是國王嗎？",
+          "speaker": "Claudette Roucher"
+        },
+        {
+          "fr": "Jamila Mimouni : Sa mission ? Tenir compagnie à Claudette Roucher, 80 ans. Depuis peu, elle a le moral au plus bas.",
+          "en": "Jamila Mimouni : His mission? To keep 80-year-old Claudette Roucher company. Recently, she's been feeling very low.",
+          "zh_tw": "Jamila Mimouni : 他的任務是陪伴情緒低落的八十歲長者。",
+          "speaker": "Jamila Mimouni"
+        },
+        {
+          "fr": "Claudette Roucher : La solitude, c’est quelque chose... quand on est seule... Actuellement, j’ai mon petit chien qui est en clinique. J’ai rencontré Madame le Maire qui m’a trouvé un peu dans l’embarras et dans la peine. Donc, elle m’a dit « Écoute, : moi, si je peux faire quelque chose pour toi, n’hésite pas ! »",
+          "en": "Claudette Roucher : Loneliness is something... when you're on your own... Right now my little dog is at the veterinary clinic. I met the mayor, who found me in a bit of difficulty and distress. So she said, “Listen, if I can do something for you, don't hesitate!”",
+          "zh_tw": "Claudette Roucher : 她因孤獨與狗狗住院而難過，市長主動表示願意協助。",
+          "speaker": "Claudette Roucher"
+        },
+        {
+          "fr": "Jamila Mimouni : Bien que très pris par son travail d’employé à la mairie, le jeune homme n’a pas hésité, car cette formule lui convient.",
+          "en": "Jamila Mimouni : Although very busy with his job as a municipal employee, the young man did not hesitate, because this arrangement suits him.",
+          "zh_tw": "Jamila Mimouni : 雖然工作忙碌，但他認為方案很適合自己。",
+          "speaker": "Jamila Mimouni"
+        },
+        {
+          "fr": "Julien Tarrade : C’est la mairie qui m’a contacté. Et donc, on m’a dit que Claudette était isolée en ce moment et puis qu’elle avait besoin d’une compagnie. Je trouve la formule assez souple, assez simple à faire, donc une heure par mois, voilà. Tout le monde peut le faire. Et je trouve ça vraiment super. C’est une superbe initiative.",
+          "en": "Julien Tarrade : The town hall contacted me. They told me Claudette was isolated at the moment and needed some company. I find the arrangement quite flexible and easy to do, one hour a month, that's it. Everyone can do it. And I think it's really great. It's a wonderful initiative.",
+          "zh_tw": "Julien Tarrade : 市政府媒合他去陪伴 Claudette；每月一小時相當彈性。",
+          "speaker": "Julien Tarrade"
+        },
+        {
+          "fr": "Jamila Mimouni : Atanase Périfan est à l’origine de cette plateforme. Pour lui, donner une heure par mois de son temps est à la portée de tous.",
+          "en": "Jamila Mimouni : Atanase Périfan is behind this platform. For him, giving one hour of one's time every month is within everyone's reach.",
+          "zh_tw": "Jamila Mimouni : 創辦人相信每個人都負擔得起一小時。",
+          "speaker": "Jamila Mimouni"
+        },
+        {
+          "fr": "Atanase Périfan : L’Heure Civique, c’est extrêmement simple. On va sur la plateforme lheurecivique.fr. On s’inscrit. Ils mettent leurs disponibilités, leur envie, leurs talents : aider aux devoirs, soulager un aidant, apprendre Internet, faire les courses, tenir compagnie...",
+          "en": "Atanase Périfan : Civic Hour is extremely simple. You go to lheurecivique.fr. You register. People enter their availability, interests and talents: helping with homework, relieving a caregiver, teaching someone to use the Internet, shopping, keeping someone company...",
+          "zh_tw": "Atanase Périfan : 登記可服務的時間、意願與能力，由平台媒合。",
+          "speaker": "Atanase Périfan"
+        },
+        {
+          "fr": "Jamila Mimouni : Tout passe par la mairie qui met en relation les volontaires et les bénéficiaires. (...) En plus de Surgères, des dizaines d’autres villes à travers la France ont déjà installé ce système. (France 2, 20/01/2022)",
+          "en": "Jamila Mimouni : Everything goes through the town hall, which connects volunteers and beneficiaries. (...) Besides Surgères, dozens of other towns across France have already implemented the system. (France 2, 20 January 2022)",
+          "zh_tw": "Jamila Mimouni : 市政府負責媒合，法國已有數十個城鎮採用。",
+          "speaker": "Jamila Mimouni"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread"
+    },
+    {
+      "id": "b1-u02-j",
+      "document_label": "J",
+      "title_fr": "Qu’est-ce qu’un tiers-lieu ?",
+      "type": "video_transcript",
+      "segments": [
+        {
+          "fr": "Chloé Rivolet : Bonjour à tous ! Dans cette vidéo, on va vous parler de tiers-lieu.",
+          "en": "Chloé Rivolet : Hello everyone! In this video we're going to talk to you about third places.",
+          "zh_tw": "Chloé Rivolet : 介紹 tiers-lieu（第三空間）。",
+          "speaker": "Chloé Rivolet"
+        },
+        {
+          "fr": "Guillaume Riffaud : Un tiers quoi ?",
+          "en": "Guillaume Riffaud : A third what?",
+          "zh_tw": "Guillaume Riffaud : 第三什麼？",
+          "speaker": "Guillaume Riffaud"
+        },
+        {
+          "fr": "Chloé Rivolet : Bon ok, le mot peut vous paraître un peu barbare, mais c’est normal, ne vous inquiétez, on va revenir dessus.",
+          "en": "Chloé Rivolet : Okay, the word might sound a bit strange to you, but that's normal. Don't worry, we'll come back to it.",
+          "zh_tw": "Chloé Rivolet : 名稱可能陌生，稍後會解釋。",
+          "speaker": "Chloé Rivolet"
+        },
+        {
+          "fr": "Voix off : Ce câble qui vous apporte quarante possibilités de choix à domicile est, je crois, la révolution de l’avenir.",
+          "en": "Voix off : This cable, which brings you forty choices at home, is, I believe, the revolution of the future.",
+          "zh_tw": "Voix off : 旁白：這條纜線讓人在家有四十種選擇，是未來的革命。",
+          "speaker": "Voix off"
+        },
+        {
+          "fr": "Chloé Rivolet : En fait, on utilise le mot « tiers » parce que ce sont des espaces entre la maison et le lieu de travail. On va y trouver tout le confort du foyer, donc une ambiance assez chaleureuse et conviviale et tous les équipements qu’on trouvera en entreprise, donc un environnement adapté pour travailler. Mais concrètement, comment ça marche un tiers-lieu ? Bah, prenons l’exemple de Sophie qui a créé son entreprise de graphisme à l’âge de 24 ans. Elle travaille seule parce qu’elle n’a pas de salarié(e). Donc Sophie n’a personne à qui parler en dehors de ses clients et, à part son chat, évidemment. Mais au bout d’un moment, il y a une petite routine solitaire qui s’installe et ça commence à lui peser sur le moral. Jusqu’au jour où Sophie va découvrir les tiers- lieux. En fait, elle paie un abonnement mensuel qui lui permet de venir travailler quand elle veut sur l’un des bureaux qui se trouve dans l’espace. Elle a accès à du wifi, à une machine à café, à une imprimante et elle peut utiliser une salle de réunion pour passer des coups de fil, pour rencontrer des clients ou bien pour s’isoler quand elle en a besoin. Et plusieurs fois dans la journée, les utilisateurs de cet espace se retrouvent dans le coin cuisine, où ils prennent un café, où ils déjeunent ensemble et ils apprennent à faire connaissance. D’ailleurs grâce à ces moments de rencontres, Sophie a déjà sympathisé avec Yasmina qui l’a convaincue de se remettre au sport avec elle, tous les jeudis soir.",
+          "en": "Chloé Rivolet : In fact, we use the word “third” because these are spaces between home and the workplace. You'll find all the comforts of home, a warm and friendly atmosphere, and all the equipment you'd find in a company, so an environment suited to working. But how does a third place actually work? Take Sophie, who started her graphic design business at 24. She works alone because she has no employees. So Sophie has nobody to talk to apart from her clients and, of course, her cat. But after a while, a lonely routine sets in and starts weighing on her morale. Until the day Sophie discovers third places. She pays a monthly subscription that allows her to come and work whenever she wants at one of the desks there. She has access to Wi-Fi, a coffee machine, a printer, and can use a meeting room to make calls, meet clients or isolate herself when necessary. Several times during the day, users meet in the kitchen area, have coffee, eat lunch together and get to know one another. In fact, thanks to those encounters, Sophie has already made friends with Yasmina, who convinced her to take up sport again with her every Thursday evening.",
+          "zh_tw": "Chloé Rivolet : 第三空間兼具居家舒適與工作設備。自由工作者 Sophie 付月費共享辦公室，因而建立人際關係、減少孤獨感。",
+          "speaker": "Chloé Rivolet"
+        },
+        {
+          "fr": "Guillaume Riffaud : Ces espaces ne sont pas destinés uniquement aux indépendants. Par exemple, Marc qui travaille depuis vingt ans pour une grande entreprise qui fabrique des logiciels, a rejoint lui aussi récemment un tiers-lieu. Tous les jours depuis vingt ans, il faisait une heure de route pour se rendre sur son lieu de travail. Et lorsqu’il était en contact avec ses clients, cela se faisait par téléphone ou par visioconférence. Mais un beau jour, tout a changé dans la vie de Marc. Il a commencé à travailler à distance deux jours par semaine, dans le tiers-lieu de son village. Son entreprise s’est occupée de tout. (...) Lorsqu’il travaille à distance, Marc gagne une heure de sommeil par jour. Il se sent donc moins stressé, moins fatigué par la route, plus épanoui dans sa vie privée car il a désormais plus de temps pour voir sa famille, ses amis. Coopérative Tiers-Lieux, 18/09/2017",
+          "en": "Guillaume Riffaud : These spaces aren't intended only for the self-employed. For example, Marc, who has worked for a large software company for twenty years, also recently joined a third place. Every day for twenty years, he drove an hour to get to work. When he was in contact with his customers, it was by telephone or video conference. But one fine day everything changed in Marc's life. He started working remotely two days a week at the third place in his village. His company took care of everything. (...) When working remotely, Marc gains an hour of sleep a day. He feels less stressed, less tired from driving, and more fulfilled in his private life because he now has more time to see his family and friends. (Coopérative Tiers-Lieux, 18 September 2017)",
+          "zh_tw": "Guillaume Riffaud : 第三空間也適合企業員工。Marc 每週兩天遠距工作，省下通勤時間、改善生活品質。",
+          "speaker": "Guillaume Riffaud"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "transcript_translated_zh_support_not_fully_proofread",
+      "text_status": "appendix_extracted_not_fully_proofread"
+    },
+    {
+      "id": "b1-u02-k",
+      "document_label": "K",
+      "title_fr": "Pour une transition solidaire",
+      "type": "reading",
+      "segments": [
+        {
+          "fr": "Le Quai des possibles à Saint-Germain-en-Laye est un tiers-lieu dédié à l’économie sociale, solidaire et responsable. Il comprend différents espaces pour vous accueillir tout au long de la semaine.",
+          "en": "Le Quai des possibles in Saint-Germain-en-Laye is a community hub dedicated to a social, solidarity-based and responsible economy. It includes several spaces that welcome visitors throughout the week.",
+          "zh_tw": "tiers-lieu 指介於家與工作場所之外的共享社群空間。"
+        },
+        {
+          "fr": "Un espace réservé aux entrepreneurs à impact. La Ruche accompagne localement les personnes qui souhaitent entreprendre ou développer leur activité de manière pérenne et responsable.",
+          "en": "A space for impact entrepreneurs. La Ruche provides local support to people who wish to start or develop their business in a sustainable and responsible way.",
+          "zh_tw": "協助希望永續創業的人。"
+        },
+        {
+          "fr": "Un espace de rencontre et d’inspiration. L’atelier est un espace qui propose de nombreuses activités de réflexion et d’événements « déclic » : des ciné-débats, des soirées dédicaces et des ateliers de sensibilisation et de mise en action. Et c’est aussi des rencontres pour les familles en transition, des ateliers philo, de bricolage ou de théâtre pour les enfants ou des cafés-rencontres pour remettre du sens dans son quotidien.",
+          "en": "A space for meeting and inspiration. The workshop offers many opportunities for reflection and events designed to spark change: film screenings with discussions, book-signing evenings, awareness-raising workshops and practical activities. It also offers meetings for families in transition, philosophy, craft and theatre workshops for children, and coffee meetups to bring meaning back to everyday life.",
+          "zh_tw": "提供討論、工作坊、親子活動和交流機會。"
+        },
+        {
+          "fr": "Un espace de bien-être pour relier tête et corps. Au Quai des possibles, nous pensons que prendre soin des autres commence par prendre soin de soi. Nous avons donc créé la Bulle pour soi, un espace dédié au bien-être. Yoga, pilates, méditation et développement personnel sont disponibles dès le plus jeune âge.",
+          "en": "A wellness space connecting mind and body. At Le Quai des possibles, we believe caring for others starts with caring for oneself. We therefore created La Bulle pour soi, a space devoted to well-being. Yoga, Pilates, meditation and personal development are available from an early age.",
+          "zh_tw": "先照顧自己才能照顧他人；提供身心健康活動。"
+        },
+        {
+          "fr": "Un espace public numérique. Le « Déclic numérique » a vu le jour pour répondre à un besoin : lutter contre la fracture numérique. Nous proposons des formations en groupes réduits autour de thèmes clés adaptés à tous les niveaux.",
+          "en": "A public digital space. Déclic numérique was established to meet a need: bridging the digital divide. We offer small-group training on key topics suited to all levels.",
+          "zh_tw": "以小班數位課程縮小數位落差。"
+        }
+      ],
+      "grammar_notes": [],
+      "key_expressions": [],
+      "key_grammar": [],
+      "translation_status": "main_text_translated_not_fully_proofread",
+      "text_status": "reviewed_main_text_not_line_verified"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "b1-u02-v001",
+      "category": "Le vivre-ensemble",
+      "fr": "la politesse",
+      "en": "politeness",
+      "zh_tw": "禮貌",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u02-v002",
+      "category": "Le vivre-ensemble",
+      "fr": "le savoir-vivre",
+      "en": "good manners",
+      "zh_tw": "處世禮儀",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u02-v003",
+      "category": "Le vivre-ensemble",
+      "fr": "l’autorisation",
+      "en": "permission",
+      "zh_tw": "許可",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u02-v004",
+      "category": "Le vivre-ensemble",
+      "fr": "l’interlocuteur, l’interlocutrice",
+      "en": "person one is speaking to",
+      "zh_tw": "交談對象",
+      "part_of_speech": "noun",
+      "gender": "m/f"
+    },
+    {
+      "id": "b1-u02-v005",
+      "category": "Le vivre-ensemble",
+      "fr": "sensibiliser",
+      "en": "to raise awareness",
+      "zh_tw": "提高意識",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "b1-u02-v006",
+      "category": "Le vivre-ensemble",
+      "fr": "bafouer",
+      "en": "to disregard",
+      "zh_tw": "踐踏、不尊重",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "b1-u02-v007",
+      "category": "Le vivre-ensemble",
+      "fr": "convivial(e)",
+      "en": "friendly, convivial",
+      "zh_tw": "親切熱絡的",
+      "part_of_speech": "adjective",
+      "gender": null
+    },
+    {
+      "id": "b1-u02-v008",
+      "category": "Le vivre-ensemble",
+      "fr": "l’entraide",
+      "en": "mutual support",
+      "zh_tw": "互助",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u02-v009",
+      "category": "Le vivre-ensemble",
+      "fr": "le bénévolat",
+      "en": "volunteering",
+      "zh_tw": "志願服務",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u02-v010",
+      "category": "Le vivre-ensemble",
+      "fr": "le tiers-lieu",
+      "en": "community hub",
+      "zh_tw": "第三空間",
+      "part_of_speech": "noun",
+      "gender": "m"
+    },
+    {
+      "id": "b1-u02-v011",
+      "category": "Le vivre-ensemble",
+      "fr": "la fracture numérique",
+      "en": "digital divide",
+      "zh_tw": "數位落差",
+      "part_of_speech": "noun",
+      "gender": "f"
+    },
+    {
+      "id": "b1-u02-v012",
+      "category": "Le vivre-ensemble",
+      "fr": "papoter",
+      "en": "to chat",
+      "zh_tw": "閒聊",
+      "part_of_speech": "verb",
+      "gender": null
+    },
+    {
+      "id": "b1-u02-v013",
+      "category": "Le vivre-ensemble",
+      "fr": "le déclic",
+      "en": "trigger, turning point",
+      "zh_tw": "契機",
+      "part_of_speech": "noun",
+      "gender": "m"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "b1-u02-e001",
+      "fr": "céder sa place",
+      "en": "to give up one’s seat",
+      "zh_tw": "讓座",
+      "example": {
+        "fr": "Il cède sa place à une dame âgée.",
+        "en": "He gives up his seat to an elderly lady.",
+        "zh_tw": "他讓座給一位年長女士。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u02-e002",
+      "fr": "prendre soin de",
+      "en": "to take care of",
+      "zh_tw": "照顧",
+      "example": {
+        "fr": "Il faut prendre soin de soi.",
+        "en": "You need to take care of yourself.",
+        "zh_tw": "必須照顧自己。"
+      },
+      "example_origin": "original_learning_example"
+    },
+    {
+      "id": "b1-u02-e003",
+      "fr": "tenir compagnie à",
+      "en": "to keep someone company",
+      "zh_tw": "陪伴",
+      "example": {
+        "fr": "Je tiens compagnie à ma voisine.",
+        "en": "I keep my neighbour company.",
+        "zh_tw": "我陪伴鄰居。"
+      },
+      "example_origin": "original_learning_example"
+    }
+  ],
+  "communication": [
+    {
+      "id": "b1-u02-c01",
+      "function_fr": "Exprimer son désaccord",
+      "function_zh_tw": "表達不同意",
+      "patterns": [
+        {
+          "fr": "Je ne suis pas d’accord avec toi.",
+          "en": "I disagree with you.",
+          "zh_tw": "我不同意你。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u02-c02",
+      "function_fr": "Exprimer la nécessité et l’obligation",
+      "function_zh_tw": "表達必要及義務",
+      "patterns": [
+        {
+          "fr": "Il faut que nous agissions.",
+          "en": "We need to act.",
+          "zh_tw": "我們必須行動。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u02-c03",
+      "function_fr": "Exprimer sa satisfaction et son mécontentement",
+      "function_zh_tw": "表達滿意與不滿",
+      "patterns": [
+        {
+          "fr": "J’en ai assez d’attendre.",
+          "en": "I am fed up with waiting.",
+          "zh_tw": "我等得受夠了。"
+        }
+      ]
+    },
+    {
+      "id": "b1-u02-c04",
+      "function_fr": "Proposer et demander de l’aide",
+      "function_zh_tw": "提供與請求協助",
+      "patterns": [
+        {
+          "fr": "N’hésite pas à me demander de l’aide.",
+          "en": "Don’t hesitate to ask me for help.",
+          "zh_tw": "有需要就找我幫忙。"
+        }
+      ]
+    }
+  ]
+}

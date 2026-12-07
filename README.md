@@ -44,3 +44,12 @@ Manuel 頁面右上角提供畫筆與橡皮擦。點畫筆後選橄欖綠或淺�
 手動畫筆資料存於 `le-carnet-de-pingo.annotations.v1:textbook-<level>-unit-XX`，與已讀、單字及文法 Focus 分開。沿用同一瀏覽器與網站位址；清除網站資料會清除標記。標記依原始段落 ID、字元位置及原文字串還原，內容已變動而不再匹配的標記不會錯畫到其他文字。
 
 課本 `readings[].focus_pairs` 依既有 `pairs` 的順序存放細分對照：每個段落是一組 `[[法文短句, 英文短句], ...]`。每組兩邊分別直接串接必須與原 `pairs` 完全相同（包含空白與標點）；產生器會檢查。請按語意對齊短句、條件／時間片語或清單項目，避免整段高光；不可僅按字數或逗號數硬配。修改文章時同步維護 segments、pairs、focus_pairs，並保留外層段落順序及 ID，保護既有手動畫筆位置。新課本等級沿用相同欄位與工具。
+
+
+## Édito B1
+
+Manuel 的等級選單現收錄 Édito A2 與 Édito B1。B1 有 12 個單元、141 篇文件／逐字稿、977 段原文，細分為 3,076 組法英精讀對照；另收錄 190 筆單字、36 則文法（134 則例句字色標注）與 51 筆句型。
+
+編輯 `manuels/b1/unit-XX/lesson.json`，然後從網站根目錄執行 `python3 parcours/build.py`。外層 pairs 保留來源段落，focus_pairs 按句子及語意分組。原始 JSON 保存在各單元 `source.json`，完整 ZIP 為 `manuels/sources/Edito_B1_12_units.zip`；備份與學習資料都不依賴 Downloads。來源原有 translation_status 與 text_status 未改寫，包含部分中文輔助內容未完全校對的註記。
+
+B1 首頁為 `index.html?mode=textbooks&level=b1#textbooks-title`；已讀、Focus、畫筆使用 `textbook-b1-unit-XX` 命名空間，與 A2 分開。來源內容及原始 ID 完整保留；數量摘要在 `manuels/b1/import-summary.json`。
